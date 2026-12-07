@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:17:28.836Z",
+  "updatedAt": "2026-12-07T20:19:13.130Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1939,11 +1939,18 @@
           }
         },
         "restartReplay": {
-          "status": "unsupported",
-          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
-          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
-          "source": "emucap/adapters/flycast/README.md:39-87",
-          "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas."
+          "status": "verified",
+          "scope": "Reinício + replay qualificado no Demo Disc real (Flycast) via emucap. Uma primeira execução, a partir da partida congelada, rodou um roteiro de entradas (A no menu duas vezes, direcional para cima na cena do cubo) e guardou pontos de controle no boot, no menu, no submenu, na cena, depois da entrada na cena e mais adiante. O emulador foi encerrado e aberto de novo do zero, e o mesmo registro de entradas foi repetido: nos seis pontos o número do quadro, os registradores do SH-4, toda a memória (RAM, VRAM e RAM de som) e a imagem ficaram idênticos. As entradas chegam de fato ao jogo: a partir do mesmo ponto salvo, 60 quadros com o direcional apertado dão um estado diferente de 60 quadros sem entrada, e os toques no menu mudam imagem e memória. Uma repetição com uma entrada trocada (baixo em vez de cima) foi apontada como diferente exatamente no primeiro ponto depois da entrada, e igual antes. Ressalvas: o registro de entradas é guardado pelo cliente e repetido pelas chamadas normais do emucap (partida controlada + avanço exato + toque); as funções de análise do emucap que repetem a partir de um estado salvo não foram usadas; binário do Flycast reconstruído hoje com duas correções do emucap, ainda não commitadas.",
+          "scopeEn": "Restart + replay qualified on the real Demo Disc (Flycast) through emucap. A first run, from the frozen start, played an input script (A twice in the menu, D-pad up in the cube scene) and recorded checkpoints at boot, in the menu, in the submenu, in the scene, after the scene input and later on. The emulator was shut down and started again from scratch, and the same input log was replayed: at all six checkpoints the frame number, the SH-4 registers, all memory (RAM, VRAM and sound RAM) and the picture were identical. The inputs really reach the game: from the same saved point, 60 frames with the D-pad held give a different state from 60 frames without input, and the menu presses change picture and memory. A replay with one changed input (down instead of up) was reported as different exactly at the first checkpoint after that input, and identical before it. Caveats: the input log is kept by the client and replayed through emucap's normal calls (controlled start + exact step + tap); emucap's analysis functions that replay from a saved state were not used; Flycast binary rebuilt today with two emucap fixes, not yet committed.",
+          "source": "data/proof/restartReplay/dc/receipt.json",
+          "scopeEs": "Reinicio + replay calificado en el Demo Disc real (Flycast) vía emucap. Una primera ejecución, desde el inicio congelado, ejecutó un guion de entradas (A dos veces en el menú, cruceta arriba en la escena del cubo) y guardó puntos de control en el arranque, el menú, el submenú, la escena, tras la entrada en la escena y más adelante. El emulador se cerró y se abrió de nuevo desde cero, y se repitió el mismo registro de entradas: en los seis puntos el número de cuadro, los registros del SH-4, toda la memoria (RAM, VRAM y RAM de sonido) y la imagen fueron idénticos. Las entradas llegan de verdad al juego: desde el mismo punto guardado, 60 cuadros con la cruceta pulsada dan un estado distinto de 60 cuadros sin entrada, y las pulsaciones del menú cambian imagen y memoria. Una repetición con una entrada cambiada (abajo en lugar de arriba) se señaló como distinta exactamente en el primer punto tras esa entrada, e igual antes. Salvedades: el registro de entradas lo guarda el cliente y se repite con las llamadas normales de emucap (inicio controlado + avance exacto + pulsación); no se usaron las funciones de análisis de emucap que repiten desde un estado guardado; binario de Flycast reconstruido hoy con dos correcciones de emucap, aún sin commit.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+            "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+            "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
+            "source": "emucap/adapters/flycast/README.md:39-87"
+          }
         },
         "crossProcessRestore": {
           "status": "unverified",
