@@ -23,3 +23,91 @@ html body.tracker-page a[href]{min-height:var(--table-control);padding:3px 8px;b
 .table-key{font-size:var(--table-small);color:var(--muted);padding:4px 8px;margin:0}.tracker-page .capture-load-error,.harness-load-error{padding:8px;margin:0;border-radius:0;background:var(--soft);font-size:var(--table-font)}
 @media(min-width:1000px){.tracker-page .bench-section{grid-template-columns:1fr 1.4fr}}
 @media(max-width:600px){.tracker-page header{flex-wrap:wrap}.tracker-page .brand-label{display:none}.tracker-page .toolbar{flex-wrap:wrap}.tracker-page .search{max-width:none;width:100%}.tracker-page .family-filters{flex-wrap:wrap}.tracker-page #result-count{width:100%;margin-left:0}.tracker-page .capture-summary{align-items:flex-start;flex-wrap:wrap}.tracker-page footer{align-items:flex-start}.detail-metrics{grid-template-columns:1fr}.tracker-page .table-foot{flex-wrap:wrap}.tracker-page .workspace-intro{align-items:baseline}}
+/* Platform type tabs sit flush as one joined group. */
+html body.tracker-page .tabs{gap:0;flex-wrap:nowrap}
+html body.tracker-page .tabs button{margin:0 0 0 -1px;border-radius:0;position:relative}
+html body.tracker-page .tabs button:first-child{margin-left:0;border-radius:var(--table-radius) 0 0 var(--table-radius)}
+html body.tracker-page .tabs button:last-child{border-radius:0 var(--table-radius) var(--table-radius) 0}
+html body.tracker-page .tabs button:hover,html body.tracker-page .tabs button[aria-pressed=true]{z-index:1}
+/* Toolbar: tabs and search fill the bar with no outer margins. */
+html body.tracker-page .toolbar{padding:0;gap:0;align-items:stretch}
+html body.tracker-page .tabs{align-self:stretch;align-items:stretch;margin:0}
+html body.tracker-page .tabs button{border-top:0;border-bottom:0;min-height:40px;padding:4px 12px}
+html body.tracker-page .tabs button:first-child{border-left:0}
+html body.tracker-page .search{margin:0;border-top:0;border-bottom:0;border-right:0;border-radius:0;min-height:40px;align-self:stretch}
+/* Manufacturer filters: joined, full row height, no outer margins. */
+html body.tracker-page .family-filters{padding:0;margin:0;gap:0;align-items:stretch;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+html body.tracker-page .family-filters button{margin:0;border-radius:0;border-top:0;border-bottom:0;border-left:0;border-right:1px solid var(--line);min-height:36px;padding:4px 12px}
+html body.tracker-page .family-filters #result-count{margin-left:auto;align-self:center;padding:0 8px}
+/* Capability cells: the status fills the whole cell; no inner box. */
+html body.tracker-page .platform-table td.harness-cell{position:relative;padding:0}
+html body.tracker-page .platform-table td.harness-cell .harness-table-flag{position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;display:flex;align-items:center;justify-content:center;font:inherit;cursor:pointer}
+html body.tracker-page .platform-table td.harness-cell .harness-table-flag[data-status=verified]{background:var(--accent);color:var(--panel);font-weight:700}
+html body.tracker-page .platform-table td.harness-cell .harness-table-flag:hover{box-shadow:inset 0 0 0 2px var(--muted)}
+html body.tracker-page .platform-table td.harness-cell .harness-table-flag:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+/* Every CPU Tracing column (six capabilities + Harness) has the same width. */
+html body.tracker-page .platform-table th[data-harness-label],html body.tracker-page .platform-table th[data-harness-label]+th:last-child,html body.tracker-page .platform-table thead tr:nth-child(2) th,html body.tracker-page .platform-table td.harness-cell,html body.tracker-page .platform-table td.harness-all{box-sizing:border-box;width:104px;min-width:104px;max-width:104px;text-align:center}
+html body.tracker-page .platform-table td.harness-all{white-space:nowrap;padding-left:4px;padding-right:4px}
+/* Harness cell: the link fills the whole cell; no inner box. */
+html body.tracker-page .platform-table td.harness-all{position:relative;padding:0}
+html body.tracker-page .platform-table td.harness-all .harness-table-more{position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;display:flex;align-items:center;justify-content:center;font:inherit;cursor:pointer}
+html body.tracker-page .platform-table td.harness-all .harness-table-more:hover{box-shadow:inset 0 0 0 2px var(--muted)}
+html body.tracker-page .platform-table td.harness-all .harness-table-more:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+/* Fixed column widths; the table ends where its columns end instead of stretching. */
+html body.tracker-page .platform-table{width:auto;table-layout:fixed}
+html body.tracker-page .platform-table thead tr:first-child th:nth-child(1),html body.tracker-page .platform-table tbody th[scope=row]{box-sizing:border-box;width:210px;min-width:210px;max-width:210px}
+html body.tracker-page .platform-table thead tr:first-child th:nth-child(2),html body.tracker-page .platform-table td.demo-cell{box-sizing:border-box;width:160px;min-width:160px;max-width:160px}
+html body.tracker-page .platform-table thead tr:first-child th:nth-child(4),html body.tracker-page .platform-table td.gpu-cell{box-sizing:border-box;width:104px;min-width:104px;max-width:104px}
+html body.tracker-page .platform-table .platform-identity{min-width:0}
+html body.tracker-page .platform-table .platform-identity strong{white-space:normal}
+/* The table sits in a scrollable region that takes half the page width. */
+html body.tracker-page .table-region{width:50%;max-width:50%;overflow:auto;border-right:1px solid var(--line)}
+@media(max-width:760px){html body.tracker-page .table-region{width:100%;max-width:100%;border-right:0}}
+/* Table on the left half, explanation of the clicked cell on the right half. */
+html body.tracker-page .table-split{display:flex;align-items:flex-start;width:100%}
+html body.tracker-page .table-split>.table-region{flex:0 0 50%}
+html body.tracker-page .cell-detail{flex:1 1 0;min-width:0;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;box-sizing:border-box;font-size:13px;line-height:1.5}
+html body.tracker-page .cell-detail-empty,html body.tracker-page .cell-detail-env{color:var(--muted)}
+html body.tracker-page .cell-detail-kicker{margin:0 0 4px;color:var(--muted);font:12px var(--mono);letter-spacing:.03em}
+html body.tracker-page .cell-detail-status{margin:0 0 10px;font-size:20px;line-height:1.3}
+html body.tracker-page .cell-detail-scope{margin:0 0 14px;font-size:14px;max-width:70ch}
+html body.tracker-page .cell-detail h3{margin:14px 0 4px;font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+html body.tracker-page .cell-detail p{margin:0}
+html body.tracker-page .cell-detail code.harness-source{display:block;white-space:pre-wrap;overflow-wrap:anywhere;font:12px var(--mono);color:var(--muted)}
+html body.tracker-page .platform-table td.harness-cell .harness-table-flag[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--text)}
+@media(max-width:760px){html body.tracker-page .table-split{flex-direction:column}html body.tracker-page .table-split>.table-region{flex:none;width:100%}html body.tracker-page .cell-detail{position:static;max-height:none;width:100%}}
+/* Right panel: the clicked platform on top, the bottom 30% explains the column. */
+html body.tracker-page .cell-detail-column{order:2;flex:0 0 30%;overflow:auto;box-sizing:border-box;padding:12px 16px;border-top:1px solid var(--line);background:var(--soft)}
+html body.tracker-page .cell-detail-platform{flex:1 1 0;min-height:0;overflow:auto;box-sizing:border-box;padding:12px 16px}
+html body.tracker-page .cell-detail-title{margin:0 0 8px;font-size:20px;line-height:1.3}
+@media(max-width:760px){html body.tracker-page .cell-detail{height:auto;display:block}html body.tracker-page .cell-detail-column{flex:none}}
+/* Pause icon on the Pausa column header. */
+html body.tracker-page .platform-table th[data-harness-label=pause]::before{content:"";display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect x='2' y='1' width='3' height='10'/%3E%3Crect x='7' y='1' width='3' height='10'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect x='2' y='1' width='3' height='10'/%3E%3Crect x='7' y='1' width='3' height='10'/%3E%3C/svg%3E") center/contain no-repeat}
+/* The page itself never scrolls vertically: the table and the panel scroll inside the viewport. */
+@media(min-width:761px){
+html body.tracker-page{height:100vh;overflow:hidden;display:flex;flex-direction:column}
+html body.tracker-page>header,html body.tracker-page>footer{flex:none}
+html body.tracker-page>main{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+html body.tracker-page #platforms{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+html body.tracker-page #platforms>.toolbar,html body.tracker-page #platforms>.family-filters{flex:none}
+html body.tracker-page .table-split{flex:1 1 0;min-height:0;align-items:stretch}
+html body.tracker-page .table-split>.table-region{height:auto;min-height:0;overflow:auto}
+html body.tracker-page .cell-detail{position:static;height:auto;min-height:0}
+html body.tracker-page .platform-table thead{position:sticky;top:0;z-index:3}
+html body.tracker-page .platform-table thead th{background:var(--soft)}
+}
+/* Column explanation: emphasis and sizes. */
+html body.tracker-page .cell-detail-about{font-size:14px;line-height:1.55;max-width:72ch}
+html body.tracker-page .cell-detail-about p{margin:0 0 8px}
+html body.tracker-page .cell-detail-about p.lead{font-size:18px;line-height:1.4;margin-bottom:10px}
+html body.tracker-page .cell-detail-about strong{font-weight:700;color:var(--text)}
+html body.tracker-page .cell-detail-about em{font-style:italic;color:var(--accent)}
+html body.tracker-page .cell-detail-about ul{margin:0 0 8px;padding-left:18px}
+html body.tracker-page .cell-detail-about li{margin:2px 0}
+html body.tracker-page .cell-detail-title{font-size:24px}
+/* +1 mark on the Frames column header. */
+html body.tracker-page .platform-table th[data-harness-label=frameStep]::before{content:"+1";display:inline-block;margin-right:5px;font:700 11px var(--mono);letter-spacing:-.02em;vertical-align:0}
+/* Floppy disk (save) and arrow out of a tray (load) on the Save / load column header. */
+html body.tracker-page .platform-table th[data-harness-label=saveLoad]::before{content:"";display:inline-block;width:26px;height:12px;margin-right:5px;vertical-align:-2px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 12'%3E%3Cpath fill-rule='evenodd' d='M0.5 0.5h8.5l2.5 2.5v8.5h-11zM3 0.5v3.5h5v-3.5zM2.5 7h7v4.5h-7z'/%3E%3Cpath d='M15.5 7.5v3.5h10v-3.5' fill='none' stroke='black' stroke-width='1.6'/%3E%3Cpath d='M20.5 8.5v-7.3M17.6 4l2.9-2.9 2.9 2.9' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 12'%3E%3Cpath fill-rule='evenodd' d='M0.5 0.5h8.5l2.5 2.5v8.5h-11zM3 0.5v3.5h5v-3.5zM2.5 7h7v4.5h-7z'/%3E%3Cpath d='M15.5 7.5v3.5h10v-3.5' fill='none' stroke='black' stroke-width='1.6'/%3E%3Cpath d='M20.5 8.5v-7.3M17.6 4l2.9-2.9 2.9 2.9' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Play inside a circular arrow on the Replay column header. */
+html body.tracker-page .platform-table th[data-harness-label=restartReplay]::before{content:"";display:inline-block;width:13px;height:13px;margin-right:5px;vertical-align:-2px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.2 7a4.8 4.8 0 1 0 1.5-3.5' fill='none' stroke='black' stroke-width='1.5'/%3E%3Cpath d='M0.9 1.3l2.7 2.5 3.3-1.3' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M5.9 4.9v4.2l3.5-2.1z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.2 7a4.8 4.8 0 1 0 1.5-3.5' fill='none' stroke='black' stroke-width='1.5'/%3E%3Cpath d='M0.9 1.3l2.7 2.5 3.3-1.3' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M5.9 4.9v4.2l3.5-2.1z'/%3E%3C/svg%3E") center/contain no-repeat}

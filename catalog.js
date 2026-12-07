@@ -1,7 +1,12 @@
 window.HELWORKS_CATALOG = [
     {
         "id":  "windows",
-        "name":  "Windows",
+        "name":  "Windows DirectX",
+        "url":  "git@github.com:helworks/helengine-windows.git"
+    },
+    {
+        "id":  "windows-vulkan",
+        "name":  "Windows Vulkan",
         "url":  "git@github.com:helworks/helengine-windows.git"
     },
     {
@@ -101,7 +106,7 @@ window.HELWORKS_CATALOG = [
     },
     {
         "id":  "apple",
-        "name":  "Apple macOS and iOS Metal",
+        "name":  "Apple Metal",
         "url":  "git@github.com:helworks/helengine-apple.git"
     }
 ];

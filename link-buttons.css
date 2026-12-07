@@ -11,16 +11,21 @@ body .harness-more{min-height:44px;padding:10px 14px;border:1px solid var(--line
 body .harness-more:hover{background:var(--soft);border-color:var(--muted)}
 body .capture-open:hover .capture-card-title{color:var(--text);text-decoration:none}
 @media(max-width:760px){.captures-header nav{flex-wrap:wrap}.table-foot{align-items:center}}
-/* Header controls sit flush against each other on the right as one joined group. */
-html body:is(.tracker-page,.captures-page) header{gap:0}
-html body:is(.tracker-page,.captures-page) header .brand{margin-right:auto}
-html body:is(.tracker-page,.captures-page) header nav{display:flex;flex-wrap:nowrap;align-items:stretch;align-self:center;gap:0;margin:0}
-html body:is(.tracker-page,.captures-page) header .language-switch{display:flex;align-self:center;margin:0}
-html body:is(.tracker-page,.captures-page) header nav a[href],html body:is(.tracker-page,.captures-page) header #language-trigger,html body:is(.tracker-page,.captures-page) header button.theme{margin:0 0 0 -1px;border:1px solid var(--line);border-radius:0;min-height:44px;height:44px;position:relative}
-html body:is(.tracker-page,.captures-page) header nav a[href],html body:is(.tracker-page,.captures-page) header #language-trigger,html body:is(.tracker-page,.captures-page) header button.theme{box-sizing:border-box;flex:none;width:132px;min-width:132px;max-width:132px;padding:0 6px;justify-content:center;white-space:nowrap;overflow:hidden}
-html body:is(.tracker-page,.captures-page) header button.theme{display:inline-flex;align-items:center;align-self:center}
-html body:is(.tracker-page,.captures-page) header nav a[href]:first-child{margin-left:0;border-radius:10px 0 0 10px}
-html body:is(.tracker-page,.captures-page) header button.theme{border-radius:0 10px 10px 0}
-html body:is(.tracker-page,.captures-page) header nav a[href]:hover,html body:is(.tracker-page,.captures-page) header #language-trigger:hover,html body:is(.tracker-page,.captures-page) header button.theme:hover{z-index:1;border-color:var(--muted)}
+/* Header controls: square, full titlebar height, flush against each other and the right edge. */
+html body:is(.tracker-page,.captures-page) header{gap:0;padding-top:0;padding-bottom:0;padding-right:0;align-items:stretch}
+html body:is(.tracker-page,.captures-page) header .brand{margin-right:auto;align-self:center}
+html body:is(.tracker-page,.captures-page) header nav{display:flex;flex-wrap:nowrap;align-items:stretch;align-self:stretch;gap:0;margin:0}
+html body:is(.tracker-page,.captures-page) header .language-switch{display:flex;align-items:stretch;align-self:stretch;margin:0}
+html body:is(.tracker-page,.captures-page) header nav a[href],html body:is(.tracker-page,.captures-page) header #language-trigger,html body:is(.tracker-page,.captures-page) header button.theme{box-sizing:border-box;flex:none;display:inline-flex;align-items:center;justify-content:center;align-self:stretch;width:132px;min-width:132px;max-width:132px;height:auto;min-height:44px;margin:0;padding:0 6px;border:0;border-left:1px solid var(--line);border-radius:0;white-space:nowrap;overflow:hidden;position:relative}
 html body:is(.tracker-page,.captures-page) header button.theme{font-size:17px}
-@media(max-width:760px){html body:is(.tracker-page,.captures-page) header{flex-wrap:wrap;justify-content:flex-end;row-gap:6px}html body:is(.tracker-page,.captures-page) header .brand{flex:1 0 100%}html body:is(.tracker-page,.captures-page) header nav{order:0;width:auto;flex:0 1 auto;min-width:0}html body:is(.tracker-page,.captures-page) header nav a[href],html body:is(.tracker-page,.captures-page) header #language-trigger,html body:is(.tracker-page,.captures-page) header button.theme{width:17vw;min-width:0;max-width:17vw;padding:0 2px;font-size:11px;line-height:1.15;gap:4px;white-space:normal}html body:is(.tracker-page,.captures-page) header nav a[href] img{display:none}}
+@media(max-width:760px){html body:is(.tracker-page,.captures-page) header{flex-wrap:wrap;justify-content:flex-start;padding:0;row-gap:0}html body:is(.tracker-page,.captures-page) header .brand{flex:0 0 100%;box-sizing:border-box;padding:8px;margin:0}html body:is(.tracker-page,.captures-page) header nav{order:0;flex:none;width:auto;border-top:1px solid var(--line)}html body:is(.tracker-page,.captures-page) header .language-switch,html body:is(.tracker-page,.captures-page) header button.theme{border-top:1px solid var(--line)}html body:is(.tracker-page,.captures-page) header nav a[href],html body:is(.tracker-page,.captures-page) header #language-trigger,html body:is(.tracker-page,.captures-page) header button.theme{flex:none;width:20vw;min-width:0;max-width:20vw;height:44px;padding:0 2px;font-size:11px;line-height:1.15;gap:4px;white-space:normal}html body:is(.tracker-page,.captures-page) header nav a[href]:first-child{border-left:0}html body:is(.tracker-page,.captures-page) header nav a[href] img{display:none}}
+/* Gallery titlebar matches the home titlebar. */
+html body.captures-page header{max-width:none;margin:0;padding-left:8px;min-height:44px;border-bottom:1px solid var(--line)}
+html body.captures-page header .brand{font-size:12px;line-height:1.4;gap:5px;padding:3px 6px;min-width:0;align-self:center}
+html body.captures-page header .brand img{width:26px;height:26px}
+html body.captures-page header .brand-label{display:inline;font:12px var(--mono);letter-spacing:.03em;max-width:none;line-height:1.2;color:var(--muted);margin-left:8px}
+html body.captures-page header nav{order:0;width:auto;font-size:12px;font-weight:500}
+html body.captures-page header nav a[href]{font-size:12px;text-decoration:none}
+html body.captures-page header nav [aria-current]{color:var(--text);font-weight:500;text-decoration:none}
+@media(max-width:600px){html body.captures-page header .brand-label{display:none}}
+@media(max-width:760px){html body.captures-page header{padding-left:0}}

@@ -139,7 +139,7 @@
     ['Windows / native renderer / reference back-buffer', 'Windows / renderizador nativo / back-buffer de referencia'],
   ]);
   const defaultPlatforms = [
-    ['windows', 'Windows'], ['webgpu', 'WebGPU'], ['android', 'Android'], ['ps1', 'PlayStation 1'], ['ps2', 'PlayStation 2'], ['ps3', 'PlayStation 3'], ['psp', 'PlayStation Portable'], ['psvita', 'PlayStation Vita'], ['n64', 'Nintendo 64'], ['gamecube', 'GameCube'], ['wii', 'Wii'], ['wiiu', 'Wii U'], ['switch', 'Nintendo Switch'], ['ds', 'Nintendo DS'], ['3ds', 'Nintendo 3DS'], ['snes', 'Super Nintendo'], ['dc', 'Dreamcast'], ['xbox', 'Xbox'], ['x360', 'Xbox 360'], ['linux', 'Linux Vulkan'], ['apple', 'Apple macOS / iOS'],
+    ['windows', 'Windows DirectX'], ['windows-vulkan', 'Windows Vulkan'], ['webgpu', 'WebGPU'], ['android', 'Android'], ['ps1', 'PlayStation 1'], ['ps2', 'PlayStation 2'], ['ps3', 'PlayStation 3'], ['psp', 'PlayStation Portable'], ['psvita', 'PlayStation Vita'], ['n64', 'Nintendo 64'], ['gamecube', 'GameCube'], ['wii', 'Wii'], ['wiiu', 'Wii U'], ['switch', 'Nintendo Switch'], ['ds', 'Nintendo DS'], ['3ds', 'Nintendo 3DS'], ['snes', 'Super Nintendo'], ['dc', 'Dreamcast'], ['xbox', 'Xbox'], ['x360', 'Xbox 360'], ['linux', 'Linux Vulkan'], ['apple', 'Apple Metal'],
   ];
   const catalog = Array.isArray(window.HELWORKS_CATALOG) && window.HELWORKS_CATALOG.length ? window.HELWORKS_CATALOG.map((p) => [p.id, p.name]) : defaultPlatforms;
   const names = new Map(catalog);
