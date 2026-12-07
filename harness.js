@@ -71,5 +71,5 @@
  }
  new MutationObserver(update).observe(root,{childList:true,subtree:true});
  new MutationObserver(()=>{update();renderPanel();if(active){const opened=[...dialog.querySelectorAll('details[open]')].map(x=>x.dataset.feature);fillDialog(active.p,active.feature);for(const el of dialog.querySelectorAll('details'))el.open=opened.includes(el.dataset.feature);}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
- fetch('data/harnesses.json?v=gpu-20261207c').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;update();}).catch(()=>{errorNotice=document.createElement('p');errorNotice.className='harness-load-error';errorNotice.dataset.noTranslate='';errorNotice.setAttribute('role','status');root.before(errorNotice);update();});
+ fetch('data/harnesses.json?v=upd-20261207c').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;update();}).catch(()=>{errorNotice=document.createElement('p');errorNotice.className='harness-load-error';errorNotice.dataset.noTranslate='';errorNotice.setAttribute('role','status');root.before(errorNotice);update();});
 })();

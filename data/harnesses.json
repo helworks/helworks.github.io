@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:58:30.883880+00:00",
+  "updatedAt": "2026-12-07T19:26:30.024367+00:00",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -17,10 +17,10 @@
       "capabilities": {
         "pause": {
           "status": "experimental",
-          "scope": "Executado em 2026-12-07 no Demo Disc, duas rodadas; não aprovado. Pausa por debugger externo (API de debug do Windows), não por comando da engine. Na segunda rodada (68/71) o estado do jogo ficou idêntico em todas as 6 pausas: seções graváveis do executável, pilhas das threads do jogo, heap do processo e contadores de frame. A falha: em 1 das 6 pausas o sistema criou uma thread nova no processo já pausado (ela não chegou a executar). Memória do driver de vídeo também muda durante a pausa. Um debugger de modo usuário não impede nenhuma das duas coisas.",
-          "scopeEn": "Run on 2026-12-07 on the Demo Disc, two rounds; not passing. Pause through an external debugger (Windows debug API), not an engine command. In the second round (68/71) the game state was identical in all 6 pauses: writable sections of the executable, game thread stacks, the process heap and frame counters. The failure: in 1 of 6 pauses the system created a new thread in the already-paused process (it never ran). Video driver memory also changes during a pause. A user-mode debugger can prevent neither.",
-          "source": "helworks/docs/cpu-tracing-pause-20261207/windows/run2/receipt.json [sha256:b639f7f93a7f9d9bd1eb82ef3be8fde383723c69f53da0e43a5288702d0411b7]; helworks/docs/cpu-tracing-pause-20261207/windows/receipt.json [sha256:87aae7295d52c20dfae82900f920a4e4cfc578bc0931c7ca35638cdfbab900ca]",
-          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc, dos rondas; no superado. Pausa mediante un depurador externo (API de depuración de Windows), no con un comando del motor. En la segunda ronda (68/71) el estado del juego fue idéntico en las 6 pausas: secciones escribibles del ejecutable, pilas de los hilos del juego, heap del proceso y contadores de fotogramas. El fallo: en 1 de 6 pausas el sistema creó un hilo nuevo en el proceso ya pausado (no llegó a ejecutarse). La memoria del controlador de vídeo también cambia durante la pausa. Un depurador en modo usuario no puede impedir ninguna de las dos cosas."
+          "scope": "Executado em 2026-12-07 no Demo Disc, três rodadas; não aprovado no critério atual (a terceira: 76/77). Pausa por debugger externo (API de debug do Windows), não por comando da engine. Em todas as rodadas o estado do jogo ficou congelado: threads da engine, heap, seções do executável e contador de frames idênticos. Cada rodada reprovou por um ruído diferente do sistema ou do driver de vídeo: memória do driver mudando, uma thread criada pelo sistema durante a pausa e, por último, um tique de tempo de CPU contabilizado numa thread do driver. Um debugger de modo usuário não controla nada disso.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc, three rounds; not passing under the current criterion (the third: 76/77). Pause through an external debugger (Windows debug API), not an engine command. In every round the game state stayed frozen: engine threads, heap, executable sections and frame counter identical. Each round failed on a different piece of system or video-driver noise: driver memory changing, a thread created by the system during the pause and, last, one tick of CPU time charged to a driver thread. A user-mode debugger controls none of that.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/windows/run3/receipt.json [sha256:24c7ed561953271f0d15a4f040969a1f89ccbd44a5f577d6f5885cee8e9ccd2d]; helworks/docs/cpu-tracing-pause-20261207/windows/run2/receipt.json [sha256:b639f7f93a7f9d9bd1eb82ef3be8fde383723c69f53da0e43a5288702d0411b7]; helworks/docs/cpu-tracing-pause-20261207/windows/receipt.json [sha256:87aae7295d52c20dfae82900f920a4e4cfc578bc0931c7ca35638cdfbab900ca]",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc, tres rondas; no superado con el criterio actual (la tercera: 76/77). Pausa mediante un depurador externo (API de depuración de Windows), no con un comando del motor. En todas las rondas el estado del juego quedó congelado: hilos del motor, heap, secciones del ejecutable y contador de fotogramas idénticos. Cada ronda falló por un ruido distinto del sistema o del controlador de vídeo: memoria del controlador cambiando, un hilo creado por el sistema durante la pausa y, por último, un tic de tiempo de CPU contabilizado en un hilo del controlador. Un depurador en modo usuario no controla nada de eso."
         },
         "frameStep": {
           "status": "unsupported",
@@ -655,10 +655,10 @@
       "capabilities": {
         "pause": {
           "status": "verified",
-          "scope": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações. Pausa confirmada e estado congelado em boot, menu e cena; resume volta a avançar. Ressalvas importantes: só funciona com o wrapper do adapter que está no repositório; o launcher instalado por padrão não consegue rodar o Demo Disc (estoura a memória antes do primeiro frame). A varredura de memória da execução principal deixou de fora a memória de vídeo do RSX, porque ler essa faixa com o jogo pausado pode derrubar o RPCS3, defeito ainda sem correção. Só a thread ppu0 expõe registradores.",
-          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks. Pause acknowledged and state frozen at boot, menu and in a scene; resume makes progress again. Important caveats: it only works with the adapter wrapper that is in the repository; the launcher installed by default cannot run the Demo Disc (it runs out of memory before the first frame). The primary run's memory sweep left out RSX video memory, because reading that range while paused can crash RPCS3, a defect still unfixed. Only the ppu0 thread exposes registers.",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações. Pausa confirmada e estado congelado em boot, menu e cena; resume volta a avançar. Dois defeitos encontrados nessa rodada foram corrigidos depois: o launcher instalado, que não conseguia rodar o Demo Disc, foi trocado pelo do repositório; e a leitura da memória de vídeo do RSX com o jogo pausado, que podia derrubar o RPCS3, passou a usar o espelho sem proteção (o binário antigo caiu em 3 de 3 execuções de estresse; o corrigido passou em 3 de 3). A qualificação de 28/28 foi feita antes dessas correções. Só a thread ppu0 expõe registradores.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks. Pause acknowledged and state frozen at boot, menu and in a scene; resume makes progress again. Two defects found in that round were fixed afterwards: the installed launcher, which could not run the Demo Disc, was replaced by the one in the repository; and reading RSX video memory while paused, which could crash RPCS3, now goes through the unprotected mirror (the old binary crashed in 3 of 3 stress runs; the fixed one passed 3 of 3). The 28/28 qualification predates those fixes. Only the ppu0 thread exposes registers.",
           "source": "helworks/docs/cpu-tracing-pause-20261207/ps3/receipt.json [sha256:ef2ba63fd60c5020b250f651eeaf6f7308232814f5b06f55915b6c98302d26e7]; emucap/adapters/_common/emucap_producer.cpp:878-935",
-          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Salvedades importantes: solo funciona con el wrapper del adaptador que está en el repositorio; el lanzador instalado por defecto no puede ejecutar el Demo Disc (se queda sin memoria antes del primer fotograma). El barrido de memoria de la ejecución principal dejó fuera la memoria de vídeo del RSX, porque leer ese rango con el juego en pausa puede hacer caer RPCS3, un defecto aún sin corregir. Solo el hilo ppu0 expone registros."
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Dos defectos hallados en esa ronda se corrigieron después: el lanzador instalado, que no podía ejecutar el Demo Disc, se sustituyó por el del repositorio; y la lectura de la memoria de vídeo del RSX con el juego en pausa, que podía hacer caer RPCS3, ahora usa el espejo sin protección (el binario antiguo cayó en 3 de 3 ejecuciones de estrés; el corregido pasó 3 de 3). La calificación de 28/28 es anterior a esas correcciones. Solo el hilo ppu0 expone registros."
         },
         "frameStep": {
           "status": "supported",
@@ -976,10 +976,10 @@
       "capabilities": {
         "pause": {
           "status": "verified",
-          "scope": "Executado em 2026-12-07 no Demo Disc: 50/50 verificações. Pausa confirmada e estado congelado (registradores, 8 MiB de RDRAM, contadores e estado do RSP idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Um defeito foi corrigido nesta rodada: a resposta da pausa informava um PC antigo depois de uma captura congelada. A correção está num binário de teste, ainda não integrado.",
-          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 50/50 checks. Pause acknowledged and state frozen (registers, 8 MiB of RDRAM, counters and RSP state identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. One defect was fixed in this round: the pause reply reported a stale PC after a frozen screenshot. The fix is in a test binary, not yet integrated.",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 50/50 verificações. Pausa confirmada e estado congelado (registradores, 8 MiB de RDRAM, contadores e estado do RSP idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Um defeito foi corrigido nesta rodada: a resposta da pausa (e a do avanço por frame) informava um PC antigo. A correção está integrada no emucap, e a pausa foi requalificada com o binário novo: 50/50.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 50/50 checks. Pause acknowledged and state frozen (registers, 8 MiB of RDRAM, counters and RSP state identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. One defect was fixed in this round: the pause reply (and the frame-step reply) reported a stale PC. The fix is integrated in emucap, and pause was requalified with the new binary: 50/50.",
           "source": "helworks/docs/cpu-tracing-pause-20261207/n64/receipt.json [sha256:9de9dc3c49f72560de8415ab900b48d00183745e6aaeddd22867d9f494fd0e1f]; emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64",
-          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 50/50 comprobaciones. Pausa confirmada y estado congelado (registros, 8 MiB de RDRAM, contadores y estado del RSP idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. En esta ronda se corrigió un defecto: la respuesta de la pausa informaba un PC antiguo tras una captura congelada. La corrección está en un binario de prueba, aún sin integrar."
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 50/50 comprobaciones. Pausa confirmada y estado congelado (registros, 8 MiB de RDRAM, contadores y estado del RSP idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. En esta ronda se corrigió un defecto: la respuesta de la pausa (y la del avance por fotograma) informaba un PC antiguo. La corrección está integrada en emucap, y la pausa se recalificó con el binario nuevo: 50/50."
         },
         "frameStep": {
           "status": "supported",
@@ -1497,7 +1497,7 @@
     },
     {
       "platform": "ds",
-      "harness": "Emucap / DeSmuME ARM9+ARM7 GDB bridge",
+      "harness": "Emucap / melonDS (host emucap)",
       "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
@@ -2133,16 +2133,16 @@
     },
     {
       "platform": "linux",
-      "harness": "Harness nativo não verificado",
-      "environment": "Linux nativo: capacidades do harness não estabelecidas nesta auditoria.",
-      "environmentEn": "Native Linux: harness capabilities were not established by this audit.",
+      "harness": "Debugger externo (gdb/MI) sobre o player nativo",
+      "environment": "Linux nativo (Ubuntu), player SDL3 + Vulkan com o driver proprietário NVIDIA numa GTX 1070, janela em display virtual. A pausa vem de um debugger externo, não de um comando da engine; os outros recursos do harness não foram estabelecidos.",
+      "environmentEn": "Native Linux (Ubuntu), SDL3 + Vulkan player on the proprietary NVIDIA driver with a GTX 1070, window on a virtual display. Pause comes from an external debugger, not an engine command; the other harness capabilities were not established.",
       "capabilities": {
         "pause": {
-          "status": "unverified",
-          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
-          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
-          "source": "emucap/COMPATIBILITY.md:24-48",
-          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 39/39 verificações. Pausa por debugger externo (gdb), confirmada só quando todas as threads do processo estão paradas. Estado congelado em boot, menu principal e cena: registradores e tempos de CPU de todas as threads, toda a memória privada gravável e o contador de frames idênticos em 5 observações por pausa, incluindo as threads do driver de vídeo dentro do processo; resume volta a avançar. Não congelados: o servidor de janelas, o driver no kernel, a GPU e o relógio do sistema. Só o perfil Debug foi testado; o pacote omite as cenas de física e tilt.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 39/39 checks. Pause through an external debugger (gdb), acknowledged only when every thread of the process is stopped. State frozen at boot, main menu and in a scene: registers and CPU times of every thread, all writable private memory and the frame counter identical across 5 observations per pause, including the video driver's threads inside the process; resume makes progress again. Not frozen: the window server, the kernel driver, the GPU and the system clock. Only the Debug profile was tested; the package omits the physics and tilt scenes.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/linux/run-server/receipt-qualification.json [sha256:c0370eeca642ecf23b718ff2a2390383dbc722dddf41f5e0db600bdd5c1587d6]",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 39/39 comprobaciones. Pausa mediante un depurador externo (gdb), confirmada solo cuando todos los hilos del proceso están detenidos. Estado congelado en el arranque, el menú principal y una escena: registros y tiempos de CPU de todos los hilos, toda la memoria privada escribible y el contador de fotogramas idénticos en 5 observaciones por pausa, incluidos los hilos del controlador de vídeo dentro del proceso; al reanudar vuelve a avanzar. No congelados: el servidor de ventanas, el controlador en el kernel, la GPU y el reloj del sistema. Solo se probó el perfil Debug; el paquete omite las escenas de física y tilt."
         },
         "frameStep": {
           "status": "unverified",
@@ -2228,11 +2228,12 @@
       "notesEn": [
         "Native-harness capabilities remain unknown; this does not indicate an engine limitation."
       ],
-      "environmentEs": "Linux nativo: esta auditoría no ha establecido las capacidades del harness.",
-      "harnessEs": "Harness nativo no verificado",
+      "environmentEs": "Linux nativo (Ubuntu), player SDL3 + Vulkan con el controlador propietario de NVIDIA en una GTX 1070, ventana en una pantalla virtual. La pausa viene de un depurador externo, no de un comando del motor; las demás funciones del harness no se establecieron.",
+      "harnessEs": "Depurador externo (gdb/MI) sobre el player nativo",
       "notesEs": [
         "Las capacidades del harness nativo siguen sin conocerse; esto no indica que sean imposibles en la engine."
-      ]
+      ],
+      "harnessEn": "External debugger (gdb/MI) on the native player"
     },
     {
       "platform": "apple",

@@ -1,0 +1,306 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T19:23:38.258Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "state": "running"
+  },
+  {
+   "t0": 3.0,
+   "t1": 7.133,
+   "state": "paused"
+  },
+  {
+   "t0": 7.133,
+   "t1": 10.133,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.196,
+   "guestFrame": 188
+  },
+  {
+   "t": 0.396,
+   "guestFrame": 197
+  },
+  {
+   "t": 0.596,
+   "guestFrame": 206
+  },
+  {
+   "t": 0.797,
+   "guestFrame": 214
+  },
+  {
+   "t": 0.997,
+   "guestFrame": 223
+  },
+  {
+   "t": 1.197,
+   "guestFrame": 232
+  },
+  {
+   "t": 1.398,
+   "guestFrame": 241
+  },
+  {
+   "t": 1.598,
+   "guestFrame": 249
+  },
+  {
+   "t": 1.798,
+   "guestFrame": 258
+  },
+  {
+   "t": 1.999,
+   "guestFrame": 267
+  },
+  {
+   "t": 2.199,
+   "guestFrame": 276
+  },
+  {
+   "t": 2.399,
+   "guestFrame": 284
+  },
+  {
+   "t": 2.599,
+   "guestFrame": 293
+  },
+  {
+   "t": 2.8,
+   "guestFrame": 302
+  },
+  {
+   "t": 3.017,
+   "guestFrame": 311
+  },
+  {
+   "t": 3.072,
+   "guestFrame": 311
+  },
+  {
+   "t": 3.572,
+   "guestFrame": 311
+  },
+  {
+   "t": 4.073,
+   "guestFrame": 311
+  },
+  {
+   "t": 4.573,
+   "guestFrame": 311
+  },
+  {
+   "t": 5.073,
+   "guestFrame": 311
+  },
+  {
+   "t": 5.573,
+   "guestFrame": 311
+  },
+  {
+   "t": 6.074,
+   "guestFrame": 311
+  },
+  {
+   "t": 6.574,
+   "guestFrame": 311
+  },
+  {
+   "t": 7.133,
+   "guestFrame": 311
+  },
+  {
+   "t": 7.333,
+   "guestFrame": 320
+  },
+  {
+   "t": 7.533,
+   "guestFrame": 329
+  },
+  {
+   "t": 7.734,
+   "guestFrame": 338
+  },
+  {
+   "t": 7.934,
+   "guestFrame": 347
+  },
+  {
+   "t": 8.134,
+   "guestFrame": 356
+  },
+  {
+   "t": 8.335,
+   "guestFrame": 364
+  },
+  {
+   "t": 8.535,
+   "guestFrame": 373
+  },
+  {
+   "t": 8.735,
+   "guestFrame": 381
+  },
+  {
+   "t": 8.936,
+   "guestFrame": 389
+  },
+  {
+   "t": 9.136,
+   "guestFrame": 398
+  },
+  {
+   "t": 9.337,
+   "guestFrame": 407
+  },
+  {
+   "t": 9.537,
+   "guestFrame": 416
+  },
+  {
+   "t": 9.737,
+   "guestFrame": 425
+  },
+  {
+   "t": 9.938,
+   "guestFrame": 434
+  }
+ ],
+ "framesSource": "Demo Disc frame counter (HELENGINE_LINUX_FRAME_TIMINGS=1 per-frame log line) sampled during the recording (real samples only, not one per video frame)",
+ "caption": "Grava\u00e7\u00e3o real e cont\u00ednua da janela do Demo Disc nativo para Linux (Vulkan, driver NVIDIA 580 na GTX 1070). Roda por 3,0 s, pausa aos 3,0 s por 4,1 s (pause real: o gdb congela o processo inteiro) e retoma por mais 3,0 s.",
+ "captionEn": "Real continuous recording of the native Linux Demo Disc window (Vulkan, NVIDIA 580 driver on a GTX 1070). Runs for 3.0 s, pauses at 3.0 s for 4.1 s (a real pause: gdb freezes the whole process) and resumes for 3.0 more seconds.",
+ "captionEs": "Grabaci\u00f3n real y continua de la ventana del Demo Disc nativo para Linux (Vulkan, controlador NVIDIA 580 en una GTX 1070). Corre 3,0 s, se pausa a los 3,0 s durante 4,1 s (pausa real: gdb congela todo el proceso) y se reanuda 3,0 s m\u00e1s.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T19:23:41.262Z",
+  "ackUtc": "2026-12-07T19:23:41.279Z",
+  "ackFrame": 311,
+  "resumeRequestUtc": "2026-12-07T19:23:45.393Z",
+  "resumeAckUtc": "2026-12-07T19:23:45.395Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "threads": 6,
+  "frozenFrame": 311,
+  "registersSha256": "fcffa1b8178ca34fd958d2ae3718e6cf40eff8d53aa09756332e69cc084da93d",
+  "observationUtc": [
+   "2026-12-07T19:23:41.334Z",
+   "2026-12-07T19:23:45.392Z"
+  ],
+  "memoryDigest": "not taken inside the recorded pause (by design; full-memory digests are in the qualification receipt)"
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 247,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 0.0,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 244,
+  "distinctFramesBefore": 163,
+  "distinctFramesAfter": 162,
+  "recordedFramesBefore": 222,
+  "recordedFramesAfter": 222,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 21.4,
+  "method": "framemd5 of the lossless ffv1 x11grab recording, game client area crop=1280:720:1:22 of the recorded decorated window",
+  "wholeWindowIdenticalAfterSettle": true
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the game window on a private Xvfb display with openbox; lossless ffv1 intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": {
+    "x": 320,
+    "y": 188,
+    "w": 1280,
+    "h": 720
+   },
+   "frame": {
+    "x": 319,
+    "y": 166,
+    "w": 1282,
+    "h": 747
+   },
+   "client_line": "0x40002f \"HelEngine Linux\": (\"helengine_linux\" \"helengine_linux\")  1280x720+1+22  +320+188",
+   "frame_info": [
+    "xwininfo: Window id: 0x40002f \"HelEngine Linux\"",
+    ""
+   ]
+  },
+  "display": ":2"
+ },
+ "captureMethod": "ffmpeg x11grab 60 fps of the decorated game window on a private Xvfb + openbox display",
+ "windowDecorations": "openbox title bar and border",
+ "platform": "linux",
+ "adapter": "native-linux gdb/MI all-stop driver (emucap adapters/native-linux/native_pause.py)",
+ "executableSha256": "22bc64a711cb88ba13b4a331eb4b58cca461bcd8f74b87afe66ce704dae4d43f",
+ "scene": "cube_test (launched with --scene cube_test)",
+ "notes": [
+  "Native helengine_linux player built from the Demo Disc, run under gdb on the Linux host; Vulkan with the NVIDIA proprietary driver (GTX 1070) presenting to a private Xvfb display.",
+  "Only the game process is frozen; Xvfb, openbox, the NVIDIA kernel driver/GPU and ffmpeg keep running, which is why the recording continues while the image stays still."
+ ],
+ "clipSha256": "6d8bd0f43f1b8d6bd44b80f95388870a47b9880c9ad563637e21d5d5552ae030",
+ "clipH264Sha256": "7ea7aea16a9024b808384f3d91786960f9f4ea7423082d78c840e997d31e8a36",
+ "bytes": 196016,
+ "fallbackBytes": 181547,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1234,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "608"
+    }
+   ],
+   "format": {
+    "duration": "10.133333",
+    "size": "196016"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1234,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "608"
+    }
+   ],
+   "format": {
+    "duration": "10.133008",
+    "size": "181547"
+   }
+  },
+  "filter": "trim=start=0.695906:end=10.828637,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     196016
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     181547
+    ]
+   ]
+  }
+ }
+}
