@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:15:22.642Z",
+  "updatedAt": "2026-12-07T20:17:28.836Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -902,11 +902,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado (todas las páginas de RAM asignadas, contexto de todos los hilos, reloj virtual e imagen idénticos en 5 observaciones por pausa) en el arranque, el menú y el submenú; al reanudar vuelve a avanzar. El paquete calificado solo contiene el menú, así que la pausa dentro de una escena se hizo en el paquete de rendering, también 28/28. Vale para los binarios y perfiles probados."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Conta vblanks virtuais no escalonador cooperativo controlado.",
-          "scopeEn": "Virtual vblanks; controlled cooperative scheduler.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935",
-          "scopeEs": "Cuenta vblanks virtuales en el planificador cooperativo controlado."
+          "status": "footage",
+          "scope": "Avanço de quadros (step) qualificado no Demo Disc real de Vita (pacote current-rendering.vpk, Vita3K) via emucap: no boot, no menu e dentro do Cube Test, step de 1, 2, 10 e 60 quadros avançou exatamente esse número e deixou o jogo congelado (contador, registradores de todas as threads e SHA-256 de toda a RAM alocada idênticos em observações espaçadas). Dez steps de 1 equivalem a um step de 10, inclusive no estado, a partir do mesmo ponto salvo e recarregado. Contagens inválidas são rejeitadas; step de 600 é exato; step com o jogo rodando para no quadro certo. Ressalvas: o pacote qualificado de manhã (helengine_psvita.vpk) só tem o menu, por isso foi usado o current-rendering.vpk; a captura de tela do emulador sai preta em 2 de cada 3 quadros neste ambiente, então a prova de que o jogo andou vem da RAM e dos registradores, não da imagem; sem vídeo; teste de entrada por quadro não feito.",
+          "scopeEn": "Frame stepping qualified on the real Vita Demo Disc (package current-rendering.vpk, Vita3K) through emucap: at boot, in the menu and inside Cube Test, steps of 1, 2, 10 and 60 frames advanced exactly that many frames and left the game frozen (counter, registers of every thread and SHA-256 of all allocated RAM identical across spaced observations). Ten 1-frame steps equal one 10-frame step, including the state, from the same saved and reloaded point. Invalid counts are rejected; a 600-frame step is exact; a step issued while running stops on the right frame. Caveats: the package qualified this morning (helengine_psvita.vpk) only has the menu, so current-rendering.vpk was used; the emulator's screenshot comes out black on 2 of every 3 frames in this environment, so the proof that the game advanced comes from RAM and registers, not from the picture; no video; per-frame input check not done.",
+          "source": "data/proof/frameStep/psvita/receipt.json",
+          "scopeEs": "Avance de cuadros (step) calificado en el Demo Disc real de Vita (paquete current-rendering.vpk, Vita3K) vía emucap: en el arranque, en el menú y dentro del Cube Test, steps de 1, 2, 10 y 60 cuadros avanzaron exactamente esa cantidad y dejaron el juego congelado (contador, registros de todos los hilos y SHA-256 de toda la RAM asignada idénticos en observaciones espaciadas). Diez steps de 1 equivalen a un step de 10, incluso en el estado, desde el mismo punto guardado y recargado. Las cuentas inválidas se rechazan; un step de 600 es exacto; un step con el juego corriendo se detiene en el cuadro correcto. Salvedades: el paquete calificado por la mañana (helengine_psvita.vpk) solo tiene el menú, por eso se usó current-rendering.vpk; la captura del emulador sale negra en 2 de cada 3 cuadros en este entorno, así que la prueba de que el juego avanzó viene de la RAM y los registros, no de la imagen; sin video; prueba de entrada por cuadro no hecha.",
+          "before": {
+            "status": "supported",
+            "scope": "Conta vblanks virtuais no escalonador cooperativo controlado.",
+            "scopeEn": "Virtual vblanks; controlled cooperative scheduler.",
+            "scopeEs": "Cuenta vblanks virtuales en el planificador cooperativo controlado.",
+            "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+          }
         },
         "input": {
           "status": "supported",
