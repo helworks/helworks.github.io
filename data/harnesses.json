@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:54:13.712216+00:00",
+  "updatedAt": "2026-12-07T15:34:47.719418+00:00",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -16,11 +16,11 @@
       "environmentEn": "Windows, Win32/Direct3D 11 player. Loopback REST and keyboard replay require explicit opt-in; the listener is disabled by default.",
       "capabilities": {
         "pause": {
-          "status": "unsupported",
-          "scope": "A superfície de harness auditada não expõe comando de pausa global.",
-          "scopeEn": "No global pause command in the audited harness surface.",
-          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]",
-          "scopeEs": "La interfaz del harness auditada no expone un comando de pausa global."
+          "status": "experimental",
+          "scope": "Executado em 2026-12-07 no Demo Disc, duas rodadas; não aprovado. Pausa por debugger externo (API de debug do Windows), não por comando da engine. Na segunda rodada (68/71) o estado do jogo ficou idêntico em todas as 6 pausas: seções graváveis do executável, pilhas das threads do jogo, heap do processo e contadores de frame. A falha: em 1 das 6 pausas o sistema criou uma thread nova no processo já pausado (ela não chegou a executar). Memória do driver de vídeo também muda durante a pausa. Um debugger de modo usuário não impede nenhuma das duas coisas.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc, two rounds; not passing. Pause through an external debugger (Windows debug API), not an engine command. In the second round (68/71) the game state was identical in all 6 pauses: writable sections of the executable, game thread stacks, the process heap and frame counters. The failure: in 1 of 6 pauses the system created a new thread in the already-paused process (it never ran). Video driver memory also changes during a pause. A user-mode debugger can prevent neither.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/windows/run2/receipt.json [sha256:b639f7f93a7f9d9bd1eb82ef3be8fde383723c69f53da0e43a5288702d0411b7]; helworks/docs/cpu-tracing-pause-20261207/windows/receipt.json [sha256:87aae7295d52c20dfae82900f920a4e4cfc578bc0931c7ca35638cdfbab900ca]",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc, dos rondas; no superado. Pausa mediante un depurador externo (API de depuración de Windows), no con un comando del motor. En la segunda ronda (68/71) el estado del juego fue idéntico en las 6 pausas: secciones escribibles del ejecutable, pilas de los hilos del juego, heap del proceso y contadores de fotogramas. El fallo: en 1 de 6 pausas el sistema creó un hilo nuevo en el proceso ya pausado (no llegó a ejecutarse). La memoria del controlador de vídeo también cambia durante la pausa. Un depurador en modo usuario no puede impedir ninguna de las dos cosas."
         },
         "frameStep": {
           "status": "unsupported",
@@ -91,6 +91,13 @@
           "scopeEn": "No in-process code replacement in the audited interface.",
           "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]",
           "scopeEs": "La interfaz auditada no permite sustituir código dentro del proceso."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -114,17 +121,120 @@
       ]
     },
     {
+      "platform": "windows-vulkan",
+      "harness": "Harness nativo não verificado",
+      "environment": "Windows com renderer Vulkan: capacidades do harness não estabelecidas nesta auditoria. Os resultados da linha Windows · DirectX são do player Direct3D 11 e não valem para este.",
+      "environmentEn": "Windows with the Vulkan renderer: harness capabilities not established in this audit. The Windows · DirectX row's results are from the Direct3D 11 player and do not carry over.",
+      "capabilities": {
+        "pause": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "frameStep": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "input": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "memoryRead": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "memoryWrite": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "saveLoad": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "restartReplay": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "timelineSeek": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "codeRerun": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "hotReload": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48",
+          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
+        }
+      },
+      "notes": [
+        "As capacidades do harness nativo permanecem desconhecidas; isto não indica impossibilidade na engine."
+      ],
+      "notesEn": [
+        "Native-harness capabilities remain unknown; this does not indicate an engine limitation."
+      ],
+      "environmentEs": "Windows con el renderer Vulkan: capacidades del harness no establecidas en esta auditoría. Los resultados de la fila Windows · DirectX son del player Direct3D 11 y no se aplican a este.",
+      "harnessEs": "Harness nativo no verificado",
+      "notesEs": [
+        "Las capacidades del harness nativo siguen sin conocerse; esto no indica que sean imposibles en la engine."
+      ]
+    },
+    {
       "platform": "webgpu",
       "harness": "WebGPU browser + Playwright",
       "environment": "Navegador Chrome/WebGPU com Playwright e servidor local de testes. APIs da fonte atual não são automaticamente atribuídas a pacotes históricos.",
       "environmentEn": "Chrome/WebGPU browser with Playwright and a local test server. Current-source APIs are not automatically attributed to historical packages.",
       "capabilities": {
         "pause": {
-          "status": "unsupported",
-          "scope": "A superfície de harness auditada não expõe comando de pausa global.",
-          "scopeEn": "No global pause command in the audited harness surface.",
-          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]; helengine-webgpu/tests/browser/demodisc_full_flow.spec.js:91-102 [sha256:64e152ac7454ef4ceccb5bae22ad7ddb81c9482e3a930fe3db16344716c3cd92]",
-          "scopeEs": "La interfaz del harness auditada no expone un comando de pausa global."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc em Chrome headless: 41/41 verificações. Pausa pelo protocolo DevTools (Debugger.pause), não por comando da engine. Congelados: todo o JS e WASM da página, o loop de frames, timers e input; a memória WASM completa (42,6 MB), o contador de frames e as poses ficaram idênticos em boot, menu e cena. Não congelados: o processo de GPU e o relógio de parede. Áudio não foi testado.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc in headless Chrome: 41/41 checks. Pause through the DevTools protocol (Debugger.pause), not an engine command. Frozen: all page JS and WASM, the frame loop, timers and input; the full WASM memory (42.6 MB), frame counter and poses were identical at boot, menu and in a scene. Not frozen: the GPU process and wall clock. Audio was not tested.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/webgpu/receipt.json [sha256:2474bd410be667c4ffd42e66a7c64c037dba4b498735f35d79ca89d4bbcb022b]",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc en Chrome headless: 41/41 comprobaciones. Pausa mediante el protocolo DevTools (Debugger.pause), no con un comando del motor. Congelados: todo el JS y WASM de la página, el bucle de fotogramas, temporizadores y entrada; la memoria WASM completa (42,6 MB), el contador de fotogramas y las poses fueron idénticos en el arranque, el menú y una escena. No congelados: el proceso de GPU y el reloj de pared. El audio no se probó."
         },
         "frameStep": {
           "status": "unsupported",
@@ -195,6 +305,13 @@
           "scopeEn": "No in-process code replacement in the audited interface.",
           "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]",
           "scopeEs": "La interfaz auditada no permite sustituir código dentro del proceso."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -299,6 +416,13 @@
           "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
           "source": "emucap/COMPATIBILITY.md:24-48",
           "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -395,6 +519,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -493,6 +624,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -591,6 +729,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -692,6 +837,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -790,6 +942,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -816,11 +975,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 50/50 verificações. Pausa confirmada e estado congelado (registradores, 8 MiB de RDRAM, contadores e estado do RSP idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Um defeito foi corrigido nesta rodada: a resposta da pausa informava um PC antigo depois de uma captura congelada. A correção está num binário de teste, ainda não integrado.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 50/50 checks. Pause acknowledged and state frozen (registers, 8 MiB of RDRAM, counters and RSP state identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. One defect was fixed in this round: the pause reply reported a stale PC after a frozen screenshot. The fix is in a test binary, not yet integrated.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/n64/receipt.json [sha256:9de9dc3c49f72560de8415ab900b48d00183745e6aaeddd22867d9f494fd0e1f]; emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 50/50 comprobaciones. Pausa confirmada y estado congelado (registros, 8 MiB de RDRAM, contadores y estado del RSP idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. En esta ronda se corrigió un defecto: la respuesta de la pausa informaba un PC antiguo tras una captura congelada. La corrección está en un binario de prueba, aún sin integrar."
         },
         "frameStep": {
           "status": "supported",
@@ -891,6 +1050,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -914,11 +1080,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 46/46 verificações. Pausa confirmada e estado congelado (contador de frames, registradores do PowerPC e 88 MiB de RAM idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalva: testado só em modo single-core; a pausa com thread de GPU separada (dual-core) não foi exercitada.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 46/46 checks. Pause acknowledged and state frozen (frame counter, PowerPC registers and 88 MiB of RAM identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveat: tested in single-core mode only; pause with a separate GPU thread (dual-core) was not exercised.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/gamecube/receipt.json [sha256:4ff36be38e30c03219bbada7e0a5457260666edfed8ea7bc511117b275e75efe]; emucap/adapters/dolphin/EmuCap.cpp:916-928",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 46/46 comprobaciones. Pausa confirmada y estado congelado (contador de fotogramas, registros del PowerPC y 88 MiB de RAM idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedad: probado solo en modo single-core; la pausa con hilo de GPU separado (dual-core) no se ejercitó."
         },
         "frameStep": {
           "status": "supported",
@@ -989,6 +1155,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1012,11 +1185,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 46/46 verificações. Pausa confirmada e estado congelado (contador de frames, registradores do PowerPC e 88 MiB de RAM idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalva: testado só em modo single-core; a pausa com thread de GPU separada (dual-core) não foi exercitada.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 46/46 checks. Pause acknowledged and state frozen (frame counter, PowerPC registers and 88 MiB of RAM identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveat: tested in single-core mode only; pause with a separate GPU thread (dual-core) was not exercised.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/wii/receipt.json [sha256:8350b8313d960193518986627dbf26f91f74a5f10c2fc2ce769af52c235e34f4]; emucap/adapters/dolphin/EmuCap.cpp:916-928",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 46/46 comprobaciones. Pausa confirmada y estado congelado (contador de fotogramas, registros del PowerPC y 88 MiB de RAM idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedad: probado solo en modo single-core; la pausa con hilo de GPU separado (dual-core) no se ejercitó."
         },
         "frameStep": {
           "status": "supported",
@@ -1087,6 +1260,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1185,6 +1365,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1212,10 +1399,10 @@
       "capabilities": {
         "pause": {
           "status": "unsupported",
-          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
-          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
-          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103",
-          "scopeEs": "El catálogo Emucap auditado no tiene una ruta de adaptador Switch/Eden. Esto no determina las funciones de la engine ni de otro harness de Switch."
+          "scope": "Testado em 2026-12-07 com o stub GDB do emulador Eden: reprovado. O Eden confirmou a pausa enquanto o jogo ainda avançava até a próxima chamada de sistema. Só a fase de boot rodou, porque o único build do Demo Disc para Switch não tem o conteúdo embutido e não chega ao menu. Não há adapter Switch no Emucap.",
+          "scopeEn": "Tested on 2026-12-07 with the Eden emulator's GDB stub: failed. Eden acknowledged the pause while the game was still advancing to its next system call. Only the boot phase ran, because the only Switch Demo Disc build has no embedded content and never reaches the menu. There is no Switch adapter in Emucap.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/switch/receipt.json; emucap/src/bin/emucap-mcp/launch/system.rs:68-103",
+          "scopeEs": "Probado el 2026-12-07 con el stub GDB del emulador Eden: no superado. Eden confirmó la pausa mientras el juego seguía avanzando hasta la siguiente llamada al sistema. Solo se ejecutó la fase de arranque, porque la única compilación del Demo Disc para Switch no incluye el contenido y no llega al menú. No hay adaptador de Switch en Emucap."
         },
         "frameStep": {
           "status": "unsupported",
@@ -1286,6 +1473,13 @@
           "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
           "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103",
           "scopeEs": "El catálogo Emucap auditado no tiene una ruta de adaptador Switch/Eden. Esto no determina las funciones de la engine ni de otro harness de Switch."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1307,11 +1501,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/src/nds_bridge.rs:81-109",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc com o backend melonDS: 33/33 verificações no disco original e 43/43 numa variante com correção do menu, que chega à cena. Pausa confirmada com ARM9 e ARM7 congelados (registradores e todas as janelas de memória idênticos em 5 observações por pausa); resume volta a avançar. O DeSmuME também pausa corretamente (30/30), mas não dá boot neste Demo Disc. No disco original o menu cai num abort conhecido do jogo.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc with the melonDS backend: 33/33 checks on the original disc and 43/43 on a menu-fix variant that reaches a scene. Pause acknowledged with ARM9 and ARM7 frozen (registers and every memory window identical across 5 observations per pause); resume makes progress again. DeSmuME also pauses correctly (30/30) but does not boot this Demo Disc. On the original disc the menu hits a known game abort.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/ds/receipt.json [sha256:5c1fad5a02795219d133be774fca141e01d87b95eaecad781d532d0575a174b6]; emucap/src/nds_bridge.rs:81-109",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc con el backend melonDS: 33/33 comprobaciones en el disco original y 43/43 en una variante con corrección del menú, que llega a la escena. Pausa confirmada con ARM9 y ARM7 congelados (registros y todas las ventanas de memoria idénticos en 5 observaciones por pausa); al reanudar vuelve a avanzar. DeSmuME también pausa correctamente (30/30), pero no arranca este Demo Disc. En el disco original el menú cae en un abort conocido del juego."
         },
         "frameStep": {
           "status": "supported",
@@ -1382,6 +1576,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1408,11 +1609,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 43/43 verificações na execução de qualificação. Pausa confirmada e estado congelado (256 MiB de FCRAM, 6 MiB de VRAM e registradores dos 4 núcleos ARM11 idênticos em 5 observações por pausa) em boot, menu, submenu e cena; resume volta a avançar. Ressalvas: os núcleos 1 a 3 reportam registradores zerados, então o congelamento deles só aparece pela memória; a cena foi aberta, mas a imagem não foi conferida.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 43/43 checks in the qualifying run. Pause acknowledged and state frozen (256 MiB of FCRAM, 6 MiB of VRAM and registers of all 4 ARM11 cores identical across 5 observations per pause) at boot, menu, submenu and in a scene; resume makes progress again. Caveats: cores 1 to 3 report all-zero registers, so their freeze shows only through memory; the scene was entered but its image was not confirmed.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/3ds/receipt.json [sha256:b845e487a7d3f320fe62f90397b9d45c362348e3e52b521d553b4f3b3cb71d6d]; emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 43/43 comprobaciones en la ejecución de calificación. Pausa confirmada y estado congelado (256 MiB de FCRAM, 6 MiB de VRAM y registros de los 4 núcleos ARM11 idénticos en 5 observaciones por pausa) en el arranque, el menú, el submenú y una escena; al reanudar vuelve a avanzar. Salvedades: los núcleos 1 a 3 informan registros a cero, así que su congelación solo se ve por la memoria; se entró en la escena, pero no se comprobó su imagen."
         },
         "frameStep": {
           "status": "supported",
@@ -1483,6 +1684,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1507,10 +1715,10 @@
       "capabilities": {
         "pause": {
           "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "scope": "API anunciada na fonte; não testada. Em 2026-12-07 a tentativa de execução ficou bloqueada: não existe Demo Disc para SNES (só uma ROM de diagnóstico) e não há build do Mesen2 com o patch no servidor de testes.",
+          "scopeEn": "Advertised in source; not tested. On 2026-12-07 the run attempt was blocked: there is no SNES Demo Disc (only a diagnostic ROM) and no patched Mesen2 build on the test server.",
           "source": "emucap/adapters/mesen2/emucap-core.lua:688-705",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "scopeEs": "API anunciada en el código; sin probar. El 2026-12-07 el intento de ejecución quedó bloqueado: no existe Demo Disc para SNES (solo una ROM de diagnóstico) y no hay compilación de Mesen2 con el parche en el servidor de pruebas."
         },
         "frameStep": {
           "status": "supported",
@@ -1581,6 +1789,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1679,6 +1894,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1777,6 +1999,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1875,6 +2104,13 @@
           "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
           "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -1976,6 +2212,13 @@
           "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
           "source": "emucap/COMPATIBILITY.md:24-48",
           "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
@@ -2072,6 +2315,13 @@
           "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
           "source": "emucap/COMPATIBILITY.md:24-48",
           "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+        },
+        "gpuTracing": {
+          "status": "unsupported",
+          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
+          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
+          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
+          "source": "Sem implementação a auditar."
         }
       },
       "notes": [
