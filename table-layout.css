@@ -111,3 +111,25 @@ html body.tracker-page .platform-table th[data-harness-label=frameStep]::before{
 html body.tracker-page .platform-table th[data-harness-label=saveLoad]::before{content:"";display:inline-block;width:26px;height:12px;margin-right:5px;vertical-align:-2px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 12'%3E%3Cpath fill-rule='evenodd' d='M0.5 0.5h8.5l2.5 2.5v8.5h-11zM3 0.5v3.5h5v-3.5zM2.5 7h7v4.5h-7z'/%3E%3Cpath d='M15.5 7.5v3.5h10v-3.5' fill='none' stroke='black' stroke-width='1.6'/%3E%3Cpath d='M20.5 8.5v-7.3M17.6 4l2.9-2.9 2.9 2.9' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 12'%3E%3Cpath fill-rule='evenodd' d='M0.5 0.5h8.5l2.5 2.5v8.5h-11zM3 0.5v3.5h5v-3.5zM2.5 7h7v4.5h-7z'/%3E%3Cpath d='M15.5 7.5v3.5h10v-3.5' fill='none' stroke='black' stroke-width='1.6'/%3E%3Cpath d='M20.5 8.5v-7.3M17.6 4l2.9-2.9 2.9 2.9' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
 /* Play inside a circular arrow on the Replay column header. */
 html body.tracker-page .platform-table th[data-harness-label=restartReplay]::before{content:"";display:inline-block;width:13px;height:13px;margin-right:5px;vertical-align:-2px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.2 7a4.8 4.8 0 1 0 1.5-3.5' fill='none' stroke='black' stroke-width='1.5'/%3E%3Cpath d='M0.9 1.3l2.7 2.5 3.3-1.3' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M5.9 4.9v4.2l3.5-2.1z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.2 7a4.8 4.8 0 1 0 1.5-3.5' fill='none' stroke='black' stroke-width='1.5'/%3E%3Cpath d='M0.9 1.3l2.7 2.5 3.3-1.3' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M5.9 4.9v4.2l3.5-2.1z'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Right panel: 30% opening in two 50/50 columns, 40% video proof, 30% column; fixed heights split by 1px horizontal lines. */
+html body.tracker-page .cell-detail>section{box-sizing:border-box;min-height:0;overflow:auto;padding:12px 16px;border-top:1px solid var(--line);background:transparent;order:0}
+html body.tracker-page .cell-detail>section:first-child{border-top:0}
+@media(min-width:761px){
+html body.tracker-page .cell-detail>.cell-detail-platform{flex:0 0 30%;display:grid;grid-template-columns:1fr 1fr;padding:0;overflow:hidden}
+html body.tracker-page .cell-detail>.cell-detail-proof{flex:0 0 40%;display:flex;flex-direction:column;overflow:hidden}
+html body.tracker-page .cell-detail>.cell-detail-column{flex:0 0 30%;background:var(--soft)}
+}
+html body.tracker-page .cell-detail-harness{font-size:14px;font-weight:600}
+html body.tracker-page .cell-detail ul{margin:0;padding-left:18px}
+html body.tracker-page .cell-detail-platform h3:first-of-type{margin-top:6px}
+/* Video proof player: the real recording, shown as is. */
+html body.tracker-page .cell-detail-status{margin:0 0 8px;font-size:15px}
+html body.tracker-page .proof-player{flex:1 1 0;min-height:0;max-width:100%;background:#000;overflow:hidden}
+html body.tracker-page .proof-player video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+html body.tracker-page .proof-caption{flex:none;margin:6px 0 0;color:var(--muted);font-size:12px}
+@media(max-width:760px){html body.tracker-page .proof-player{height:auto;width:100%}}
+html body.tracker-page .cell-detail-platform>.cd-col{box-sizing:border-box;min-width:0;min-height:0;overflow:auto;padding:12px 16px}
+html body.tracker-page .cell-detail-platform>.cd-col+.cd-col{border-left:1px solid var(--line)}
+html body.tracker-page .cell-detail-platform>.cd-col>h3:first-child{margin-top:0}
+html body.tracker-page .cell-detail-platform>.cell-detail-empty{grid-column:1/-1;padding:12px 16px}
+@media(max-width:760px){html body.tracker-page .cell-detail>.cell-detail-platform{display:block}html body.tracker-page .cell-detail-platform>.cd-col+.cd-col{border-left:0;border-top:1px solid var(--line)}}
