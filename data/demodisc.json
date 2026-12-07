@@ -1,0 +1,550 @@
+{
+  "updatedAt": "2026-12-07",
+  "platforms": [
+    {
+      "id": "windows",
+      "status": "reported",
+      "environment": "Windows; políticas numéricas 32/32 e 64/64. Hardware e datas das rodadas não informados no trecho consultado.",
+      "summary": "Menu DemoDisc e 14 cenas de renderização documentados com 300 frames por cenário.",
+      "scenarios": [
+        {
+          "name": "Menu e 14 cenas",
+          "status": "reported-pass",
+          "note": "300 frames por cenário, em 32/32 e 64/64."
+        },
+        {
+          "name": "Recaptura Tracy posterior 64/64",
+          "status": "reported-inconclusive",
+          "note": "A tentativa de 1.800 frames excedeu 80 segundos; ela não é uma validação aprovada. As capturas Tracy aprovadas são anteriores."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Resultado documental consultado em 2026-12-07; nenhuma nova execução foi realizada para esta página.",
+        "Não há benchmark de FPS ou tempo por frame publicado nesta entrada."
+      ],
+      "source": {
+        "label": "HelEngine README — current target validation",
+        "url": "https://github.com/helworks/helengine/blob/main/README.md"
+      }
+    },
+    {
+      "id": "webgpu",
+      "status": "reported",
+      "environment": "Navegador WebGPU; Emscripten/WASM. Aceite 2026-10-15; release solicitado, Debug registrado pelo pipeline.",
+      "summary": "Aceite documentado de 37 cenas desktop e 89 testes de navegador no pacote oficial.",
+      "scenarios": [
+        {
+          "name": "Catálogo desktop",
+          "status": "reported-pass",
+          "note": "37/37 cenas e 89/89 testes, zero falhas/skips/flaky no relatório final."
+        },
+        {
+          "name": "Menu, entrada e retorno",
+          "status": "reported-pass",
+          "note": "Controles originais e ciclos de menu; descarte de recursos e interrupção dos uploads dos tracers ao retornar."
+        },
+        {
+          "name": "Tilt, física e ray tracers",
+          "status": "reported-pass",
+          "note": "Triggers, plataformas cinemáticas e quatro tracers originais em 320×240."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Resultado documental consultado em 2026-12-07; nenhuma nova execução foi realizada para esta página.",
+        "Duas variantes handheld ficam fora da seleção.",
+        "Contagem de testes não é benchmark de desempenho.",
+        "Alguns layouts originais não têm corpos físicos e foram preservados."
+      ],
+      "source": {
+        "label": "DemoDisc WebGPU — execução e evidências",
+        "url": "https://github.com/helworks/helengine-webgpu/blob/main/docs/superpowers/reports/2026-10-15-demodisc-renderer-parity-execution.md"
+      }
+    },
+    {
+      "id": "android",
+      "status": "documented",
+      "environment": "Android, Vulkan e AAudio; exportação Debug.",
+      "summary": "README descreve pacote DemoDisc com 37 cenas, splash, menu, showcases, física, Tilt e ray tracers.",
+      "scenarios": [
+        {
+          "name": "Catálogo Android",
+          "status": "documented",
+          "note": "37 assets; variantes dual-screen excluídas. O validador de conteúdo não inicia o player."
+        },
+        {
+          "name": "Execução e desempenho",
+          "status": "not-verified",
+          "note": "Não foi verificado relatório de execução por dispositivo nesta leitura limitada."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Resultado documental consultado em 2026-12-07; nenhuma nova execução foi realizada para esta página.",
+        "Descrição de implementação não substitui execução; nenhum FPS foi verificado.",
+        "Até oito luzes e um shadow map direcional 1.024 pixels documentados; paridade desktop é validação separada."
+      ],
+      "source": {
+        "label": "HelEngine Android README",
+        "url": "https://github.com/helworks/helengine-android/blob/main/README.md"
+      }
+    },
+    {
+      "id": "ps1",
+      "status": "reported",
+      "environment": "DuckStation; menu DemoDisc, real-v1-s32-a32; seis janelas estáveis de 600 frames. Engine 63fc41029bbbc385ca75e4f9d65cb5127893bd42. Data da medição não informada no relatório.",
+      "summary": "Menu retail a 30 FPS no cenário documentado; update 2,288 ms e draw 19,102 ms no relatório atual 32/32.",
+      "scenarios": [
+        {
+          "name": "Menu 32/32 com cache de sprites",
+          "status": "reported-pass",
+          "note": "Seis janelas de 600 frames; zero linhas perdidas e falhas de relógio. Retail sem falhas de renderização."
+        },
+        {
+          "name": "Menus e autotestes 16/32 e 16/16",
+          "status": "reported-pass",
+          "note": "Descritos no README; os números abaixo pertencem ao relatório atual 32/32."
+        },
+        {
+          "name": "Cenas de renderização e diferenças visuais half",
+          "status": "not-verified",
+          "note": "Permanecem não verificadas segundo o README."
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Cadência do menu retail",
+          "value": 30,
+          "unit": "FPS",
+          "note": "600 frames / 1.200 vblanks em referência 60 Hz; emulador, não console físico."
+        },
+        {
+          "label": "Update",
+          "value": 2.288,
+          "unit": "ms",
+          "note": "Mediana de seis janelas de 600 frames; menu 32/32."
+        },
+        {
+          "label": "Draw",
+          "value": 19.102,
+          "unit": "ms",
+          "note": "Mediana de seis janelas de 600 frames; menu 32/32."
+        },
+        {
+          "label": "Geometria de sprites",
+          "value": 1.964,
+          "unit": "ms",
+          "note": "Mediana por frame; estágio dentro do draw, não somar ao draw."
+        },
+        {
+          "label": "AnimationPlayer",
+          "value": 1.071,
+          "unit": "ms",
+          "note": "Mediana do componente no menu 32/32."
+        },
+        {
+          "label": "Pico de heap retail",
+          "value": 523328,
+          "unit": "bytes",
+          "note": "High-water; não é memória viva retida."
+        }
+      ],
+      "limitations": [
+        "Resultado documental consultado em 2026-12-07; nenhuma nova execução foi realizada para esta página.",
+        "Tempo decorrido no guest, incluindo esperas nativas; não é CPU exclusivo. Quantum 64 microssegundos. Escopos aninhados não devem ser somados.",
+        "Comparação entre revisões diferentes; ganho isolado do cache não foi medido.",
+        "O relatório sprite-cache-profile.json não usou screenshots ou validação visual manual."
+      ],
+      "source": {
+        "label": "HelEngine README e relatório local sprite-cache-profile.json consultado",
+        "url": "https://github.com/helworks/helengine/blob/main/README.md"
+      }
+    },
+    {
+      "id": "ps2",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "ps3",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "psp",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "psvita",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "n64",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "gamecube",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "wii",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "wiiu",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "switch",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "ds",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "3ds",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "snes",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "dc",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "xbox",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "x360",
+      "status": "not-verified",
+      "environment": "Não verificado nesta edição.",
+      "summary": "Relatório de execução do DemoDisc não revisado nesta edição inicial.",
+      "scenarios": [
+        {
+          "name": "DemoDisc",
+          "status": "not-verified",
+          "note": "Não verificado não significa não implementado."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Leitura documental limitada; não houve nova execução."
+      ],
+      "source": {
+        "label": "Catálogo HelEngine",
+        "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+      }
+    },
+    {
+      "id": "linux",
+      "status": "reported",
+      "environment": "Linux, SDL3, Vulkan 1.2; NVIDIA GTX 1070; offscreen e Xvfb/X11. Datas não informadas no trecho consultado.",
+      "summary": "README registra menu completo e 14 cenas de renderização em Release e Profiler.",
+      "scenarios": [
+        {
+          "name": "Menu",
+          "status": "reported-pass",
+          "note": "10 e 300 frames offscreen; zero erros Vulkan, 44 botões e 15 entradas preservados."
+        },
+        {
+          "name": "14 cenas de renderização",
+          "status": "reported-pass",
+          "note": "Dez cenas GPU com visibilidade positiva; quatro tracers completaram uma amostra 320×240 sem resultados não finitos."
+        },
+        {
+          "name": "Navegação por gamepad",
+          "status": "reported-pass",
+          "note": "Seleção, painéis e retorno autorado de software_path_tracer ao menu; offscreen e Xvfb/X11."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Resultado documental consultado em 2026-12-07; nenhuma nova execução foi realizada para esta página.",
+        "Throughput não medido; Wayland não validado."
+      ],
+      "source": {
+        "label": "HelEngine Linux README",
+        "url": "https://github.com/helworks/helengine-linux/blob/main/README.md"
+      }
+    },
+    {
+      "id": "apple",
+      "status": "reported",
+      "environment": "macOS Apple M2, Metal, Debug/Release 32/32 offscreen; iOS SDK 26.2 unsigned.",
+      "summary": "Catálogo DemoDisc de 15 cenas executa no macOS; iOS compila, mas execução não é reivindicada.",
+      "scenarios": [
+        {
+          "name": "Menu macOS",
+          "status": "reported-pass",
+          "note": "300 frames, 321 draw calls, 44 IDs autorados, teclado e controle virtual SDL."
+        },
+        {
+          "name": "14 cenas macOS",
+          "status": "reported-pass",
+          "note": "Dez cenas GPU e quatro tracers; cada tracer completou 1.200 frames e uma amostra por pixel sem valores não finitos."
+        },
+        {
+          "name": "Retorno ao menu",
+          "status": "reported-pass",
+          "note": "28/28 caminhos via Escape e controle virtual East, com draws reais antes da entrada."
+        },
+        {
+          "name": "DemoDisc iOS",
+          "status": "build-only",
+          "note": "Pipeline empacotou 15 cenas para device/simulador; sem execução comprovada."
+        }
+      ],
+      "metrics": [],
+      "limitations": [
+        "Resultado documental consultado em 2026-12-07; nenhuma nova execução foi realizada para esta página.",
+        "macOS não comprova iOS; resultados não certificam paridade visual ou desempenho.",
+        "Arrays de recursos, deferred/HDR/normal maps, múltiplas câmeras 3D enfileiradas e render targets autorados são limitados."
+      ],
+      "source": {
+        "label": "HelEngine Apple README",
+        "url": "https://github.com/helworks/helengine-apple/blob/main/README.md"
+      }
+    }
+  ]
+}

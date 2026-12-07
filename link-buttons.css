@@ -1,0 +1,12 @@
+/* Navigation uses the same neutral, outlined treatment in both themes. */
+html body a[href]{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;max-width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere;text-align:center}
+html body a[href]:is(:link,:visited,:hover,:active,:focus-visible){color:var(--text);background:var(--panel);text-decoration:none;filter:none}
+html body a[href]:hover,html body a[href][aria-current=page]{background:var(--soft);border-color:var(--muted)}
+html body a[href]:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+html body a.brand[href]{padding:6px 10px;justify-content:flex-start}
+html body a.capture-preview-link[href]{display:block;padding:0;text-align:left}
+html body a[href] .capture-preview-label{color:inherit}
+body .harness-more{min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;color:var(--text);background:var(--panel);text-decoration:none}
+body .harness-more:hover{background:var(--soft);border-color:var(--muted)}
+body .capture-open:hover .capture-card-title{color:var(--text);text-decoration:none}
+@media(max-width:760px){.captures-header nav{flex-wrap:wrap}.table-foot{align-items:center}}

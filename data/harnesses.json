@@ -1,0 +1,1745 @@
+{
+  "updatedAt": "2026-12-07T09:27:14.576258+00:00",
+  "notes": [
+    "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+    "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+  ],
+  "notesEn": [
+    "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+    "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+  ],
+  "platforms": [
+    {
+      "platform": "windows",
+      "harness": "Windows player CLI + loopback REST + keyboard replay",
+      "environment": "Windows, player Win32/Direct3D 11. REST de loopback e replay de teclado exigem ativação explícita; o listener não vem ativo por padrão.",
+      "environmentEn": "Windows, Win32/Direct3D 11 player. Loopback REST and keyboard replay require explicit opt-in; the listener is disabled by default.",
+      "capabilities": {
+        "pause": {
+          "status": "unsupported",
+          "scope": "A superfície de harness auditada não expõe comando de pausa global.",
+          "scopeEn": "No global pause command in the audited harness surface.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "frameStep": {
+          "status": "unsupported",
+          "scope": "Não há avanço exato de um frame a partir de um estado mantido em pausa.",
+          "scopeEn": "No exact single-frame stepping from a retained paused state.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Entrada autenticada de ponteiro na janela principal e snapshots de teclado por frame, ativados explicitamente.",
+          "scopeEn": "Authenticated primary-window pointer input and opt-in per-frame keyboard snapshots.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/src/platform/windows/win32/win32_input_bridge.cpp:123-134,164-178,234-243 [sha256:cbbbf2aa618122d211b5be98bc281c73d642e3d64df07d073466b44d320a7fec]; helengine-windows/src/platform/windows/win32/win32_input_replay.hpp:9-66 [sha256:49b2087cdcadad02913b0222ae2c71c0146c6479cc3e425a62d389b18b53ed52]; helengine-windows/tests/window_configuration_tests.cpp:121-139 [sha256:2f2cebb77e354361bd4fec2cfeb8b76796bc33e857d33259c3415b95e8478c3e]"
+        },
+        "memoryRead": {
+          "status": "unsupported",
+          "scope": "O harness auditado não expõe acesso geral à memória do jogo.",
+          "scopeEn": "General memory access is not exposed by the audited harness.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "memoryWrite": {
+          "status": "unsupported",
+          "scope": "O harness auditado não expõe acesso geral à memória do jogo.",
+          "scopeEn": "General memory access is not exposed by the audited harness.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "saveLoad": {
+          "status": "unsupported",
+          "scope": "Esta interface não oferece save/load do estado de execução.",
+          "scopeEn": "No runtime-state save/load in this surface.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "restartReplay": {
+          "status": "experimental",
+          "scope": "Uma execução nova pode reproduzir snapshots de teclado indexados por frame; não há contrato de replay do estado completo ou de I/O.",
+          "scopeEn": "Fresh launch can play frame-indexed keyboard snapshots; no full-state or I/O replay contract.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_input_replay.hpp:9-66 [sha256:49b2087cdcadad02913b0222ae2c71c0146c6479cc3e425a62d389b18b53ed52]; helengine-windows/src/platform/windows/win32/win32_input_bridge.cpp:123-134,164-178,234-243 [sha256:cbbbf2aa618122d211b5be98bc281c73d642e3d64df07d073466b44d320a7fec]; helengine-windows/tests/window_configuration_tests.cpp:121-139 [sha256:2f2cebb77e354361bd4fec2cfeb8b76796bc33e857d33259c3415b95e8478c3e]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]"
+        },
+        "crossProcessRestore": {
+          "status": "unsupported",
+          "scope": "Não há restauração de checkpoint em outro processo.",
+          "scopeEn": "No checkpoint restoration into another process.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há busca de uma posição anterior da execução com restauração de estado.",
+          "scopeEn": "No seek to a prior execution position with state restoration.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para executar novamente um trecho de código preservando o contexto do jogo.",
+          "scopeEn": "No code-snippet rerun API in retained game context.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "A interface auditada não oferece substituição de código dentro do processo.",
+          "scopeEn": "No in-process code replacement in the audited interface.",
+          "source": "helengine-windows/src/platform/windows/win32/win32_debug_rest.cpp:62-95,96-113,136-158 [sha256:d23af99d85f64be82b95eacf3771eb2124a876b114e5a758a61256547d68b9b7]; helengine-windows/docs/debug-rest.md:1-11 [sha256:84466571f49d7379a0881b47d6936ffe8cd697da7b4973ea4ebb2908c3abf9d6]; helengine-windows/src/platform/windows/win32/win32_command_line_options.cpp:51-57,105-130 [sha256:fee526ba618029363354859cd229d3d4c88b793f731da1a4c7e1f8629f11ac3b]; helengine-windows/src/platform/windows/win32/win32_application.cpp:1943-1945,2074-2095 [sha256:ac6cebf1f304ad32b944aaefebc7c7c5dc93dc6de24ffea042d553a453487889]"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc.",
+        "REST depende do render thread; /state e /frame observam a execução, não são comandos de pausa.",
+        "O replay cobre snapshots de teclado, não mouse, relógio, rede ou efeitos externos. Novo processo e novo build não demonstram hot reload."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity.",
+        "REST depends on the render thread; /state and /frame observe execution and are not pause commands.",
+        "Replay covers keyboard snapshots, not mouse, clocks, network or external effects. A new process or build is not hot reload."
+      ]
+    },
+    {
+      "platform": "webgpu",
+      "harness": "WebGPU browser + Playwright",
+      "environment": "Navegador Chrome/WebGPU com Playwright e servidor local de testes. APIs da fonte atual não são automaticamente atribuídas a pacotes históricos.",
+      "environmentEn": "Chrome/WebGPU browser with Playwright and a local test server. Current-source APIs are not automatically attributed to historical packages.",
+      "capabilities": {
+        "pause": {
+          "status": "unsupported",
+          "scope": "A superfície de harness auditada não expõe comando de pausa global.",
+          "scopeEn": "No global pause command in the audited harness surface.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]; helengine-webgpu/tests/browser/demodisc_full_flow.spec.js:91-102 [sha256:64e152ac7454ef4ceccb5bae22ad7ddb81c9482e3a930fe3db16344716c3cd92]"
+        },
+        "frameStep": {
+          "status": "unsupported",
+          "scope": "Não há avanço exato de um frame a partir de um estado mantido em pausa.",
+          "scopeEn": "No exact single-frame stepping from a retained paused state.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Eventos de teclado e mouse do navegador e gamepad padrão injetado por fixture de teste.",
+          "scopeEn": "Browser keyboard/mouse events and fixture-injected standard gamepad.",
+          "source": "helengine-webgpu/src/platform/web/web_input_backend.cpp:8-17,28-47,52-84 [sha256:d70aa2190f66c233f238c0c4e538e7c8f0563571ea09a2576f1fa639b080ab8c]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/tests/browser/demodisc_runtime.spec.js:25-37 [sha256:094f507d87b1617c37d7dd2b6878e9398835d3da782ecb797505ade255affea4]"
+        },
+        "memoryRead": {
+          "status": "unsupported",
+          "scope": "O harness auditado não expõe acesso geral à memória do jogo.",
+          "scopeEn": "General memory access is not exposed by the audited harness.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "memoryWrite": {
+          "status": "unsupported",
+          "scope": "O harness auditado não expõe acesso geral à memória do jogo.",
+          "scopeEn": "General memory access is not exposed by the audited harness.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "saveLoad": {
+          "status": "unsupported",
+          "scope": "Esta interface não oferece save/load do estado de execução.",
+          "scopeEn": "No runtime-state save/load in this surface.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "O harness pode iniciar novamente e repetir entradas, sem contrato de replay do estado.",
+          "scopeEn": "The harness can boot again and repeat inputs without a state replay contract.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "crossProcessRestore": {
+          "status": "unsupported",
+          "scope": "Não há restauração de checkpoint em outro processo.",
+          "scopeEn": "No checkpoint restoration into another process.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há busca de uma posição anterior da execução com restauração de estado.",
+          "scopeEn": "No seek to a prior execution position with state restoration.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para executar novamente um trecho de código preservando o contexto do jogo.",
+          "scopeEn": "No code-snippet rerun API in retained game context.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "A interface auditada não oferece substituição de código dentro do processo.",
+          "scopeEn": "No in-process code replacement in the audited interface.",
+          "source": "helengine-webgpu/src/platform/web/web_application.cpp:74-100,113-149,156-167 [sha256:9353df61541cfd279cd13b51440e2f271f4273071c8d677c74e43a99a204bc88]; helengine-webgpu/web/bootstrap.js:1-34 [sha256:11770e38d339f6248929a0c468c745d6638df48da988ecbca90332f9a1761832]; helengine-webgpu/tests/browser/demodisc-controls.js:1-30 [sha256:d54c3b2421359c0e886eae561d3cff7e9201d127358fcea768a61bf9ec1bc6bc]; helengine-webgpu/CMakeLists.txt:24-43 [sha256:df8a593ba6965ae1b1231c70c54e8349d02b02546c2e811de7de26ce7cd66b23]"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc.",
+        "Pausa de gameplay, pausa de áudio ou ocultação da página não equivalem a pausa global com checkpoint. Esperar N frames pode deixar mais frames avançarem.",
+        "O gamepad injetado é um fixture, não prova de controle físico. Recarregar a página não é hot reload nem restauração de estado."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity.",
+        "Gameplay pause, audio pause or page visibility do not provide a global checkpoint pause. Waiting for N frames may allow more frames to advance.",
+        "The injected gamepad is a fixture, not physical-controller proof. Reloading the page is neither hot reload nor state restoration."
+      ]
+    },
+    {
+      "platform": "android",
+      "harness": "Harness nativo não verificado",
+      "environment": "Android: capacidades do harness não estabelecidas nesta auditoria.",
+      "environmentEn": "Android: harness capabilities were not established by this audit.",
+      "capabilities": {
+        "pause": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "frameStep": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "input": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "memoryRead": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "memoryWrite": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "saveLoad": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "restartReplay": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "timelineSeek": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "codeRerun": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "hotReload": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        }
+      },
+      "notes": [
+        "As capacidades do harness nativo permanecem desconhecidas; isto não indica impossibilidade na engine."
+      ],
+      "notesEn": [
+        "Native-harness capabilities remain unknown; this does not indicate an engine limitation."
+      ]
+    },
+    {
+      "platform": "ps1",
+      "harness": "Emucap / Mednafen PSX",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Espaços de endereços PSX expostos pelo debugger; o core selecionado precisa oferecer debugger real.",
+          "scopeEn": "Debugger-exposed PSX address spaces; selected core must actually expose a debugger.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Espaços de endereços PSX expostos pelo debugger; o core selecionado precisa oferecer debugger real. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "Debugger-exposed PSX address spaces; selected core must actually expose a debugger. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "ps2",
+      "harness": "Emucap / PCSX2/PINE bridge",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Janela de RAM física EE de 32 MiB, endereçada por offset, em operações congeladas.",
+          "scopeEn": "EE physical RAM window, 32 MiB, offset based; frozen operations.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Janela de RAM física EE de 32 MiB, endereçada por offset, em operações congeladas. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "EE physical RAM window, 32 MiB, offset based; frozen operations. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/src/pcsx2_bridge.rs:70-98"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "ps3",
+      "harness": "Emucap / RPCS3 producer",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Conta flips apresentados pelo RSX por pause-after-n-flips, não instruções ou frames de relógio de parede. Exige um caminho real de renderização.",
+          "scopeEn": "Presented RSX flips via pause-after-n-flips, not instructions or wall-clock frames. Requires an actual rendering path.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Páginas vm mapeadas e janela de memória principal; não permite acesso arbitrário a memória não mapeada do host.",
+          "scopeEn": "Mapped vm pages and main-memory window; no arbitrary unmapped host access.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Páginas vm mapeadas e janela de memória principal; não permite acesso arbitrário a memória não mapeada do host. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "Mapped vm pages and main-memory window; no arbitrary unmapped host access. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "saveLoad": {
+          "status": "unsupported",
+          "scope": "Os produtores públicos flat e owned selecionado declaram supports_state=false; save/load informa que não está conectado. Witness completo de kernel/dispositivos e replay Native geral permanecem incompletos.",
+          "scopeEn": "Both flat and selected owned public producer explicitly return supports_state=false; save/load report not wired. Full kernel/device witness and general Native replay remain incomplete.",
+          "source": "emucap/adapters/rpcs3/host/emucap_rpcs3.cpp:176-178; emucap/adapters/rpcs3/experimental/mcp_owned/host/emucap_rpcs3.cpp:179-181"
+        },
+        "restartReplay": {
+          "status": "experimental",
+          "scope": "Existem implementação interna owned de restart/replay com identidade e regressões de corpos extraídos. O save/load público continua desabilitado, sem serviço geral de restart admitido. Isso não é suporte público atual.",
+          "scopeEn": "Owned identity-bound restart/replay implementation and source-body regressions exist internally, but public save/load is disabled and no general restart service is admitted. This is not current public support.",
+          "source": "emucap/adapters/rpcs3/experimental/mcp_owned/experimental/native_replay.cpp:216-255,329-385; emucap/adapters/rpcs3/README.md:76-79"
+        },
+        "crossProcessRestore": {
+          "status": "unsupported",
+          "scope": "Sem admissão pública de estado, não há restauração pública em outro processo. Probes internos delimitados não alteram esse limite.",
+          "scopeEn": "No public state admission, so no public cross-process restore. Scoped internal probes/code do not change this.",
+          "source": "emucap/adapters/rpcs3/host/emucap_rpcs3.cpp:176-178; emucap/adapters/rpcs3/experimental/mcp_owned/host/emucap_rpcs3.cpp:179-181"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc.",
+        "Save/load público: desabilitado. Replay owned é interno e experimental; controle Native PPU/SPU e testes VFS/bootstrap não constituem captura de estado completo."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity.",
+        "Public save/load is disabled. Owned replay is internal and experimental; Native PPU/SPU controls and VFS/bootstrap tests do not establish full-state capture."
+      ]
+    },
+    {
+      "platform": "psp",
+      "harness": "Emucap / PPSSPP WebSocket bridge",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Memória PSP mapeada pelo debugger WebSocket compatível.",
+          "scopeEn": "PSP mapped memory through the matched WebSocket debugger.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Memória PSP mapeada pelo debugger WebSocket compatível. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "PSP mapped memory through the matched WebSocket debugger. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/src/ppsspp_bridge.rs:118-147"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "psvita",
+      "harness": "Emucap / Vita3K producer",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Conta vblanks virtuais no escalonador cooperativo controlado.",
+          "scopeEn": "Virtual vblanks; controlled cooperative scheduler.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Somente páginas user alocadas; o guard de endereço nulo protegido é recusado.",
+          "scopeEn": "Allocated user pages only; protected null guard is rejected.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Somente páginas user alocadas; o guard de endereço nulo protegido é recusado. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "Allocated user pages only; protected null guard is rejected. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "O perfil determinístico gerenciado anuncia save/load por journal de entradas e mutações públicas de memória, com verificação estrita de witnesses. Exige o mesmo conteúdo, build, firmware e perfil, além das mídias externas preservadas; divergências são recusadas. Não prova determinismo geral do console ou de outros jogos.",
+          "scopeEn": "Managed deterministic profile advertises save/load using a restart journal of recorded input and public memory mutations, with strict witness checks. Same content/build/firmware/profile and retained external media required; mismatches reject. Not general console/other-title determinism.",
+          "source": "emucap/adapters/vita3k/host/emucap_vita3k.cpp:253-257; emucap/adapters/vita3k/README.md:29-36,70-73,86-102"
+        },
+        "restartReplay": {
+          "status": "supported",
+          "scope": "load_state inicia perfil/processo novo e reexecuta o prefixo registrado do MESMO artefato. O custo depende do prefixo; não há código novo nem rollback do mundo externo.",
+          "scopeEn": "load_state restarts a fresh profile/process and re-executes the recorded prefix of the SAME artifact; restore cost scales with prefix. No new code or external-world rollback.",
+          "source": "emucap/adapters/vita3k/host/emucap_vita3k.cpp:253-257; emucap/adapters/vita3k/README.md:29-36,70-73,86-102"
+        },
+        "crossProcessRestore": {
+          "status": "experimental",
+          "scope": "Há evidência delimitada de load e continuação em processo independente para Helengine/homebrew no Linux. Não há garantia geral entre processos ou builds nem restauração de mídias externas arbitrárias.",
+          "scopeEn": "Independent-process load/continuation has bounded Helengine/homebrew Linux evidence. No separate general cross-process/cross-build guarantee or restoration of arbitrary external media.",
+          "source": "emucap/adapters/vita3k/host/emucap_vita3k.cpp:253-257; emucap/adapters/vita3k/README.md:29-36,70-73,86-102"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc.",
+        "A evidência de replay é específica do fixture e do perfil. API anunciada e cobertura efetivamente exercida são informações distintas."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity.",
+        "Replay evidence is fixture/profile-specific. Public API advertisement and exercised coverage are distinct."
+      ]
+    },
+    {
+      "platform": "n64",
+      "harness": "Emucap / Mupen64Plus native host",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avança por callbacks de frames renderizados somente com renderer pronto. O avanço de instruções R4300 é uma operação separada.",
+          "scopeEn": "Rendered-frame callback stepping only when renderer-ready; separate R4300 instruction stepping.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Somente RDRAM, com acesso limitado e execução congelada.",
+          "scopeEn": "RDRAM only; frozen bounded access.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Somente RDRAM, com acesso limitado e execução congelada. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "RDRAM only; frozen bounded access. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "gamecube",
+      "harness": "Emucap / Dolphin native/GameCube",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avança até um frame apresentado não duplicado e retorna congelado. O avanço de instruções nativas é separado.",
+          "scopeEn": "Nonduplicate presented-frame step, frozen return; native instruction step is a separate operation.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Endereços efetivos PowerPC em main; somente regiões anunciadas pela sessão.",
+          "scopeEn": "PowerPC effective main addresses; runtime-advertised regions only.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Endereços efetivos PowerPC em main; somente regiões anunciadas pela sessão. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "PowerPC effective main addresses; runtime-advertised regions only. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "wii",
+      "harness": "Emucap / Dolphin native/Wii",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avança até um frame apresentado não duplicado e retorna congelado. O avanço de instruções nativas é separado.",
+          "scopeEn": "Nonduplicate presented-frame step, frozen return; native instruction step is a separate operation.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão. A entrada Wii precisa estar habilitada e anunciada pelo perfil nativo compatível.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability. Wii input must be enabled and advertised by the matched native profile.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Endereços efetivos PowerPC em main; somente regiões anunciadas pela sessão.",
+          "scopeEn": "PowerPC effective main addresses; runtime-advertised regions only.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Endereços efetivos PowerPC em main; somente regiões anunciadas pela sessão. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "PowerPC effective main addresses; runtime-advertised regions only. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "wiiu",
+      "harness": "Emucap / Cemu producer",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Conta trocas do buffer de TV durante turnos de GPU concedidos pela CPU, não ticks arbitrários de instruções.",
+          "scopeEn": "TV buffer swaps during CPU-granted GPU turns; not arbitrary CPU instruction ticks.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Endereços efetivos vm do jogo, incluindo MEM1 e MEM2 mapeadas.",
+          "scopeEn": "Guest vm effective addresses including mapped MEM1/MEM2.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Endereços efetivos vm do jogo, incluindo MEM1 e MEM2 mapeadas. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "Guest vm effective addresses including mapped MEM1/MEM2. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "O perfil determinístico gerenciado anuncia save/load por journal de entradas e mutações públicas de memória, com verificação estrita de witnesses. Exige o mesmo conteúdo, build, firmware e perfil, além das mídias externas preservadas; divergências são recusadas. Não prova determinismo geral do console ou de outros jogos.",
+          "scopeEn": "Managed deterministic profile advertises save/load using a restart journal of recorded input and public memory mutations, with strict witness checks. Same content/build/firmware/profile and retained external media required; mismatches reject. Not general console/other-title determinism.",
+          "source": "emucap/adapters/cemu/host/emucap_cemu.cpp:197-201; emucap/adapters/cemu/README.md:69-85,106-112"
+        },
+        "restartReplay": {
+          "status": "supported",
+          "scope": "load_state inicia perfil/processo novo e reexecuta o prefixo registrado do MESMO artefato. O custo depende do prefixo; não há código novo nem rollback do mundo externo.",
+          "scopeEn": "load_state restarts a fresh profile/process and re-executes the recorded prefix of the SAME artifact; restore cost scales with prefix. No new code or external-world rollback.",
+          "source": "emucap/adapters/cemu/host/emucap_cemu.cpp:197-201; emucap/adapters/cemu/README.md:69-85,106-112"
+        },
+        "crossProcessRestore": {
+          "status": "experimental",
+          "scope": "Há evidência delimitada de load e continuação em processo independente para Helengine/homebrew no Linux. Não há garantia geral entre processos ou builds nem restauração de mídias externas arbitrárias.",
+          "scopeEn": "Independent-process load/continuation has bounded Helengine/homebrew Linux evidence. No separate general cross-process/cross-build guarantee or restoration of arbitrary external media.",
+          "source": "emucap/adapters/cemu/host/emucap_cemu.cpp:197-201; emucap/adapters/cemu/README.md:69-85,106-112"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc.",
+        "A evidência de replay é específica do fixture e do perfil. API anunciada e cobertura efetivamente exercida são informações distintas."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity.",
+        "Replay evidence is fixture/profile-specific. Public API advertisement and exercised coverage are distinct."
+      ]
+    },
+    {
+      "platform": "switch",
+      "harness": "Sem adapter Switch no catálogo Emucap auditado",
+      "environment": "Catálogo Emucap para Linux; o player Switch/Eden é uma integração separada.",
+      "environmentEn": "Linux Emucap catalog; the Switch/Eden player is a separate integration.",
+      "capabilities": {
+        "pause": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "frameStep": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "input": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "memoryRead": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "memoryWrite": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "saveLoad": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "crossProcessRestore": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "O catálogo Emucap auditado não possui rota de adapter Switch/Eden. Isso não determina os recursos da engine ou de outro harness Switch.",
+          "scopeEn": "No Switch/Eden adapter route in this Emucap source catalog. This says nothing about Switch engine/native harness capabilities.",
+          "source": "emucap/src/bin/emucap-mcp/launch/system.rs:68-103"
+        }
+      },
+      "notes": [
+        "Um NRO existente e um lançamento histórico no Eden não constituem adapter Emucap. A lacuna de screenshot é uma questão separada."
+      ],
+      "notesEn": [
+        "An existing NRO and a historical Eden launch are not an Emucap adapter. The screenshot gap is a separate issue."
+      ]
+    },
+    {
+      "platform": "ds",
+      "harness": "Emucap / DeSmuME ARM9+ARM7 GDB bridge",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão. O DS também expõe toque.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability. DS touch is also exposed.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Memória ARM9 por padrão e espaços ARM7 roteados separadamente pelos stubs GDB.",
+          "scopeEn": "Default ARM9 and separately routed ARM7 memory spaces through GDB stubs.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Memória ARM9 por padrão e espaços ARM7 roteados separadamente pelos stubs GDB. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "Default ARM9 and separately routed ARM7 memory spaces through GDB stubs. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/src/nds_bridge.rs:81-109"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc.",
+        "DeSmuME é o backend padrão. melonDS é uma escolha explícita com contratos diferentes de memória, estado e apresentação."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity.",
+        "DeSmuME is the default backend. melonDS is an explicit alternative with different memory, state and presentation contracts."
+      ]
+    },
+    {
+      "platform": "3ds",
+      "harness": "Emucap / Azahar libretro host",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avança frames por retro_run do core. Avanço por instrução não é oferecido.",
+          "scopeEn": "Core retro_run frame steps; instruction stepping is not offered.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão. O toque usa coordenadas da captura; HOME não é oferecido.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability. Touch uses screenshot coordinates; HOME is not offered.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Regiões físicas fcram/vram; o espaço virtual vaddr do processo é explicitamente somente leitura.",
+          "scopeEn": "Physical fcram/vram regions; process vaddr is explicitly read-only.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Regiões físicas fcram/vram; o espaço virtual vaddr do processo é explicitamente somente leitura. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "Physical fcram/vram regions; process vaddr is explicitly read-only. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Usa retro_serialize/unserialize e botões mantidos. O save drena trabalho HLE assíncrono pendente e pode avançar ligeiramente o tempo do jogo. Após load, avançar para obter nova imagem apresentada.",
+          "scopeEn": "retro_serialize/unserialize plus held buttons. Saving drains pending async HLE work and may advance guest time slightly. After load, advance for a fresh presented image.",
+          "source": "emucap/adapters/azahar/README.md:54-60; emucap/adapters/azahar/host/emucap_libretro_host.cpp:392-410"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "snes",
+      "harness": "Emucap / Mesen2 SNES Lua/native-halt adapter",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "O avanço por frame do Mesen pode parar dentro de uma instrução incompleta; essa parada não é automaticamente segura para savestate.",
+          "scopeEn": "Mesen frame-unit stepping may halt inside an unfinished instruction; this is not automatically a savestate-safe halt.",
+          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Tipos de memória do core SNES ativo; as regiões finitas exatas são descobertas na sessão.",
+          "scopeEn": "Active SNES core memory types; exact finite regions are runtime-discovered.",
+          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Tipos de memória do core SNES ativo; as regiões finitas exatas são descobertas na sessão. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "Active SNES core memory types; exact finite regions are runtime-discovered. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Exige parada comprovada na fronteira de uma instrução da CPU principal. Após avanço por frame, avançar uma instrução e verificar freeze_policy.savestate_safe; save/load não avança silenciosamente o tempo do jogo.",
+          "scopeEn": "Only proven main-CPU instruction-boundary halt. After frame step, step one instruction and verify freeze_policy.savestate_safe; state I/O never silently advances guest time.",
+          "source": "emucap/adapters/mesen2/README.md:142-146"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "dc",
+      "harness": "Emucap / Flycast native producer",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avanço por frame de uma parada congelada à próxima. Avanço em unidades de instrução é explicitamente recusado.",
+          "scopeEn": "Frozen-to-frozen frame step; instruction-unit stepping is explicitly refused.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "Regiões RAM, VRAM e AICA oferecidas pelo adapter nativo.",
+          "scopeEn": "RAM, VRAM and AICA regions offered by the native adapter.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "Regiões RAM, VRAM e AICA oferecidas pelo adapter nativo. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "RAM, VRAM and AICA regions offered by the native adapter. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/adapters/flycast/README.md:39-87"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "xbox",
+      "harness": "Emucap / xemu QMP+GDB bridge",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "main representa 64 MiB de RAM física; cpu representa o espaço virtual atual do jogo.",
+          "scopeEn": "main is 64 MiB physical RAM; cpu is current guest virtual space.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "main representa 64 MiB de RAM física; cpu representa o espaço virtual atual do jogo. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "main is 64 MiB physical RAM; cpu is current guest virtual space. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "restartReplay": {
+          "status": "unsupported",
+          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "Existe load_state público, mas esta auditoria de fontes não qualificou restauração em processo independente. Save/load no mesmo processo não comprova esse recurso.",
+          "scopeEn": "Public load_state exists, but independent-process restore was not qualified by this read-only source audit. Do not infer it from ordinary same-process save/load.",
+          "source": "emucap/src/xemu_bridge.rs:41-70"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity."
+      ]
+    },
+    {
+      "platform": "x360",
+      "harness": "Emucap / Xenia Canary producer",
+      "environment": "Linux, emulador nativo e perfil privado compatíveis; display e GPU por software quando exigidos.",
+      "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
+      "capabilities": {
+        "pause": {
+          "status": "supported",
+          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
+          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "frameStep": {
+          "status": "supported",
+          "scope": "Conta pacotes de swap do jogo no processador de comandos, não vblank periódico independente.",
+          "scopeEn": "Guest swap packets on the command processor; not periodic independent vblank.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "input": {
+          "status": "supported",
+          "scope": "Injeção de botões digitais na porta 0 compatível. Tap e hold combinam avanço exato e liberação; outras portas ou dispositivos exigem capacidade explícita da sessão.",
+          "scopeEn": "Advertised digital controller injection on supported port0; tap/hold compose exact advance and release. Other ports/devices require explicit live capability.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryRead": {
+          "status": "supported",
+          "scope": "main representa 512 MiB de RAM física; vm contém páginas virtuais comprometidas do título.",
+          "scopeEn": "main is 512 MiB physical RAM; vm is committed title virtual pages.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "memoryWrite": {
+          "status": "supported",
+          "scope": "main representa 512 MiB de RAM física; vm contém páginas virtuais comprometidas do título. Escritas somente nos espaços graváveis anunciados pela sessão; não é hot reload de código.",
+          "scopeEn": "main is 512 MiB physical RAM; vm is committed title virtual pages. Writes apply only to runtime-advertised writable spaces, not code hot reload.",
+          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+        },
+        "saveLoad": {
+          "status": "supported",
+          "scope": "O perfil determinístico gerenciado anuncia save/load por journal de entradas e mutações públicas de memória, com verificação estrita de witnesses. Exige o mesmo conteúdo, build, firmware e perfil, além das mídias externas preservadas; divergências são recusadas. Não prova determinismo geral do console ou de outros jogos.",
+          "scopeEn": "Managed deterministic profile advertises save/load using a restart journal of recorded input and public memory mutations, with strict witness checks. Same content/build/firmware/profile and retained external media required; mismatches reject. Not general console/other-title determinism.",
+          "source": "emucap/adapters/xenia/host/emucap_xenia.cpp:316-320; emucap/adapters/xenia/README.md:32-45,70-76,96-121"
+        },
+        "restartReplay": {
+          "status": "supported",
+          "scope": "load_state inicia perfil/processo novo e reexecuta o prefixo registrado do MESMO artefato. O custo depende do prefixo; não há código novo nem rollback do mundo externo.",
+          "scopeEn": "load_state restarts a fresh profile/process and re-executes the recorded prefix of the SAME artifact; restore cost scales with prefix. No new code or external-world rollback.",
+          "source": "emucap/adapters/xenia/host/emucap_xenia.cpp:316-320; emucap/adapters/xenia/README.md:32-45,70-76,96-121"
+        },
+        "crossProcessRestore": {
+          "status": "experimental",
+          "scope": "Há evidência delimitada de load e continuação em processo independente para Helengine/homebrew no Linux. Não há garantia geral entre processos ou builds nem restauração de mídias externas arbitrárias.",
+          "scopeEn": "Independent-process load/continuation has bounded Helengine/homebrew Linux evidence. No separate general cross-process/cross-build guarantee or restoration of arbitrary external media.",
+          "source": "emucap/adapters/xenia/host/emucap_xenia.cpp:316-320; emucap/adapters/xenia/README.md:32-45,70-76,96-121"
+        },
+        "timelineSeek": {
+          "status": "unsupported",
+          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "codeRerun": {
+          "status": "unsupported",
+          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        },
+        "hotReload": {
+          "status": "unsupported",
+          "scope": "Este harness de emulação não expõe hot reload público de código ou assets. Escritas de memória não constituem contrato de hot reload.",
+          "scopeEn": "No public code/asset hot-reload operation in this emulator control harness; memory writes are not a hot-reload contract.",
+          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+        }
+      },
+      "notes": [
+        "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
+        "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc.",
+        "A evidência de replay é específica do fixture e do perfil. API anunciada e cobertura efetivamente exercida são informações distintas."
+      ],
+      "notesEn": [
+        "Supported means an implemented, source-advertised API conditional on the matched build, profile and live status. It does not mean a fresh test was run.",
+        "This audit does not establish current installation, physical hardware, all-title determinism or Demo Disc visual fidelity.",
+        "Replay evidence is fixture/profile-specific. Public API advertisement and exercised coverage are distinct."
+      ]
+    },
+    {
+      "platform": "linux",
+      "harness": "Harness nativo não verificado",
+      "environment": "Linux nativo: capacidades do harness não estabelecidas nesta auditoria.",
+      "environmentEn": "Native Linux: harness capabilities were not established by this audit.",
+      "capabilities": {
+        "pause": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "frameStep": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "input": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "memoryRead": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "memoryWrite": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "saveLoad": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "restartReplay": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "timelineSeek": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "codeRerun": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "hotReload": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        }
+      },
+      "notes": [
+        "As capacidades do harness nativo permanecem desconhecidas; isto não indica impossibilidade na engine."
+      ],
+      "notesEn": [
+        "Native-harness capabilities remain unknown; this does not indicate an engine limitation."
+      ]
+    },
+    {
+      "platform": "apple",
+      "harness": "Harness nativo não verificado",
+      "environment": "Plataformas Apple: capacidades do harness não estabelecidas nesta auditoria.",
+      "environmentEn": "Apple platforms: harness capabilities were not established by this audit.",
+      "capabilities": {
+        "pause": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "frameStep": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "input": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "memoryRead": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "memoryWrite": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "saveLoad": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "restartReplay": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "crossProcessRestore": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "timelineSeek": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "codeRerun": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        },
+        "hotReload": {
+          "status": "unverified",
+          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+          "source": "emucap/COMPATIBILITY.md:24-48"
+        }
+      },
+      "notes": [
+        "As capacidades do harness nativo permanecem desconhecidas; isto não indica impossibilidade na engine."
+      ],
+      "notesEn": [
+        "Native-harness capabilities remain unknown; this does not indicate an engine limitation."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Imagens históricas do Demo Disc por plataforma e cena, com origem e limites documentados.">
+  <title>Demo Disc · Galeria · Helworks</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tracker.css">
+  <link rel="stylesheet" href="language.css">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="captures.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('helworks-demo-theme')==='dark'?'dark':'light'}catch{}</script>
+  <script src="catalog.js" defer></script>
+  <script src="captures.js" defer></script>
+  <script src="language.js" defer></script>
+<link rel="stylesheet" href="link-buttons.css"></head>
+<body class="captures-page" data-no-translate>
+  <a class="skip" href="#gallery" data-i18n="skip">Ir para as imagens</a>
+  <header class="captures-header">
+    <a class="brand captures-brand" href="index.html" aria-label="Helworks, início" data-i18n-aria="home">
+      <img src="assets/brand/helworks.png" alt="" width="48" height="48"><span>helworks</span>
+    </a>
+    <nav aria-label="Principal" data-i18n-aria="navigation">
+      <a href="index.html" data-i18n="tracker">Demo Disc Tracker</a>
+      <a href="captures.html" aria-current="page" data-i18n="gallery">Galeria</a>
+    </nav>
+    <button id="theme" class="theme" type="button" aria-label="Ativar tema escuro">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.1 14.1A8.5 8.5 0 0 1 9.9 3.9 8.5 8.5 0 1 0 20.1 14.1Z"/></svg>
+    </button>
+  </header>
+  <main class="captures-main">
+    <section class="captures-intro" aria-labelledby="page-title">
+      <div><p class="eyebrow" data-i18n="eyebrow">HELWORKS / DEMO DISC</p><h1 id="page-title" data-i18n="title">Capturas do<br>Demo Disc</h1></div>
+      <div class="captures-intro-copy"><p data-i18n="intro">Imagens do Demo Disc por plataforma. Abra um frame para ver a origem, os hashes e o que ele documenta.</p><p class="archive-note" data-i18n="historical">Este acervo contém frames extraídos de vídeos históricos. Bugs e falhas visíveis fazem parte do registro.</p><p id="catalog-date" class="catalog-date"></p></div>
+    </section>
+    <div class="captures-layout">
+      <aside class="captures-sidebar">
+        <details id="platform-picker" class="platform-picker" open>
+          <summary><span data-i18n="platforms">Plataformas</span><span id="platform-current"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></summary>
+          <div id="platform-filters" role="group" aria-label="Filtrar plataforma" data-i18n-aria="filterPlatforms"></div>
+        </details>
+        <p class="sidebar-note" data-i18n="notScore">Ter uma imagem no acervo não atribui um score de compatibilidade.</p>
+      </aside>
+      <section id="gallery" class="capture-results" aria-labelledby="results-title">
+        <div class="capture-toolbar">
+          <div><h2 id="results-title" data-i18n="allScenes">Todas as cenas</h2><p id="result-count" role="status" aria-live="polite"></p></div>
+          <label class="capture-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only" data-i18n="searchLabel">Buscar cena ou arquivo</span><input id="capture-search" type="search" placeholder="Buscar cena ou arquivo…" data-i18n-placeholder="searchPlaceholder"><button id="clear-search" type="button" hidden aria-label="Limpar busca" data-i18n-aria="clearSearch">×</button></label>
+        </div>
+        <div id="capture-loading" class="capture-message" role="status"><p data-i18n="loading">Carregando o acervo…</p></div>
+        <div id="capture-error" class="capture-message" role="alert" hidden><h3 data-i18n="errorTitle">Não foi possível carregar o acervo.</h3><p data-i18n="errorBody">O catálogo está indisponível ou contém dados inválidos. Tente novamente.</p><button id="retry-captures" class="capture-action" type="button" data-i18n="retry">Tentar novamente</button></div>
+        <div id="capture-empty" class="capture-message" hidden><h3 data-i18n="emptyTitle">Nenhuma imagem encontrada.</h3><p data-i18n="emptyBody">Tente outra cena ou veja todas as plataformas.</p><button id="reset-captures" class="capture-action" type="button" data-i18n="reset">Limpar filtros</button></div>
+        <div id="capture-groups"></div>
+        <section id="capture-gaps" class="capture-gaps" hidden aria-labelledby="gaps-title"><p class="eyebrow" data-i18n="gapsEyebrow">ACERVO EM CONSTRUÇÃO</p><h2 id="gaps-title" data-i18n="gapsTitle">Imagens que ainda faltam</h2><p data-i18n="gapsIntro">Sem imagem disponível não significa que a plataforma não funciona. A lacuna abaixo é sobre documentação visual.</p><dl id="gap-list"></dl></section>
+      </section>
+    </div>
+    <section class="capture-method" aria-labelledby="method-title"><h2 id="method-title" data-i18n="methodTitle">O que estes frames mostram</h2><div><p data-i18n="methodBody">Cada imagem documenta um instante de um vídeo. Ela pode mostrar uma cena, uma falha ou um estado intermediário; não comprova sozinha navegação, áudio, estabilidade ou a conclusão de um teste.</p><p data-i18n="dateWarning">A data do arquivo-fonte é a modificação do vídeo, não a data da captura original. A versão do runtime só aparece quando foi registrada.</p><a href="data/captures.json" class="capture-data-link" data-i18n="download">Consultar catálogo e proveniência em JSON</a></div></section>
+  </main>
+  <footer class="captures-footer"><a href="index.html" class="brand">helworks</a><p data-i18n="footer">Demo Disc · Acervo visual documentado</p><a href="#page-title" data-i18n="top">Voltar ao início</a></footer>
+  <dialog id="capture-dialog" aria-labelledby="capture-dialog-title" aria-describedby="capture-dialog-note">
+    <div class="capture-dialog-toolbar"><p id="capture-position"></p><div><button id="capture-previous" class="capture-icon-button" type="button" aria-label="Imagem anterior" data-i18n-aria="previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button><button id="capture-next" class="capture-icon-button" type="button" aria-label="Próxima imagem" data-i18n-aria="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button><button id="capture-zoom" class="capture-icon-button" type="button" aria-pressed="false" aria-label="Ver tamanho original" data-i18n-aria="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></button><button id="capture-close" class="capture-icon-button" type="button" autofocus aria-label="Fechar imagem" data-i18n-aria="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></div>
+    <div id="capture-media" class="capture-dialog-media"><p id="capture-image-error" hidden data-i18n="imageUnavailable">A imagem está indisponível. O registro de origem permanece abaixo.</p></div>
+    <div class="capture-dialog-caption"><p id="capture-dialog-platform" class="eyebrow"></p><h2 id="capture-dialog-title"></h2><p id="capture-dialog-note"></p><div id="capture-metadata"></div><ul id="capture-notes"></ul><a id="capture-original" class="capture-data-link" target="_blank" rel="noopener" data-i18n="openImage">Abrir arquivo da imagem</a><p id="copy-status" class="capture-copy-status" role="status" aria-live="polite"></p></div>
+  </dialog>
+  <noscript><p class="capture-message">Ative JavaScript para filtrar e abrir as imagens. / Enable JavaScript to filter and open images. <a href="data/captures.json">JSON</a></p></noscript>
+</body>
+</html>
