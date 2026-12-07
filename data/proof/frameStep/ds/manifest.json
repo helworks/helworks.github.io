@@ -1,0 +1,422 @@
+{
+ "feature": "frameStep",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T19:51:35.751Z",
+ "durationS": 11.07,
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 2.006,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.006,
+   "t1": 2.023,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.023,
+   "t1": 2.528,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.528,
+   "t1": 2.547,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.547,
+   "t1": 3.053,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.053,
+   "t1": 3.071,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.071,
+   "t1": 3.574,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.574,
+   "t1": 3.591,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.591,
+   "t1": 4.095,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.095,
+   "t1": 4.11,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.11,
+   "t1": 4.614,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.614,
+   "t1": 4.631,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.631,
+   "t1": 5.134,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.134,
+   "t1": 5.149,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.149,
+   "t1": 5.655,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.655,
+   "t1": 5.673,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.673,
+   "t1": 6.176,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.176,
+   "t1": 6.192,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.192,
+   "t1": 6.696,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.696,
+   "t1": 6.71,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.71,
+   "t1": 7.213,
+   "state": "frozen"
+  },
+  {
+   "t0": 7.213,
+   "t1": 7.226,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 7.226,
+   "t1": 7.728,
+   "state": "frozen"
+  },
+  {
+   "t0": 7.728,
+   "t1": 7.746,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 7.746,
+   "t1": 8.748,
+   "state": "frozen"
+  },
+  {
+   "t0": 8.748,
+   "t1": 9.068,
+   "state": "stepping",
+   "frames": 30
+  },
+  {
+   "t0": 9.068,
+   "t1": 11.07,
+   "state": "frozen"
+  }
+ ],
+ "steps": [
+  {
+   "t": 2.023,
+   "frames": 1,
+   "guestFrameBefore": 240,
+   "guestFrameAfter": 241,
+   "ackUtc": "2026-12-07T19:51:37.775Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 2.547,
+   "frames": 1,
+   "guestFrameBefore": 241,
+   "guestFrameAfter": 242,
+   "ackUtc": "2026-12-07T19:51:38.298Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 3.071,
+   "frames": 1,
+   "guestFrameBefore": 242,
+   "guestFrameAfter": 243,
+   "ackUtc": "2026-12-07T19:51:38.822Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 3.591,
+   "frames": 1,
+   "guestFrameBefore": 243,
+   "guestFrameAfter": 244,
+   "ackUtc": "2026-12-07T19:51:39.342Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 4.11,
+   "frames": 1,
+   "guestFrameBefore": 244,
+   "guestFrameAfter": 245,
+   "ackUtc": "2026-12-07T19:51:39.861Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 4.631,
+   "frames": 1,
+   "guestFrameBefore": 245,
+   "guestFrameAfter": 246,
+   "ackUtc": "2026-12-07T19:51:40.382Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 5.149,
+   "frames": 1,
+   "guestFrameBefore": 246,
+   "guestFrameAfter": 247,
+   "ackUtc": "2026-12-07T19:51:40.900Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 5.673,
+   "frames": 1,
+   "guestFrameBefore": 247,
+   "guestFrameAfter": 248,
+   "ackUtc": "2026-12-07T19:51:41.424Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 6.192,
+   "frames": 1,
+   "guestFrameBefore": 248,
+   "guestFrameAfter": 249,
+   "ackUtc": "2026-12-07T19:51:41.943Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 6.71,
+   "frames": 1,
+   "guestFrameBefore": 249,
+   "guestFrameAfter": 250,
+   "ackUtc": "2026-12-07T19:51:42.461Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 7.226,
+   "frames": 1,
+   "guestFrameBefore": 250,
+   "guestFrameAfter": 251,
+   "ackUtc": "2026-12-07T19:51:42.977Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 7.746,
+   "frames": 1,
+   "guestFrameBefore": 251,
+   "guestFrameAfter": 252,
+   "ackUtc": "2026-12-07T19:51:43.497Z",
+   "status": "completed",
+   "framesPresentedByHost": 1,
+   "pictureChanged": true
+  },
+  {
+   "t": 9.068,
+   "frames": 30,
+   "guestFrameBefore": 252,
+   "guestFrameAfter": 282,
+   "ackUtc": "2026-12-07T19:51:44.819Z",
+   "status": "completed",
+   "framesPresentedByHost": 30,
+   "pictureChanged": true
+  }
+ ],
+ "stepsSource": "every real emucap step call in the recorded window with its terminal reply (frame_before, frame, status) and ack time; the next status call after each ack showed the guest frozen at that frame",
+ "stepCheck": {
+  "allStepsExact": true,
+  "chainContiguous": true,
+  "frozenAtStart": {
+   "state": "frozen",
+   "frame": 240
+  },
+  "frozenAtEnd": {
+   "state": "frozen",
+   "frame": 282
+  },
+  "framesPresentedExactlyPerStep": true
+ },
+ "videoStepCheck": {
+  "method": "framemd5 of the lossless 60 fps timeline (recording.mkv), whole picture",
+  "recordedFrames": 665,
+  "stepsIssued": 13,
+  "singleStepsIssued": 12,
+  "singleStepFrames": 1,
+  "stepsWithPictureChange": 13,
+  "imageChanges": 31,
+  "imageChangesOutsideSteps": 0,
+  "identicalBetweenSteps": true,
+  "framesPresentedByHostWhileFrozen": 0
+ },
+ "streamCheck": {
+  "frameSize": [
+   256,
+   384
+  ],
+  "pixelFormat": "XRGB8888",
+  "framesInStreamTotal": 282,
+  "framesPresentedInRecordedWindow": 42,
+  "framesDroppedByHost": 0,
+  "framesPresentedWhileFrozen": 0,
+  "strayTags": []
+ },
+ "capture": {
+  "method": "host frame stream (EMUCAP_FRAME_STREAM): every presented frame with its host timestamps, laid on a 60 fps wall-clock grid (each slot shows the latest presented frame); lossless intermediate",
+  "display": null
+ },
+ "captureMethod": "host frame stream (EMUCAP_FRAME_STREAM)",
+ "windowDecorations": false,
+ "platform": "ds",
+ "clipSha256": "92e0e74f63a9cbd98fa151cd4e4864aadfe0881e70a515fbf64a8c56ae33d1b0",
+ "clipH264Sha256": "9cac3c5f8b5245dbb0d2fd8a4eb19a0a8c6287b00d46694a06ed7ce9ef8d8153",
+ "recordingLosslessSha256": "842b970bfee1076addddc9aa537497dcc5317b769bb541a384d72044c21f36db",
+ "bytes": 127043,
+ "fallbackBytes": 110910,
+ "encode": {
+  "filter": "fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     127043
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     110910
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 480,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "665"
+     }
+    ],
+    "format": {
+     "duration": "11.083333",
+     "size": "127043"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 480,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "665"
+     }
+    ],
+    "format": {
+     "duration": "11.083333",
+     "size": "110910"
+    }
+   }
+  }
+ },
+ "emulatorSha256": "6a8f2187a75f997941ce559623656026574083050f728697426246aede1a32d4",
+ "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
+ "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+ "adapter": "melonds (emucap-melonds-host, frame-stream build)",
+ "contentName": "helengine_ds-nullguard.nds (the nullguard-patched Demo Disc from harness/continuation/ds-menu-fix; the original disc data-aborts in DemoDiscTitleLayout::Find right after drawing the menu)",
+ "scene": "Main menu with the animated helengine cat logo (top screen; bottom screen: menu list). Cube Test was not used: on DS it is a static grey square.",
+ "caption": "Gravação real e contínua da imagem do melonDS (host emucap sem janela, duas telas) com o Demo Disc na versão nullguard, no menu principal com o gato animado. O jogo fica congelado 2 s; depois avança 1 quadro por vez, 12 vezes (um comando step real do emucap a cada ~0,5 s, quadros 240 a 252), e então um step de 30 quadros (252 a 282), e fica congelado de novo. A imagem só muda nos passos: cada step de 1 quadro mostra exatamente um quadro novo; entre passos a imagem fica idêntica. O movimento do gato é pequeno a cada quadro (o DS roda a 60 quadros por segundo). Este host é um build recompilado hoje com fluxo de quadros, não o binário qualificado para pausa de manhã; o avanço de quadros foi qualificado nos dois binários.",
+ "captionEn": "Real continuous recording of the melonDS picture (windowless emucap host, both screens) running the nullguard build of the Demo Disc, at the main menu with the animated cat. The game stays frozen for 2 s; then it advances one frame at a time, 12 times (a real emucap step call about every 0.5 s, frames 240 to 252), then one step of 30 frames (252 to 282), and is frozen again. The picture changes only at the steps: each 1-frame step shows exactly one new frame; between steps the picture is identical. The cat moves only a little per frame (the DS runs at 60 frames per second). This host is a build recompiled today with a frame stream, not the binary qualified for pause this morning; frame stepping was qualified on both binaries.",
+ "captionEs": "Grabación real y continua de la imagen de melonDS (host emucap sin ventana, dos pantallas) con la versión nullguard del Demo Disc, en el menú principal con el gato animado. El juego queda congelado 2 s; luego avanza un cuadro a la vez, 12 veces (un comando step real de emucap cada ~0,5 s, cuadros 240 a 252), después un step de 30 cuadros (252 a 282), y queda congelado otra vez. La imagen solo cambia en los pasos: cada step de 1 cuadro muestra exactamente un cuadro nuevo; entre pasos la imagen es idéntica. El gato se mueve poco por cuadro (el DS corre a 60 cuadros por segundo). Este host es un build recompilado hoy con flujo de cuadros, no el binario calificado para pausa por la mañana; el avance de cuadros se calificó en los dos binarios.",
+ "qualification": "docs/cpu-tracing-frames-20261207/ds/receipt.json (sha256 d14d0dcf85473a0dd2cb1b7616092694cb91052db2ccfeff12356ffa5a760a4d): 224/224 checks, frame-stream host and pause-qualified host, original and nullguard discs",
+ "build": {
+  "frameStreamHost": {
+   "path": "/tmp/emucap-tidy/ds/work/build/emucap-melonds-host",
+   "sha256": "6a8f2187a75f997941ce559623656026574083050f728697426246aede1a32d4",
+   "source": "emucap main 1e8da4e (adapters/melonds with EMUCAP_FRAME_STREAM); melonDS core pinned 1.1 b86390e4, unpatched"
+  },
+  "pauseQualifiedHost": {
+   "path": "adapters/melonds/work/build/emucap-melonds-host",
+   "sha256": "0e9d694d0ac879c22776b41c0ce087d13719078b5b5e0ce16bcb27ee7c7bbeff"
+  },
+  "launchOverride": "EMUCAP_MELONDS_BIN=<frameStreamHost.path>, EMUCAP_FRAME_STREAM=<run>/frames.efs, launch(system=nds, nds_backend=melonds, start_frozen=true)"
+ },
+ "notes": [
+  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While frozen the host presents nothing, so the last frame repeats (no frames were synthesized or interpolated).",
+  "No screenshot calls were made inside the recorded window. Navigation to frame 240 was done with exact step calls before recording started."
+ ]
+}

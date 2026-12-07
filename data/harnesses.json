@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:52:03.774Z",
+  "updatedAt": "2026-12-07T19:53:38.151Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1523,11 +1523,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc con el backend melonDS: 33/33 comprobaciones en el disco original y 43/43 en una variante con corrección del menú, que llega a la escena. Pausa confirmada con ARM9 y ARM7 congelados (registros y todas las ventanas de memoria idénticos en 5 observaciones por pausa); al reanudar vuelve a avanzar. DeSmuME también pausa correctamente (30/30), pero no arranca este Demo Disc. En el disco original el menú cae en un abort conocido del juego."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
-          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
-          "source": "emucap/src/nds_bridge.rs:81-109",
-          "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión."
+          "status": "verified",
+          "scope": "Avanço de quadros no melonDS com o Demo Disc, pelo caminho real do emucap, em dois binários (o qualificado para pausa e o novo com fluxo de quadros). Disco original: boot e menu já desenhado (nesse ponto o jogo original já caiu no erro conhecido do DemoDiscTitleLayout::Find, mas continua rodando quadros). Disco nullguard: boot, menu principal animado e a cena Cube Test. Em cada fase: step de 1, 2, 10 e 60 quadros avança exatamente esse número, o jogo fica congelado depois (contador, registradores do ARM9 e do ARM7 e toda a memória iguais em observações espaçadas) e o próximo comando não vê progresso escondido; um step realmente roda o jogo (a memória muda; a imagem muda no menu animado, não no Cube Test, que é um quadrado parado). 10 steps de 1 e um step de 10, a partir do mesmo estado salvo, dão estado idêntico. Valores 0, negativos, acima de 5000 ou não inteiros são rejeitados; step com o jogo rodando para no próximo quadro e avança exatamente o pedido; step de 600 é exato. No host com fluxo de quadros cada step de n quadros apresentou exatamente n quadros novos. Não foi medido o botão segurado quadro a quadro dentro do jogo.",
+          "scopeEn": "Frame stepping on melonDS with the Demo Disc, through the real emucap path, on two binaries (the one qualified for pause and the new frame-stream build). Original disc: boot and the drawn menu (at that point the original game has already hit the known DemoDiscTitleLayout::Find fault but keeps running frames). Nullguard disc: boot, the animated main menu and the Cube Test scene. At each phase: steps of 1, 2, 10 and 60 frames advance exactly that many, the game is frozen afterwards (counter, ARM9 and ARM7 registers and all memory identical across spaced observations) and the next command sees no hidden progress; a step really runs the game (memory changes; the picture changes in the animated menu, not in Cube Test, which is a still square). 10 single steps and one step of 10 from the same saved state give an identical state. Counts of 0, negative, above 5000 or non-integer are rejected; a step while running stops at the next frame and advances exactly the amount asked; a 600-frame step is exact. On the frame-stream host each step of n frames presented exactly n new frames. The held button was not measured frame by frame inside the game.",
+          "source": "data/proof/frameStep/ds/receipt.json",
+          "scopeEs": "Avance de cuadros en melonDS con el Demo Disc, por la ruta real de emucap, en dos binarios (el calificado para pausa y el nuevo con flujo de cuadros). Disco original: arranque y el menú ya dibujado (en ese punto el juego original ya cayó en el error conocido de DemoDiscTitleLayout::Find, pero sigue corriendo cuadros). Disco nullguard: arranque, el menú principal animado y la escena Cube Test. En cada fase: steps de 1, 2, 10 y 60 cuadros avanzan exactamente esa cantidad, el juego queda congelado después (contador, registros del ARM9 y del ARM7 y toda la memoria iguales en observaciones espaciadas) y el siguiente comando no ve progreso oculto; un step realmente ejecuta el juego (la memoria cambia; la imagen cambia en el menú animado, no en Cube Test, que es un cuadrado quieto). 10 steps de 1 y un step de 10 desde el mismo estado guardado dan un estado idéntico. Valores 0, negativos, mayores que 5000 o no enteros se rechazan; un step con el juego corriendo se detiene en el siguiente cuadro y avanza exactamente lo pedido; un step de 600 es exacto. En el host con flujo de cuadros cada step de n cuadros presentó exactamente n cuadros nuevos. No se midió el botón mantenido cuadro a cuadro dentro del juego.",
+          "before": {
+            "status": "supported",
+            "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+            "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+            "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión.",
+            "source": "emucap/src/nds_bridge.rs:81-109"
+          }
         },
         "input": {
           "status": "supported",
