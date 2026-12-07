@@ -1,0 +1,147 @@
+{
+  "logos": [
+    {
+      "platform": "ps1",
+      "file": "ps1.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/psx.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/psx.svg",
+      "sha256": "3de2275b1d35009d6922498315a3374de30ecf3086f105ab0fe98f48de2f06de"
+    },
+    {
+      "platform": "ps2",
+      "file": "ps2.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:PlayStation_2_logo.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/76/PlayStation_2_logo.svg",
+      "sha256": "7041fee0b32b2b66f0cd1a477b5b93934babf13cc8f6f24192bfc71f4f68b4ad"
+    },
+    {
+      "platform": "ps3",
+      "file": "ps3.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/ps3.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/ps3.svg",
+      "sha256": "0595d685791641bdc6394ed9c136de10f8ef946c41f38d6cf02113543770e1ab"
+    },
+    {
+      "platform": "psp",
+      "file": "psp.png",
+      "source": "https://commons.wikimedia.org/wiki/File:PSP_Logo.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/PSP_Logo.svg/330px-PSP_Logo.svg.png",
+      "sha256": "add0372937a9534ece4fc60b6cf4f1758e2bd295ad354be33df5fd960c07a8db"
+    },
+    {
+      "platform": "psvita",
+      "file": "psvita.png",
+      "source": "https://commons.wikimedia.org/wiki/File:PlayStation_Vita_logo.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/PlayStation_Vita_logo.svg/330px-PlayStation_Vita_logo.svg.png",
+      "sha256": "e79c8f418b0111e6f4d01af63e9113b4cf9568713d238107d0c2c42efe61d5df"
+    },
+    {
+      "platform": "n64",
+      "file": "n64.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Nintendo_64_logo.png",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Nintendo_64_logo.png",
+      "sha256": "6d07b744006e7495b43915746162afdf8900bb6f6e3e599c46e65358ee201049"
+    },
+    {
+      "platform": "snes",
+      "file": "snes.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/us/snes.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/us/snes.svg",
+      "sha256": "1bd8d6c29de9dd61c59fda61b0049a24bcd8ae07298359a3922d3ca67eda4818"
+    },
+    {
+      "platform": "dc",
+      "file": "dc.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/us/dreamcast.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/us/dreamcast.svg",
+      "sha256": "8b216a2ce7a789415342b96b3c4250443f53a25ee060cbeaa477656fe758dc88"
+    },
+    {
+      "platform": "xbox",
+      "file": "xbox.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/xbox.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/xbox.svg",
+      "sha256": "784f8017fac352432d4ce793fd5a878b32970d1fcd43dc73d69c8d6d63f4f5db"
+    },
+    {
+      "platform": "x360",
+      "file": "x360.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/xbox360.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/xbox360.svg",
+      "sha256": "9d0d0a3c2e7a97d8667fcc16285403c9436503b2e06d12c3a8d4bb268191185e"
+    },
+    {
+      "platform": "gamecube",
+      "file": "gamecube.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/gc.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/gc.svg",
+      "sha256": "925fd3acf070e9a9f819324eac29dfc7d3ca1006acf56dfd07e65eb413923592"
+    },
+    {
+      "platform": "wii",
+      "file": "wii.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/wii.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/wii.svg",
+      "sha256": "d281973d0fdf5c992d33d148b735538cf90a8d6e3b05ae0674473258cb4817b4"
+    },
+    {
+      "platform": "wiiu",
+      "file": "wiiu.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/wiiu.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/wiiu.svg",
+      "sha256": "33ab99d6da8fa018341742753b3dd5e0e3d9f13b1c4ea82ada818303ab1ef07b"
+    },
+    {
+      "platform": "switch",
+      "file": "switch.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_logo.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nintendo_Switch_logo.svg",
+      "sha256": "89d7398ccfdfbdb81e9b78e56be89305861f25a8a130d2704d4dbbe4fbb15e3a"
+    },
+    {
+      "platform": "ds",
+      "file": "ds.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/nds.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/nds.svg",
+      "sha256": "64d8de6445af32dd1d21e6921743698a7cf4ff0aee3783165694cb9c525d571d"
+    },
+    {
+      "platform": "3ds",
+      "file": "3ds.svg",
+      "source": "https://github.com/RetroBat-Official/es-theme-carbon/blob/master/art/logos/3ds.svg",
+      "download": "https://raw.githubusercontent.com/RetroBat-Official/es-theme-carbon/master/art/logos/3ds.svg",
+      "sha256": "cdb1737a4b5d1feb5b77bbc1b7d0e23763f153b9818abccdbdf1019bf42e9bc8"
+    },
+    {
+      "platform": "windows",
+      "file": "windows.svg",
+      "source": "https://icon-sets.iconify.design/logos/microsoft-windows-icon/",
+      "sha256": "6a006e4043794a506a785d7026d15f9f8863b3166be0aa4ee2e6a6679c1901f5"
+    },
+    {
+      "platform": "webgpu",
+      "file": "webgpu.svg",
+      "source": "https://icon-sets.iconify.design/logos/webgpu/",
+      "sha256": "1e159bb74c0627f5499f3f782c7b022bb9f5941a3afc98fd40daf5a520506ab5"
+    },
+    {
+      "platform": "android",
+      "file": "android.svg",
+      "source": "https://icon-sets.iconify.design/logos/android-icon/",
+      "sha256": "3ff27b82fee4a925f6e303a5e4694212fd0088a4f0b131fe136168e7b26e57ae"
+    },
+    {
+      "platform": "apple",
+      "file": "apple.svg",
+      "source": "https://icon-sets.iconify.design/logos/apple/",
+      "sha256": "bc3491a27a8198b9915556b22fdc40ff8ac1c693456eda4e197ae8058cba7a3f"
+    },
+    {
+      "platform": "linux",
+      "file": "linux.svg",
+      "source": "https://icon-sets.iconify.design/logos/linux-tux/",
+      "sha256": "41a23336c7d89904b9bd11b282438cf428aabc6aa5f172ff7effb91f8102c097"
+    }
+  ],
+  "note": "Original logo assets; colors and aspect ratios preserved. Trademarks belong to their respective owners. See individual source pages for attribution and licensing."
+}

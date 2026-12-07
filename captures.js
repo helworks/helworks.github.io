@@ -124,7 +124,7 @@
       const count = id === 'all' ? data.captures.length : counts.get(id) || 0;
       const button = element('button', 'capture-platform'); button.type = 'button'; button.dataset.platform = id; button.setAttribute('aria-pressed', String(platform === id));
       const label = element('span', 'capture-platform-label');
-      if (id !== 'all') { const symbol = element('span', 'platform-symbol'); symbol.setAttribute('aria-hidden', 'true'); symbol.style.setProperty('--platform-symbol', `url(assets/platforms/${id}.svg)`); label.append(symbol); }
+      if (id !== 'all') { const logo = element('img', 'capture-platform-logo'); logo.src = window.HELWORKS_PLATFORM_LOGOS[id]; logo.alt = ''; logo.width = 64; logo.height = 40; label.append(logo); }
       label.append(element('span', '', name));
       button.append(label, element('span', 'capture-count', number(count, 0))); button.setAttribute('aria-label', `${name}, ${imageCount(count)}`);
       button.addEventListener('click', () => choosePlatform(id)); host.append(button);

@@ -1,0 +1,7 @@
+:root{--logo-surface:#fff}
+.platform-logo{display:flex;align-items:center;justify-content:center;width:132px;height:88px;padding:10px;flex:none;background:var(--logo-surface);border:1px solid var(--line);border-radius:12px}
+.platform-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.capture-platform-logo{display:block;width:64px;height:40px;object-fit:contain;padding:4px;background:var(--logo-surface);border-radius:6px;flex:none}
+.capture-platform-label{gap:8px}
+@media(max-width:760px){.platform-card-top{flex-wrap:wrap}.platform-name{flex:1 1 100%}.platform-logo{width:112px;height:76px}.card-score{text-align:left}.platform-name h3{font-size:20px}}
+@media(max-width:380px){.platform-logo{width:88px;height:64px;padding:8px}.platform-name h3{font-size:18px}}
