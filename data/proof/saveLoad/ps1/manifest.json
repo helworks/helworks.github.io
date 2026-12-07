@@ -185,7 +185,7 @@
  "adapter": "mednafen (emucap fork)",
  "emulatorSha256": "da8aca4b6f0f4da60823920b9e8026207cf29f30eda27981cb6a3ec6757ecef7",
  "discSha256": "4ba2b4f42332cd89d7d5064991aa3e20d33377aade8372a49ab8ec40bd6d62a3",
- "scene": "rotating cube scene after two Cross presses (this disc has no menu)",
+ "scene": "rotating cube scene, a later moment after boot (this disc has no menu and does not read the controller)",
  "notes": [
   "Mednafen SDL window (launch display:true) with openbox decorations on a private Xvfb display; same Mednafen binary as the save/load qualification, which differs from the Frames/pause binary only in the load_state reply declaring frame_counter_rewound:false.",
   "BIOS: OpenBIOS (pcsx-redux), because no Sony PS1 BIOS is available on the recording host.",
