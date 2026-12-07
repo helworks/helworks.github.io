@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:39:49.252Z",
+  "updatedAt": "2026-12-07T19:43:36.379Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1304,11 +1304,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones, repetido en tres ejecuciones. Pausa confirmada y estado congelado (MEM1 y MEM2 completas, contexto del PowerPC y de todos los hilos idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedades: solo se probó el modo determinista; los registros provienen del contexto publicado antes de cada turno de la GPU."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Conta trocas do buffer de TV durante turnos de GPU concedidos pela CPU, não ticks arbitrários de instruções.",
-          "scopeEn": "TV buffer swaps during CPU-granted GPU turns; not arbitrary CPU instruction ticks.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935",
-          "scopeEs": "Cuenta intercambios del búfer de TV durante turnos de GPU concedidos por la CPU, no ticks arbitrarios de instrucciones."
+          "status": "verified",
+          "scope": "Avanço de quadros (step) qualificado no Demo Disc real (Cemu, modo determinístico) via emucap: no boot, no menu e dentro do Cube Test, step de 1, 2, 10 e 60 quadros avançou exatamente esse número, e depois o jogo ficou congelado (contador de quadros, todos os registradores PPC e digest de toda a MEM1+MEM2 idênticos em observações espaçadas). Dez steps de 1 equivalem a um step de 10, inclusive no estado: a partir do mesmo ponto salvo e recarregado, o estado final é idêntico. Contagens inválidas (0, negativa, acima de 5000) são rejeitadas; step de 600 é exato; step com o jogo rodando para no quadro certo. Ressalvas: os registradores vêm do contexto publicado pelo escalonador; o digest cobre MEM1 e MEM2, não o resto do espaço de endereços; o modo determinístico roda a ~26% da velocidade real; o teste de entrada por quadro não foi feito.",
+          "scopeEn": "Frame stepping qualified on the real Demo Disc (Cemu, deterministic mode) through emucap: at boot, in the menu and inside Cube Test, steps of 1, 2, 10 and 60 frames advanced exactly that many frames and left the game frozen (frame counter, every PPC register and a digest of all of MEM1+MEM2 identical across spaced observations). Ten 1-frame steps equal one 10-frame step, including the state: from the same saved and reloaded point the resulting state is identical. Invalid counts (0, negative, above 5000) are rejected; a 600-frame step is exact; a step issued while running stops on the right frame. Caveats: registers come from the scheduler-published context; the digest covers MEM1 and MEM2, not the rest of the address space; deterministic mode runs at ~26% of real-time speed; the per-frame input check was not done.",
+          "source": "data/proof/frameStep/wiiu/receipt.json",
+          "scopeEs": "Avance de cuadros (step) calificado en el Demo Disc real (Cemu, modo determinista) vía emucap: en el arranque, en el menú y dentro del Cube Test, steps de 1, 2, 10 y 60 cuadros avanzaron exactamente esa cantidad y dejaron el juego congelado (contador de cuadros, todos los registros PPC y digest de toda la MEM1+MEM2 idénticos en observaciones espaciadas). Diez steps de 1 equivalen a un step de 10, incluso en el estado: desde el mismo punto guardado y recargado, el estado final es idéntico. Las cuentas inválidas (0, negativa, más de 5000) se rechazan; un step de 600 es exacto; un step con el juego corriendo se detiene en el cuadro correcto. Salvedades: los registros vienen del contexto publicado por el planificador; el digest cubre MEM1 y MEM2, no el resto del espacio de direcciones; el modo determinista corre a ~26% de la velocidad real; no se hizo la prueba de entrada por cuadro.",
+          "before": {
+            "status": "supported",
+            "scope": "Conta trocas do buffer de TV durante turnos de GPU concedidos pela CPU, não ticks arbitrários de instruções.",
+            "scopeEn": "TV buffer swaps during CPU-granted GPU turns; not arbitrary CPU instruction ticks.",
+            "scopeEs": "Cuenta intercambios del búfer de TV durante turnos de GPU concedidos por la CPU, no ticks arbitrarios de instrucciones.",
+            "source": "emucap/adapters/_common/emucap_producer.cpp:878-935"
+          }
         },
         "input": {
           "status": "supported",

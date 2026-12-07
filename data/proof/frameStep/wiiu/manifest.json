@@ -1,0 +1,674 @@
+{
+ "feature": "frameStep",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T19:39:20.183Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.193,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.193,
+   "t1": 1.338,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.338,
+   "t1": 1.703,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.703,
+   "t1": 1.825,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.825,
+   "t1": 2.214,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.214,
+   "t1": 2.344,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.344,
+   "t1": 2.703,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.703,
+   "t1": 2.825,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.825,
+   "t1": 3.247,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.247,
+   "t1": 3.356,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.356,
+   "t1": 3.699,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.699,
+   "t1": 3.8,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.8,
+   "t1": 4.233,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.233,
+   "t1": 4.352,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.352,
+   "t1": 4.699,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.699,
+   "t1": 4.789,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.789,
+   "t1": 5.205,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.205,
+   "t1": 5.31,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.31,
+   "t1": 5.728,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.728,
+   "t1": 5.812,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.812,
+   "t1": 6.227,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.227,
+   "t1": 6.295,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.295,
+   "t1": 6.707,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.707,
+   "t1": 6.784,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.784,
+   "t1": 7.702,
+   "state": "frozen"
+  },
+  {
+   "t0": 7.702,
+   "t1": 9.679,
+   "state": "stepping",
+   "frames": 30
+  },
+  {
+   "t0": 9.679,
+   "t1": 10.867,
+   "state": "frozen"
+  }
+ ],
+ "steps": [
+  {
+   "t": 1.338,
+   "frames": 1,
+   "guestFrameBefore": 520,
+   "guestFrameAfter": 521,
+   "requestUtc": "2026-12-07T19:39:21.376Z",
+   "ackUtc": "2026-12-07T19:39:21.521Z"
+  },
+  {
+   "t": 1.825,
+   "frames": 1,
+   "guestFrameBefore": 521,
+   "guestFrameAfter": 522,
+   "requestUtc": "2026-12-07T19:39:21.886Z",
+   "ackUtc": "2026-12-07T19:39:22.008Z"
+  },
+  {
+   "t": 2.344,
+   "frames": 1,
+   "guestFrameBefore": 522,
+   "guestFrameAfter": 523,
+   "requestUtc": "2026-12-07T19:39:22.397Z",
+   "ackUtc": "2026-12-07T19:39:22.527Z"
+  },
+  {
+   "t": 2.825,
+   "frames": 1,
+   "guestFrameBefore": 523,
+   "guestFrameAfter": 524,
+   "requestUtc": "2026-12-07T19:39:22.886Z",
+   "ackUtc": "2026-12-07T19:39:23.008Z"
+  },
+  {
+   "t": 3.356,
+   "frames": 1,
+   "guestFrameBefore": 524,
+   "guestFrameAfter": 525,
+   "requestUtc": "2026-12-07T19:39:23.430Z",
+   "ackUtc": "2026-12-07T19:39:23.539Z"
+  },
+  {
+   "t": 3.8,
+   "frames": 1,
+   "guestFrameBefore": 525,
+   "guestFrameAfter": 526,
+   "requestUtc": "2026-12-07T19:39:23.882Z",
+   "ackUtc": "2026-12-07T19:39:23.983Z"
+  },
+  {
+   "t": 4.352,
+   "frames": 1,
+   "guestFrameBefore": 526,
+   "guestFrameAfter": 527,
+   "requestUtc": "2026-12-07T19:39:24.416Z",
+   "ackUtc": "2026-12-07T19:39:24.535Z"
+  },
+  {
+   "t": 4.789,
+   "frames": 1,
+   "guestFrameBefore": 527,
+   "guestFrameAfter": 528,
+   "requestUtc": "2026-12-07T19:39:24.882Z",
+   "ackUtc": "2026-12-07T19:39:24.972Z"
+  },
+  {
+   "t": 5.31,
+   "frames": 1,
+   "guestFrameBefore": 528,
+   "guestFrameAfter": 529,
+   "requestUtc": "2026-12-07T19:39:25.388Z",
+   "ackUtc": "2026-12-07T19:39:25.493Z"
+  },
+  {
+   "t": 5.812,
+   "frames": 1,
+   "guestFrameBefore": 529,
+   "guestFrameAfter": 530,
+   "requestUtc": "2026-12-07T19:39:25.911Z",
+   "ackUtc": "2026-12-07T19:39:25.995Z"
+  },
+  {
+   "t": 6.295,
+   "frames": 1,
+   "guestFrameBefore": 530,
+   "guestFrameAfter": 531,
+   "requestUtc": "2026-12-07T19:39:26.410Z",
+   "ackUtc": "2026-12-07T19:39:26.478Z"
+  },
+  {
+   "t": 6.784,
+   "frames": 1,
+   "guestFrameBefore": 531,
+   "guestFrameAfter": 532,
+   "requestUtc": "2026-12-07T19:39:26.890Z",
+   "ackUtc": "2026-12-07T19:39:26.967Z"
+  },
+  {
+   "t": 9.679,
+   "frames": 30,
+   "guestFrameBefore": 532,
+   "guestFrameAfter": 562,
+   "requestUtc": "2026-12-07T19:39:27.885Z",
+   "ackUtc": "2026-12-07T19:39:29.862Z"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.164,
+   "guestFrame": 520
+  },
+  {
+   "t": 0.422,
+   "guestFrame": 520
+  },
+  {
+   "t": 0.681,
+   "guestFrame": 520
+  },
+  {
+   "t": 0.936,
+   "guestFrame": 520
+  },
+  {
+   "t": 1.34,
+   "guestFrame": 521
+  },
+  {
+   "t": 1.344,
+   "guestFrame": 521
+  },
+  {
+   "t": 1.83,
+   "guestFrame": 522
+  },
+  {
+   "t": 1.837,
+   "guestFrame": 522
+  },
+  {
+   "t": 2.346,
+   "guestFrame": 523
+  },
+  {
+   "t": 2.352,
+   "guestFrame": 523
+  },
+  {
+   "t": 2.828,
+   "guestFrame": 524
+  },
+  {
+   "t": 2.833,
+   "guestFrame": 524
+  },
+  {
+   "t": 3.037,
+   "guestFrame": 524
+  },
+  {
+   "t": 3.359,
+   "guestFrame": 525
+  },
+  {
+   "t": 3.367,
+   "guestFrame": 525
+  },
+  {
+   "t": 3.803,
+   "guestFrame": 526
+  },
+  {
+   "t": 3.814,
+   "guestFrame": 526
+  },
+  {
+   "t": 4.024,
+   "guestFrame": 526
+  },
+  {
+   "t": 4.354,
+   "guestFrame": 527
+  },
+  {
+   "t": 4.357,
+   "guestFrame": 527
+  },
+  {
+   "t": 4.791,
+   "guestFrame": 528
+  },
+  {
+   "t": 4.794,
+   "guestFrame": 528
+  },
+  {
+   "t": 4.998,
+   "guestFrame": 528
+  },
+  {
+   "t": 5.312,
+   "guestFrame": 529
+  },
+  {
+   "t": 5.317,
+   "guestFrame": 529
+  },
+  {
+   "t": 5.522,
+   "guestFrame": 529
+  },
+  {
+   "t": 5.814,
+   "guestFrame": 530
+  },
+  {
+   "t": 5.817,
+   "guestFrame": 530
+  },
+  {
+   "t": 6.022,
+   "guestFrame": 530
+  },
+  {
+   "t": 6.296,
+   "guestFrame": 531
+  },
+  {
+   "t": 6.299,
+   "guestFrame": 531
+  },
+  {
+   "t": 6.502,
+   "guestFrame": 531
+  },
+  {
+   "t": 6.785,
+   "guestFrame": 532
+  },
+  {
+   "t": 6.789,
+   "guestFrame": 532
+  },
+  {
+   "t": 6.992,
+   "guestFrame": 532
+  },
+  {
+   "t": 9.68,
+   "guestFrame": 562
+  },
+  {
+   "t": 9.683,
+   "guestFrame": 562
+  },
+  {
+   "t": 9.936,
+   "guestFrame": 562
+  },
+  {
+   "t": 10.189,
+   "guestFrame": 562
+  },
+  {
+   "t": 10.441,
+   "guestFrame": 562
+  },
+  {
+   "t": 10.694,
+   "guestFrame": 562
+  }
+ ],
+ "framesSource": "guest frame counter from emucap step acknowledgements and status samples during the recording (real samples only)",
+ "caption": "Gravação real e contínua de 10,9 s. O jogo começa congelado (quadro 520); depois avança 12 vezes exatamente 1 quadro (step real via emucap, cerca de 2 por segundo) e por fim 30 quadros de uma vez, terminando no quadro 562. Entre um step e outro a imagem fica parada; 12 dos 12 steps de 1 quadro mudaram a imagem. Cemu roda em modo determinístico (interpretador de um núcleo, renderização por software) a ~26% da velocidade real nesta máquina; isso não afeta o step, que conta quadros emulados. O \"Update/Render FPS 59.8\" na tela é medido no tempo do console emulado e o FPS no título é do próprio Cemu.",
+ "captionEn": "Real continuous recording, 10.9 s. The game starts frozen (frame 520); then it advances exactly 1 frame 12 times (real emucap step, about 2 per second) and finally 30 frames at once, ending at frame 562. Between steps the picture stays still; 12 of the 12 single-frame steps changed the picture. Cemu runs in deterministic mode (single-core interpreter, software rendering) at ~26% of real-time speed on this host; that does not affect stepping, which counts emulated frames. The on-screen \"Update/Render FPS 59.8\" is measured in emulated console time and the FPS in the title bar is Cemu's own.",
+ "captionEs": "Grabación real y continua de 10,9 s. El juego empieza congelado (cuadro 520); luego avanza exactamente 1 cuadro 12 veces (step real vía emucap, unas 2 por segundo) y al final 30 cuadros de una vez, terminando en el cuadro 562. Entre un step y otro la imagen queda quieta; 12 de los 12 steps de 1 cuadro cambiaron la imagen. Cemu corre en modo determinista (intérprete de un núcleo, renderizado por software) a ~26% de la velocidad real en esta máquina; eso no afecta al step, que cuenta cuadros emulados. El \"Update/Render FPS 59.8\" en pantalla se mide en tiempo de la consola emulada y los FPS del título son de Cemu.",
+ "stepCheck": {
+  "all_exact": true,
+  "frames_total": 42,
+  "frame_before": 520,
+  "frame_after": 562,
+  "frame_delta_equals_total": true,
+  "ram_changed": true,
+  "registers_changed": true,
+  "between_samples_stable": true,
+  "no_hidden_progress": true
+ },
+ "videoStepCheck": {
+  "stepsIssued": 13,
+  "singleSteps": 12,
+  "imageChangesCounted": 13,
+  "singleStepsWithImageChange": 12,
+  "identicalBetweenSteps": true,
+  "maxSettleMsAfterAck": 0.0,
+  "settleToleranceMs": 250.0,
+  "perStep": [
+   {
+    "i": 0,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 1,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 2,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 3,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 4,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 5,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 6,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 7,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 8,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 9,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 10,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 11,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 12,
+    "frames": 30,
+    "imageChanged": true,
+    "settleMs": 0.0
+   }
+  ],
+  "method": "framemd5 of the lossless x11grab recording, game area crop=1280:744:1:22"
+ },
+ "observations": {
+  "before": {
+   "label": "before-recording",
+   "host_ms": 1796672359818,
+   "state": "frozen",
+   "frame": 520,
+   "registers_sha256": "140d0050c4893e270f90eacd47f616828bebbe1631741548c84dbc3751463370",
+   "ram": {
+    "cemu_guest_digest": {
+     "source": "save_state CEMURPL2 live guest_digest (all accessible MiB of MEM2 0x10000000+1GiB and MEM1 0xF4000000+32MiB) + PPC context/cycle digest",
+     "frame": 520,
+     "mem1_mem2_fnv": "603af4276b6a9ed7",
+     "ppc_context_cycle_fnv": "c1fdbe72129c8060",
+     "journal_events": 4,
+     "bytes": 1107296256
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "e35ce4342a2e468f2507838562960be1d9955f81705b8f56235378eac762d5f2",
+    "mss_bytes": 129
+   },
+   "state_after": "frozen",
+   "frame_after": 520
+  },
+  "after": {
+   "label": "after-recording",
+   "host_ms": 1796672371658,
+   "state": "frozen",
+   "frame": 562,
+   "registers_sha256": "a3d6e79d89dd18f0ba42a7fa68e94da12699d09deee338d2a2c0eb145711f2c6",
+   "ram": {
+    "cemu_guest_digest": {
+     "source": "save_state CEMURPL2 live guest_digest (all accessible MiB of MEM2 0x10000000+1GiB and MEM1 0xF4000000+32MiB) + PPC context/cycle digest",
+     "frame": 562,
+     "mem1_mem2_fnv": "1f87bfde9338000d",
+     "ppc_context_cycle_fnv": "4ef78f857f6f6161",
+     "journal_events": 4,
+     "bytes": 1107296256
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "d0ad350440e2b473bb1921f08b1e38d7f62ba8fc529aa87991c32c4d919fb35e",
+    "mss_bytes": 129
+   },
+   "state_after": "frozen",
+   "frame_after": 562
+  }
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x400004 \"Cemu a6fb0a4 - FPS: 10.45 [OpenGL] [Generic] [TitleId: 0005000f-7dd6d7c4] helengine_wiiu [v0]\": (\"Cemu_release\" \"Cemu\")  1280x745+1+22  +320+236",
+   "frame": "0x200175 (has no name): ()  1282x772+319+214  +319+214",
+   "decorated": true,
+   "x": 319,
+   "y": 214,
+   "w": 1282,
+   "h": 772,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 1280,
+    "h": 745
+   }
+  },
+  "display": ":2"
+ },
+ "processExeSha256": null,
+ "platform": "wiiu",
+ "adapter": "cemu (emucap host, deterministic mode)",
+ "emulatorSha256": "13c21e71169b1a9b80c24aca5f6beb49a19b0116932c4f505d9f01645ce77b4e",
+ "discSha256": "c83ee3e677e2a48f1c786d7f9b682e93233a2bc920f161ed87cf9b88f5e40944",
+ "contentName": "helengine_wiiu.wuhb",
+ "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two A presses",
+ "notes": [
+  "Same binaries and launcher as the Wii U frame-step qualification: Cemu_release (sha256 above) via adapters/cemu/work/build/emucap-cemu-host, harness/continuation/cemu-resume-wuhb/emucap-mcp, EMUCAP_DETERMINISTIC=1, start_frozen; container emucap-new-build:v2.",
+  "Inside the recorded window only emucap step and status calls were made; no screenshot and no memory read."
+ ],
+ "ramDigestDescription": "Before and after the recording: save_state CEMURPL2 witness = the adapter's live FNV guest_digest over every accessible MiB of MEM2 (1 GiB) and MEM1 (32 MiB) + PPC context/cycle digest, as in the Wii U frame-step qualification.",
+ "displayMode": "Cemu main window (OpenGL, software llvmpipe) on a private Xvfb display with openbox decorations",
+ "clipSha256": "d987a6ee9f7a7ce95609169afbdeba22aff1fe6a1f2d8c482005e9340fee6144",
+ "clipH264Sha256": "9190cda07a8815063b3d043b1601fd9423b6239447334ef0b059308e93a27368",
+ "bytes": 112583,
+ "fallbackBytes": 92889,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "652"
+    }
+   ],
+   "format": {
+    "duration": "10.866667",
+    "size": "112583"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "652"
+    }
+   ],
+   "format": {
+    "duration": "10.866667",
+    "size": "92889"
+   }
+  },
+  "filter": "trim=start=0.266666:end=11.150000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     112583
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     92889
+    ]
+   ]
+  }
+ }
+}
