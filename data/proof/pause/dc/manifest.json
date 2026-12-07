@@ -1,0 +1,302 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T16:15:14.216Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 2.999,
+   "state": "running"
+  },
+  {
+   "t0": 2.999,
+   "t1": 9.082,
+   "state": "paused"
+  },
+  {
+   "t0": 9.082,
+   "t1": 12.067,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.056,
+   "guestFrame": 1380
+  },
+  {
+   "t": 0.265,
+   "guestFrame": 1393
+  },
+  {
+   "t": 0.474,
+   "guestFrame": 1405
+  },
+  {
+   "t": 0.683,
+   "guestFrame": 1418
+  },
+  {
+   "t": 0.892,
+   "guestFrame": 1430
+  },
+  {
+   "t": 1.101,
+   "guestFrame": 1443
+  },
+  {
+   "t": 1.31,
+   "guestFrame": 1455
+  },
+  {
+   "t": 1.519,
+   "guestFrame": 1468
+  },
+  {
+   "t": 1.727,
+   "guestFrame": 1480
+  },
+  {
+   "t": 1.937,
+   "guestFrame": 1493
+  },
+  {
+   "t": 2.146,
+   "guestFrame": 1505
+  },
+  {
+   "t": 2.355,
+   "guestFrame": 1518
+  },
+  {
+   "t": 2.564,
+   "guestFrame": 1530
+  },
+  {
+   "t": 2.774,
+   "guestFrame": 1543
+  },
+  {
+   "t": 2.983,
+   "guestFrame": 1555
+  },
+  {
+   "t": 3.001,
+   "guestFrame": 1557
+  },
+  {
+   "t": 9.074,
+   "guestFrame": 1557
+  },
+  {
+   "t": 9.089,
+   "guestFrame": 1557
+  },
+  {
+   "t": 9.301,
+   "guestFrame": 1569
+  },
+  {
+   "t": 9.511,
+   "guestFrame": 1582
+  },
+  {
+   "t": 9.72,
+   "guestFrame": 1594
+  },
+  {
+   "t": 9.929,
+   "guestFrame": 1607
+  },
+  {
+   "t": 10.138,
+   "guestFrame": 1619
+  },
+  {
+   "t": 10.347,
+   "guestFrame": 1632
+  },
+  {
+   "t": 10.556,
+   "guestFrame": 1645
+  },
+  {
+   "t": 10.765,
+   "guestFrame": 1657
+  },
+  {
+   "t": 10.974,
+   "guestFrame": 1670
+  },
+  {
+   "t": 11.183,
+   "guestFrame": 1682
+  },
+  {
+   "t": 11.392,
+   "guestFrame": 1695
+  },
+  {
+   "t": 11.601,
+   "guestFrame": 1707
+  },
+  {
+   "t": 11.81,
+   "guestFrame": 1720
+  },
+  {
+   "t": 12.019,
+   "guestFrame": 1732
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da janela do Flycast rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 6,1 s (pause real via emucap) e retoma por mais 3,0 s. O próprio Demo Disc desenha ~20 quadros/s no Dreamcast (o contador de quadros do console avançou 59,9/s, velocidade real).",
+ "captionEn": "Real continuous recording of the Flycast window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 6.1 s (a real emucap pause) and resumes for 3.0 more seconds. The Demo Disc itself draws ~20 frames/s on Dreamcast (the console frame counter advanced 59.9/s, full speed).",
+ "captionEs": "Grabación real y continua de la ventana de Flycast ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 6,1 s (pausa real vía emucap) y se reanuda 3,0 s más. El propio Demo Disc dibuja ~20 cuadros/s en Dreamcast (el contador de cuadros de la consola avanzó 59,9/s, velocidad real).",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T16:15:17.203Z",
+  "ackUtc": "2026-12-07T16:15:17.216Z",
+  "ackFrame": 1557,
+  "resumeRequestUtc": "2026-12-07T16:15:23.293Z",
+  "resumeAckUtc": "2026-12-07T16:15:23.299Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 27262976,
+  "observationUtc": [
+   "2026-12-07T16:15:20.372Z",
+   "2026-12-07T16:15:23.285Z"
+  ],
+  "frozenFrame": 1557,
+  "registersSha256": "42dedab5d992a00f960ad1b478dca6968ec413ee9c9755aab5294a9fff7addd4",
+  "ram": {
+   "ram": {
+    "sha256": "0dd60dce9ebba4c6abb5a837b96d3d566021dd07f2f656a3c364f3f9c9e185e5",
+    "bytes": 16777216
+   },
+   "vram": {
+    "sha256": "4235608b08b69017eb9c476143aaf6d909af13f4b731d8b722222600cbe47efc",
+    "bytes": 8388608
+   },
+   "aica": {
+    "sha256": "47e6bf0ae4213d259f92a55a30d5ea515f63ff7fa46e5e7261640d1be37b41fd",
+    "bytes": 2097152
+   }
+  }
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 365,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 0.7,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 365,
+  "distinctFramesBefore": 61,
+  "distinctFramesAfter": 58,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 180,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": 0.7,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 51.0,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0 of the recorded window",
+  "wholeWindowIdenticalAfterSettle": true,
+  "wholeWindowChangesWhilePaused": 0
+ },
+ "captureRateFps": {
+  "before": 60.34,
+  "after": 60.34
+ },
+ "presentedFps": {
+  "before": 20.45,
+  "after": 19.44
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  642x507+639+338  +639+338",
+   "frame": "0x200175 (has no name): ()  642x507+639+338  +639+338",
+   "decorated": true,
+   "x": 639,
+   "y": 338,
+   "w": 642,
+   "h": 506,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 642,
+    "h": 507
+   }
+  },
+  "display": ":172"
+ },
+ "platform": "dc",
+ "adapter": "flycast (emucap)",
+ "emulatorSha256": "ddc4ba63ddb3c549631cf1df0478924336c01f8ff8e0477c9a28626e3ee2d6b3",
+ "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+ "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
+ "notes": [
+  "Flycast window with openbox decorations on a private Xvfb display, software GL, emulator in the emucap-consoles:v1 container as qualified.",
+  "presentedFps (~20) is the Demo Disc own render rate on this platform (its HUD shows Render FPS 19.6, 49.7 ms per frame); the emulated frame counter advanced 59.9/s of host time."
+ ],
+ "contentName": "current-rendering.runtime.elf",
+ "clipSha256": "51457f5a62666938756ef8c474d943f373f343aab0dbef4c2659e9b9e4e5d152",
+ "clipH264Sha256": "aa9c50e05bd85e0e784a13febd3751a22c3999c72d1f4242307be0c8dbfe4e2c",
+ "bytes": 161677,
+ "fallbackBytes": 138859,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 914,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "725"
+    }
+   ],
+   "format": {
+    "duration": "12.083333",
+    "size": "161677"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 914,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "725"
+    }
+   ],
+   "format": {
+    "duration": "12.083008",
+    "size": "138859"
+   }
+  },
+  "filter": "trim=start=0.716667:end=12.800000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     161677
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     138859
+    ]
+   ]
+  }
+ }
+}

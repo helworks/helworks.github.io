@@ -1,0 +1,333 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T16:14:59.483Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.05,
+   "state": "running"
+  },
+  {
+   "t0": 3.05,
+   "t1": 7.084,
+   "state": "paused"
+  },
+  {
+   "t0": 7.084,
+   "t1": 10.083,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.147,
+   "guestFrame": 535
+  },
+  {
+   "t": 0.349,
+   "guestFrame": 538
+  },
+  {
+   "t": 0.552,
+   "guestFrame": 541
+  },
+  {
+   "t": 0.755,
+   "guestFrame": 544
+  },
+  {
+   "t": 0.959,
+   "guestFrame": 548
+  },
+  {
+   "t": 1.162,
+   "guestFrame": 551
+  },
+  {
+   "t": 1.365,
+   "guestFrame": 554
+  },
+  {
+   "t": 1.569,
+   "guestFrame": 557
+  },
+  {
+   "t": 1.772,
+   "guestFrame": 560
+  },
+  {
+   "t": 1.975,
+   "guestFrame": 563
+  },
+  {
+   "t": 2.178,
+   "guestFrame": 566
+  },
+  {
+   "t": 2.381,
+   "guestFrame": 569
+  },
+  {
+   "t": 2.584,
+   "guestFrame": 572
+  },
+  {
+   "t": 2.787,
+   "guestFrame": 576
+  },
+  {
+   "t": 2.99,
+   "guestFrame": 579
+  },
+  {
+   "t": 3.051,
+   "guestFrame": 580
+  },
+  {
+   "t": 3.408,
+   "guestFrame": 580
+  },
+  {
+   "t": 3.911,
+   "guestFrame": 580
+  },
+  {
+   "t": 4.414,
+   "guestFrame": 580
+  },
+  {
+   "t": 4.917,
+   "guestFrame": 580
+  },
+  {
+   "t": 5.421,
+   "guestFrame": 580
+  },
+  {
+   "t": 5.924,
+   "guestFrame": 580
+  },
+  {
+   "t": 6.427,
+   "guestFrame": 580
+  },
+  {
+   "t": 7.081,
+   "guestFrame": 580
+  },
+  {
+   "t": 7.085,
+   "guestFrame": 580
+  },
+  {
+   "t": 7.287,
+   "guestFrame": 584
+  },
+  {
+   "t": 7.49,
+   "guestFrame": 588
+  },
+  {
+   "t": 7.692,
+   "guestFrame": 592
+  },
+  {
+   "t": 7.895,
+   "guestFrame": 596
+  },
+  {
+   "t": 8.098,
+   "guestFrame": 600
+  },
+  {
+   "t": 8.301,
+   "guestFrame": 604
+  },
+  {
+   "t": 8.503,
+   "guestFrame": 609
+  },
+  {
+   "t": 8.706,
+   "guestFrame": 613
+  },
+  {
+   "t": 8.909,
+   "guestFrame": 617
+  },
+  {
+   "t": 9.113,
+   "guestFrame": 621
+  },
+  {
+   "t": 9.317,
+   "guestFrame": 625
+  },
+  {
+   "t": 9.519,
+   "guestFrame": 629
+  },
+  {
+   "t": 9.721,
+   "guestFrame": 633
+  },
+  {
+   "t": 9.924,
+   "guestFrame": 637
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da janela do Cemu rodando o Demo Disc (Cube Test). Roda por 3,0 s, pausa aos 3,0 s por 4,0 s (pause real via emucap) e retoma por mais 3,0 s. O Cemu rodou a ~26% da velocidade real nesta máquina (modo determinístico, interpretador de um núcleo, renderização por software), por isso o cubo gira devagar; o FPS no título é do próprio Cemu e o \"Update/Render FPS 59.8\" na tela é medido no tempo do console emulado, não no tempo real.",
+ "captionEn": "Real continuous recording of the Cemu window running the Demo Disc (Cube Test). Runs for 3.0 s, pauses at 3.0 s for 4.0 s (a real emucap pause) and resumes for 3.0 more seconds. Cemu ran at ~26% of real-time speed on this host (deterministic mode, single-core interpreter, software rendering), so the cube turns slowly; the FPS in the title bar is Cemu's own, and the on-screen \"Update/Render FPS 59.8\" is measured in emulated console time, not real time.",
+ "captionEs": "Grabación real y continua de la ventana de Cemu ejecutando el Demo Disc (Cube Test). Corre 3,0 s, se pausa a los 3,0 s durante 4,0 s (pausa real vía emucap) y se reanuda 3,0 s más. Cemu corrió a ~26% de la velocidad real en esta máquina (modo determinista, intérprete de un núcleo, renderizado por software), por eso el cubo gira despacio; los FPS del título son de Cemu y el \"Update/Render FPS 59.8\" en pantalla se mide en tiempo de la consola emulada, no en tiempo real.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T16:15:02.474Z",
+  "ackUtc": "2026-12-07T16:15:02.533Z",
+  "ackFrame": 580,
+  "resumeRequestUtc": "2026-12-07T16:15:06.565Z",
+  "resumeAckUtc": "2026-12-07T16:15:06.567Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 1107296256,
+  "observationUtc": [
+   "2026-12-07T16:15:02.885Z",
+   "2026-12-07T16:15:06.561Z"
+  ],
+  "frozenFrame": 580,
+  "registersSha256": "49b838ab065a19458e3eb088465e8bd167201c4d67e5520595b74d1bbf010d86",
+  "ram": {
+   "cemu_guest_digest": {
+    "source": "save_state CEMURPL2 live guest_digest (all accessible MiB of MEM2 0x10000000+1GiB and MEM1 0xF4000000+32MiB) + PPC context/cycle digest",
+    "frame": 580,
+    "mem1_mem2_fnv": "4672c2d99792585d",
+    "ppc_context_cycle_fnv": "2b46af0a4afb33b9",
+    "journal_events": 4,
+    "bytes": 1107296256
+   }
+  },
+  "observationSeconds": 0.354
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 242,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 0.0,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 242,
+  "distinctFramesBefore": 48,
+  "distinctFramesAfter": 62,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 180,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": -66.3,
+  "firstImageChangeAfterResumeMsAfterResumeAck": -0.3,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=1280:744:1:22 of the recorded window",
+  "wholeWindowIdenticalAfterSettle": true,
+  "wholeWindowChangesWhilePaused": 0
+ },
+ "captureRateFps": {
+  "before": 60.34,
+  "after": 60.34
+ },
+ "presentedFps": {
+  "before": 16.09,
+  "after": 20.78
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x400004 \"Cemu a6fb0a4 - FPS: 16.73 [OpenGL] [Generic] [TitleId: 0005000f-7dd6d7c4] helengine_wiiu [v0]\": (\"Cemu_release\" \"Cemu\")  1280x745+1+22  +320+236",
+   "frame": "0x200175 (has no name): ()  1282x772+319+214  +319+214",
+   "decorated": true,
+   "x": 319,
+   "y": 214,
+   "w": 1282,
+   "h": 772,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 1280,
+    "h": 745
+   }
+  },
+  "display": ":183"
+ },
+ "platform": "wiiu",
+ "adapter": "cemu (emucap host, deterministic mode)",
+ "emulatorSha256": "13c21e71169b1a9b80c24aca5f6beb49a19b0116932c4f505d9f01645ce77b4e",
+ "discSha256": "c83ee3e677e2a48f1c786d7f9b682e93233a2bc920f161ed87cf9b88f5e40944",
+ "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two A presses",
+ "notes": [
+  "Emulator, MCP binary and launcher as in the Wii U pause qualification: Cemu_release (sha256 above) via adapters/cemu/work/build/emucap-cemu-host, harness/continuation/cemu-resume-wuhb/emucap-mcp, EMUCAP_DETERMINISTIC=1, start_frozen; container emucap-new-build:v2 (4 CPUs).",
+  "Guest frame counter advanced ~15.6/s of host time while running (60/s is real time).",
+  "Each freeze observation (status + get_state + save_state witness) took ~0.35 s; no screenshot call was made inside the recorded window.",
+  "No host dialog appeared; nothing was dismissed."
+ ],
+ "ramDigestExclusions": "Outside the digest: the rest of the 4 GiB address space (e.g. the RPX code/data area below 0x10000000), as in the qualification.",
+ "ramDigestDescription": "Cemu has no plain RAM dump in this adapter: each observation took save_state and compared its CEMURPL2 witness, i.e. the adapter's live FNV guest_digest over every accessible MiB of MEM2 (0x10000000, 1 GiB) and MEM1 (0xF4000000, 32 MiB), the PPC context/cycle digest, frame and journal event count, exactly as in the Wii U pause qualification. ramBytes is the size of the digested ranges (1 GiB + 32 MiB); only accessible MiB inside them are hashed.",
+ "contentName": "helengine_wiiu.wuhb",
+ "displayMode": "Cemu main window (OpenGL, software llvmpipe) on a private Xvfb display with openbox decorations; Cemu always opens a window, no hidden mode was used in the qualification either",
+ "guestFrameRatePerSecond": 15.48,
+ "clipSha256": "4705978ce909d353601222b8e4127dbc43d7bbc6a54add9567744d5fd1171603",
+ "clipH264Sha256": "75e8f3e963a4a4611f03184d3a2fb22780c265df0ee0b231f2c7a8f23a28d0d1",
+ "bytes": 116599,
+ "fallbackBytes": 97267,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1196,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "606"
+    }
+   ],
+   "format": {
+    "duration": "10.100000",
+    "size": "116599"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1196,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "606"
+    }
+   ],
+   "format": {
+    "duration": "10.100000",
+    "size": "97267"
+   }
+  },
+  "filter": "trim=start=0.816666:end=10.916667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     116599
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     97267
+    ]
+   ]
+  }
+ }
+}

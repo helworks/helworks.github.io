@@ -1,0 +1,354 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T16:26:16.316Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.01,
+   "state": "running"
+  },
+  {
+   "t0": 3.01,
+   "t1": 209.365,
+   "state": "paused"
+  },
+  {
+   "t0": 209.365,
+   "t1": 212.35,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.142,
+   "guestFrame": 311
+  },
+  {
+   "t": 0.345,
+   "guestFrame": 324
+  },
+  {
+   "t": 0.55,
+   "guestFrame": 336
+  },
+  {
+   "t": 0.754,
+   "guestFrame": 348
+  },
+  {
+   "t": 0.957,
+   "guestFrame": 360
+  },
+  {
+   "t": 1.16,
+   "guestFrame": 372
+  },
+  {
+   "t": 1.364,
+   "guestFrame": 385
+  },
+  {
+   "t": 1.566,
+   "guestFrame": 397
+  },
+  {
+   "t": 1.769,
+   "guestFrame": 409
+  },
+  {
+   "t": 1.972,
+   "guestFrame": 421
+  },
+  {
+   "t": 2.176,
+   "guestFrame": 433
+  },
+  {
+   "t": 2.379,
+   "guestFrame": 445
+  },
+  {
+   "t": 2.582,
+   "guestFrame": 457
+  },
+  {
+   "t": 2.788,
+   "guestFrame": 469
+  },
+  {
+   "t": 2.993,
+   "guestFrame": 481
+  },
+  {
+   "t": 3.012,
+   "guestFrame": 482
+  },
+  {
+   "t": 209.363,
+   "guestFrame": 482
+  },
+  {
+   "t": 209.367,
+   "guestFrame": 482
+  },
+  {
+   "t": 209.57,
+   "guestFrame": 493
+  },
+  {
+   "t": 209.774,
+   "guestFrame": 505
+  },
+  {
+   "t": 209.978,
+   "guestFrame": 517
+  },
+  {
+   "t": 210.183,
+   "guestFrame": 530
+  },
+  {
+   "t": 210.387,
+   "guestFrame": 542
+  },
+  {
+   "t": 210.592,
+   "guestFrame": 554
+  },
+  {
+   "t": 210.796,
+   "guestFrame": 567
+  },
+  {
+   "t": 210.998,
+   "guestFrame": 579
+  },
+  {
+   "t": 211.2,
+   "guestFrame": 591
+  },
+  {
+   "t": 211.404,
+   "guestFrame": 603
+  },
+  {
+   "t": 211.608,
+   "guestFrame": 615
+  },
+  {
+   "t": 211.812,
+   "guestFrame": 627
+  },
+  {
+   "t": 212.015,
+   "guestFrame": 640
+  },
+  {
+   "t": 212.218,
+   "guestFrame": 652
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da janela do RPCS3 rodando o Demo Disc (Cube Test). Roda por 3,0 s, pausa aos 3,0 s por 206,4 s (pause real via emucap) e retoma por mais 3,0 s. A pausa é longa porque cada uma das duas verificações varre os 4 GiB de memória do PS3 (~100 s cada); a memória de vídeo RSX fica fora dessa verificação. O jogo rodou em velocidade real (~60 quadros/s).",
+ "captionEn": "Real continuous recording of the RPCS3 window running the Demo Disc (Cube Test). Runs for 3.0 s, pauses at 3.0 s for 206.4 s (a real emucap pause) and resumes for 3.0 more seconds. The pause is long because each of the two checks sweeps the PS3's 4 GiB address space (~100 s each); RSX video memory is left out of that check. The game ran at real-time speed (~60 frames/s).",
+ "captionEs": "Grabación real y continua de la ventana de RPCS3 ejecutando el Demo Disc (Cube Test). Corre 3,0 s, se pausa a los 3,0 s durante 206,4 s (pausa real vía emucap) y se reanuda 3,0 s más. La pausa es larga porque cada una de las dos comprobaciones recorre los 4 GiB de memoria del PS3 (~100 s cada una); la memoria de vídeo RSX queda fuera de esa comprobación. El juego corrió a velocidad real (~60 cuadros/s).",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T16:26:19.311Z",
+  "ackUtc": "2026-12-07T16:26:19.327Z",
+  "ackFrame": 482,
+  "resumeRequestUtc": "2026-12-07T16:29:45.681Z",
+  "resumeAckUtc": "2026-12-07T16:29:45.682Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 17129472,
+  "observationUtc": [
+   "2026-12-07T16:28:06.190Z",
+   "2026-12-07T16:29:45.677Z"
+  ],
+  "frozenFrame": 482,
+  "registersSha256": "378664ed9fda4873c472107c60e78e07c1af03d281ec4c07c1825b27c9e42b62",
+  "ram": {
+   "vm_mapped": {
+    "source": "read_memory sweep of the entire 4 GiB vm (64 KiB chunks + 4 KiB refinement next to mapped chunks), mapped pages only, excluding the listed ranges",
+    "sha256": "110515ac38eb23bdd64c89fdcb7e2851f07491418ea66ea6e86915f6b242804d",
+    "mapping_sha256": "5613b9cbee82acdac1a1ad0be96bf009fd6a567c184e0148c3b992c7f6740b8b",
+    "bytes": 17129472,
+    "mapped_ranges": [
+     [
+      "0x10000",
+      "0x370000"
+     ],
+     [
+      "0x10000000",
+      "0x140000"
+     ],
+     [
+      "0x30000000",
+      "0x90000"
+     ],
+     [
+      "0x40000000",
+      "0x10000"
+     ],
+     [
+      "0x50000000",
+      "0x600000"
+     ],
+     [
+      "0x60000000",
+      "0x400000"
+     ],
+     [
+      "0xd0001000",
+      "0x100000"
+     ],
+     [
+      "0xd0103000",
+      "0x4000"
+     ],
+     [
+      "0xd0109000",
+      "0x2000"
+     ]
+    ],
+    "excluded_ranges": [
+     [
+      "0xc0000000",
+      "0xd0000000"
+     ]
+    ]
+   }
+  },
+  "observationSeconds": 106.862
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 12381,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 6.3,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 12381,
+  "distinctFramesBefore": 163,
+  "distinctFramesAfter": 178,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 180,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": 6.3,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 34.7,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=1280:720:1:22 of the recorded window",
+  "wholeWindowIdenticalAfterSettle": true,
+  "wholeWindowChangesWhilePaused": 0
+ },
+ "captureRateFps": {
+  "before": 60.34,
+  "after": 60.34
+ },
+ "presentedFps": {
+  "before": 54.64,
+  "after": 59.66
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x400007 \"FPS: 59.86 | Vulkan | 0.0.42-20013 | helengine_ps3.self []\": (\"rpcs3\" \"RPCS3\")  1280x720+1+22  +321+262",
+   "frame": "0x200175 (has no name): ()  1282x747+320+240  +320+240",
+   "decorated": true,
+   "x": 320,
+   "y": 240,
+   "w": 1282,
+   "h": 746,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 1280,
+    "h": 720
+   }
+  },
+  "display": ":181"
+ },
+ "platform": "ps3",
+ "adapter": "rpcs3 (emucap host, committed wrapper)",
+ "emulatorSha256": "a1e72562988545ece010f7033d08b76c68740b9389cf87fd46386804981405f0",
+ "discSha256": "7bdb2ae1c6f3fd765a2d413f23a5c4b9eda58e1f2fe5eb58a3f7fb4ce42a1af5",
+ "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two Cross presses",
+ "notes": [
+  "Emulator, MCP and launcher as in the PS3 pause qualification: pinned rpcs3 (sha256 above) through the committed adapters/rpcs3/host/emucap-rpcs3-host wrapper as a per-run override (EMUCAP_RPCS3_BIN/EMUCAP_RPCS3_EXE), harness/continuation/cemu-resume-wuhb/emucap-mcp, start_frozen, private TMPDIR; container emucap-new-build:v2 with 12 GiB (8 CPUs instead of the qualification's 4, see below).",
+  "Guest frame (flip) counter advanced ~59.6/s of host time before and after the pause (60/s is real time).",
+  "Each freeze observation (status + get_state + full vm sweep) took ~100-107 s, so the pause bracketed by the two observations lasted ~206 s; no screenshot call was made inside the recorded window.",
+  "A navigation probe (4 CPUs) and two earlier recording attempts (6 and 8 CPUs) on this host never reached the pause: while loading Cube Test, the first frame's shader compile on llvmpipe exceeded the Demo Disc's own 5 s flip timeout (PS3_FLIP_TIMEOUT) and the guest exited. They are kept as evidence; the delivered run is the next attempt with identical settings.",
+  "The PPU/SPU LLVM cache was a private copy of the qualification's cache (compile time only).",
+  "No host dialog appeared; nothing was dismissed. The FPS in the title bar is RPCS3's own.",
+  "The faint diagonal lines across the cube faces are triangle seams in RPCS3 Vulkan output on software llvmpipe on this host, not part of the Demo Disc scene."
+ ],
+ "ramDigestExclusions": "RSX video memory 0xC0000000-0xD0000000 is excluded from the digest: reading it while paused can crash RPCS3 (known unfixed adapter defect, see the PS3 qualification receipt). Public get_state exposes only the first PPU thread (ppu0); SPU and RSX state are covered only through guest memory.",
+ "ramDigestDescription": "Each observation swept the whole 4 GiB PS3 vm address space with read_memory (64 KiB chunks plus 4 KiB refinement next to mapped chunks), hashing every readable page, exactly as the PS3 pause qualification (final-novideo). ramBytes is the mapped guest memory actually read (main memory, user areas and PPU stacks).",
+ "contentName": "helengine_ps3.self",
+ "displayMode": "RPCS3 game window (--no-gui, Vulkan on software llvmpipe) on a private Xvfb display with openbox decorations; the wrapper always opens this window (RPCS3 --headless renders nothing)",
+ "guestFrameRatePerSecond": 59.63,
+ "clipSha256": "0d866e9b34def9a939792a41f497bf0d9233b160b186aa8b096e57443a1c1a2e",
+ "clipH264Sha256": "d86a434c1c367bb537c91b40abfa5d55b562d28f94673182eb25f431f07247ed",
+ "bytes": 1908123,
+ "fallbackBytes": 1448040,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1238,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "12742"
+    }
+   ],
+   "format": {
+    "duration": "212.366667",
+    "size": "1908123"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1238,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "12742"
+    }
+   ],
+   "format": {
+    "duration": "212.366667",
+    "size": "1448040"
+   }
+  },
+  "filter": "trim=start=0.816667:end=213.183334,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     1944311
+    ],
+    [
+     24,
+     1908123
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     1448040
+    ]
+   ]
+  }
+ }
+}

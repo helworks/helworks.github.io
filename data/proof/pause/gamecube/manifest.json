@@ -1,0 +1,305 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T16:23:01.431Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.007,
+   "state": "running"
+  },
+  {
+   "t0": 3.007,
+   "t1": 41.918,
+   "state": "paused"
+  },
+  {
+   "t0": 41.918,
+   "t1": 44.912,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.005,
+   "guestFrame": 1176
+  },
+  {
+   "t": 0.218,
+   "guestFrame": 1189
+  },
+  {
+   "t": 0.431,
+   "guestFrame": 1202
+  },
+  {
+   "t": 0.645,
+   "guestFrame": 1215
+  },
+  {
+   "t": 0.858,
+   "guestFrame": 1228
+  },
+  {
+   "t": 1.071,
+   "guestFrame": 1240
+  },
+  {
+   "t": 1.284,
+   "guestFrame": 1253
+  },
+  {
+   "t": 1.498,
+   "guestFrame": 1266
+  },
+  {
+   "t": 1.71,
+   "guestFrame": 1279
+  },
+  {
+   "t": 1.923,
+   "guestFrame": 1291
+  },
+  {
+   "t": 2.136,
+   "guestFrame": 1304
+  },
+  {
+   "t": 2.349,
+   "guestFrame": 1317
+  },
+  {
+   "t": 2.562,
+   "guestFrame": 1330
+  },
+  {
+   "t": 2.776,
+   "guestFrame": 1343
+  },
+  {
+   "t": 2.989,
+   "guestFrame": 1355
+  },
+  {
+   "t": 3.014,
+   "guestFrame": 1356
+  },
+  {
+   "t": 41.899,
+   "guestFrame": 1356
+  },
+  {
+   "t": 41.925,
+   "guestFrame": 1357
+  },
+  {
+   "t": 42.138,
+   "guestFrame": 1370
+  },
+  {
+   "t": 42.351,
+   "guestFrame": 1383
+  },
+  {
+   "t": 42.564,
+   "guestFrame": 1396
+  },
+  {
+   "t": 42.777,
+   "guestFrame": 1408
+  },
+  {
+   "t": 42.99,
+   "guestFrame": 1421
+  },
+  {
+   "t": 43.203,
+   "guestFrame": 1434
+  },
+  {
+   "t": 43.416,
+   "guestFrame": 1447
+  },
+  {
+   "t": 43.629,
+   "guestFrame": 1459
+  },
+  {
+   "t": 43.842,
+   "guestFrame": 1472
+  },
+  {
+   "t": 44.055,
+   "guestFrame": 1485
+  },
+  {
+   "t": 44.268,
+   "guestFrame": 1498
+  },
+  {
+   "t": 44.481,
+   "guestFrame": 1510
+  },
+  {
+   "t": 44.694,
+   "guestFrame": 1523
+  },
+  {
+   "t": 44.907,
+   "guestFrame": 1536
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da janela do Dolphin rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 38,9 s (pause real via emucap) e retoma por mais 3,0 s. A pausa é longa porque cada leitura completa dos 24 MiB de RAM (feita duas vezes, no início e no fim da pausa) leva ~19 s.",
+ "captionEn": "Real continuous recording of the Dolphin window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 38.9 s (a real emucap pause) and resumes for 3.0 more seconds. The pause is long because each full read of the 24 MiB RAM (done twice, at the start and at the end of the pause) takes ~19 s.",
+ "captionEs": "Grabación real y continua de la ventana de Dolphin ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 38,9 s (pausa real vía emucap) y se reanuda 3,0 s más. La pausa es larga porque cada lectura completa de los 24 MiB de RAM (hecha dos veces, al inicio y al final de la pausa) tarda ~19 s.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T16:23:04.427Z",
+  "ackUtc": "2026-12-07T16:23:04.439Z",
+  "ackFrame": 1356,
+  "resumeRequestUtc": "2026-12-07T16:23:43.337Z",
+  "resumeAckUtc": "2026-12-07T16:23:43.350Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 92274688,
+  "observationUtc": [
+   "2026-12-07T16:23:23.912Z",
+   "2026-12-07T16:23:43.311Z"
+  ],
+  "frozenFrame": 1356,
+  "registersSha256": "45a0ff4d24c605cfdc54b369cd4a45104f193366f8fa6126e8b78ae1549cc2ea",
+  "ram": {
+   "main@0x80000000": {
+    "sha256": "6feaa82f598d399559cbcbdd5def129bb0d56bef3eb3dd4ca09f2dcae0b56646",
+    "bytes": 25165824,
+    "boundaries": [
+     "{\"clocks\": [{\"domain\": \"dolphin.vi_frame\", \"value\": 1356}], \"memory_mapping_epoch\": \"f1356#s15\", \"runtime_generation\": \"launch-01m98n10azs8akvees3cg1hf1q\", \"stop_epoch\": \"f1356#s15\"}"
+    ]
+   },
+   "main@0x90000000": {
+    "sha256": "3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351",
+    "bytes": 67108864,
+    "boundaries": [
+     "{\"clocks\": [{\"domain\": \"dolphin.vi_frame\", \"value\": 1356}], \"memory_mapping_epoch\": \"f1356#s15\", \"runtime_generation\": \"launch-01m98n10azs8akvees3cg1hf1q\", \"stop_epoch\": \"f1356#s15\"}"
+    ]
+   }
+  }
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 2333,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 0.0,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 2333,
+  "distinctFramesBefore": 179,
+  "distinctFramesAfter": 180,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 181,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": -4.2,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 7.0,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0 of the recorded window",
+  "wholeWindowIdenticalAfterSettle": true,
+  "wholeWindowChangesWhilePaused": 0
+ },
+ "captureRateFps": {
+  "before": 60.27,
+  "after": 60.61
+ },
+ "presentedFps": {
+  "before": 59.94,
+  "after": 60.27
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  642x507+639+346  +639+346",
+   "frame": "0x200175 (has no name): ()  642x507+639+346  +639+346",
+   "decorated": true,
+   "x": 639,
+   "y": 346,
+   "w": 642,
+   "h": 506,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 642,
+    "h": 507
+   }
+  },
+  "display": ":176"
+ },
+ "platform": "gamecube",
+ "adapter": "dolphin (emucap, dolphin-emu-nogui)",
+ "emulatorSha256": "53aa7614de1b2a7328aa22f5460d4ccdc7c9ede402877283f83886bdc3d8abd4",
+ "discSha256": "d1b01aaf5ab82a05eedec4449f94b9fec40c13a2980183c8963b66281b320324",
+ "scene": "1. Cube Test (rotating cube), reached with the qualification menu path A, A",
+ "notes": [
+  "The qualified dolphin-emu-nogui binary (sha256 53aa7614...) shows its own X11 render window: a /tmp wrapper passed by EMUCAP_DOLPHIN_BIN replaces only --platform=headless with --platform=x11 (the adapter display mode needs DolphinQt, which is not built on this host); all other arguments, the emucap control path and start_frozen are as qualified. openbox decorations, private Xvfb display, emulator in the emucap-consoles:v1 container.",
+  "Each freeze observation reads the full 24 MiB main RAM through read_memory_batch (64 KiB per call, as in the qualification) and took ~19.4 s, so the pause bracketed by two observations lasted ~39 s.",
+  "Guest frame counter advanced ~60/s of host time before and after the pause (full speed)."
+ ],
+ "contentName": "game.gcm",
+ "clipSha256": "23398093c3b5ac323c633754f75d6b5eac13f9a03db277dac8d9d17c64c5e016",
+ "clipH264Sha256": "88279d3d4c8acb6271f40b4b4a3187dd60dd2e8f4139f8d5e23d695b8650f105",
+ "bytes": 444752,
+ "fallbackBytes": 384039,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 914,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "2695"
+    }
+   ],
+   "format": {
+    "duration": "44.916667",
+    "size": "444752"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 914,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "2695"
+    }
+   ],
+   "format": {
+    "duration": "44.916667",
+    "size": "384039"
+   }
+  },
+  "filter": "trim=start=0.800800:end=45.728998,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     444752
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     384039
+    ]
+   ]
+  }
+ }
+}

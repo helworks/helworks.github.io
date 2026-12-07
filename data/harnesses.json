@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:34:47.719418+00:00",
+  "updatedAt": "2026-12-07T15:58:30.883880+00:00",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -654,11 +654,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações. Pausa confirmada e estado congelado em boot, menu e cena; resume volta a avançar. Ressalvas importantes: só funciona com o wrapper do adapter que está no repositório; o launcher instalado por padrão não consegue rodar o Demo Disc (estoura a memória antes do primeiro frame). A varredura de memória da execução principal deixou de fora a memória de vídeo do RSX, porque ler essa faixa com o jogo pausado pode derrubar o RPCS3, defeito ainda sem correção. Só a thread ppu0 expõe registradores.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks. Pause acknowledged and state frozen at boot, menu and in a scene; resume makes progress again. Important caveats: it only works with the adapter wrapper that is in the repository; the launcher installed by default cannot run the Demo Disc (it runs out of memory before the first frame). The primary run's memory sweep left out RSX video memory, because reading that range while paused can crash RPCS3, a defect still unfixed. Only the ppu0 thread exposes registers.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/ps3/receipt.json [sha256:ef2ba63fd60c5020b250f651eeaf6f7308232814f5b06f55915b6c98302d26e7]; emucap/adapters/_common/emucap_producer.cpp:878-935",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Salvedades importantes: solo funciona con el wrapper del adaptador que está en el repositorio; el lanzador instalado por defecto no puede ejecutar el Demo Disc (se queda sin memoria antes del primer fotograma). El barrido de memoria de la ejecución principal dejó fuera la memoria de vídeo del RSX, porque leer ese rango con el juego en pausa puede hacer caer RPCS3, un defecto aún sin corregir. Solo el hilo ppu0 expone registros."
         },
         "frameStep": {
           "status": "supported",
@@ -867,11 +867,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações. Pausa confirmada e estado congelado (todas as páginas de RAM alocadas, contexto de todas as threads, relógio virtual e imagem idênticos em 5 observações por pausa) em boot, menu e submenu; resume volta a avançar. O pacote qualificado só tem o menu, então a pausa dentro de cena foi feita no pacote de rendering, também 28/28. Vale para os binários e perfis testados.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks. Pause acknowledged and state frozen (every allocated RAM page, all thread contexts, the virtual clock and the image identical across 5 observations per pause) at boot, menu and submenu; resume makes progress again. The qualified package only contains the menu, so the in-scene pause was run on the rendering package, also 28/28. Holds for the tested binaries and profiles.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/psvita/receipt.json [sha256:30149f0f9bd2b8b14c305bd10e6eff6648d0f57718ed85698fc8fdc157111238]; emucap/adapters/_common/emucap_producer.cpp:878-935",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado (todas las páginas de RAM asignadas, contexto de todos los hilos, reloj virtual e imagen idénticos en 5 observaciones por pausa) en el arranque, el menú y el submenú; al reanudar vuelve a avanzar. El paquete calificado solo contiene el menú, así que la pausa dentro de una escena se hizo en el paquete de rendering, también 28/28. Vale para los binarios y perfiles probados."
         },
         "frameStep": {
           "status": "supported",
@@ -1290,11 +1290,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações, repetido em três execuções. Pausa confirmada e estado congelado (MEM1 e MEM2 completas, contexto do PowerPC e de todas as threads idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalvas: só o modo determinístico foi testado; os registradores vêm do contexto publicado antes de cada turno da GPU.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks, repeated over three runs. Pause acknowledged and state frozen (full MEM1 and MEM2, PowerPC and all thread contexts identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveats: only deterministic mode was tested; registers come from the context published before each GPU turn.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/wiiu/receipt.json [sha256:3c1c4fb0ce41578172d8cca586b4a2f4e2f9343d810bcb4bf15963e97dcd473c]; emucap/adapters/_common/emucap_producer.cpp:878-935",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones, repetido en tres ejecuciones. Pausa confirmada y estado congelado (MEM1 y MEM2 completas, contexto del PowerPC y de todos los hilos idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedades: solo se probó el modo determinista; los registros provienen del contexto publicado antes de cada turno de la GPU."
         },
         "frameStep": {
           "status": "supported",
@@ -1393,16 +1393,16 @@
     },
     {
       "platform": "switch",
-      "harness": "Sem adapter Switch no catálogo Emucap auditado",
+      "harness": "Emulador Eden com stub GDB corrigido (fork local)",
       "environment": "Catálogo Emucap para Linux; o player Switch/Eden é uma integração separada.",
       "environmentEn": "Linux Emucap catalog; the Switch/Eden player is a separate integration.",
       "capabilities": {
         "pause": {
-          "status": "unsupported",
-          "scope": "Testado em 2026-12-07 com o stub GDB do emulador Eden: reprovado. O Eden confirmou a pausa enquanto o jogo ainda avançava até a próxima chamada de sistema. Só a fase de boot rodou, porque o único build do Demo Disc para Switch não tem o conteúdo embutido e não chega ao menu. Não há adapter Switch no Emucap.",
-          "scopeEn": "Tested on 2026-12-07 with the Eden emulator's GDB stub: failed. Eden acknowledged the pause while the game was still advancing to its next system call. Only the boot phase ran, because the only Switch Demo Disc build has no embedded content and never reaches the menu. There is no Switch adapter in Emucap.",
-          "source": "helworks/docs/cpu-tracing-pause-20261207/switch/receipt.json; emucap/src/bin/emucap-mcp/launch/system.rs:68-103",
-          "scopeEs": "Probado el 2026-12-07 con el stub GDB del emulador Eden: no superado. Eden confirmó la pausa mientras el juego seguía avanzando hasta la siguiente llamada al sistema. Solo se ejecutó la fase de arranque, porque la única compilación del Demo Disc para Switch no incluye el contenido y no llega al menú. No hay adaptador de Switch en Emucap."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 31/31 verificações, mais 40 pausas disparadas no meio de um cálculo, todas paradas de fato. A pausa usa um fork local do Eden: o stub GDB original confirmava antes de o jogo parar, e o corrigido só responde quando nenhuma thread do jogo está em execução. Estado congelado (registradores, contador de frames e memória, incluindo o heap de 3,4 GB na primeira e na última observação) em boot e durante a splash; resume volta a avançar. Ressalvas: não houve pausa dentro de uma cena escolhida, porque o Eden de linha de comando não aceita entrada; o jogo tem uma única thread; timers, GPU e áudio do emulador continuam rodando; o pacote testado não inclui as cenas de física e tilt, que estão em formato antigo; não há adapter Switch no Emucap.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 31/31 checks, plus 40 pauses issued mid-computation, all genuinely stopped. Pause uses a local fork of Eden: the stock GDB stub acknowledged before the game had stopped, and the patched one only replies once no game thread is executing. State frozen (registers, frame counter and memory, including the 3.4 GB heap in the first and last observation) at boot and during the splash; resume makes progress again. Caveats: no pause inside a chosen scene, because command-line Eden takes no input; the game has a single thread; the emulator's timers, GPU and audio keep running; the tested package leaves out the physics and tilt scenes, which are in an old format; there is no Switch adapter in Emucap.",
+          "source": "helworks/docs/cpu-tracing-pause-20261207/switch/run2/receipt.json [sha256:53df1bf13a463b4d9b0e505f418d58b5d3b470d8ac2743e5cd5d9f85033da643]; fork/eden-stub-all-halted.patch [sha256:717d81056ae58611117876278ac956d03f8bcdab2c95cd878233aa6511eb8f2c]",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 31/31 comprobaciones, más 40 pausas lanzadas en mitad de un cálculo, todas detenidas de verdad. La pausa usa un fork local de Eden: el stub GDB original confirmaba antes de que el juego se detuviera, y el corregido solo responde cuando ningún hilo del juego está en ejecución. Estado congelado (registros, contador de fotogramas y memoria, incluido el heap de 3,4 GB en la primera y la última observación) en el arranque y durante la splash; al reanudar vuelve a avanzar. Salvedades: no hubo pausa dentro de una escena elegida, porque Eden por línea de comandos no acepta entrada; el juego tiene un único hilo; los temporizadores, la GPU y el audio del emulador siguen funcionando; el paquete probado no incluye las escenas de física y tilt, que están en un formato antiguo; no hay adaptador de Switch en Emucap."
         },
         "frameStep": {
           "status": "unsupported",
@@ -1489,10 +1489,11 @@
         "An existing NRO and a historical Eden launch are not an Emucap adapter. The screenshot gap is a separate issue."
       ],
       "environmentEs": "Catálogo Emucap para Linux; el reproductor Switch/Eden es una integración independiente.",
-      "harnessEs": "Sin adaptador de Switch en el catálogo Emucap auditado",
+      "harnessEs": "Emulador Eden con stub GDB corregido (fork local)",
       "notesEs": [
         "Un NRO existente y un lanzamiento histórico en Eden no constituyen un adaptador Emucap. La falta de screenshots es una cuestión independiente."
-      ]
+      ],
+      "harnessEn": "Eden emulator with a patched GDB stub (local fork)"
     },
     {
       "platform": "ds",

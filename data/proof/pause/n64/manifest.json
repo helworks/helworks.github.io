@@ -1,0 +1,322 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T16:20:29.881Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.009,
+   "state": "running"
+  },
+  {
+   "t0": 3.009,
+   "t1": 7.198,
+   "state": "paused"
+  },
+  {
+   "t0": 7.198,
+   "t1": 10.186,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.093,
+   "guestFrame": 2606
+  },
+  {
+   "t": 0.301,
+   "guestFrame": 2618
+  },
+  {
+   "t": 0.508,
+   "guestFrame": 2631
+  },
+  {
+   "t": 0.716,
+   "guestFrame": 2643
+  },
+  {
+   "t": 0.923,
+   "guestFrame": 2656
+  },
+  {
+   "t": 1.131,
+   "guestFrame": 2668
+  },
+  {
+   "t": 1.338,
+   "guestFrame": 2681
+  },
+  {
+   "t": 1.545,
+   "guestFrame": 2693
+  },
+  {
+   "t": 1.752,
+   "guestFrame": 2705
+  },
+  {
+   "t": 1.959,
+   "guestFrame": 2718
+  },
+  {
+   "t": 2.165,
+   "guestFrame": 2730
+  },
+  {
+   "t": 2.371,
+   "guestFrame": 2743
+  },
+  {
+   "t": 2.578,
+   "guestFrame": 2755
+  },
+  {
+   "t": 2.785,
+   "guestFrame": 2767
+  },
+  {
+   "t": 2.992,
+   "guestFrame": 2780
+  },
+  {
+   "t": 3.012,
+   "guestFrame": 2781
+  },
+  {
+   "t": 3.621,
+   "guestFrame": 2781
+  },
+  {
+   "t": 4.128,
+   "guestFrame": 2781
+  },
+  {
+   "t": 4.634,
+   "guestFrame": 2781
+  },
+  {
+   "t": 5.141,
+   "guestFrame": 2781
+  },
+  {
+   "t": 5.648,
+   "guestFrame": 2781
+  },
+  {
+   "t": 6.155,
+   "guestFrame": 2781
+  },
+  {
+   "t": 7.191,
+   "guestFrame": 2781
+  },
+  {
+   "t": 7.201,
+   "guestFrame": 2781
+  },
+  {
+   "t": 7.409,
+   "guestFrame": 2793
+  },
+  {
+   "t": 7.616,
+   "guestFrame": 2806
+  },
+  {
+   "t": 7.824,
+   "guestFrame": 2818
+  },
+  {
+   "t": 8.032,
+   "guestFrame": 2831
+  },
+  {
+   "t": 8.239,
+   "guestFrame": 2843
+  },
+  {
+   "t": 8.445,
+   "guestFrame": 2856
+  },
+  {
+   "t": 8.652,
+   "guestFrame": 2868
+  },
+  {
+   "t": 8.859,
+   "guestFrame": 2881
+  },
+  {
+   "t": 9.067,
+   "guestFrame": 2893
+  },
+  {
+   "t": 9.274,
+   "guestFrame": 2905
+  },
+  {
+   "t": 9.48,
+   "guestFrame": 2918
+  },
+  {
+   "t": 9.687,
+   "guestFrame": 2930
+  },
+  {
+   "t": 9.894,
+   "guestFrame": 2943
+  },
+  {
+   "t": 10.102,
+   "guestFrame": 2955
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da janela do mupen64plus rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 4,2 s (pause real via emucap) e retoma por mais 3,0 s. O próprio Demo Disc desenha ~29 quadros/s no N64 (o contador de quadros do console avançou 60/s, velocidade real).",
+ "captionEn": "Real continuous recording of the mupen64plus window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 4.2 s (a real emucap pause) and resumes for 3.0 more seconds. The Demo Disc itself draws ~29 frames/s on N64 (the console frame counter advanced 60/s, full speed).",
+ "captionEs": "Grabación real y continua de la ventana de mupen64plus ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 4,2 s (pausa real vía emucap) y se reanuda 3,0 s más. El propio Demo Disc dibuja ~29 cuadros/s en N64 (el contador de cuadros de la consola avanzó 60/s, velocidad real).",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T16:20:32.877Z",
+  "ackUtc": "2026-12-07T16:20:32.890Z",
+  "ackFrame": 2781,
+  "resumeRequestUtc": "2026-12-07T16:20:37.076Z",
+  "resumeAckUtc": "2026-12-07T16:20:37.079Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 8388608,
+  "observationUtc": [
+   "2026-12-07T16:20:33.491Z",
+   "2026-12-07T16:20:37.062Z"
+  ],
+  "frozenFrame": 2781,
+  "registersSha256": "b7a1f9b1aba5f11b4d1887bd46fcc5435b7fd5a24bd162ca7e57481f10c0dd2c",
+  "ram": {
+   "rdram@0x0": {
+    "sha256": "2594565b59be8bfc38496ce1aa00eeaaafddd73ad508e5cf96d7a2b1a6e96d3b",
+    "bytes": 8388608,
+    "boundaries": [
+     "{\"clocks\": [{\"domain\": \"n64.rendered_frame\", \"value\": 2781}], \"memory_mapping_epoch\": \"f2781#s31\", \"runtime_generation\": \"launch-01m98mv65f70d866kcnh80pvs5\", \"stop_epoch\": \"f2781#s31\"}"
+    ]
+   }
+  }
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 252,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 0.0,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 252,
+  "distinctFramesBefore": 89,
+  "distinctFramesAfter": 89,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 180,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": -8.6,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 5.7,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0 of the recorded window",
+  "wholeWindowIdenticalAfterSettle": true,
+  "wholeWindowChangesWhilePaused": 0
+ },
+ "captureRateFps": {
+  "before": 60.34,
+  "after": 60.34
+ },
+ "presentedFps": {
+  "before": 29.84,
+  "after": 29.84
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  642x507+640+360  +640+360",
+   "frame": "0x200175 (has no name): ()  642x507+640+360  +640+360",
+   "decorated": true,
+   "x": 640,
+   "y": 360,
+   "w": 642,
+   "h": 506,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 642,
+    "h": 507
+   }
+  },
+  "display": ":175"
+ },
+ "platform": "n64",
+ "adapter": "mupen64plus (emucap, angrylion RDP + cxd4 RSP, LLE)",
+ "emulatorSha256": "5f636464afa611131d8c81e30bef1e62a4687199c9469a8b588160370b964d65",
+ "discSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
+ "scene": "1. Cube Test (rotating cube), reached with the qualification menu path A, A, Down, A",
+ "notes": [
+  "mupen64plus window (angrylion's RDP Plus, display:true) with openbox decorations on a private Xvfb display, emulator in the emucap-consoles:v1 container.",
+  "No screenshot is taken anywhere in the recorded window (on N64 a frozen screenshot advances the guest by design).",
+  "presentedFps (~29) is the Demo Disc own render rate on N64 (its HUD shows Render FPS 28.9); the emulated frame counter advanced ~60/s of host time."
+ ],
+ "contentName": "helengine_n64.z64",
+ "clipSha256": "9abbb1bc7c4da720f70412864fb7ce22195e212b1148f3003e2d2d15548661be",
+ "clipH264Sha256": "57978708db65b714e590c86885052ad78e58eaf617683732b223a1eb10580ae2",
+ "bytes": 140704,
+ "fallbackBytes": 140077,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 914,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "612"
+    }
+   ],
+   "format": {
+    "duration": "10.200000",
+    "size": "140704"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 914,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "612"
+    }
+   ],
+   "format": {
+    "duration": "10.200000",
+    "size": "140077"
+   }
+  },
+  "filter": "trim=start=0.694915:end=10.898023,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     140704
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     140077
+    ]
+   ]
+  }
+ }
+}
