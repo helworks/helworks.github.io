@@ -1,0 +1,542 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "feature": "frameStep",
+ "recordedUtc": "2026-12-07T19:56:08.683Z",
+ "steps": [
+  {
+   "t": 1.184,
+   "frames": 1,
+   "guestFrameBefore": 2029,
+   "guestFrameAfter": 2030,
+   "requestUtc": "2026-12-07T19:56:09.867Z",
+   "ackUtc": "2026-12-07T19:56:09.983Z"
+  },
+  {
+   "t": 1.695,
+   "frames": 1,
+   "guestFrameBefore": 2030,
+   "guestFrameAfter": 2031,
+   "requestUtc": "2026-12-07T19:56:10.378Z",
+   "ackUtc": "2026-12-07T19:56:10.494Z"
+  },
+  {
+   "t": 2.193,
+   "frames": 1,
+   "guestFrameBefore": 2031,
+   "guestFrameAfter": 2032,
+   "requestUtc": "2026-12-07T19:56:10.876Z",
+   "ackUtc": "2026-12-07T19:56:10.994Z"
+  },
+  {
+   "t": 2.713,
+   "frames": 1,
+   "guestFrameBefore": 2032,
+   "guestFrameAfter": 2033,
+   "requestUtc": "2026-12-07T19:56:11.396Z",
+   "ackUtc": "2026-12-07T19:56:11.514Z"
+  },
+  {
+   "t": 3.197,
+   "frames": 1,
+   "guestFrameBefore": 2033,
+   "guestFrameAfter": 2034,
+   "requestUtc": "2026-12-07T19:56:11.880Z",
+   "ackUtc": "2026-12-07T19:56:12.003Z"
+  },
+  {
+   "t": 3.696,
+   "frames": 1,
+   "guestFrameBefore": 2034,
+   "guestFrameAfter": 2035,
+   "requestUtc": "2026-12-07T19:56:12.379Z",
+   "ackUtc": "2026-12-07T19:56:12.497Z"
+  },
+  {
+   "t": 4.2,
+   "frames": 1,
+   "guestFrameBefore": 2035,
+   "guestFrameAfter": 2036,
+   "requestUtc": "2026-12-07T19:56:12.883Z",
+   "ackUtc": "2026-12-07T19:56:13.000Z"
+  },
+  {
+   "t": 4.705,
+   "frames": 1,
+   "guestFrameBefore": 2036,
+   "guestFrameAfter": 2037,
+   "requestUtc": "2026-12-07T19:56:13.388Z",
+   "ackUtc": "2026-12-07T19:56:13.502Z"
+  },
+  {
+   "t": 5.233,
+   "frames": 1,
+   "guestFrameBefore": 2037,
+   "guestFrameAfter": 2038,
+   "requestUtc": "2026-12-07T19:56:13.916Z",
+   "ackUtc": "2026-12-07T19:56:14.032Z"
+  },
+  {
+   "t": 5.72,
+   "frames": 1,
+   "guestFrameBefore": 2038,
+   "guestFrameAfter": 2039,
+   "requestUtc": "2026-12-07T19:56:14.403Z",
+   "ackUtc": "2026-12-07T19:56:14.525Z"
+  },
+  {
+   "t": 6.222,
+   "frames": 1,
+   "guestFrameBefore": 2039,
+   "guestFrameAfter": 2040,
+   "requestUtc": "2026-12-07T19:56:14.905Z",
+   "ackUtc": "2026-12-07T19:56:15.026Z"
+  },
+  {
+   "t": 6.735,
+   "frames": 1,
+   "guestFrameBefore": 2040,
+   "guestFrameAfter": 2041,
+   "requestUtc": "2026-12-07T19:56:15.418Z",
+   "ackUtc": "2026-12-07T19:56:15.535Z"
+  },
+  {
+   "t": 7.738,
+   "frames": 30,
+   "guestFrameBefore": 2041,
+   "guestFrameAfter": 2071,
+   "requestUtc": "2026-12-07T19:56:16.421Z",
+   "ackUtc": "2026-12-07T19:56:17.357Z"
+  }
+ ],
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.184,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.184,
+   "t1": 1.3,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.3,
+   "t1": 1.695,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.695,
+   "t1": 1.811,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.811,
+   "t1": 2.193,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.193,
+   "t1": 2.311,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.311,
+   "t1": 2.713,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.713,
+   "t1": 2.831,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.831,
+   "t1": 3.197,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.197,
+   "t1": 3.32,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.32,
+   "t1": 3.696,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.696,
+   "t1": 3.814,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.814,
+   "t1": 4.2,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.2,
+   "t1": 4.317,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.317,
+   "t1": 4.705,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.705,
+   "t1": 4.819,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.819,
+   "t1": 5.233,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.233,
+   "t1": 5.349,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.349,
+   "t1": 5.72,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.72,
+   "t1": 5.842,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.842,
+   "t1": 6.222,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.222,
+   "t1": 6.343,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.343,
+   "t1": 6.735,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.735,
+   "t1": 6.852,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.852,
+   "t1": 7.738,
+   "state": "frozen"
+  },
+  {
+   "t0": 7.738,
+   "t1": 8.674,
+   "state": "stepping",
+   "frames": 30
+  },
+  {
+   "t0": 8.674,
+   "t1": 9.867,
+   "state": "frozen"
+  }
+ ],
+ "videoStepCheck": {
+  "stepsIssued": 13,
+  "singleStepsIssued": 12,
+  "singleStepsWithImageChange": 12,
+  "imageChangesTotal": 42,
+  "imageChangesBeforeFirstStep": 0,
+  "changesLaterThanSettle": 0,
+  "identicalBetweenSteps": true,
+  "settleToleranceMs": 150.0,
+  "perStep": [
+   {
+    "tag": "single-1",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 83.0,
+    "lastChangeMsAfterAck": -33.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 26
+   },
+   {
+    "tag": "single-2",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 122.0,
+    "lastChangeMsAfterAck": 6.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 23
+   },
+   {
+    "tag": "single-3",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 107.3,
+    "lastChangeMsAfterAck": -10.7,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 25
+   },
+   {
+    "tag": "single-4",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 104.0,
+    "lastChangeMsAfterAck": -14.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 23
+   },
+   {
+    "tag": "single-5",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 103.3,
+    "lastChangeMsAfterAck": -19.7,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 24
+   },
+   {
+    "tag": "single-6",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 104.3,
+    "lastChangeMsAfterAck": -13.7,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 24
+   },
+   {
+    "tag": "single-7",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 83.7,
+    "lastChangeMsAfterAck": -33.3,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 26
+   },
+   {
+    "tag": "single-8",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 112.0,
+    "lastChangeMsAfterAck": -2.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 25
+   },
+   {
+    "tag": "single-9",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 117.3,
+    "lastChangeMsAfterAck": 1.3,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 23
+   },
+   {
+    "tag": "single-10",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 97.0,
+    "lastChangeMsAfterAck": -25.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 25
+   },
+   {
+    "tag": "single-11",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 95.0,
+    "lastChangeMsAfterAck": -26.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 26
+   },
+   {
+    "tag": "single-12",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 98.7,
+    "lastChangeMsAfterAck": -18.3,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 55
+   },
+   {
+    "tag": "step-30",
+    "frames": 30,
+    "imageChanges": 30,
+    "firstChangeMsAfterRequest": 129.0,
+    "lastChangeMsAfterAck": 9.7,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 72
+   }
+  ],
+  "wholeWindowChanges": 59,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=1050:618:1:44"
+ },
+ "caption": "Gravação real e contínua da janela do PCSX2 rodando o Demo Disc de PS2, com o jogo congelado por uma pausa real do emucap. Aos 1,2 s começam 12 comandos step reais, um a cada ~0,5 s: cada um avança exatamente 1 quadro do jogo (contador 2029 → 2041) e o cubo gira um pouco e para. Aos 7,7 s um step de 30 quadros (2041 → 2071) gira o cubo de uma vez; depois fica parado até o fim (9,9 s). Entre os steps a área do jogo não muda. O texto 'Update FPS' é do próprio jogo; a barra de baixo e o aviso 'Paused' são do PCSX2.",
+ "captionEn": "Real continuous recording of the PCSX2 window running the PS2 Demo Disc, with the game frozen by a real emucap pause. From 1.2 s, 12 real step commands, one every ~0.5 s: each advances exactly 1 game frame (counter 2029 → 2041) and the cube turns a little and stops. At 7.7 s one 30-frame step (2041 → 2071) turns the cube at once; it then stays still to the end (9.9 s). Between steps the game area does not change. The 'Update FPS' text is drawn by the game itself; the bottom bar and the 'Paused' marker belong to PCSX2.",
+ "captionEs": "Grabación real y continua de la ventana de PCSX2 ejecutando el Demo Disc de PS2, con el juego congelado por una pausa real de emucap. Desde 1,2 s, 12 comandos step reales, uno cada ~0,5 s: cada uno avanza exactamente 1 cuadro del juego (contador 2029 → 2041) y el cubo gira un poco y se detiene. A los 7,7 s un step de 30 cuadros (2041 → 2071) gira el cubo de una vez; luego queda quieto hasta el final (9,9 s). Entre steps el área del juego no cambia. El texto 'Update FPS' lo dibuja el propio juego; la barra inferior y el aviso 'Paused' son de PCSX2.",
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x400011 \"pcsx2-qt\": (\"pcsx2-qt\" \"pcsx2-qt\")  1050x619+0+22  +435+297",
+   "frame": "0x200175 (has no name): ()  1052x693+434+253  +434+253",
+   "decorated": true,
+   "x": 434,
+   "y": 253,
+   "w": 1052,
+   "h": 692,
+   "client_rel": {
+    "x": 1,
+    "y": 44,
+    "w": 1050,
+    "h": 619
+   }
+  },
+  "display": ":3"
+ },
+ "preRecordObservation": {
+  "label": "pre-record",
+  "host_ms": 1796673368206,
+  "state": "frozen",
+  "frame": 2029,
+  "registers_sha256": "2c38f5384d8e82019933af978c16ec7a8082493fe50b220f98a83ebdfa4ce3b3",
+  "ram": {
+   "ee.bin": {
+    "sha256": "6c019ad7bdf13a870f272affb4109ded79b6b0df8fa72cd1b7a6759c2337bcec",
+    "bytes": 33554432
+   }
+  },
+  "status_fields": {},
+  "state_after": "frozen",
+  "frame_after": 2029,
+  "dumped_files": [
+   "ee.bin",
+   "regions.json",
+   "state.json"
+  ]
+ },
+ "postRecordObservation": {
+  "label": "post-record",
+  "host_ms": 1796673379528,
+  "state": "frozen",
+  "frame": 2071,
+  "registers_sha256": "6c33a5145365c7b2d6a81af69d939924b0cf3d058eea289bc440f1e1138b06a8",
+  "ram": {
+   "ee.bin": {
+    "sha256": "07ec16415a3cafd7090dbbc85fbc02b778a686da912d8b05ce273dc81dc11d52",
+    "bytes": 33554432
+   }
+  },
+  "status_fields": {},
+  "state_after": "frozen",
+  "frame_after": 2071,
+  "dumped_files": [
+   "ee.bin",
+   "regions.json",
+   "state.json"
+  ]
+ },
+ "guestFramesAdvancedTotal": 42,
+ "platform": "ps2",
+ "adapter": "pcsx2 (emucap PINE bridge)",
+ "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
+ "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
+ "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses",
+ "notes": [
+  "PCSX2 Qt window (launch display:true) with openbox decorations on a private Xvfb display; the qualification used the same pcsx2-qt binary headless (-nogui).",
+  "A PCSX2 host dialog about the missing audio device (cubeb) was dismissed with one click before recording; audio is null output.",
+  "The emucap bridge in this clip includes today's uncommitted fix: step while the guest runs is now rejected with bad_state instead of retiring native control (frame-step-fixes.diff). The pause clip used the earlier bridge.",
+  "The 'Update FPS / Render FPS' text is drawn by the Demo Disc itself; PCSX2's own status bar and its 'Paused' marker are emulator chrome. The game-area check never changed between steps; the whole window changed 59 times vs 42 in the game area because of that chrome."
+ ],
+ "contentName": "current-rendering.iso",
+ "clipSha256": "01f9540622667497f2c5d104836684f5c5039acb6f885df39416c53342e46b17",
+ "clipH264Sha256": "d47beb932f0441ac129a568ab63fc855f3bcb490ae8e3820da3c5409c3aa5d74",
+ "bytes": 99678,
+ "fallbackBytes": 66940,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1094,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "592"
+    }
+   ],
+   "format": {
+    "duration": "9.866667",
+    "size": "99678"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1094,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "592"
+    }
+   ],
+   "format": {
+    "duration": "9.866667",
+    "size": "66940"
+   }
+  },
+  "filter": "trim=start=0.366666:end=10.250000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     99678
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     66940
+    ]
+   ]
+  }
+ }
+}

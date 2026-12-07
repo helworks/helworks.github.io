@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:55:31.443Z",
+  "updatedAt": "2026-12-07T19:57:59.965Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -570,11 +570,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 52/52 comprobaciones en 2 ejecuciones. Pausa confirmada, estado congelado (contador de fotogramas, registros y RAM completa idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. No observado: RAM del IOP, VRAM del GS y memoria de las VU."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
-          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
-          "source": "emucap/src/pcsx2_bridge.rs:70-98",
-          "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión."
+          "status": "verified",
+          "scope": "Avanço quadro a quadro (step) testado no Demo Disc real de PS2 (PCSX2) pelo caminho real do emucap, no boot, no menu principal e na cena de renderização. Em cada momento: step de 1, 2, 10 e 60 quadros avança o contador exatamente esse número, o jogo fica congelado depois (registradores do EE e os 32 MiB de RAM do EE iguais em observações espaçadas no tempo) e nada avança escondido. A partir do mesmo estado salvo, 10 steps de 1 e um step de 10 dão exatamente o mesmo estado, repetidamente. Step 0, negativo ou absurdo é recusado sem avançar; step com o jogo rodando é recusado (bad_state); step de 600 é exato; step, resume e pause funcionam em sequência. Ressalvas: o step com o jogo rodando derrubava a sessão inteira; isso foi corrigido hoje no bridge (ainda não publicado) e o teste usa o bridge corrigido; depois da recusa o emucap deixa o jogo pausado; só a RAM e os registradores do EE são observáveis (IOP, GS e VU não); não há leitura do lado do jogo para testar botão segurado durante steps.",
+          "scopeEn": "Frame stepping (step) tested on the real PS2 Demo Disc (PCSX2) through the real emucap path, at boot, in the main menu and in the rendering scene. At each: steps of 1, 2, 10 and 60 frames move the counter by exactly that number, the game is frozen afterwards (EE registers and the 32 MiB EE RAM identical across observations spread over time) and nothing advances in hidden ways. From one saved state, 10 single steps and one step of 10 give exactly the same state, repeatedly. Step 0, negative or absurd counts are refused without advancing; a step while the game runs is refused (bad_state); a 600-frame step is exact; step, resume and pause work in sequence. Caveats: a step while the game ran used to kill the whole session; that was fixed today in the bridge (not yet published) and the test uses the fixed bridge; after the refusal emucap leaves the game paused; only EE RAM and registers are observable (not IOP, GS or VU); there is no game-side readback to test a button held during steps.",
+          "source": "data/proof/frameStep/ps2/receipt.json",
+          "scopeEs": "El avance cuadro a cuadro (step) se probó en el Demo Disc real de PS2 (PCSX2) por el camino real de emucap, en el arranque, en el menú principal y en la escena de renderizado. En cada momento: steps de 1, 2, 10 y 60 cuadros mueven el contador exactamente ese número, el juego queda congelado después (registros del EE y los 32 MiB de RAM del EE iguales en observaciones separadas en el tiempo) y nada avanza a escondidas. Desde un mismo estado guardado, 10 steps de 1 y un step de 10 dan exactamente el mismo estado, de forma repetida. Step 0, negativo o absurdo se rechaza sin avanzar; un step con el juego corriendo se rechaza (bad_state); un step de 600 es exacto; step, resume y pause funcionan en secuencia. Salvedades: un step con el juego corriendo tumbaba toda la sesión; se corrigió hoy en el bridge (aún no publicado) y la prueba usa el bridge corregido; tras el rechazo emucap deja el juego pausado; solo la RAM y los registros del EE son observables (no IOP, GS ni VU); no hay lectura del lado del juego para probar un botón mantenido durante los steps.",
+          "before": {
+            "status": "supported",
+            "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+            "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+            "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión.",
+            "source": "emucap/src/pcsx2_bridge.rs:70-98"
+          }
         },
         "input": {
           "status": "supported",
