@@ -28,7 +28,7 @@ window.HELWORKS_ES = {
   "Plataformas": "Plataformas",
   "PLATAFORMAS": "PLATAFORMAS",
   "O score": "Puntuación",
-  "Status por plataforma": "Estado por plataforma",
+  "Status por plataforma": "Estado por plataforma", "Galeria": "Galería",
   "Testes, desempenho e problemas conhecidos.": "Pruebas, rendimiento y problemas conocidos.",
   "Ver resultados": "Ver resultados",
   "PRÉVIA · 07 DEZ 2026": "VISTA PREVIA · 07 DIC 2026",

@@ -3,7 +3,8 @@ html body a[href]{display:inline-flex;align-items:center;justify-content:center;
 html body a[href]:is(:link,:visited,:hover,:active,:focus-visible){color:var(--text);background:var(--panel);text-decoration:none;filter:none}
 html body a[href]:hover,html body a[href][aria-current=page]{background:var(--soft);border-color:var(--muted)}
 html body a[href]:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
-html body a.brand[href]{padding:6px 10px;justify-content:flex-start}
+html body a.brand[href]{padding:6px 10px;justify-content:flex-start;border:0}
+html body a.brand[href]:is(:link,:visited,:hover,:active,:focus-visible){background:transparent}
 html body a.capture-preview-link[href]{display:block;padding:0;text-align:left}
 html body a[href] .capture-preview-label{color:inherit}
 body .harness-more{min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;color:var(--text);background:var(--panel);text-decoration:none}
