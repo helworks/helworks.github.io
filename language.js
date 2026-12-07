@@ -36,9 +36,11 @@
  'Menu macOS':'macOS menu','300 frames, 321 draw calls, 44 IDs autorados, teclado e controle virtual SDL.':'300 frames, 321 draw calls, 44 authored IDs, keyboard and SDL virtual controller.','14 cenas macOS':'14 macOS scenes','Dez cenas GPU e quatro tracers; cada tracer completou 1.200 frames e uma amostra por pixel sem valores não finitos.':'Ten GPU scenes and four tracers; each tracer completed 1,200 frames and one sample per pixel without non-finite values.','Retorno ao menu':'Return to menu','28/28 caminhos via Escape e controle virtual East, com draws reais antes da entrada.':'28/28 paths using Escape and virtual controller East, with actual draws before input.','Pipeline empacotou 15 cenas para device/simulador; sem execução comprovada.':'The pipeline packaged 15 scenes for device/simulator; execution is unproven.',
  'DemoDisc WebGPU — execução e evidências':'DemoDisc WebGPU — execution and evidence','HelEngine README e relatório local sprite-cache-profile.json consultado':'HelEngine README and reviewed local sprite-cache-profile.json report'
  };
+ const spanish=window.HELWORKS_ES||{};
+ const flagES='<svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="2" fill="#aa151b"/><path d="M0 5h28v10H0z" fill="#f1bf00"/></svg>';
  const flagBR='<svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="2" fill="#168641"/><path d="M14 2 26 10 14 18 2 10Z" fill="#ffdf43"/><circle cx="14" cy="10" r="5" fill="#173d89"/><path d="M9.3 8.7q5-1 9.4 3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>';
  const flagEN='<svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="2" fill="#18346b"/><path d="m0 0 28 20M28 0 0 20" stroke="#fff" stroke-width="5"/><path d="m0 0 28 20M28 0 0 20" stroke="#c83242" stroke-width="2"/><path d="M14 0v20M0 10h28" stroke="#fff" stroke-width="7"/><path d="M14 0v20M0 10h28" stroke="#c83242" stroke-width="4"/></svg>';
- const switcher=document.createElement('div');switcher.className='language-switch';switcher.dataset.noTranslate='';switcher.innerHTML=`<button type="button" id="language-trigger" aria-expanded="false" aria-controls="language-options">${flagBR}<span>PT</span></button><div id="language-options" class="language-options" hidden><button type="button" data-lang="pt-BR" lang="pt-BR">${flagBR}<span>Português</span></button><button type="button" data-lang="en" lang="en">${flagEN}<span>English</span></button></div>`;document.querySelector('#theme').before(switcher);
+ const switcher=document.createElement('div');switcher.className='language-switch';switcher.dataset.noTranslate='';switcher.innerHTML=`<button type="button" id="language-trigger" aria-expanded="false" aria-controls="language-options">${flagBR}<span>PT</span></button><div id="language-options" class="language-options" hidden><button type="button" data-lang="pt-BR" lang="pt-BR">${flagBR}<span>Português</span></button><button type="button" data-lang="en" lang="en">${flagEN}<span>English</span></button><button type="button" data-lang="es" lang="es">${flagES}<span>Español</span></button></div>`;document.querySelector('#theme').before(switcher);
  const trigger=switcher.querySelector('#language-trigger'),options=switcher.querySelector('#language-options');
  function closeLanguages(focus=false){options.hidden=true;trigger.setAttribute('aria-expanded','false');if(focus)trigger.focus();}
  trigger.addEventListener('click',()=>{options.hidden=!options.hidden;trigger.setAttribute('aria-expanded',String(!options.hidden));});
@@ -46,17 +48,18 @@
  switcher.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeLanguages(true);}if((e.key==='ArrowDown'||e.key==='ArrowUp')&&e.target.matches('[data-lang]')){e.preventDefault();const buttons=[...options.querySelectorAll('button')];buttons[(buttons.indexOf(e.target)+(e.key==='ArrowDown'?1:buttons.length-1))%buttons.length].focus();}});
  document.addEventListener('click',e=>{if(!switcher.contains(e.target))closeLanguages();});
  switcher.addEventListener('focusout',()=>setTimeout(()=>{if(!switcher.contains(document.activeElement))closeLanguages();},0));
- let locale='pt-BR';try{if(localStorage.getItem('helworks-language')==='en')locale='en';}catch{}
+ let locale='pt-BR';try{const saved=localStorage.getItem('helworks-language');if(['en','es'].includes(saved))locale=saved;}catch{}
  const texts=new WeakMap(),attributes=new WeakMap();
- function english(text){
-   if(strings[text])return strings[text];
-   if(/^\d+ plataformas · \d+ com relatos vinculados$/.test(text))return text.replace('plataformas','platforms').replace('com relatos vinculados','with linked reports');
+ function translated(text){
+   const dictionary=locale==='es'?spanish:strings;
+   if(dictionary[text])return dictionary[text];
+   if(/^\d+ plataformas · \d+ com relatos vinculados$/.test(text))return locale==='es'?text.replace('com relatos vinculados','con informes vinculados'):text.replace('plataformas','platforms').replace('com relatos vinculados','with linked reports');
    if(/^Mostrar mais plataformas \(\d+ restantes\)$/.test(text))return text.replace('Mostrar mais plataformas','Show more platforms').replace('restantes','remaining');
-   if(text==='Outros · Demo Disc')return 'Other · Demo Disc';
-   if(text.startsWith('Fonte: ')&&text.endsWith('Consultada em 07/12/2026; sem nova execução do ensaio para esta página.')){const label=text.slice(7).split('. Consultada')[0];return 'Source: '+(strings[label]||label)+'. Reviewed on 7 Dec 2026; the test was not rerun for this page.';}
-   let translated=text;for(const [pt,en] of Object.entries(strings)){if(pt.length>50&&translated.includes(pt))translated=translated.replaceAll(pt,en);}return translated;
+   if(text==='Outros · Demo Disc')return locale==='es'?'Otros · Demo Disc':'Other · Demo Disc';
+   if(text.startsWith('Fonte: ')&&text.endsWith('Consultada em 07/12/2026; sem nova execução do ensaio para esta página.')){const label=text.slice(7).split('. Consultada')[0];return locale==='es'?'Fuente: '+(dictionary[label]||label)+'. Consultada el 07/12/2026; la prueba no se volvió a ejecutar para esta página.':'Source: '+(dictionary[label]||label)+'. Reviewed on 7 Dec 2026; the test was not rerun for this page.';}
+   let translated=text;for(const [pt,translation] of Object.entries(dictionary).sort((a,b)=>b[0].length-a[0].length)){if((pt.length>50||(locale==='es'&&pt.length>20&&/[.!?]$/.test(pt)))&&translated.includes(pt))translated=translated.replaceAll(pt,translation);}return translated;
  }
- function translateValue(current,record){const original=record&&current===record.last?record.original:current;const core=original.trim(),output=locale==='en'?original.replace(core,english(core)):original;return {original,last:output};}
+ function translateValue(current,record){const original=record&&current===record.last?record.original:current;const core=original.trim(),output=locale!=='pt-BR'?original.replace(core,translated(core)):original;return {original,last:output};}
  const observer=new MutationObserver(apply);
  function apply(){
    observer.disconnect();if(document.documentElement.lang!==locale)document.documentElement.lang=locale;
@@ -64,8 +67,8 @@
    while(walker.nextNode()){const n=walker.currentNode;if(!n.nodeValue.trim())continue;const record=translateValue(n.nodeValue,texts.get(n));texts.set(n,record);if(n.nodeValue!==record.last)n.nodeValue=record.last;}
    for(const el of document.querySelectorAll('[placeholder],[aria-label],[title]')){if(el.closest('[data-no-translate]'))continue;const records=attributes.get(el)||{};for(const attr of ['placeholder','aria-label','title']){if(!el.hasAttribute(attr))continue;const record=translateValue(el.getAttribute(attr),records[attr]);records[attr]=record;if(el.getAttribute(attr)!==record.last)el.setAttribute(attr,record.last);}attributes.set(el,records);}
    switcher.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===locale)));
-   trigger.innerHTML=(locale==='en'?flagEN:flagBR)+`<span>${locale==='en'?'EN':'PT'}</span>`;
-   trigger.setAttribute('aria-label',locale==='en'?'Language: English':'Idioma: Português');
+   trigger.innerHTML=({en:flagEN,es:flagES,'pt-BR':flagBR}[locale])+`<span>${{en:'EN',es:'ES','pt-BR':'PT'}[locale]}</span>`;
+   trigger.setAttribute('aria-label',{en:'Language: English',es:'Idioma: Español','pt-BR':'Idioma: Português'}[locale]);
    observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','placeholder','title']});
  }
  switcher.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(!b)return;locale=b.dataset.lang;try{localStorage.setItem('helworks-language',locale)}catch{}closeLanguages(true);apply();});apply();
