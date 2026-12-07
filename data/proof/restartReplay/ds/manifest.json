@@ -1,0 +1,413 @@
+{
+ "feature": "restartReplay",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T21:03:44.568Z",
+ "durationS": 29.417,
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.002,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.002,
+   "t1": 13.232,
+   "state": "recording",
+   "note": "input script played with exact steps and taps"
+  },
+  {
+   "t0": 13.232,
+   "t1": 14.767,
+   "state": "frozen",
+   "note": "reset at the end"
+  },
+  {
+   "t0": 14.767,
+   "t1": 15.772,
+   "state": "frozen",
+   "note": "restarted, nothing presented until the guest advances"
+  },
+  {
+   "t0": 15.772,
+   "t1": 27.995,
+   "state": "replaying"
+  },
+  {
+   "t0": 27.995,
+   "t1": 29.417,
+   "state": "frozen"
+  }
+ ],
+ "inputs": [
+  {
+   "t": 6.831,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:03:51.399Z",
+   "guestFrameAfter": 264,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 8.476,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:03:53.044Z",
+   "guestFrameAfter": 318,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 9.096,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:03:53.663Z",
+   "guestFrameAfter": 342,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 9.715,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:03:54.283Z",
+   "guestFrameAfter": 366,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 10.3,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:03:54.868Z",
+   "guestFrameAfter": 390,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 11.947,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:03:56.515Z",
+   "guestFrameAfter": 444,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 14.767,
+   "action": "reset",
+   "args": null,
+   "run": "restart",
+   "ackUtc": "2026-12-07T21:03:59.335Z",
+   "guestFrameAfter": 504,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 21.568,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:04:06.136Z",
+   "guestFrameAfter": 768,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 23.213,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:04:07.781Z",
+   "guestFrameAfter": 822,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 23.83,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:04:08.397Z",
+   "guestFrameAfter": 846,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 24.439,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:04:09.007Z",
+   "guestFrameAfter": 870,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 25.022,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:04:09.590Z",
+   "guestFrameAfter": 894,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 26.694,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:04:11.262Z",
+   "guestFrameAfter": 948,
+   "stateAfter": "frozen"
+  }
+ ],
+ "eventsSource": "every real emucap call in the recorded window (step, tap, reset) with its ack time; the status call after each ack gives the guest frame and state; all step calls are in capture.json",
+ "script": [
+  [
+   "step",
+   240
+  ],
+  [
+   "tap",
+   "down",
+   4,
+   20
+  ],
+  [
+   "step",
+   30
+  ],
+  [
+   "tap",
+   "down",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "up",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "up",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "a",
+   4,
+   20
+  ],
+  [
+   "step",
+   30
+  ],
+  [
+   "tap",
+   "a",
+   4,
+   20
+  ],
+  [
+   "step",
+   60
+  ]
+ ],
+ "pacing": "steps split into exact 2-frame steps with 0.02s between them; taps run as one call",
+ "videoCheck": {
+  "method": "framemd5 of the lossless 60 fps timeline (recording.mkv)",
+  "recordedFrames": 1766,
+  "imageChanges": 484,
+  "imageChangesWhileFrozen": [],
+  "frozenIntervalsIdentical": true,
+  "replay": {
+   "framesRecorded": 504,
+   "framesReplayed": 504,
+   "pixelIdenticalByPosition": 504,
+   "tagOffset": [
+    504
+   ],
+   "recordTags": [
+    1,
+    504
+   ],
+   "replayTags": [
+    505,
+    1008
+   ],
+   "framesPresentedByReset": 0
+  },
+  "framesPresentedByHostWhileFrozen": 0
+ },
+ "streamCheck": {
+  "frameSize": [
+   256,
+   384
+  ],
+  "framesPresentedInRecordedWindow": 1008,
+  "framesDroppedByHost": 0,
+  "framesPresentedWhileFrozen": 0
+ },
+ "capture": {
+  "method": "host frame stream (EMUCAP_FRAME_STREAM): every presented frame with its host timestamps, laid on a 60 fps wall-clock grid (each slot shows the latest presented frame); lossless intermediate",
+  "display": null
+ },
+ "captureMethod": "host frame stream (EMUCAP_FRAME_STREAM)",
+ "windowDecorations": false,
+ "clipSha256": "9027ae66863e964a1a802070420529f721e61c6da454678a7905ffcfa12706e4",
+ "clipH264Sha256": "3d9b1af6bb4cd813f9b096690d725f3d877d726f800bc6488cb4fe03f30a7dc8",
+ "recordingLosslessSha256": "443d3e1dbd1a8b598ac28983854db37dcffeb5c5b2a327b04e458642138ecc9b",
+ "bytes": 804706,
+ "fallbackBytes": 740396,
+ "encode": {
+  "filter": "fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     804706
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     740396
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 480,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "1766"
+     }
+    ],
+    "format": {
+     "duration": "29.433333",
+     "size": "804706"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 480,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "1766"
+     }
+    ],
+    "format": {
+     "duration": "29.433333",
+     "size": "740396"
+    }
+   }
+  }
+ },
+ "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
+ "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
+ "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+ "platform": "ds",
+ "adapter": "melonds (emucap-melonds-host, rebuilt with the rejected-load fix and the frame stream)",
+ "contentName": "helengine_ds-nullguard.nds (the nullguard-patched Demo Disc from harness/continuation/ds-menu-fix)",
+ "scene": "Boot to the main menu, menu navigation (Down, Down, Up, Up), A into the Rendering submenu, A into Cube Test (a static grey square on DS).",
+ "caption": "Gravação real e contínua da imagem do melonDS (host emucap sem janela, duas telas) com o Demo Disc nullguard. De 1,0 s a 13,2 s a primeira execução: o jogo liga, chega ao menu e recebe toques reais via emucap (baixo aos 6,8 s, baixo, cima, cima, A no submenu aos 10,3 s e A no Cube Test aos 11,9 s). Aos 14,8 s um reset real reinicia o console e, de 15,8 s a 28,0 s, o mesmo roteiro de entradas é repetido: os 504 quadros mostrados são idênticos pixel a pixel aos da primeira vez. Para dar para ver, os avanços longos foram feitos em passos exatos de 2 quadros com pequenas pausas; cada toque avança 24 quadros de uma vez, por isso o menu pula. O contador de quadros do emucap continua contando depois do reset (504 a 1008), mas registradores e memória voltam ao início. Este host foi recompilado hoje (correção de load rejeitado e fluxo de quadros); não é o binário qualificado para pausa.",
+ "captionEn": "Real continuous recording of the melonDS picture (windowless emucap host, both screens) with the nullguard Demo Disc. From 1.0 s to 13.2 s the first run: the game boots, reaches the menu and gets real inputs through emucap (Down at 6.8 s, Down, Up, Up, A into the submenu at 10.3 s and A into Cube Test at 11.9 s). At 14.8 s a real reset restarts the console and, from 15.8 s to 28.0 s, the same input script is played again: the 504 frames shown are pixel-identical to the first time. To keep it watchable, long advances were made as exact 2-frame steps with short pauses; each tap advances 24 frames at once, so the menu jumps. emucap's frame counter keeps counting after the reset (504 to 1008), but registers and memory go back to the start. This host was rebuilt today (rejected-load fix and frame stream); it is not the binary qualified for pause.",
+ "captionEs": "Grabación real y continua de la imagen de melonDS (host emucap sin ventana, dos pantallas) con el Demo Disc nullguard. De 1,0 s a 13,2 s la primera ejecución: el juego arranca, llega al menú y recibe entradas reales vía emucap (abajo a los 6,8 s, abajo, arriba, arriba, A al submenú a los 10,3 s y A al Cube Test a los 11,9 s). A los 14,8 s un reset real reinicia la consola y, de 15,8 s a 28,0 s, se repite el mismo guion de entradas: los 504 cuadros mostrados son idénticos píxel a píxel a los de la primera vez. Para que se pueda ver, los avances largos se hicieron en pasos exactos de 2 cuadros con pausas cortas; cada toque avanza 24 cuadros de una vez, por eso el menú salta. El contador de cuadros de emucap sigue contando después del reset (504 a 1008), pero registros y memoria vuelven al inicio. Este host se recompiló hoy (corrección de load rechazado y flujo de cuadros); no es el binario calificado para pausa.",
+ "qualification": "docs/cpu-tracing-replay-20261207/ds/receipt.json (sha256 f2649340fc9bae85cdc611a19da6a3f66f7f216285ee833457b02f33ae905948): 9/9 scored checks with this binary",
+ "build": {
+  "host": {
+   "path": "/tmp/helworks-saveload-20261207/ds/hostfix/work/build/emucap-melonds-host",
+   "sha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf"
+  },
+  "launchOverride": "EMUCAP_MELONDS_BIN=<host.path>, EMUCAP_FRAME_STREAM=<run>/frames.efs, launch(system=nds, nds_backend=melonds, start_frozen=true)"
+ },
+ "notes": [
+  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While frozen the host presents nothing, so the last frame repeats.",
+  "No screenshot calls inside the recorded window. melonDS offers no execution_speed control, so pacing comes from splitting steps, not from an emulator speed limit."
+ ]
+}

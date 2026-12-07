@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:00:58.148Z",
+  "updatedAt": "2026-12-07T21:05:43.459Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1059,7 +1059,7 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 50/50 comprobaciones. Pausa confirmada y estado congelado (registros, 8 MiB de RDRAM, contadores y estado del RSP idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. En esta ronda se corrigió un defecto: la respuesta de la pausa (y la del avance por fotograma) informaba un PC antiguo. La corrección está integrada en emucap, y la pausa se recalificó con el binario nuevo: 50/50."
         },
         "frameStep": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Step quadro a quadro no Demo Disc real (mupen64plus), no boot, no menu e numa cena: step de 1, 2, 10, 60 e 600 quadros avança o contador exatamente esse número e o jogo fica congelado depois (registradores e os 8 MiB de RAM iguais em observações espaçadas). 10 steps de 1 e um step de 10 a partir do mesmo estado salvo chegam ao mesmo estado. Contagens inválidas são recusadas; step com o jogo rodando é recusado e o emucap deixa o jogo pausado. Um botão segurado por 5 quadros chega ao jogo nos 5 quadros exatos. Observações: o Demo Disc desenha uma imagem nova a cada 2 quadros no N64; os contadores de quadro do emucap não voltam ao carregar um estado; binário do host com a correção de save (pause e frames re-verificados nele: 50/50 e 84/84).",
           "scopeEn": "Frame stepping on the real Demo Disc (mupen64plus) at boot, in the menu and in a scene: steps of 1, 2, 10, 60 and 600 frames advance the frame counter by exactly that number and the game stays frozen afterwards (registers and all 8 MiB of RAM identical across spaced observations). 10 single steps and one step of 10 from the same saved state reach the same state. Invalid counts are rejected; a step while the game runs is rejected and emucap leaves the game paused. A button held for 5 frames reaches the game in exactly those 5 frames. Notes: the Demo Disc draws a new image every 2 frames on N64; emucap's frame counters are not rewound by loading a state; host binary includes the save fix (pause and frames re-checked on it: 50/50 and 84/84).",
           "source": "data/proof/frameStep/n64/receipt.json",
@@ -1234,11 +1234,18 @@
           }
         },
         "restartReplay": {
-          "status": "unsupported",
-          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
-          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
-          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928",
-          "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas."
+          "status": "footage",
+          "scope": "Reinício + replay no Demo Disc real (GameCube, Dolphin): uma sequência de entradas (entrar no menu até a cena 1. Cube Test, segurar esquerda 30 quadros para girar a câmera, ligar/desligar a luz) foi gravada a partir de uma partida controlada, o emulador foi fechado e aberto de novo, e o replay chegou exatamente ao mesmo estado nos 5 pontos de verificação (boot, menu, três pontos na cena): contador de quadros, registradores, as duas regiões de RAM (88 MiB) e a imagem final. Tirar a entrada da câmera faz o resultado divergir exatamente a partir do ponto seguinte, o que mostra que as entradas chegam ao jogo, e a comparação aponta onde. Observações: o replay é a partida controlada do emucap mais a sequência de steps e toques; a divergência é detectada comparando os pontos de verificação; Dolphin em single-core.",
+          "scopeEn": "Restart + replay on the real Demo Disc (GameCube, Dolphin): an input sequence (enter the menu into 1. Cube Test, hold left for 30 frames to turn the camera, toggle the light) was recorded from a controlled start, the emulator was closed and started again, and the replay reached exactly the same state at all 5 checkpoints (boot, menu, three points in the scene): frame counter, registers, both RAM regions (88 MiB) and the final picture. Dropping the camera input makes the result diverge exactly from the next checkpoint on, which shows the inputs reach the game, and the comparison says where. Notes: the replay is emucap's controlled start plus the sequence of steps and taps; divergence is detected by comparing the checkpoints; Dolphin single-core.",
+          "source": "data/proof/restartReplay/gamecube/receipt.json",
+          "scopeEs": "Reinicio + replay en el Demo Disc real (GameCube, Dolphin): una secuencia de entradas (entrar en el menú hasta la escena 1. Cube Test, mantener izquierda 30 cuadros para girar la cámara, encender/apagar la luz) se grabó desde un arranque controlado, se cerró y se abrió de nuevo el emulador, y el replay llegó exactamente al mismo estado en los 5 puntos de control (arranque, menú, tres puntos en la escena): contador de cuadros, registros, las dos regiones de RAM (88 MiB) y la imagen final. Quitar la entrada de la cámara hace que el resultado diverja exactamente desde el punto siguiente, lo que muestra que las entradas llegan al juego, y la comparación indica dónde. Notas: el replay es el arranque controlado de emucap más la secuencia de steps y pulsaciones; la divergencia se detecta comparando los puntos de control; Dolphin en single-core.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+            "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+            "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
+            "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+          }
         },
         "crossProcessRestore": {
           "status": "unverified",
@@ -1353,11 +1360,18 @@
           }
         },
         "restartReplay": {
-          "status": "unsupported",
-          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
-          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
-          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928",
-          "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas."
+          "status": "footage",
+          "scope": "Reinício + replay no Demo Disc real (Wii, Dolphin): uma sequência de entradas (entrar no menu até a cena 1. Cube Test, segurar esquerda 30 quadros para girar a câmera, ligar/desligar a luz) foi gravada a partir de uma partida controlada, o emulador foi fechado e aberto de novo, e o replay chegou exatamente ao mesmo estado nos 5 pontos de verificação (boot, menu, três pontos na cena): contador de quadros, registradores, as duas regiões de RAM (88 MiB) e a imagem final. Tirar a entrada da câmera faz o resultado divergir exatamente a partir do ponto seguinte, o que mostra que as entradas chegam ao jogo, e a comparação aponta onde. Observações: o replay é a partida controlada do emucap mais a sequência de steps e toques; a divergência é detectada comparando os pontos de verificação; Dolphin em single-core.",
+          "scopeEn": "Restart + replay on the real Demo Disc (Wii, Dolphin): an input sequence (enter the menu into 1. Cube Test, hold left for 30 frames to turn the camera, toggle the light) was recorded from a controlled start, the emulator was closed and started again, and the replay reached exactly the same state at all 5 checkpoints (boot, menu, three points in the scene): frame counter, registers, both RAM regions (88 MiB) and the final picture. Dropping the camera input makes the result diverge exactly from the next checkpoint on, which shows the inputs reach the game, and the comparison says where. Notes: the replay is emucap's controlled start plus the sequence of steps and taps; divergence is detected by comparing the checkpoints; Dolphin single-core.",
+          "source": "data/proof/restartReplay/wii/receipt.json",
+          "scopeEs": "Reinicio + replay en el Demo Disc real (Wii, Dolphin): una secuencia de entradas (entrar en el menú hasta la escena 1. Cube Test, mantener izquierda 30 cuadros para girar la cámara, encender/apagar la luz) se grabó desde un arranque controlado, se cerró y se abrió de nuevo el emulador, y el replay llegó exactamente al mismo estado en los 5 puntos de control (arranque, menú, tres puntos en la escena): contador de cuadros, registros, las dos regiones de RAM (88 MiB) y la imagen final. Quitar la entrada de la cámara hace que el resultado diverja exactamente desde el punto siguiente, lo que muestra que las entradas llegan al juego, y la comparación indica dónde. Notas: el replay es el arranque controlado de emucap más la secuencia de steps y pulsaciones; la divergencia se detecta comparando los puntos de control; Dolphin en single-core.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+            "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+            "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
+            "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+          }
         },
         "crossProcessRestore": {
           "status": "unverified",
@@ -1705,11 +1719,18 @@
           }
         },
         "restartReplay": {
-          "status": "unsupported",
-          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
-          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
-          "source": "emucap/src/nds_bridge.rs:81-109",
-          "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas."
+          "status": "verified",
+          "scope": "Reiniciar e repetir no melonDS com o Demo Disc nullguard, pelo caminho real do emucap. Uma execução gravada liga o jogo, chega ao menu, navega (baixo, baixo, cima, cima), entra no submenu e na cena Cube Test, com 11 pontos de controle (registradores do ARM9 e do ARM7, toda a memória e a imagem). Depois de um reset o mesmo roteiro dá exatamente o mesmo estado em todos os pontos, e numa execução nova do zero também, incluindo o número do quadro. As entradas chegam ao jogo: sem elas o estado diverge a partir do primeiro toque. Uma repetição com um toque trocado é apontada como divergente exatamente no ponto da troca. A repetição própria do emucap (verify_determinism, a partir do reset, 3 vezes) diz reproduzível para estado, memória e imagem. Avisos: depois do reset o número do quadro do emucap continua contando para frente; registradores e memória voltam ao início (isso está no código comum, proposta de correção enviada). A memória da verificação própria do emucap cobre 64 KiB; as verificações completas cobrem toda a memória. O host usado foi recompilado hoje, não é o binário da pausa.",
+          "scopeEn": "Restart and replay on melonDS with the nullguard Demo Disc, through the real emucap path. A recorded run boots the game, reaches the menu, navigates (Down, Down, Up, Up), enters the submenu and the Cube Test scene, with 11 checkpoints (ARM9 and ARM7 registers, all memory and the picture). After a reset the same script gives exactly the same state at every checkpoint, and so does a fresh launch from scratch, including the frame number. The inputs reach the game: without them the state diverges from the first tap on. A replay with one tap changed is reported divergent exactly at the point of the change. emucap's own replay (verify_determinism, from reset, 3 times) reports reproducible for state, memory and picture. Caveats: after a reset emucap's frame number keeps counting forward; registers and memory go back to the start (this is in the shared code, fix proposed). The memory in emucap's own check covers 64 KiB; the full checks cover all memory. The host used was rebuilt today, not the pause binary.",
+          "source": "data/proof/restartReplay/ds/receipt.json",
+          "scopeEs": "Reiniciar y repetir en melonDS con el Demo Disc nullguard, por la ruta real de emucap. Una ejecución grabada arranca el juego, llega al menú, navega (abajo, abajo, arriba, arriba), entra al submenú y a la escena Cube Test, con 11 puntos de control (registros del ARM9 y del ARM7, toda la memoria y la imagen). Después de un reset el mismo guion da exactamente el mismo estado en todos los puntos, y una ejecución nueva desde cero también, incluido el número de cuadro. Las entradas llegan al juego: sin ellas el estado diverge desde el primer toque. Una repetición con un toque cambiado se marca como divergente exactamente en el punto del cambio. La repetición propia de emucap (verify_determinism, desde el reset, 3 veces) dice reproducible para estado, memoria e imagen. Avisos: después del reset el número de cuadro de emucap sigue contando hacia adelante; registros y memoria vuelven al inicio (esto está en el código común, corrección propuesta). La memoria de la verificación propia de emucap cubre 64 KiB; las verificaciones completas cubren toda la memoria. El host usado se recompiló hoy, no es el binario de la pausa.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+            "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+            "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
+            "source": "emucap/src/nds_bridge.rs:81-109"
+          }
         },
         "crossProcessRestore": {
           "status": "unverified",
