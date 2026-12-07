@@ -1,0 +1,11 @@
+{
+  "platform": "psvita",
+  "feature": "pause",
+  "passed": 28,
+  "total": 28,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações. Pausa confirmada e estado congelado (todas as páginas de RAM alocadas, contexto de todas as threads, relógio virtual e imagem idênticos em 5 observações por pausa) em boot, menu e submenu; resume volta a avançar. O pacote qualificado só tem o menu, então a pausa dentro de cena foi feita no pacote de rendering, também 28/28. Vale para os binários e perfis testados.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks. Pause acknowledged and state frozen (every allocated RAM page, all thread contexts, the virtual clock and the image identical across 5 observations per pause) at boot, menu and submenu; resume makes progress again. The qualified package only contains the menu, so the in-scene pause was run on the rendering package, also 28/28. Holds for the tested binaries and profiles.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado (todas las páginas de RAM asignadas, contexto de todos los hilos, reloj virtual e imagen idénticos en 5 observaciones por pausa) en el arranque, el menú y el submenú; al reanudar vuelve a avanzar. El paquete calificado solo contiene el menú, así que la pausa dentro de una escena se hizo en el paquete de rendering, también 28/28. Vale para los binarios y perfiles probados.",
+  "fullReceiptSha256": "30149f0f9bd2b8b14c305bd10e6eff6648d0f57718ed85698fc8fdc157111238"
+}

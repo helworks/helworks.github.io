@@ -1,0 +1,11 @@
+{
+  "platform": "webgpu",
+  "feature": "pause",
+  "passed": 41,
+  "total": 41,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc em Chrome headless: 41/41 verificações. Pausa pelo protocolo DevTools (Debugger.pause), não por comando da engine. Congelados: todo o JS e WASM da página, o loop de frames, timers e input; a memória WASM completa (42,6 MB), o contador de frames e as poses ficaram idênticos em boot, menu e cena. Não congelados: o processo de GPU e o relógio de parede. Áudio não foi testado.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc in headless Chrome: 41/41 checks. Pause through the DevTools protocol (Debugger.pause), not an engine command. Frozen: all page JS and WASM, the frame loop, timers and input; the full WASM memory (42.6 MB), frame counter and poses were identical at boot, menu and in a scene. Not frozen: the GPU process and wall clock. Audio was not tested.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc en Chrome headless: 41/41 comprobaciones. Pausa mediante el protocolo DevTools (Debugger.pause), no con un comando del motor. Congelados: todo el JS y WASM de la página, el bucle de fotogramas, temporizadores y entrada; la memoria WASM completa (42,6 MB), el contador de fotogramas y las poses fueron idénticos en el arranque, el menú y una escena. No congelados: el proceso de GPU y el reloj de pared. El audio no se probó.",
+  "fullReceiptSha256": "2474bd410be667c4ffd42e66a7c64c037dba4b498735f35d79ca89d4bbcb022b"
+}

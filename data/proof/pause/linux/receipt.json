@@ -1,0 +1,11 @@
+{
+  "platform": "linux",
+  "feature": "pause",
+  "passed": 39,
+  "total": 39,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 39/39 verificações. Pausa por debugger externo (gdb), confirmada só quando todas as threads do processo estão paradas. Estado congelado em boot, menu principal e cena: registradores e tempos de CPU de todas as threads, toda a memória privada gravável e o contador de frames idênticos em 5 observações por pausa, incluindo as threads do driver de vídeo dentro do processo; resume volta a avançar. Não congelados: o servidor de janelas, o driver no kernel, a GPU e o relógio do sistema. Só o perfil Debug foi testado; o pacote omite as cenas de física e tilt.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 39/39 checks. Pause through an external debugger (gdb), acknowledged only when every thread of the process is stopped. State frozen at boot, main menu and in a scene: registers and CPU times of every thread, all writable private memory and the frame counter identical across 5 observations per pause, including the video driver's threads inside the process; resume makes progress again. Not frozen: the window server, the kernel driver, the GPU and the system clock. Only the Debug profile was tested; the package omits the physics and tilt scenes.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 39/39 comprobaciones. Pausa mediante un depurador externo (gdb), confirmada solo cuando todos los hilos del proceso están detenidos. Estado congelado en el arranque, el menú principal y una escena: registros y tiempos de CPU de todos los hilos, toda la memoria privada escribible y el contador de fotogramas idénticos en 5 observaciones por pausa, incluidos los hilos del controlador de vídeo dentro del proceso; al reanudar vuelve a avanzar. No congelados: el servidor de ventanas, el controlador en el kernel, la GPU y el reloj del sistema. Solo se probó el perfil Debug; el paquete omite las escenas de física y tilt.",
+  "fullReceiptSha256": "c0370eeca642ecf23b718ff2a2390383dbc722dddf41f5e0db600bdd5c1587d6"
+}

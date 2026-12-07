@@ -1,0 +1,41 @@
+name: Unlock tracker cells
+
+# Runs when proof material lands and every 15 minutes as a safety net.
+# GitHub may delay or skip scheduled runs under load; the push trigger is the fast path.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/proof/**'
+      - 'tools/unlock.mjs'
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: unlock
+  cancel-in-progress: false
+
+jobs:
+  unlock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check delivered material
+        run: node tools/unlock.mjs
+      - name: Publish
+        run: |
+          if git diff --quiet -- data/harnesses.json; then
+            echo "Nothing to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Update tracker from delivered proof material" -- data/harnesses.json
+          git push origin HEAD:main HEAD:gh-pages

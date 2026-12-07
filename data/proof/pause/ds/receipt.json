@@ -1,0 +1,11 @@
+{
+  "platform": "ds",
+  "feature": "pause",
+  "passed": 33,
+  "total": 33,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc com o backend melonDS: 33/33 verificações no disco original e 43/43 numa variante com correção do menu, que chega à cena. Pausa confirmada com ARM9 e ARM7 congelados (registradores e todas as janelas de memória idênticos em 5 observações por pausa); resume volta a avançar. O DeSmuME também pausa corretamente (30/30), mas não dá boot neste Demo Disc. No disco original o menu cai num abort conhecido do jogo.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc with the melonDS backend: 33/33 checks on the original disc and 43/43 on a menu-fix variant that reaches a scene. Pause acknowledged with ARM9 and ARM7 frozen (registers and every memory window identical across 5 observations per pause); resume makes progress again. DeSmuME also pauses correctly (30/30) but does not boot this Demo Disc. On the original disc the menu hits a known game abort.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc con el backend melonDS: 33/33 comprobaciones en el disco original y 43/43 en una variante con corrección del menú, que llega a la escena. Pausa confirmada con ARM9 y ARM7 congelados (registros y todas las ventanas de memoria idénticos en 5 observaciones por pausa); al reanudar vuelve a avanzar. DeSmuME también pausa correctamente (30/30), pero no arranca este Demo Disc. En el disco original el menú cae en un abort conocido del juego.",
+  "fullReceiptSha256": "5c1fad5a02795219d133be774fca141e01d87b95eaecad781d532d0575a174b6"
+}

@@ -1,0 +1,11 @@
+{
+  "platform": "3ds",
+  "feature": "pause",
+  "passed": 43,
+  "total": 43,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 43/43 verificações na execução de qualificação. Pausa confirmada e estado congelado (256 MiB de FCRAM, 6 MiB de VRAM e registradores dos 4 núcleos ARM11 idênticos em 5 observações por pausa) em boot, menu, submenu e cena; resume volta a avançar. Ressalvas: os núcleos 1 a 3 reportam registradores zerados, então o congelamento deles só aparece pela memória; a cena foi aberta, mas a imagem não foi conferida.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 43/43 checks in the qualifying run. Pause acknowledged and state frozen (256 MiB of FCRAM, 6 MiB of VRAM and registers of all 4 ARM11 cores identical across 5 observations per pause) at boot, menu, submenu and in a scene; resume makes progress again. Caveats: cores 1 to 3 report all-zero registers, so their freeze shows only through memory; the scene was entered but its image was not confirmed.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 43/43 comprobaciones en la ejecución de calificación. Pausa confirmada y estado congelado (256 MiB de FCRAM, 6 MiB de VRAM y registros de los 4 núcleos ARM11 idénticos en 5 observaciones por pausa) en el arranque, el menú, el submenú y una escena; al reanudar vuelve a avanzar. Salvedades: los núcleos 1 a 3 informan registros a cero, así que su congelación solo se ve por la memoria; se entró en la escena, pero no se comprobó su imagen.",
+  "fullReceiptSha256": "b845e487a7d3f320fe62f90397b9d45c362348e3e52b521d553b4f3b3cb71d6d"
+}

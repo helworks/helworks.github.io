@@ -1,0 +1,11 @@
+{
+  "platform": "wii",
+  "feature": "pause",
+  "passed": 46,
+  "total": 46,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 46/46 verificações. Pausa confirmada e estado congelado (contador de frames, registradores do PowerPC e 88 MiB de RAM idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalva: testado só em modo single-core; a pausa com thread de GPU separada (dual-core) não foi exercitada.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 46/46 checks. Pause acknowledged and state frozen (frame counter, PowerPC registers and 88 MiB of RAM identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveat: tested in single-core mode only; pause with a separate GPU thread (dual-core) was not exercised.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 46/46 comprobaciones. Pausa confirmada y estado congelado (contador de fotogramas, registros del PowerPC y 88 MiB de RAM idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedad: probado solo en modo single-core; la pausa con hilo de GPU separado (dual-core) no se ejercitó.",
+  "fullReceiptSha256": "8350b8313d960193518986627dbf26f91f74a5f10c2fc2ce769af52c235e34f4"
+}

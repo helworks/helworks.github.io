@@ -1,0 +1,11 @@
+{
+  "platform": "dc",
+  "feature": "pause",
+  "passed": 25,
+  "total": 25,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 25/25 verificações. Pausa confirmada e estado congelado (registradores do SH-4, RAM, VRAM e RAM do AICA completas e imagem idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. O ARM7 do AICA só é coberto pelo digest da sua RAM.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 25/25 checks. Pause acknowledged and state frozen (SH-4 registers, full RAM, VRAM and AICA RAM, and the image identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. The AICA ARM7 is covered only through its RAM digest.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 25/25 comprobaciones. Pausa confirmada y estado congelado (registros del SH-4, RAM, VRAM y RAM del AICA completas e imagen idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. El ARM7 del AICA solo queda cubierto por el digest de su RAM.",
+  "fullReceiptSha256": "6f0b6170217db0b1defc65fb8408f0a0891a1fc69aceb80d9145d9b65ea848ea"
+}

@@ -1,0 +1,11 @@
+{
+  "platform": "n64",
+  "feature": "pause",
+  "passed": 50,
+  "total": 50,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 50/50 verificações. Pausa confirmada e estado congelado (registradores, 8 MiB de RDRAM, contadores e estado do RSP idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Um defeito foi corrigido nesta rodada: a resposta da pausa (e a do avanço por frame) informava um PC antigo. A correção está integrada no emucap, e a pausa foi requalificada com o binário novo: 50/50.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 50/50 checks. Pause acknowledged and state frozen (registers, 8 MiB of RDRAM, counters and RSP state identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. One defect was fixed in this round: the pause reply (and the frame-step reply) reported a stale PC. The fix is integrated in emucap, and pause was requalified with the new binary: 50/50.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 50/50 comprobaciones. Pausa confirmada y estado congelado (registros, 8 MiB de RDRAM, contadores y estado del RSP idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. En esta ronda se corrigió un defecto: la respuesta de la pausa (y la del avance por fotograma) informaba un PC antiguo. La corrección está integrada en emucap, y la pausa se recalificó con el binario nuevo: 50/50.",
+  "fullReceiptSha256": "9de9dc3c49f72560de8415ab900b48d00183745e6aaeddd22867d9f494fd0e1f"
+}

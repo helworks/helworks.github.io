@@ -1,0 +1,11 @@
+{
+  "platform": "ps3",
+  "feature": "pause",
+  "passed": 28,
+  "total": 28,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações. Pausa confirmada e estado congelado em boot, menu e cena; resume volta a avançar. Dois defeitos encontrados nessa rodada foram corrigidos depois: o launcher instalado, que não conseguia rodar o Demo Disc, foi trocado pelo do repositório; e a leitura da memória de vídeo do RSX com o jogo pausado, que podia derrubar o RPCS3, passou a usar o espelho sem proteção (o binário antigo caiu em 3 de 3 execuções de estresse; o corrigido passou em 3 de 3). A qualificação de 28/28 foi feita antes dessas correções. Só a thread ppu0 expõe registradores.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks. Pause acknowledged and state frozen at boot, menu and in a scene; resume makes progress again. Two defects found in that round were fixed afterwards: the installed launcher, which could not run the Demo Disc, was replaced by the one in the repository; and reading RSX video memory while paused, which could crash RPCS3, now goes through the unprotected mirror (the old binary crashed in 3 of 3 stress runs; the fixed one passed 3 of 3). The 28/28 qualification predates those fixes. Only the ppu0 thread exposes registers.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Dos defectos hallados en esa ronda se corrigieron después: el lanzador instalado, que no podía ejecutar el Demo Disc, se sustituyó por el del repositorio; y la lectura de la memoria de vídeo del RSX con el juego en pausa, que podía hacer caer RPCS3, ahora usa el espejo sin protección (el binario antiguo cayó en 3 de 3 ejecuciones de estrés; el corregido pasó 3 de 3). La calificación de 28/28 es anterior a esas correcciones. Solo el hilo ppu0 expone registros.",
+  "fullReceiptSha256": "ef2ba63fd60c5020b250f651eeaf6f7308232814f5b06f55915b6c98302d26e7"
+}

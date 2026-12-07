@@ -1,0 +1,11 @@
+{
+  "platform": "x360",
+  "feature": "pause",
+  "passed": 26,
+  "total": 26,
+  "date": "2026-12-07",
+  "summary": "Executado em 2026-12-07 no Demo Disc: 26/26 verificações. Pausa confirmada e estado congelado (registradores, 512 MiB de RAM e o digest completo do estado do guest idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalvas: este título tem uma única thread de guest; a pausa só age numa troca de frame, então o boot antes do primeiro frame não pode ser pausado.",
+  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 26/26 checks. Pause acknowledged and state frozen (registers, 512 MiB of RAM and the full guest state digest identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveats: this title has a single guest thread; pause only takes effect at a frame swap, so boot before the first frame cannot be paused.",
+  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 26/26 comprobaciones. Pausa confirmada y estado congelado (registros, 512 MiB de RAM y el digest completo del estado del guest idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedades: este título tiene un único hilo de guest; la pausa solo actúa en un cambio de fotograma, así que el arranque antes del primer fotograma no se puede pausar.",
+  "fullReceiptSha256": "40a1b0ca7a23aaf8a243b11ea2fbeb80334128733b7190022d1ebf0af4c953f9"
+}
