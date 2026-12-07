@@ -1,190 +1,222 @@
 {
  "video": "clip.mp4",
  "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T16:18:40.233Z",
+ "recordedUtc": "2026-12-07T17:31:33.116Z",
  "segments": [
   {
    "t0": 0.0,
-   "t1": 3.041,
+   "t1": 3.04,
    "state": "running"
   },
   {
-   "t0": 3.041,
-   "t1": 18.809,
+   "t0": 3.04,
+   "t1": 7.237,
    "state": "paused"
   },
   {
-   "t0": 18.809,
-   "t1": 21.8,
+   "t0": 7.237,
+   "t1": 10.233,
    "state": "running"
   }
  ],
  "frames": [
   {
-   "t": 0.208,
-   "guestFrame": 3106
+   "t": 0.213,
+   "guestFrame": 3120
   },
   {
-   "t": 0.424,
-   "guestFrame": 3115
+   "t": 0.426,
+   "guestFrame": 3129
   },
   {
-   "t": 0.639,
-   "guestFrame": 3123
+   "t": 0.637,
+   "guestFrame": 3138
   },
   {
-   "t": 0.854,
-   "guestFrame": 3131
-  },
-  {
-   "t": 1.069,
-   "guestFrame": 3139
-  },
-  {
-   "t": 1.282,
+   "t": 0.849,
    "guestFrame": 3148
   },
   {
-   "t": 1.495,
-   "guestFrame": 3155
+   "t": 1.063,
+   "guestFrame": 3160
   },
   {
-   "t": 1.709,
-   "guestFrame": 3164
+   "t": 1.276,
+   "guestFrame": 3170
   },
   {
-   "t": 1.923,
-   "guestFrame": 3172
-  },
-  {
-   "t": 2.136,
+   "t": 1.492,
    "guestFrame": 3181
   },
   {
-   "t": 2.346,
-   "guestFrame": 3189
+   "t": 1.709,
+   "guestFrame": 3192
   },
   {
-   "t": 2.557,
-   "guestFrame": 3197
+   "t": 1.922,
+   "guestFrame": 3203
   },
   {
-   "t": 2.77,
-   "guestFrame": 3205
+   "t": 2.136,
+   "guestFrame": 3212
+  },
+  {
+   "t": 2.35,
+   "guestFrame": 3222
+  },
+  {
+   "t": 2.562,
+   "guestFrame": 3232
+  },
+  {
+   "t": 2.774,
+   "guestFrame": 3242
   },
   {
    "t": 2.986,
-   "guestFrame": 3213
+   "guestFrame": 3252
   },
   {
-   "t": 3.048,
-   "guestFrame": 3213
+   "t": 3.046,
+   "guestFrame": 3252
   },
   {
-   "t": 18.8,
-   "guestFrame": 3213
+   "t": 3.094,
+   "guestFrame": 3252
   },
   {
-   "t": 18.836,
-   "guestFrame": 3215
+   "t": 3.609,
+   "guestFrame": 3252
   },
   {
-   "t": 19.07,
-   "guestFrame": 3224
+   "t": 4.124,
+   "guestFrame": 3252
   },
   {
-   "t": 19.284,
-   "guestFrame": 3234
+   "t": 4.636,
+   "guestFrame": 3252
   },
   {
-   "t": 19.498,
-   "guestFrame": 3244
+   "t": 5.149,
+   "guestFrame": 3252
   },
   {
-   "t": 19.712,
-   "guestFrame": 3253
+   "t": 5.659,
+   "guestFrame": 3252
   },
   {
-   "t": 19.928,
-   "guestFrame": 3261
+   "t": 6.169,
+   "guestFrame": 3252
   },
   {
-   "t": 20.151,
-   "guestFrame": 3267
+   "t": 6.682,
+   "guestFrame": 3252
   },
   {
-   "t": 20.372,
-   "guestFrame": 3276
+   "t": 7.224,
+   "guestFrame": 3252
   },
   {
-   "t": 20.586,
-   "guestFrame": 3285
+   "t": 7.265,
+   "guestFrame": 3254
   },
   {
-   "t": 20.8,
-   "guestFrame": 3295
+   "t": 7.497,
+   "guestFrame": 3262
   },
   {
-   "t": 21.011,
-   "guestFrame": 3304
+   "t": 7.708,
+   "guestFrame": 3270
   },
   {
-   "t": 21.223,
-   "guestFrame": 3314
+   "t": 7.921,
+   "guestFrame": 3278
   },
   {
-   "t": 21.436,
-   "guestFrame": 3324
+   "t": 8.134,
+   "guestFrame": 3288
   },
   {
-   "t": 21.649,
-   "guestFrame": 3335
+   "t": 8.348,
+   "guestFrame": 3296
+  },
+  {
+   "t": 8.562,
+   "guestFrame": 3307
+  },
+  {
+   "t": 8.775,
+   "guestFrame": 3316
+  },
+  {
+   "t": 8.988,
+   "guestFrame": 3326
+  },
+  {
+   "t": 9.198,
+   "guestFrame": 3336
+  },
+  {
+   "t": 9.41,
+   "guestFrame": 3346
+  },
+  {
+   "t": 9.623,
+   "guestFrame": 3356
+  },
+  {
+   "t": 9.837,
+   "guestFrame": 3366
+  },
+  {
+   "t": 10.049,
+   "guestFrame": 3377
   }
  ],
  "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
- "caption": "Gravação real e contínua da janela do xemu rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 15,8 s (pause real via emucap) e retoma por mais 3,0 s. O xemu rodou a ~62–72% da velocidade real nesta máquina (renderização por software: o contador de quadros do console avançou 37–43/s em vez de 60/s), e a pausa é longa porque cada leitura completa dos 64 MiB de RAM leva ~8 s.",
- "captionEn": "Real continuous recording of the xemu window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 15.8 s (a real emucap pause) and resumes for 3.0 more seconds. xemu ran at ~62–72% of real-time speed on this host (software rendering: the console frame counter advanced 37–43/s instead of 60/s), and the pause is long because each full read of the 64 MiB RAM takes ~8 s.",
- "captionEs": "Grabación real y continua de la ventana de xemu ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 15,8 s (pausa real vía emucap) y se reanuda 3,0 s más. xemu corrió a ~62–72% de la velocidad real en esta máquina (renderizado por software: el contador de cuadros de la consola avanzó 37–43/s en lugar de 60/s), y la pausa es larga porque cada lectura completa de los 64 MiB de RAM tarda ~8 s.",
+ "caption": "Gravação real e contínua da janela do xemu rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 4,2 s (pause real via emucap) e retoma por mais 3,0 s. O xemu rodou a ~75–78% da velocidade real nesta máquina (renderização por software; contador de quadros do console a 45–47/s em vez de 60/s). Este clipe verifica o contador de quadros, os registradores da CPU e a própria imagem gravada durante a pausa; a verificação da memória completa está no recibo de qualificação.",
+ "captionEn": "Real continuous recording of the xemu window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 4.2 s (a real emucap pause) and resumes for 3.0 more seconds. xemu ran at ~75–78% of real-time speed on this host (software rendering; console frame counter at 45–47/s instead of 60/s). This clip checks the frame counter, the CPU registers and the recorded image during the pause; the full-memory check is in the qualification receipt.",
+ "captionEs": "Grabación real y continua de la ventana de xemu ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 4,2 s (pausa real vía emucap) y se reanuda 3,0 s más. xemu corrió a ~75–78% de la velocidad real en esta máquina (renderizado por software; contador de cuadros de la consola a 45–47/s en lugar de 60/s). Este clip verifica el contador de cuadros, los registros de la CPU y la propia imagen grabada durante la pausa; la verificación de la memoria completa está en el recibo de calificación.",
  "pausedFrames": "recorded",
  "pause": {
-  "requestUtc": "2026-12-07T16:18:43.226Z",
-  "ackUtc": "2026-12-07T16:18:43.274Z",
-  "ackFrame": 3213,
-  "resumeRequestUtc": "2026-12-07T16:18:59.038Z",
-  "resumeAckUtc": "2026-12-07T16:18:59.042Z"
+  "requestUtc": "2026-12-07T17:31:36.110Z",
+  "ackUtc": "2026-12-07T17:31:36.157Z",
+  "ackFrame": 3252,
+  "resumeRequestUtc": "2026-12-07T17:31:40.347Z",
+  "resumeAckUtc": "2026-12-07T17:31:40.354Z"
  },
  "freezeCheck": {
   "observations": 2,
   "frameCounterEqual": true,
   "registersDigestEqual": true,
-  "ramDigestEqual": true,
-  "ramBytes": 67108864,
+  "ramDigest": "not taken in this clip",
+  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/xbox/receipt.json (sha256 32a4ff964eb53ad0691160f79945df11347446e0f3ab5f9f386d638eabb43f5b)",
   "observationUtc": [
-   "2026-12-07T16:18:51.459Z",
-   "2026-12-07T16:18:59.015Z"
+   "2026-12-07T17:31:36.189Z",
+   "2026-12-07T17:31:40.324Z"
   ],
-  "frozenFrame": 3213,
-  "registersSha256": "eee621747195045c8b4358f34f9d9783eb6e7398905c1b8966d50aa8d99ebd69",
-  "ram": {
-   "main.bin": {
-    "sha256": "99be33c45fb704da33a8e3e1889ecb32c2f6e55fdb26e613cbf4fb89769ebd7d",
-    "bytes": 67108864
-   }
-  }
+  "frozenFrame": 3252,
+  "registersSha256": "c83f671350aeebb896e7779264439e376e848bc01411b5489f3efdf6772eea0a",
+  "cpuTargets": [
+   "main"
+  ],
+  "statusFieldsCompared": [
+   "qmp_status"
+  ]
  },
  "videoFreezeCheck": {
   "pausedIntervalFramesIdentical": true,
-  "pausedIntervalRecordedFrames": 946,
+  "pausedIntervalRecordedFrames": 251,
   "strictFromPauseAckIdentical": true,
   "displaySettledMsAfterPauseAck": 0.0,
   "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 946,
-  "distinctFramesBefore": 59,
-  "distinctFramesAfter": 65,
+  "identicalFramesAfterSettle": 251,
+  "distinctFramesBefore": 70,
+  "distinctFramesAfter": 68,
   "recordedFramesBefore": 180,
   "recordedFramesAfter": 180,
-  "lastImageChangeBeforeResumeMsAfterPauseAck": -57.3,
-  "firstImageChangeAfterResumeMsAfterResumeAck": 58.0,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": -40.3,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 62.7,
   "method": "framemd5 of the lossless x11grab recording, game area crop=1282:986:0:0 of the recorded window",
   "wholeWindowIdenticalAfterSettle": true,
   "wholeWindowChangesWhilePaused": 0
@@ -194,8 +226,8 @@
   "after": 60.34
  },
  "presentedFps": {
-  "before": 19.78,
-  "after": 21.79
+  "before": 23.46,
+  "after": 22.79
  },
  "capture": {
   "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
@@ -223,13 +255,14 @@
  "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
  "notes": [
   "xemu window (display:true instead of the qualification's display:false so there is a window) with openbox decorations on a private Xvfb display, software GL, emulator in the emucap-ps2-xbox:v1 container with 8 CPUs.",
-  "Guest frame counter advanced 37.4/s before and 43.4/s after the pause (60/s is real time); the Demo Disc draws 30 frames/s of guest time on Xbox. Each freeze observation (status + registers + debug.dump_memory of 64 MiB main + batch receipt) took ~8.2 s."
+  "Light in-clip freeze check: at the start and the end of the pause, status (frame counter, state) and get_state of every advertised CPU target are read and digested; no memory is read inside the recorded pause. The full-memory freeze check of this platform is in its qualification receipt (fullMemoryQualification).",
+  "Speed: guest frame counter advanced 46.9/s before and 44.8/s after the pause (60/s is real time); the Demo Disc draws 30 frames/s of guest time on Xbox, so ~23 distinct frames/s were presented."
  ],
  "contentName": "current-rendering.iso",
- "clipSha256": "4321116b643a28f09c67ff6c6a9416dabfa5145aee7f4bad9d2703a7c5fc077b",
- "clipH264Sha256": "268f516b33fa0960be77039bdd7fcd589a898500566a64da62a2da4512655dd6",
- "bytes": 214770,
- "fallbackBytes": 168686,
+ "clipSha256": "88cbbf67cf662fa91e8e2d2993168d1bb0e6989a245d60a8f0f6b70f0c7c5c1c",
+ "clipH264Sha256": "8a9342417d3179701b22bbfd69f637233b5ad6d2b84218f6411f200448205d25",
+ "bytes": 128124,
+ "fallbackBytes": 109461,
  "encode": {
   "clip.mp4": {
    "programs": [],
@@ -241,12 +274,12 @@
      "width": 936,
      "height": 720,
      "r_frame_rate": "60/1",
-     "nb_frames": "1309"
+     "nb_frames": "615"
     }
    ],
    "format": {
-    "duration": "21.816667",
-    "size": "214770"
+    "duration": "10.250000",
+    "size": "128124"
    }
   },
   "clip-h264.mp4": {
@@ -259,26 +292,26 @@
      "width": 936,
      "height": 720,
      "r_frame_rate": "60/1",
-     "nb_frames": "1309"
+     "nb_frames": "615"
     }
    ],
    "format": {
-    "duration": "21.816667",
-    "size": "168686"
+    "duration": "10.250000",
+    "size": "109461"
    }
   },
-  "filter": "trim=start=0.800000:end=22.616667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "filter": "trim=start=0.800000:end=11.050000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
   "crf_tries": {
    "clip.mp4": [
     [
      22,
-     214770
+     128124
     ]
    ],
    "clip-h264.mp4": [
     [
      20,
-     168686
+     109461
     ]
    ]
   }

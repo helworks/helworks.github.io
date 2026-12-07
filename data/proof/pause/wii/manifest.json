@@ -1,208 +1,224 @@
 {
  "video": "clip.mp4",
  "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T16:24:40.150Z",
+ "recordedUtc": "2026-12-07T17:33:03.500Z",
  "segments": [
   {
    "t0": 0.0,
-   "t1": 3.0,
+   "t1": 2.998,
    "state": "running"
   },
   {
-   "t0": 3.0,
-   "t1": 41.707,
+   "t0": 2.998,
+   "t1": 7.208,
    "state": "paused"
   },
   {
-   "t0": 41.707,
-   "t1": 44.7,
+   "t0": 7.208,
+   "t1": 10.2,
    "state": "running"
   }
  ],
  "frames": [
   {
-   "t": 0.001,
-   "guestFrame": 1229
+   "t": 0.211,
+   "guestFrame": 1247
   },
   {
-   "t": 0.213,
-   "guestFrame": 1242
+   "t": 0.424,
+   "guestFrame": 1260
   },
   {
-   "t": 0.426,
-   "guestFrame": 1255
+   "t": 0.637,
+   "guestFrame": 1273
   },
   {
-   "t": 0.639,
-   "guestFrame": 1268
+   "t": 0.85,
+   "guestFrame": 1285
   },
   {
-   "t": 0.853,
-   "guestFrame": 1281
+   "t": 1.062,
+   "guestFrame": 1298
   },
   {
-   "t": 1.065,
-   "guestFrame": 1293
+   "t": 1.276,
+   "guestFrame": 1311
   },
   {
-   "t": 1.278,
-   "guestFrame": 1306
+   "t": 1.488,
+   "guestFrame": 1324
   },
   {
-   "t": 1.492,
-   "guestFrame": 1319
+   "t": 1.702,
+   "guestFrame": 1336
   },
   {
-   "t": 1.704,
-   "guestFrame": 1332
+   "t": 1.915,
+   "guestFrame": 1349
   },
   {
-   "t": 1.917,
-   "guestFrame": 1344
+   "t": 2.127,
+   "guestFrame": 1362
   },
   {
-   "t": 2.13,
-   "guestFrame": 1357
+   "t": 2.341,
+   "guestFrame": 1375
   },
   {
-   "t": 2.342,
-   "guestFrame": 1370
+   "t": 2.553,
+   "guestFrame": 1387
   },
   {
-   "t": 2.555,
-   "guestFrame": 1383
+   "t": 2.766,
+   "guestFrame": 1400
   },
   {
-   "t": 2.768,
-   "guestFrame": 1395
+   "t": 2.978,
+   "guestFrame": 1413
   },
   {
-   "t": 2.982,
-   "guestFrame": 1408
+   "t": 3.004,
+   "guestFrame": 1414
   },
   {
-   "t": 3.006,
-   "guestFrame": 1409
+   "t": 3.053,
+   "guestFrame": 1414
   },
   {
-   "t": 41.688,
-   "guestFrame": 1409
+   "t": 3.566,
+   "guestFrame": 1414
   },
   {
-   "t": 41.714,
-   "guestFrame": 1410
+   "t": 4.078,
+   "guestFrame": 1414
   },
   {
-   "t": 41.926,
-   "guestFrame": 1423
+   "t": 4.59,
+   "guestFrame": 1414
   },
   {
-   "t": 42.14,
-   "guestFrame": 1435
+   "t": 5.104,
+   "guestFrame": 1414
   },
   {
-   "t": 42.353,
-   "guestFrame": 1448
+   "t": 5.616,
+   "guestFrame": 1414
   },
   {
-   "t": 42.566,
-   "guestFrame": 1461
+   "t": 6.128,
+   "guestFrame": 1414
   },
   {
-   "t": 42.779,
-   "guestFrame": 1474
+   "t": 6.641,
+   "guestFrame": 1414
   },
   {
-   "t": 42.992,
-   "guestFrame": 1487
+   "t": 7.19,
+   "guestFrame": 1414
   },
   {
-   "t": 43.206,
-   "guestFrame": 1499
+   "t": 7.215,
+   "guestFrame": 1415
   },
   {
-   "t": 43.419,
-   "guestFrame": 1512
+   "t": 7.427,
+   "guestFrame": 1427
   },
   {
-   "t": 43.632,
-   "guestFrame": 1525
+   "t": 7.639,
+   "guestFrame": 1440
   },
   {
-   "t": 43.846,
-   "guestFrame": 1538
+   "t": 7.853,
+   "guestFrame": 1453
   },
   {
-   "t": 44.059,
-   "guestFrame": 1550
+   "t": 8.066,
+   "guestFrame": 1466
   },
   {
-   "t": 44.271,
-   "guestFrame": 1563
+   "t": 8.278,
+   "guestFrame": 1478
   },
   {
-   "t": 44.484,
-   "guestFrame": 1576
+   "t": 8.491,
+   "guestFrame": 1491
   },
   {
-   "t": 44.697,
-   "guestFrame": 1589
+   "t": 8.704,
+   "guestFrame": 1504
+  },
+  {
+   "t": 8.917,
+   "guestFrame": 1517
+  },
+  {
+   "t": 9.13,
+   "guestFrame": 1530
+  },
+  {
+   "t": 9.342,
+   "guestFrame": 1542
+  },
+  {
+   "t": 9.555,
+   "guestFrame": 1555
+  },
+  {
+   "t": 9.768,
+   "guestFrame": 1568
+  },
+  {
+   "t": 9.98,
+   "guestFrame": 1581
+  },
+  {
+   "t": 10.194,
+   "guestFrame": 1593
   }
  ],
  "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
- "caption": "Gravação real e contínua da janela do Dolphin rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 38,7 s (pause real via emucap) e retoma por mais 3,0 s. A pausa é longa porque cada leitura completa dos 24 MiB de RAM (feita duas vezes, no início e no fim da pausa) leva ~19 s.",
- "captionEn": "Real continuous recording of the Dolphin window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 38.7 s (a real emucap pause) and resumes for 3.0 more seconds. The pause is long because each full read of the 24 MiB RAM (done twice, at the start and at the end of the pause) takes ~19 s.",
- "captionEs": "Grabación real y continua de la ventana de Dolphin ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 38,7 s (pausa real vía emucap) y se reanuda 3,0 s más. La pausa es larga porque cada lectura completa de los 24 MiB de RAM (hecha dos veces, al inicio y al final de la pausa) tarda ~19 s.",
+ "caption": "Gravação real e contínua da janela do Dolphin rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 4,2 s (pause real via emucap) e retoma por mais 3,0 s. Este clipe verifica o contador de quadros, os registradores da CPU e a própria imagem gravada durante a pausa; a verificação da memória completa está no recibo de qualificação.",
+ "captionEn": "Real continuous recording of the Dolphin window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 4.2 s (a real emucap pause) and resumes for 3.0 more seconds. This clip checks the frame counter, the CPU registers and the recorded image during the pause; the full-memory check is in the qualification receipt.",
+ "captionEs": "Grabación real y continua de la ventana de Dolphin ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 4,2 s (pausa real vía emucap) y se reanuda 3,0 s más. Este clip verifica el contador de cuadros, los registros de la CPU y la propia imagen grabada durante la pausa; la verificación de la memoria completa está en el recibo de calificación.",
  "pausedFrames": "recorded",
  "pause": {
-  "requestUtc": "2026-12-07T16:24:43.138Z",
-  "ackUtc": "2026-12-07T16:24:43.150Z",
-  "ackFrame": 1409,
-  "resumeRequestUtc": "2026-12-07T16:25:21.845Z",
-  "resumeAckUtc": "2026-12-07T16:25:21.857Z"
+  "requestUtc": "2026-12-07T17:33:06.485Z",
+  "ackUtc": "2026-12-07T17:33:06.498Z",
+  "ackFrame": 1414,
+  "resumeRequestUtc": "2026-12-07T17:33:10.696Z",
+  "resumeAckUtc": "2026-12-07T17:33:10.708Z"
  },
  "freezeCheck": {
   "observations": 2,
   "frameCounterEqual": true,
   "registersDigestEqual": true,
-  "ramDigestEqual": true,
-  "ramBytes": 92274688,
+  "ramDigest": "not taken in this clip",
+  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/wii/receipt.json (sha256 8350b8313d960193518986627dbf26f91f74a5f10c2fc2ce769af52c235e34f4)",
   "observationUtc": [
-   "2026-12-07T16:25:02.447Z",
-   "2026-12-07T16:25:21.819Z"
+   "2026-12-07T17:33:06.534Z",
+   "2026-12-07T17:33:10.672Z"
   ],
-  "frozenFrame": 1409,
+  "frozenFrame": 1414,
   "registersSha256": "e29f1073c0d2df454c454c432b994135cc2e820fade93441f1edac3af207b58e",
-  "ram": {
-   "main@0x80000000": {
-    "sha256": "cf88adfe3815f552ae629d8c0f5236bbaf6bfd88a86b93998b60b741cc26ef1b",
-    "bytes": 25165824,
-    "boundaries": [
-     "{\"clocks\": [{\"domain\": \"dolphin.vi_frame\", \"value\": 1409}], \"memory_mapping_epoch\": \"f1409#s15\", \"runtime_generation\": \"launch-01m98n3zqv3ddzgb0cyntw023w\", \"stop_epoch\": \"f1409#s15\"}"
-    ]
-   },
-   "main@0x90000000": {
-    "sha256": "21c2d12ad7fda07943d7bd387690a7fa1af48af6b5950a5a5316130d8be0e16b",
-    "bytes": 67108864,
-    "boundaries": [
-     "{\"clocks\": [{\"domain\": \"dolphin.vi_frame\", \"value\": 1409}], \"memory_mapping_epoch\": \"f1409#s15\", \"runtime_generation\": \"launch-01m98n3zqv3ddzgb0cyntw023w\", \"stop_epoch\": \"f1409#s15\"}"
-    ]
-   }
-  }
+  "cpuTargets": [
+   "main"
+  ],
+  "statusFieldsCompared": []
  },
  "videoFreezeCheck": {
   "pausedIntervalFramesIdentical": true,
-  "pausedIntervalRecordedFrames": 2322,
+  "pausedIntervalRecordedFrames": 251,
   "strictFromPauseAckIdentical": true,
   "displaySettledMsAfterPauseAck": 0.0,
   "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 2322,
-  "distinctFramesBefore": 165,
-  "distinctFramesAfter": 179,
+  "identicalFramesAfterSettle": 251,
+  "distinctFramesBefore": 179,
+  "distinctFramesAfter": 175,
   "recordedFramesBefore": 180,
   "recordedFramesAfter": 180,
-  "lastImageChangeBeforeResumeMsAfterPauseAck": 0.0,
-  "firstImageChangeAfterResumeMsAfterResumeAck": 9.7,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": -14.7,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 8.7,
   "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0 of the recorded window",
   "wholeWindowIdenticalAfterSettle": true,
   "wholeWindowChangesWhilePaused": 0
@@ -212,8 +228,8 @@
   "after": 60.34
  },
  "presentedFps": {
-  "before": 55.31,
-  "after": 60.0
+  "before": 60.0,
+  "after": 58.66
  },
  "capture": {
   "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
@@ -241,14 +257,13 @@
  "scene": "1. Cube Test (rotating cube), reached with the qualification menu path A, A",
  "notes": [
   "The qualified dolphin-emu-nogui binary (sha256 53aa7614...) shows its own X11 render window: a /tmp wrapper passed by EMUCAP_DOLPHIN_BIN replaces only --platform=headless with --platform=x11 (the adapter display mode needs DolphinQt, which is not built on this host); all other arguments, the emucap control path and start_frozen are as qualified. openbox decorations, private Xvfb display, emulator in the emucap-consoles:v1 container.",
-  "Each freeze observation reads the full 24 MiB main RAM through read_memory_batch (64 KiB per call, as in the qualification) and took ~19.4 s, so the pause bracketed by two observations lasted ~39 s.",
-  "Guest frame counter advanced ~60/s of host time before and after the pause (full speed)."
+  "Light in-clip freeze check: at the start and the end of the pause, status (frame counter, state) and get_state of every advertised CPU target are read and digested; no memory is read inside the recorded pause. The full-memory freeze check of this platform is in its qualification receipt (fullMemoryQualification)."
  ],
  "contentName": "game.iso",
- "clipSha256": "08100dce6cd5b4a007fccfca94032a7b4c83301e07c102c36e007cba4bc17ab4",
- "clipH264Sha256": "c4b3ac9323c50b8c30cfdc0ca100dcc1c907667642a57f32ffb7e60f69042dae",
- "bytes": 392220,
- "fallbackBytes": 329346,
+ "clipSha256": "002b4172bdf3a4087036d306d3e63ad5ed9a7b2f883aff8b9b22dc4ff8620990",
+ "clipH264Sha256": "57c21026ba22b34e38ba0989a8f4b50efab535f172c89f4fdf9cc56df27c7360",
+ "bytes": 137796,
+ "fallbackBytes": 135083,
  "encode": {
   "clip.mp4": {
    "programs": [],
@@ -260,12 +275,12 @@
      "width": 914,
      "height": 720,
      "r_frame_rate": "60/1",
-     "nb_frames": "2683"
+     "nb_frames": "613"
     }
    ],
    "format": {
-    "duration": "44.716667",
-    "size": "392220"
+    "duration": "10.216667",
+    "size": "137796"
    }
   },
   "clip-h264.mp4": {
@@ -278,26 +293,26 @@
      "width": 914,
      "height": 720,
      "r_frame_rate": "60/1",
-     "nb_frames": "2683"
+     "nb_frames": "613"
     }
    ],
    "format": {
-    "duration": "44.716667",
-    "size": "329346"
+    "duration": "10.216667",
+    "size": "135083"
    }
   },
-  "filter": "trim=start=0.800000:end=45.516667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "filter": "trim=start=0.800000:end=11.016667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
   "crf_tries": {
    "clip.mp4": [
     [
      22,
-     392220
+     137796
     ]
    ],
    "clip-h264.mp4": [
     [
      20,
-     329346
+     135083
     ]
    ]
   }

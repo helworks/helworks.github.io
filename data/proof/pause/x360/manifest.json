@@ -1,198 +1,228 @@
 {
  "video": "clip.mp4",
  "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T16:26:52.083Z",
+ "recordedUtc": "2026-12-07T17:37:51.600Z",
  "segments": [
   {
    "t0": 0.0,
-   "t1": 3.043,
+   "t1": 3.062,
    "state": "running"
   },
   {
-   "t0": 3.043,
-   "t1": 69.134,
+   "t0": 3.062,
+   "t1": 7.098,
    "state": "paused"
   },
   {
-   "t0": 69.134,
-   "t1": 72.133,
+   "t0": 7.098,
+   "t1": 10.083,
    "state": "running"
   }
  ],
  "frames": [
   {
-   "t": 0.143,
+   "t": 0.157,
    "guestFrame": 631
   },
   {
-   "t": 0.345,
-   "guestFrame": 632
-  },
-  {
-   "t": 0.547,
+   "t": 0.359,
    "guestFrame": 633
   },
   {
-   "t": 0.75,
+   "t": 0.561,
    "guestFrame": 634
   },
   {
-   "t": 0.954,
+   "t": 0.763,
    "guestFrame": 635
   },
   {
-   "t": 1.157,
+   "t": 0.966,
    "guestFrame": 636
   },
   {
-   "t": 1.36,
+   "t": 1.168,
    "guestFrame": 637
   },
   {
-   "t": 1.563,
+   "t": 1.371,
    "guestFrame": 638
   },
   {
-   "t": 1.766,
+   "t": 1.575,
    "guestFrame": 640
   },
   {
-   "t": 1.97,
+   "t": 1.777,
    "guestFrame": 641
   },
   {
-   "t": 2.173,
+   "t": 1.98,
    "guestFrame": 642
   },
   {
-   "t": 2.375,
-   "guestFrame": 643
-  },
-  {
-   "t": 2.578,
+   "t": 2.182,
    "guestFrame": 644
   },
   {
-   "t": 2.781,
+   "t": 2.384,
    "guestFrame": 645
   },
   {
-   "t": 2.984,
+   "t": 2.588,
    "guestFrame": 646
   },
   {
-   "t": 3.044,
-   "guestFrame": 647
-  },
-  {
-   "t": 69.131,
-   "guestFrame": 647
-  },
-  {
-   "t": 69.135,
-   "guestFrame": 647
-  },
-  {
-   "t": 69.337,
+   "t": 2.792,
    "guestFrame": 648
   },
   {
-   "t": 69.54,
+   "t": 2.995,
    "guestFrame": 649
   },
   {
-   "t": 69.742,
+   "t": 3.063,
    "guestFrame": 650
   },
   {
-   "t": 69.945,
+   "t": 3.07,
+   "guestFrame": 650
+  },
+  {
+   "t": 3.572,
+   "guestFrame": 650
+  },
+  {
+   "t": 4.074,
+   "guestFrame": 650
+  },
+  {
+   "t": 4.577,
+   "guestFrame": 650
+  },
+  {
+   "t": 5.079,
+   "guestFrame": 650
+  },
+  {
+   "t": 5.581,
+   "guestFrame": 650
+  },
+  {
+   "t": 6.084,
+   "guestFrame": 650
+  },
+  {
+   "t": 6.586,
+   "guestFrame": 650
+  },
+  {
+   "t": 7.095,
+   "guestFrame": 650
+  },
+  {
+   "t": 7.098,
+   "guestFrame": 650
+  },
+  {
+   "t": 7.301,
    "guestFrame": 651
   },
   {
-   "t": 70.147,
-   "guestFrame": 653
+   "t": 7.503,
+   "guestFrame": 652
   },
   {
-   "t": 70.35,
+   "t": 7.705,
    "guestFrame": 654
   },
   {
-   "t": 70.553,
+   "t": 7.908,
    "guestFrame": 655
   },
   {
-   "t": 70.756,
+   "t": 8.111,
    "guestFrame": 656
   },
   {
-   "t": 70.958,
-   "guestFrame": 658
+   "t": 8.313,
+   "guestFrame": 657
   },
   {
-   "t": 71.161,
+   "t": 8.516,
    "guestFrame": 659
   },
   {
-   "t": 71.363,
+   "t": 8.718,
    "guestFrame": 660
   },
   {
-   "t": 71.565,
-   "guestFrame": 661
-  },
-  {
-   "t": 71.768,
+   "t": 8.921,
    "guestFrame": 662
   },
   {
-   "t": 71.971,
+   "t": 9.123,
+   "guestFrame": 663
+  },
+  {
+   "t": 9.326,
    "guestFrame": 664
+  },
+  {
+   "t": 9.528,
+   "guestFrame": 666
+  },
+  {
+   "t": 9.731,
+   "guestFrame": 667
+  },
+  {
+   "t": 9.934,
+   "guestFrame": 668
   }
  ],
  "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
- "caption": "Gravação real e contínua da janela do Xenia Canary rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 66,1 s (pause real via emucap) e retoma por mais 3,0 s. O Xenia (modo determinístico, renderização por software) rodou a ~9–10% da velocidade real nesta máquina (contador de quadros do console a 5,5–5,8/s em vez de 60/s), por isso o cubo gira devagar; a pausa é longa porque cada leitura completa dos 512 MiB de RAM leva ~38 s.",
- "captionEn": "Real continuous recording of the Xenia Canary window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 66.1 s (a real emucap pause) and resumes for 3.0 more seconds. Xenia (deterministic mode, software rendering) ran at ~9–10% of real-time speed on this host (console frame counter at 5.5–5.8/s instead of 60/s), so the cube turns slowly; the pause is long because each full read of the 512 MiB RAM takes ~38 s.",
- "captionEs": "Grabación real y continua de la ventana de Xenia Canary ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 66,1 s (pausa real vía emucap) y se reanuda 3,0 s más. Xenia (modo determinista, renderizado por software) corrió a ~9–10% de la velocidad real en esta máquina (contador de cuadros de la consola a 5,5–5,8/s en lugar de 60/s), por eso el cubo gira despacio; la pausa es larga porque cada lectura completa de los 512 MiB de RAM tarda ~38 s.",
+ "caption": "Gravação real e contínua da janela do Xenia Canary rodando o Demo Disc. Roda por 3,1 s, pausa aos 3,1 s por 4,0 s (pause real via emucap) e retoma por mais 3,0 s. O Xenia (modo determinístico, renderização por software) rodou a ~10% da velocidade real nesta máquina (contador de quadros do console a 6,3/s em vez de 60/s), por isso o cubo gira devagar. Este clipe verifica o contador de quadros, os registradores da CPU e a própria imagem gravada durante a pausa; a verificação da memória completa está no recibo de qualificação.",
+ "captionEn": "Real continuous recording of the Xenia Canary window running the Demo Disc. Runs for 3.1 s, pauses at 3.1 s for 4.0 s (a real emucap pause) and resumes for 3.0 more seconds. Xenia (deterministic mode, software rendering) ran at ~10% of real-time speed on this host (console frame counter at 6.3/s instead of 60/s), so the cube turns slowly. This clip checks the frame counter, the CPU registers and the recorded image during the pause; the full-memory check is in the qualification receipt.",
+ "captionEs": "Grabación real y continua de la ventana de Xenia Canary ejecutando el Demo Disc. Corre 3,1 s, se pausa a los 3,1 s durante 4,0 s (pausa real vía emucap) y se reanuda 3,0 s más. Xenia (modo determinista, renderizado por software) corrió a ~10% de la velocidad real en esta máquina (contador de cuadros de la consola a 6,3/s en lugar de 60/s), por eso el cubo gira despacio. Este clip verifica el contador de cuadros, los registros de la CPU y la propia imagen grabada durante la pausa; la verificación de la memoria completa está en el recibo de calificación.",
  "pausedFrames": "recorded",
  "pause": {
-  "requestUtc": "2026-12-07T16:26:55.069Z",
-  "ackUtc": "2026-12-07T16:26:55.126Z",
-  "ackFrame": 647,
-  "resumeRequestUtc": "2026-12-07T16:28:01.215Z",
-  "resumeAckUtc": "2026-12-07T16:28:01.217Z"
+  "requestUtc": "2026-12-07T17:37:54.597Z",
+  "ackUtc": "2026-12-07T17:37:54.662Z",
+  "ackFrame": 650,
+  "resumeRequestUtc": "2026-12-07T17:37:58.696Z",
+  "resumeAckUtc": "2026-12-07T17:37:58.698Z"
  },
  "freezeCheck": {
   "observations": 2,
   "frameCounterEqual": true,
   "registersDigestEqual": true,
-  "ramDigestEqual": true,
-  "ramBytes": 536870912,
+  "ramDigest": "not taken in this clip",
+  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/x360/receipt.json (sha256 40a1b0ca7a23aaf8a243b11ea2fbeb80334128733b7190022d1ebf0af4c953f9)",
   "observationUtc": [
-   "2026-12-07T16:27:33.062Z",
-   "2026-12-07T16:28:00.969Z"
+   "2026-12-07T17:37:54.667Z",
+   "2026-12-07T17:37:58.691Z"
   ],
-  "frozenFrame": 647,
-  "registersSha256": "a93bc4fd25e82512b18af902d931220901bfe9f5d9ec097e1eef0a30805a8347",
-  "ram": {
-   "main": {
-    "sha256": "d0e3aef4f58b473a786403a95630588cb857f145ca3aa4b9d51699e1df5ec4b9",
-    "bytes": 536870912
-   }
-  }
+  "frozenFrame": 650,
+  "registersSha256": "e6d1fdb2f05d5269b48e4e78dbc33b99aa310cf416c2bdac6055a84f4563f13e",
+  "cpuTargets": [
+   "main_thread"
+  ],
+  "statusFieldsCompared": []
  },
  "videoFreezeCheck": {
   "pausedIntervalFramesIdentical": true,
-  "pausedIntervalRecordedFrames": 3965,
-  "strictFromPauseAckIdentical": true,
-  "displaySettledMsAfterPauseAck": 7.3,
+  "pausedIntervalRecordedFrames": 242,
+  "strictFromPauseAckIdentical": false,
+  "displaySettledMsAfterPauseAck": 21.3,
   "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 3965,
-  "distinctFramesBefore": 16,
-  "distinctFramesAfter": 18,
+  "identicalFramesAfterSettle": 241,
+  "distinctFramesBefore": 19,
+  "distinctFramesAfter": 19,
   "recordedFramesBefore": 180,
   "recordedFramesAfter": 180,
-  "lastImageChangeBeforeResumeMsAfterPauseAck": 7.3,
-  "firstImageChangeAfterResumeMsAfterResumeAck": 166.3,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": 21.3,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 168.7,
   "method": "framemd5 of the lossless x11grab recording, game area crop=1282:772:0:0 of the recorded window",
   "wholeWindowIdenticalAfterSettle": true,
   "wholeWindowChangesWhilePaused": 0
@@ -202,8 +232,8 @@
   "after": 60.34
  },
  "presentedFps": {
-  "before": 5.36,
-  "after": 6.03
+  "before": 6.37,
+  "after": 6.37
  },
  "capture": {
   "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
@@ -231,14 +261,14 @@
  "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
  "notes": [
   "Xenia Canary window with openbox decorations on a private Xvfb display, Vulkan on the container's software rasterizer, EMUCAP_XENIA_DETERMINISTIC=1 as qualified.",
-  "Guest frame counter advanced 5.5/s before and 5.8/s after the pause; each freeze observation (status + registers + 512 MiB read_memory + EXRPLY2 witness) took ~38 s. The Demo Disc HUD inside the game reads its own timer and is not a measure of the recording."
+  "Light in-clip freeze check: at the start and the end of the pause, status (frame counter, state) and get_state of every advertised CPU target are read and digested; no memory is read inside the recorded pause. The full-memory freeze check of this platform is in its qualification receipt (fullMemoryQualification).",
+  "Speed: guest frame counter advanced 6.3/s before and after the pause (60/s is real time); ~6.4 distinct frames/s were presented. get_state target: main_thread."
  ],
- "ramDigestExclusions": "region 'vm' (4 GiB virtual view) skipped exactly as in the qualification; the 512 MiB 'main' physical RAM is digested through read_memory, plus the Xenia EXRPLY2 save_state witness (frame + guest digest).",
  "contentName": "current-rendering.xex",
- "clipSha256": "8f0135011a859d98bf7364cc6b944a194e5541968528518195c14d19e579fb68",
- "clipH264Sha256": "fc2740b1a20ffcdaff66253796b26dd38ac4b430754094e979170506f938ebeb",
- "bytes": 659986,
- "fallbackBytes": 476466,
+ "clipSha256": "c81a5e41603661ee7a1f543b338a00cdc4e897bfeb922344c1617523851d859e",
+ "clipH264Sha256": "fbb562ed6031717ec50822e254f5ca5f31aa0c91420047348ee5ffb736aaa4f1",
+ "bytes": 133676,
+ "fallbackBytes": 116337,
  "encode": {
   "clip.mp4": {
    "programs": [],
@@ -250,12 +280,12 @@
      "width": 1196,
      "height": 720,
      "r_frame_rate": "60/1",
-     "nb_frames": "4329"
+     "nb_frames": "606"
     }
    ],
    "format": {
-    "duration": "72.150000",
-    "size": "659986"
+    "duration": "10.100000",
+    "size": "133676"
    }
   },
   "clip-h264.mp4": {
@@ -268,26 +298,26 @@
      "width": 1196,
      "height": 720,
      "r_frame_rate": "60/1",
-     "nb_frames": "4329"
+     "nb_frames": "606"
     }
    ],
    "format": {
-    "duration": "72.150000",
-    "size": "476466"
+    "duration": "10.100000",
+    "size": "116337"
    }
   },
-  "filter": "trim=start=0.816666:end=72.966667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "filter": "trim=start=0.800000:end=10.900000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
   "crf_tries": {
    "clip.mp4": [
     [
      22,
-     659986
+     133676
     ]
    ],
    "clip-h264.mp4": [
     [
      20,
-     476466
+     116337
     ]
    ]
   }
