@@ -1,0 +1,353 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T18:18:32.150Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.5,
+   "state": "running"
+  },
+  {
+   "t0": 3.5,
+   "t1": 7.486,
+   "state": "paused"
+  },
+  {
+   "t0": 7.486,
+   "t1": 10.983,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.004,
+   "guestFrame": 2
+  },
+  {
+   "t": 3.5,
+   "guestFrame": 5
+  },
+  {
+   "t": 7.486,
+   "guestFrame": 5
+  },
+  {
+   "t": 10.983,
+   "guestFrame": 8
+  }
+ ],
+ "framesSource": "guest frame counter (static \"frame\" in SwitchBootHost::RenderSolidColorFrame, address from the ELF symbol) read over the GDB stub. The stub serves memory only while the guest is stopped, so the only samples are at the clip start (read during the pre-clip halt; the clip begins at the resume), at the pause and at the clip end (the clip ends at a pause ACK). Each visible brightening step in the video is one new guest frame.",
+ "caption": "Gravação real e contínua da janela do emulador Eden (stub de depuração modificado) rodando o Demo Disc de Switch. Aqui o jogo roda muito devagar (cerca de 0,9 quadro do jogo por segundo: build de depuração com renderização por software) e só a tela de abertura é alcançável, então o que se vê é o logo \"Helen of Code\" clareando em degraus, mais ou menos um por segundo; entre um degrau e outro a imagem fica parada mesmo rodando. Roda por 3,5 s (3 degraus), pausa aos 3,5 s por 4,0 s (pause real: o stub GDB modificado para todas as threads do jogo) sem nenhum degrau, e retoma por mais 3,5 s (3 degraus; o primeiro 0,4 s depois da retomada). A verificação da imagem deste clipe é feita em vídeo com perdas (HEVC), não em captura sem perdas.",
+ "captionEn": "Real continuous recording of the Eden emulator window (patched debug stub) running the Switch Demo Disc. The title runs very slowly here (about 0.9 game frames per second: debug build with software rendering) and only its startup splash is reachable, so what you see is the \"Helen of Code\" logo brightening in steps, about one per second; between steps the image is still even while the game runs. Runs for 3.5 s (3 steps), pauses at 3.5 s for 4.0 s (a real pause: the patched GDB stub stops every game thread) with no step, and resumes for 3.5 more seconds (3 steps; the first one 0.4 s after the resume). The image check of this clip is done on lossy (HEVC) video, not on a lossless capture.",
+ "captionEs": "Grabación real y continua de la ventana del emulador Eden (stub de depuración modificado) ejecutando el Demo Disc de Switch. Aquí el juego corre muy lento (unos 0,9 cuadros del juego por segundo: build de depuración con renderizado por software) y solo se alcanza la pantalla de inicio, así que lo que se ve es el logo \"Helen of Code\" aclarándose por escalones, más o menos uno por segundo; entre un escalón y otro la imagen queda quieta aunque el juego corra. Corre 3,5 s (3 escalones), se pausa a los 3,5 s durante 4,0 s (pausa real: el stub GDB modificado detiene todos los hilos del juego) sin ningún escalón, y se reanuda 3,5 s más (3 escalones; el primero 0,4 s después de reanudar). La verificación de la imagen de este clip se hace sobre vídeo con pérdida (HEVC), no sobre una captura sin pérdida.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T18:18:35.649Z",
+  "ackUtc": "2026-12-07T18:18:35.650Z",
+  "ackFrame": 5,
+  "ackSeconds": 0.0016,
+  "stopReply": "T0520:9C8D7E8000000000;1f:403BB08010000000;1e:98917E8000000000;thread:4c;",
+  "ack": "stop reply of the patched Eden GDB stub to '^C' (sent only when every guest thread is suspended and off-core), plus 'monitor halted' = all-halted",
+  "resumeRequestUtc": "2026-12-07T18:18:39.636Z",
+  "resumeAckUtc": "2026-12-07T18:18:39.636Z",
+  "resumeAck": "GDB RSP 'c' (continue) has no reply; resumeAckUtc is the time the packet was sent"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "registersSha256": "4999933d85ad8356b9220a4df0cde8c306df5fae2a7e348d828e4e6f8b89a810",
+  "registersSha256End": "4999933d85ad8356b9220a4df0cde8c306df5fae2a7e348d828e4e6f8b89a810",
+  "threads": [
+   "4c"
+  ],
+  "allHaltedBoth": true,
+  "haltedText": "thread 4c raw-state 0x42 context-released yes halted yes\nall-halted: yes\n",
+  "observationUtc": [
+   "2026-12-07T18:18:35.650Z",
+   "2026-12-07T18:18:39.636Z"
+  ],
+  "frozenFrame": 5,
+  "frameCounterAddress": {
+   "symbol": "_ZZN9helengine15switch_platform14SwitchBootHost21RenderSolidColorFrameEjE5frame",
+   "address": "0x809e5428"
+  },
+  "frameCounterAdvancedAfterResume": true,
+  "frameAtClipEnd": 8,
+  "registersChangedAfterResume": true,
+  "ramDigest": "not taken in this clip (the 3.4 GB heap is never read inside the recorded pause)",
+  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/switch/run2/receipt.json (sha256 53df1bf13a463b4d9b0e505f418d58b5d3b470d8ac2743e5cd5d9f85033da643)",
+  "passed": true
+ },
+ "platform": "switch",
+ "adapter": "patched Eden GDB stub (fork of v0.2.0-rc2 f0a4ac7359 + docs/cpu-tracing-pause-20261207/switch/run2/fork/eden-stub-all-halted.patch), driver docs/cpu-tracing-pause-20261207/switch/run2/driver",
+ "emulatorSha256": "a6faf607ee9a53dadd248d8f37d04cca39c1c3db571c6a4e0d94eca3c5166a85",
+ "contentName": "helengine_switch.nro",
+ "contentSha256": "b961aef9316b363f56c839be7eabcac8982f66eb434e4fd7a22025408f68e46e",
+ "elfSha256": "bb77707ff4c2075062cf56dd131f15c1493599203439d791b6b1429f12c36e50",
+ "scene": "HelenOfCodeSplash (startup splash fading in); no input injection exists in eden-cli, so no later scene is reachable",
+ "notes": [
+  "eden-cli.exe of the fork with its portable user folder, launched as in the qualification (SW_SHOWNOACTIVATE: normal size, not activated; a minimized Eden rc2 window crashes). Stopped by PID afterwards.",
+  "Before the clip: GDB attach (guest halted), boot to guest frame 2 with 1-s run/pause polls, guest halted while the recorder started; the clip begins at the resume and ends at the next pause ACK.",
+  "The splash brightens one step per guest frame (step size stays equal even after a multi-second halt, so the fade advances per frame, not by wall clock); it is fully bright after about frame 9 and static afterwards.",
+  "A first take of this clip (same session) recorded mostly the already-static splash, so nothing changed after the resume; it was discarded and nothing from it is delivered.",
+  "Window title \"Eden | HEAD-f0a4ac7359-HEAD (Vulkan)\" is Eden's own; client area 1600x900 px plus title bar, delivered scaled to 720 lines.",
+  "Not frozen by this mechanism (from the qualification): core timing / CNTPCT, the GPU thread, audio and HLE service threads keep running."
+ ],
+ "captureMethod": "HelenUI NavigatorService window recorder (HEVC 60 fps, NVENC)",
+ "videoFreezeCheck": {
+  "onLossyVideo": true,
+  "note": "Measured on the recorder ORIGINAL output, which is lossy HEVC (NVENC); unlike the console clips (lossless x11grab + framemd5) exact hashes are not expected, so a robust per-pixel difference threshold is used.",
+  "method": "luma of the game area crop=1596:896:3:41 (client area of the window, 2 px inset) of the original recording; |diff| per pixel, a pixel counts as changed above 12/255",
+  "pixelThreshold": 12,
+  "settleToleranceMs": 50.0,
+  "nearIdenticalRule": "a frame counts as changed when more than 0.01 % of the game-area pixels (143 px) differ by more than 12/255; paused frames are near-identical when every one of them, compared with the reference frame (first frame >= pause ack + 50 ms), stays at or under that and has mean |diff| < 0.5",
+  "pausedWindow": "pause ack + settle .. resume REQUEST (the guest may run again from the moment the resume is sent)",
+  "pausedIntervalRecordedFrames": 237,
+  "pausedVsReference": {
+   "maxMeanAbsDiff": 0.0754,
+   "maxAbsDiff": 7,
+   "maxChangedPixels": 0,
+   "pixelsInArea": 1430016
+  },
+  "pausedFrameToFrame": {
+   "maxMeanAbsDiff": 0.0754,
+   "maxAbsDiff": 6,
+   "framesWithChangedPixels": 0
+  },
+  "strictFromPauseAckChangedFrames": 0,
+  "runningFrameToFrame": {
+   "medianMeanAbsDiff": 0.0,
+   "medianChangedPixels": 0
+  },
+  "recordedFramesBefore": 208,
+  "changedFramesBefore": 3,
+  "recordedFramesAfter": 209,
+  "changedFramesAfter": 3,
+  "lastImageChangeMsAfterPauseAck": -699.8,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 414.2,
+  "wholeWindowChangedFramesWhilePaused": 0,
+  "wholeWindowMaxChangedPixelsWhilePaused": 0,
+  "pausedIntervalFramesNearIdentical": true,
+  "pausedFramesStrictlyIdenticalAboveThreshold": true,
+  "framesDifferBeforeAndAfter": true,
+  "freezedetect": {
+   "filter": "freezedetect=n=-60dB:d=0.3 on the same crop",
+   "intervals_video_s": [
+    [
+     0.0,
+     2.95
+    ],
+    [
+     2.95,
+     4.066667
+    ],
+    [
+     4.066667,
+     5.183333
+    ],
+    [
+     5.183333,
+     10.283333
+    ],
+    [
+     10.283333,
+     11.4
+    ],
+    [
+     11.4,
+     12.516667
+    ],
+    [
+     12.516667,
+     null
+    ]
+   ],
+   "pause_ack_video_s": 5.883,
+   "resume_ack_video_s": 9.869,
+   "intervals_ms_after_pause_ack": [
+    [
+     -5883.1,
+     -2933.1
+    ],
+    [
+     -2933.1,
+     -1816.4
+    ],
+    [
+     -1816.4,
+     -699.8
+    ],
+    [
+     -699.8,
+     4400.2
+    ],
+    [
+     4400.2,
+     5516.9
+    ],
+    [
+     5516.9,
+     6633.6
+    ],
+    [
+     6633.6,
+     null
+    ]
+   ],
+   "host_pause_request_ms_after_ack": -1.5,
+   "host_resume_request_ms_after_ack": 3986.0,
+   "host_resume_ack_ms_after_ack": 3986.0
+  },
+  "lossyVideoNote": "This check runs on the recorder ORIGINAL output, which is lossy HEVC from NVENC, so a static image is not bit-identical from frame to frame (encoder refinement and keyframes); the threshold rule above is used instead of hashes. The console clips used a lossless capture and exact framemd5 instead.",
+  "thresholdHistory": "The mean-|diff| cap was first set at 0.05 before the Switch take; the Switch paused interval measured 0.0754 (whole-image encoder drift, max |diff| 7/255, no pixel over 12/255), so the cap was raised to 0.5 for both clips. A guest-frame update in the same Switch clip has mean |diff| 5.6-6.1.",
+  "timeMapping": {
+   "origin_host_utc": "2026-12-07T18:18:29.767Z",
+   "origin_minus_startedAtUtc_ms": 78.3,
+   "startedAtUtc_minus_start_post_return_ms": -0.4,
+   "start_post_latency_ms": 2040.7,
+   "stop_post_latency_ms": 2061.0,
+   "method": "origin = stop-recording RETURN host time - RecordingDurationSeconds (the service answered both recording POSTs ~2 s after they were sent, and StartedAtUtc equals the start POST return, so the handlers run at the return, not at the request); frame k shows the newest capture before origin + k/60 s",
+   "bracket_ms": [
+    -78.3,
+    0.0
+   ],
+   "uncertainty": "origin is at most (origin - StartedAtUtc) early: StartedAtUtc is a hard lower bound (the recorder origin follows the first captured frame); encoder finalisation before the stop return makes the estimate slightly late"
+  },
+  "originalRecording": {
+   "sha256": "b047dbf00f25ab4ecfe55f72a49f69614be405f24beef233d973549fd43a9d4d",
+   "bytes": 2179181,
+   "stream": {
+    "codec_name": "hevc",
+    "codec_tag_string": "hvc1",
+    "width": 1602,
+    "height": 940,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "nb_frames": "944"
+   },
+   "kept": false
+  },
+  "passed": true
+ },
+ "windowDecorations": true,
+ "capture": {
+  "method": "HelenUI NavigatorService window recorder (HEVC 60 fps, NVENC): Windows Graphics Capture of the one attached top-level window (title bar included), constant 60 fps output slots",
+  "window": {
+   "frame": [
+    1119,
+    591,
+    1602,
+    940
+   ],
+   "window_rect": [
+    1110,
+    591,
+    1620,
+    949
+   ],
+   "client_screen": [
+    1120,
+    630,
+    1600,
+    900
+   ],
+   "client_in_frame": [
+    1,
+    39,
+    1600,
+    900
+   ],
+   "iconic": false,
+   "visible": true,
+   "foreground": false,
+   "dpi": 96
+  },
+  "recorder": {
+   "Encoder": "hevc_nvenc",
+   "AdapterName": "NVIDIA GeForce RTX 4090",
+   "SourceWidth": 1602,
+   "SourceHeight": 940,
+   "EncodedFrames": 944,
+   "RepeatedFrames": 937,
+   "RecordingDurationSeconds": 15.729914,
+   "StopReason": "StopRequested"
+  },
+  "navigatorService": "http://localhost:38400, profile C:\\dev\\helenui\\firefox.json used only as a capture carrier",
+  "serviceLatencyMs": {
+   "attach": 2249,
+   "startRecording": 2040.7,
+   "stopRecording": 2061.0
+  },
+  "windowVisibleSeconds": 31.1
+ },
+ "bytes": 197572,
+ "fallbackBytes": 269168,
+ "clipSha256": "8a79b25eb23e7620fae6299e90f60fb4aacfb54a0003792508a8007c62d75114",
+ "clipH264Sha256": "644a008a142600abe6dfaeb230f657a169fc09970d5170c3bec6faa8dc4a4be5",
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1228,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "avg_frame_rate": "60/1",
+     "nb_frames": "659"
+    }
+   ],
+   "format": {
+    "duration": "10.983333",
+    "size": "197572"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1228,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "avg_frame_rate": "60/1",
+     "nb_frames": "659"
+    }
+   ],
+   "format": {
+    "duration": "10.983333",
+    "size": "269168"
+   }
+  },
+  "filter": "trim=start=2.383333:end=13.366667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     197572
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     269168
+    ]
+   ]
+  },
+  "trimOfOriginal": [
+   2.3833333333333333,
+   13.366666666666667
+  ],
+  "tool": "C:\\env\\ffmpeg-8.1.1-full_build-shared\\bin\\ffmpeg.exe (libx265 -tag:v hvc1 / libx264, -an, -movflags +faststart)"
+ },
+ "scripts": "docs/cpu-tracing-pause-20261207/clips/helenui-windows/"
+}

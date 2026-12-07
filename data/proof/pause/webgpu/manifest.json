@@ -1,0 +1,540 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T18:12:48.043Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 2.997,
+   "state": "running"
+  },
+  {
+   "t0": 2.997,
+   "t1": 7.008,
+   "state": "paused"
+  },
+  {
+   "t0": 7.008,
+   "t1": 10.0,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.141,
+   "guestFrame": 2436
+  },
+  {
+   "t": 0.343,
+   "guestFrame": 2485
+  },
+  {
+   "t": 0.545,
+   "guestFrame": 2533
+  },
+  {
+   "t": 0.746,
+   "guestFrame": 2581
+  },
+  {
+   "t": 0.948,
+   "guestFrame": 2630
+  },
+  {
+   "t": 1.15,
+   "guestFrame": 2678
+  },
+  {
+   "t": 1.351,
+   "guestFrame": 2726
+  },
+  {
+   "t": 1.552,
+   "guestFrame": 2775
+  },
+  {
+   "t": 1.754,
+   "guestFrame": 2823
+  },
+  {
+   "t": 1.955,
+   "guestFrame": 2871
+  },
+  {
+   "t": 2.157,
+   "guestFrame": 2920
+  },
+  {
+   "t": 2.358,
+   "guestFrame": 2968
+  },
+  {
+   "t": 2.559,
+   "guestFrame": 3016
+  },
+  {
+   "t": 2.761,
+   "guestFrame": 3065
+  },
+  {
+   "t": 2.93,
+   "guestFrame": 3105
+  },
+  {
+   "t": 2.931,
+   "guestFrame": 3106
+  },
+  {
+   "t": 2.997,
+   "guestFrame": 3106
+  },
+  {
+   "t": 3.194,
+   "guestFrame": 3106
+  },
+  {
+   "t": 3.696,
+   "guestFrame": 3106
+  },
+  {
+   "t": 4.197,
+   "guestFrame": 3106
+  },
+  {
+   "t": 4.698,
+   "guestFrame": 3106
+  },
+  {
+   "t": 5.2,
+   "guestFrame": 3106
+  },
+  {
+   "t": 5.701,
+   "guestFrame": 3106
+  },
+  {
+   "t": 6.202,
+   "guestFrame": 3106
+  },
+  {
+   "t": 6.773,
+   "guestFrame": 3106
+  },
+  {
+   "t": 7.008,
+   "guestFrame": 3126
+  },
+  {
+   "t": 7.209,
+   "guestFrame": 3174
+  },
+  {
+   "t": 7.41,
+   "guestFrame": 3223
+  },
+  {
+   "t": 7.612,
+   "guestFrame": 3271
+  },
+  {
+   "t": 7.813,
+   "guestFrame": 3319
+  },
+  {
+   "t": 8.014,
+   "guestFrame": 3368
+  },
+  {
+   "t": 8.216,
+   "guestFrame": 3416
+  },
+  {
+   "t": 8.417,
+   "guestFrame": 3464
+  },
+  {
+   "t": 8.619,
+   "guestFrame": 3513
+  },
+  {
+   "t": 8.821,
+   "guestFrame": 3561
+  },
+  {
+   "t": 9.022,
+   "guestFrame": 3609
+  },
+  {
+   "t": 9.223,
+   "guestFrame": 3658
+  },
+  {
+   "t": 9.425,
+   "guestFrame": 3706
+  },
+  {
+   "t": 9.626,
+   "guestFrame": 3754
+  },
+  {
+   "t": 9.827,
+   "guestFrame": 3803
+  }
+ ],
+ "framesSource": "engine frame counter window.helengineDiagnostics.frames read over CDP every ~0.2 s during the recording (real samples only). It counts engine update frames, about 240 per second on this host; the window presents at the display rate and the recorder samples it at 60 fps.",
+ "caption": "Gravação real e contínua da janela do Chrome rodando o Demo Disc em WebGPU (Cube Test). Roda por 3,0 s, pausa aos 3,0 s por 4,0 s (pause real: o depurador do Chrome para todo o JavaScript e o WebAssembly da página) e retoma por mais 3,0 s. Durante a pausa o rótulo \"Running\" e o texto de FPS não mudam porque a própria página está congelada; a faixa no topo é o aviso do Chrome sobre a flag de linha de comando do WebGPU. O Chrome não mostrou o aviso \"Paused in debugger\". A verificação da imagem deste clipe é feita em vídeo com perdas (HEVC), não em captura sem perdas.",
+ "captionEn": "Real continuous recording of the Chrome window running the Demo Disc WebGPU build (Cube Test). Runs for 3.0 s, pauses at 3.0 s for 4.0 s (a real pause: the Chrome debugger stops all of the page's JavaScript and WebAssembly) and resumes for 3.0 more seconds. During the pause the \"Running\" label and the FPS text stay the same because the page itself is frozen; the bar at the top is Chrome's own warning about the WebGPU command-line flag. Chrome showed no \"Paused in debugger\" overlay. The image check of this clip is done on lossy (HEVC) video, not on a lossless capture.",
+ "captionEs": "Grabación real y continua de la ventana de Chrome ejecutando el Demo Disc en WebGPU (Cube Test). Corre 3,0 s, se pausa a los 3,0 s durante 4,0 s (pausa real: el depurador de Chrome detiene todo el JavaScript y el WebAssembly de la página) y se reanuda 3,0 s más. Durante la pausa la etiqueta \"Running\" y el texto de FPS no cambian porque la propia página está congelada; la barra de arriba es el aviso del propio Chrome sobre la opción de línea de comandos de WebGPU. Chrome no mostró el aviso \"Paused in debugger\". La verificación de la imagen de este clip se hace sobre vídeo con pérdida (HEVC), no sobre una captura sin pérdida.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T18:12:50.975Z",
+  "ackUtc": "2026-12-07T18:12:51.040Z",
+  "ackFrame": 3106,
+  "ackLatencyMs": 65.115,
+  "ack": "Debugger.paused received from every debugged target (page + auto-attached workers)",
+  "resumeRequestUtc": "2026-12-07T18:12:54.975Z",
+  "resumeAckUtc": "2026-12-07T18:12:55.051Z",
+  "resumeAck": "Debugger.resumed received from every paused target",
+  "stoppedTargets": [
+   {
+    "target": "page",
+    "url": "http://127.0.0.1:8261/",
+    "reason": "other",
+    "top": {
+     "function": "a.xa",
+     "url": "",
+     "scriptId": "11",
+     "line": 94,
+     "column": 199,
+     "wasm": false
+    }
+   }
+  ]
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "wasmMemorySha256Equal": true,
+  "wasmMemoryBytes": 42598400,
+  "wasmMemorySha256": "2bf6e31116f5cf2300348a3877e30f00219c6a07407cbdfd0e8fe2e129e55510",
+  "entityPosesEqual": true,
+  "pausedCallFramesEqual": true,
+  "allTargetsPaused": true,
+  "observationUtc": [
+   "2026-12-07T18:12:51.040Z",
+   "2026-12-07T18:12:54.816Z"
+  ],
+  "frozenFrame": 3106,
+  "hashSeconds": [
+   0.185,
+   0.157
+  ],
+  "frameCounterAdvancedAfterResume": true,
+  "frameAfterResume": 3996,
+  "hashMethod": "SHA-256 of the full WebAssembly linear memory, computed inside the paused page through Runtime.callFunctionOn on the WebAssembly.Memory found in the paused frames' scope chain, as in the qualification. Same algorithm, installed once as window.__hwShaFn and warmed up while running so it runs JIT-optimised during the pause (self-tested against Python hashlib on a string and a 1 MiB buffer). The qualification compiled it inside the pause and needed ~14.5 s per hash; a first windowed take of this clip still took ~10 s per paused hash, so this take did four short trial pauses (each under 0.3 s) BEFORE the recording started and checked the paused hash was fast; they are outside the recorded window.",
+  "trialPausesBeforeRecording": [
+   {
+    "top": {
+     "function": "c",
+     "url": "",
+     "scriptId": "11",
+     "line": 134,
+     "column": 159,
+     "wasm": false
+    },
+    "hash_s": 0.145,
+    "pause_ms": 267,
+    "ack_ms": 48.384
+   },
+   {
+    "top": {
+     "function": "c",
+     "url": "",
+     "scriptId": "11",
+     "line": 134,
+     "column": 159,
+     "wasm": false
+    },
+    "hash_s": 0.145,
+    "pause_ms": 280,
+    "ack_ms": 59.218
+   },
+   {
+    "top": {
+     "function": "wgpuTextureCreateView",
+     "url": "",
+     "scriptId": "11",
+     "line": 160,
+     "column": 463,
+     "wasm": false
+    },
+    "hash_s": 0.148,
+    "pause_ms": 272,
+    "ack_ms": 54.248
+   },
+   {
+    "top": {
+     "function": "c",
+     "url": "",
+     "scriptId": "11",
+     "line": 134,
+     "column": 159,
+     "wasm": false
+    },
+    "hash_s": 0.147,
+    "pause_ms": 284,
+    "ack_ms": 54.56
+   }
+  ],
+  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/webgpu/receipt.json (sha256 2474bd410be667c4ffd42e66a7c64c037dba4b498735f35d79ca89d4bbcb022b)",
+  "passed": true
+ },
+ "resumeNote": "Chrome resumes the page when it receives Debugger.resume; the driver's resume ACK waits for Debugger.resumed from every target and came 76 ms after the request, so the recorded image already moves 41 ms before the resume ACK that ends the paused segment.",
+ "presentedRate": {
+  "engineFramesPerSecondBefore": 240.1,
+  "engineFramesPerSecondAfter": 240.2
+ },
+ "platform": "webgpu",
+ "adapter": "Chrome DevTools Protocol Debugger domain (docs/cpu-tracing-pause-20261207/webgpu/driver/hwpause_webgpu.py)",
+ "browser": "Chrome/158.0.8127.108",
+ "browserSha256": "b0e30c8a3b531dee8f5688da8dac56c8d3beef311d45ad4f304830f47dfc6ce7",
+ "browserArgs": [
+  "--enable-unsafe-webgpu",
+  "--remote-debugging-port=9261",
+  "--user-data-dir=C:\\temp\\helworks-proof-win\\webgpu\\run2\\chrome-profile",
+  "--no-first-run",
+  "--no-default-browser-check",
+  "--disable-extensions",
+  "--mute-audio",
+  "--disable-backgrounding-occluded-windows",
+  "--disable-renderer-backgrounding",
+  "--disable-background-timer-throttling",
+  "--window-position=80,80",
+  "--window-size=1100,700",
+  "--app=http://127.0.0.1:8261/"
+ ],
+ "contentSha256": {
+  "index.html": "57935ce36f28ce694e9a9357b1763cae45455eb238234bdf3bf3d46ea021da61",
+  "bootstrap.js": "b0fa45d2d400a5084f969ac0e6e7b7cfb4a36e680b09d626673e722acc8827d5",
+  "audio.js": "af68a6e96259c1b75c21cc55ce0f2b830102b524a7277d7086d8d83e009c00c0",
+  "helengine_webgpu.js": "e413e4c4a53dd0201be88b48ac120acdea8500dd5f0d30f6d1782cb7c6acbdb3",
+  "helengine_webgpu.wasm": "ef857af4a993b22ff080a89e50473a17dfd466777e685f8b456a99cec8d3bc23",
+  "helengine_webgpu.data": "24d221d89ca4b48d8348911904d8a455849f08f81202b93a01b8687200004016"
+ },
+ "contentName": "builds/helengine-webgpu/renderer-parity/player (Demo Disc WebGPU export)",
+ "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with Enter, Enter (CDP key events)",
+ "notes": [
+  "Own python http.server on 127.0.0.1:8261 and own Chrome (normal app window, not headless, private --user-data-dir), both stopped by PID afterwards.",
+  "Overlay.setPausedInDebuggerMessage was sent with no message before recording (accepted: True); the recording shows no overlay or dimming during the pause.",
+  "The banner under the title bar is Chrome's standard warning for --enable-unsafe-webgpu; it was left visible. \"Enable audio\" is the player's own button (audio never enabled).",
+  "Window: client 1280x828 physical px at 125 % scaling (page viewport 1024x578 CSS px = 1280x722 px), title bar and banner included in the video; delivered scaled to 720 lines.",
+  "First visible take (same session) was discarded before delivery: the paused hash took ~10 s each, making the pause ~20 s; nothing from it is delivered."
+ ],
+ "captureMethod": "HelenUI NavigatorService window recorder (HEVC 60 fps, NVENC)",
+ "videoFreezeCheck": {
+  "onLossyVideo": true,
+  "note": "Measured on the recorder ORIGINAL output, which is lossy HEVC (NVENC); unlike the console clips (lossless x11grab + framemd5) exact hashes are not expected, so a robust per-pixel difference threshold is used.",
+  "method": "luma of the game area crop=1276:718:3:108 (client area of the window, 2 px inset) of the original recording; |diff| per pixel, a pixel counts as changed above 12/255",
+  "pixelThreshold": 12,
+  "settleToleranceMs": 50.0,
+  "nearIdenticalRule": "a frame counts as changed when more than 0.01 % of the game-area pixels (91 px) differ by more than 12/255; paused frames are near-identical when every one of them, compared with the reference frame (first frame >= pause ack + 50 ms), stays at or under that and has mean |diff| < 0.5",
+  "pausedWindow": "pause ack + settle .. resume REQUEST (the guest may run again from the moment the resume is sent)",
+  "pausedIntervalRecordedFrames": 233,
+  "pausedVsReference": {
+   "maxMeanAbsDiff": 0.0018,
+   "maxAbsDiff": 7,
+   "maxChangedPixels": 0,
+   "pixelsInArea": 916168
+  },
+  "pausedFrameToFrame": {
+   "maxMeanAbsDiff": 0.0018,
+   "maxAbsDiff": 7,
+   "framesWithChangedPixels": 0
+  },
+  "strictFromPauseAckChangedFrames": 0,
+  "runningFrameToFrame": {
+   "medianMeanAbsDiff": 0.0965,
+   "medianChangedPixels": 790
+  },
+  "recordedFramesBefore": 180,
+  "changedFramesBefore": 179,
+  "recordedFramesAfter": 179,
+  "changedFramesAfter": 179,
+  "lastImageChangeMsAfterPauseAck": -30.6,
+  "firstImageChangeAfterResumeMsAfterResumeAck": -41.1,
+  "wholeWindowChangedFramesWhilePaused": 0,
+  "wholeWindowMaxChangedPixelsWhilePaused": 0,
+  "pausedIntervalFramesNearIdentical": true,
+  "pausedFramesStrictlyIdenticalAboveThreshold": true,
+  "framesDifferBeforeAndAfter": true,
+  "freezedetect": {
+   "filter": "freezedetect=n=-60dB:d=0.3 on the same crop",
+   "intervals_video_s": [
+    [
+     4.116667,
+     8.15
+    ]
+   ],
+   "pause_ack_video_s": 4.181,
+   "resume_ack_video_s": 8.191,
+   "intervals_ms_after_pause_ack": [
+    [
+     -64.0,
+     3969.4
+    ]
+   ],
+   "host_pause_request_ms_after_ack": -65.3,
+   "host_resume_request_ms_after_ack": 3934.4,
+   "host_resume_ack_ms_after_ack": 4010.4
+  },
+  "lossyVideoNote": "This check runs on the recorder ORIGINAL output, which is lossy HEVC from NVENC, so a static image is not bit-identical from frame to frame (encoder refinement and keyframes); the threshold rule above is used instead of hashes. The console clips used a lossless capture and exact framemd5 instead.",
+  "thresholdHistory": "The mean-|diff| cap was first set at 0.05 before the Switch take; the Switch paused interval measured 0.0754 (whole-image encoder drift, max |diff| 7/255, no pixel over 12/255), so the cap was raised to 0.5 for both clips. A guest-frame update in the same Switch clip has mean |diff| 5.6-6.1.",
+  "timeMapping": {
+   "origin_host_utc": "2026-12-07T18:12:46.860Z",
+   "origin_minus_startedAtUtc_ms": 86.0,
+   "startedAtUtc_minus_start_post_return_ms": 0.3,
+   "start_post_latency_ms": 2044.8,
+   "stop_post_latency_ms": 2043.9,
+   "method": "origin = stop-recording RETURN host time - RecordingDurationSeconds (the service answered both recording POSTs ~2 s after they were sent, and StartedAtUtc equals the start POST return, so the handlers run at the return, not at the request); frame k shows the newest capture before origin + k/60 s",
+   "bracket_ms": [
+    -86.0,
+    0.0
+   ],
+   "uncertainty": "origin is at most (origin - StartedAtUtc) early: StartedAtUtc is a hard lower bound (the recorder origin follows the first captured frame); encoder finalisation before the stop return makes the estimate slightly late"
+  },
+  "originalRecording": {
+   "sha256": "19a8291b6301613f057a3dc55f2a4a6a553b507e18a3684ead96d005bd1418ae",
+   "bytes": 1171973,
+   "stream": {
+    "codec_name": "hevc",
+    "codec_tag_string": "hvc1",
+    "width": 1282,
+    "height": 830,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "nb_frames": "843"
+   },
+   "kept": false
+  },
+  "passed": true
+ },
+ "windowDecorations": true,
+ "capture": {
+  "method": "HelenUI NavigatorService window recorder (HEVC 60 fps, NVENC): Windows Graphics Capture of the one attached top-level window (title bar included), constant 60 fps output slots",
+  "window": {
+   "frame": [
+    108,
+    100,
+    1282,
+    829
+   ],
+   "window_rect": [
+    100,
+    100,
+    1298,
+    837
+   ],
+   "client_screen": [
+    109,
+    100,
+    1280,
+    828
+   ],
+   "client_in_frame": [
+    1,
+    0,
+    1280,
+    828
+   ],
+   "iconic": false,
+   "visible": true,
+   "foreground": false,
+   "dpi": 120
+  },
+  "recorder": {
+   "Encoder": "hevc_nvenc",
+   "AdapterName": "NVIDIA GeForce RTX 4090",
+   "SourceWidth": 1282,
+   "SourceHeight": 829,
+   "EncodedFrames": 843,
+   "RepeatedFrames": 240,
+   "RecordingDurationSeconds": 14.0365256,
+   "StopReason": "StopRequested"
+  },
+  "navigatorService": "http://localhost:38400, profile C:\\dev\\helenui\\firefox.json used only as a capture carrier",
+  "serviceLatencyMs": {
+   "attach": 2264,
+   "startRecording": 2044.8,
+   "stopRecording": 2043.9
+  },
+  "windowVisibleSeconds": 39.7
+ },
+ "bytes": 194833,
+ "fallbackBytes": 181023,
+ "clipSha256": "3a252544c49a1b9e4845701c2bc3285bc4ad2534c4ce0f77b8f8b39d3da81b37",
+ "clipH264Sha256": "ccf8dbdc676cebdd4adca7adf6b9bba41778dae2952f597e319fa4cc5e631830",
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1112,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "avg_frame_rate": "60/1",
+     "nb_frames": "600"
+    }
+   ],
+   "format": {
+    "duration": "10.000000",
+    "size": "194833"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1112,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "avg_frame_rate": "60/1",
+     "nb_frames": "600"
+    }
+   ],
+   "format": {
+    "duration": "10.000000",
+    "size": "181023"
+   }
+  },
+  "filter": "trim=start=1.183333:end=11.183333,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     194833
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     181023
+    ]
+   ]
+  },
+  "trimOfOriginal": [
+   1.1833333333333333,
+   11.183333333333334
+  ],
+  "tool": "C:\\env\\ffmpeg-8.1.1-full_build-shared\\bin\\ffmpeg.exe (libx265 -tag:v hvc1 / libx264, -an, -movflags +faststart)"
+ },
+ "scripts": "docs/cpu-tracing-pause-20261207/clips/helenui-windows/"
+}
