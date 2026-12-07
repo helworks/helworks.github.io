@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:21:50.104Z",
+  "updatedAt": "2026-12-07T20:23:06.472Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1150,11 +1150,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 46/46 comprobaciones. Pausa confirmada y estado congelado (contador de fotogramas, registros del PowerPC y 88 MiB de RAM idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedad: probado solo en modo single-core; la pausa con hilo de GPU separado (dual-core) no se ejercitó."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avança até um frame apresentado não duplicado e retorna congelado. O avanço de instruções nativas é separado.",
-          "scopeEn": "Nonduplicate presented-frame step, frozen return; native instruction step is a separate operation.",
-          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928",
-          "scopeEs": "Avanza hasta un fotograma presentado no duplicado y vuelve al estado detenido. El avance por instrucciones nativas es independiente."
+          "status": "footage",
+          "scope": "Step quadro a quadro no Demo Disc real (GameCube, Dolphin), no boot, no menu e numa cena: step de 1, 2, 10, 60 e 600 quadros avança o contador de quadros exatamente esse número e o jogo fica congelado depois (registradores e as duas regiões de RAM, 88 MiB, iguais em observações espaçadas). 10 steps de 1 e um step de 10 a partir do mesmo estado salvo chegam ao mesmo estado. Contagens inválidas são recusadas; step com o jogo rodando é recusado e o emucap deixa o jogo pausado. Corrigido nesta rodada: no boot um step de 1 quadro avançava vários quadros (o Dolphin esperava uma imagem nova); agora cada step é exatamente um quadro do console. Pause re-verificado no binário corrigido: 23/23. Observações: em quadros sem imagem nova (boot, primeiro step depois de uma pausa) o screenshot congelado agora falha com erro claro; Dolphin rodou em single-core (dual-core não testado); o teste de tempo de entrada não foi feito no Dolphin.",
+          "scopeEn": "Frame stepping on the real Demo Disc (GameCube, Dolphin) at boot, in the menu and in a scene: steps of 1, 2, 10, 60 and 600 frames advance the frame counter by exactly that number and the game stays frozen afterwards (registers and both RAM regions, 88 MiB, identical across spaced observations). 10 single steps and one step of 10 from the same saved state reach the same state. Invalid counts are rejected; a step while the game runs is rejected and emucap leaves the game paused. Fixed in this round: at boot a 1-frame step advanced several frames (Dolphin waited for a new image); now each step is exactly one console frame. Pause re-qualified on the patched binary: 23/23. Notes: on frames without a new image (boot, the first step after a pause) a frozen screenshot now fails with a clear error; Dolphin ran single-core (dual-core not tested); the input-timing check was not done on Dolphin.",
+          "source": "data/proof/frameStep/gamecube/receipt.json",
+          "scopeEs": "Avance cuadro a cuadro en el Demo Disc real (GameCube, Dolphin), en el arranque, en el menú y en una escena: steps de 1, 2, 10, 60 y 600 cuadros avanzan el contador de cuadros exactamente esa cantidad y el juego queda congelado después (registros y las dos regiones de RAM, 88 MiB, iguales en observaciones espaciadas). 10 steps de 1 y un step de 10 desde el mismo estado guardado llegan al mismo estado. Las cantidades inválidas se rechazan; un step con el juego corriendo se rechaza y emucap deja el juego pausado. Corregido en esta ronda: en el arranque un step de 1 cuadro avanzaba varios cuadros (Dolphin esperaba una imagen nueva); ahora cada step es exactamente un cuadro de la consola. Pause re-verificado en el binario corregido: 23/23. Notas: en cuadros sin imagen nueva (arranque, el primer step después de una pausa) la captura congelada ahora falla con un error claro; Dolphin corrió en single-core (dual-core no probado); la prueba de tiempo de entrada no se hizo en Dolphin.",
+          "before": {
+            "status": "supported",
+            "scope": "Avança até um frame apresentado não duplicado e retorna congelado. O avanço de instruções nativas é separado.",
+            "scopeEn": "Nonduplicate presented-frame step, frozen return; native instruction step is a separate operation.",
+            "scopeEs": "Avanza hasta un fotograma presentado no duplicado y vuelve al estado detenido. El avance por instrucciones nativas es independiente.",
+            "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+          }
         },
         "input": {
           "status": "supported",
@@ -1255,11 +1262,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 46/46 comprobaciones. Pausa confirmada y estado congelado (contador de fotogramas, registros del PowerPC y 88 MiB de RAM idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedad: probado solo en modo single-core; la pausa con hilo de GPU separado (dual-core) no se ejercitó."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avança até um frame apresentado não duplicado e retorna congelado. O avanço de instruções nativas é separado.",
-          "scopeEn": "Nonduplicate presented-frame step, frozen return; native instruction step is a separate operation.",
-          "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928",
-          "scopeEs": "Avanza hasta un fotograma presentado no duplicado y vuelve al estado detenido. El avance por instrucciones nativas es independiente."
+          "status": "footage",
+          "scope": "Step quadro a quadro no Demo Disc real (Wii, Dolphin), no boot, no menu e numa cena: step de 1, 2, 10, 60 e 600 quadros avança o contador de quadros exatamente esse número e o jogo fica congelado depois (registradores e as duas regiões de RAM, 88 MiB, iguais em observações espaçadas). 10 steps de 1 e um step de 10 a partir do mesmo estado salvo chegam ao mesmo estado. Contagens inválidas são recusadas; step com o jogo rodando é recusado e o emucap deixa o jogo pausado. Corrigido nesta rodada: no boot um step de 1 quadro avançava vários quadros (o Dolphin esperava uma imagem nova); agora cada step é exatamente um quadro do console. Pause re-verificado no binário corrigido: 23/23. Observações: em quadros sem imagem nova (boot, primeiro step depois de uma pausa) o screenshot congelado agora falha com erro claro; Dolphin rodou em single-core (dual-core não testado); o teste de tempo de entrada não foi feito no Dolphin.",
+          "scopeEn": "Frame stepping on the real Demo Disc (Wii, Dolphin) at boot, in the menu and in a scene: steps of 1, 2, 10, 60 and 600 frames advance the frame counter by exactly that number and the game stays frozen afterwards (registers and both RAM regions, 88 MiB, identical across spaced observations). 10 single steps and one step of 10 from the same saved state reach the same state. Invalid counts are rejected; a step while the game runs is rejected and emucap leaves the game paused. Fixed in this round: at boot a 1-frame step advanced several frames (Dolphin waited for a new image); now each step is exactly one console frame. Pause re-qualified on the patched binary: 23/23. Notes: on frames without a new image (boot, the first step after a pause) a frozen screenshot now fails with a clear error; Dolphin ran single-core (dual-core not tested); the input-timing check was not done on Dolphin.",
+          "source": "data/proof/frameStep/wii/receipt.json",
+          "scopeEs": "Avance cuadro a cuadro en el Demo Disc real (Wii, Dolphin), en el arranque, en el menú y en una escena: steps de 1, 2, 10, 60 y 600 cuadros avanzan el contador de cuadros exactamente esa cantidad y el juego queda congelado después (registros y las dos regiones de RAM, 88 MiB, iguales en observaciones espaciadas). 10 steps de 1 y un step de 10 desde el mismo estado guardado llegan al mismo estado. Las cantidades inválidas se rechazan; un step con el juego corriendo se rechaza y emucap deja el juego pausado. Corregido en esta ronda: en el arranque un step de 1 cuadro avanzaba varios cuadros (Dolphin esperaba una imagen nueva); ahora cada step es exactamente un cuadro de la consola. Pause re-verificado en el binario corregido: 23/23. Notas: en cuadros sin imagen nueva (arranque, el primer step después de una pausa) la captura congelada ahora falla con un error claro; Dolphin corrió en single-core (dual-core no probado); la prueba de tiempo de entrada no se hizo en Dolphin.",
+          "before": {
+            "status": "supported",
+            "scope": "Avança até um frame apresentado não duplicado e retorna congelado. O avanço de instruções nativas é separado.",
+            "scopeEn": "Nonduplicate presented-frame step, frozen return; native instruction step is a separate operation.",
+            "scopeEs": "Avanza hasta un fotograma presentado no duplicado y vuelve al estado detenido. El avance por instrucciones nativas es independiente.",
+            "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+          }
         },
         "input": {
           "status": "supported",
