@@ -8,7 +8,7 @@
 //   1. receipt.json exists, names the same platform and column, and has passed === total > 0;
 //   2. if a clip manifest exists, every video it names exists and is at most 2,000,000 bytes;
 //   3. the same platform is already unlocked in the previous column (sprint order).
-// A cell that is "verified" without meeting them goes back to the status it had before.
+// A cell that is "verified" without meeting them goes back to the status and text it had before.
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
@@ -66,7 +66,7 @@ for (const entry of data.platforms) {
     if (material.ok && !previousUnlocked) reasons.push('previous column is not unlocked');
     const unlock = material.ok && previousUnlocked;
     if (unlock && cell.status !== 'verified') {
-      cell.statusBefore = cell.status;
+      cell.before = { status: cell.status, scope: cell.scope, scopeEn: cell.scopeEn, scopeEs: cell.scopeEs, source: cell.source };
       cell.status = 'verified';
       const r = material.receipt;
       const date = typeof r.date === 'string' ? r.date : new Date().toISOString().slice(0, 10);
@@ -76,8 +76,9 @@ for (const entry of data.platforms) {
       cell.source = `data/proof/${column}/${entry.platform}/receipt.json`;
       changes.push(`unlocked ${entry.platform} ${column} (${r.passed}/${r.total})`);
     } else if (!unlock && cell.status === 'verified') {
-      cell.status = cell.statusBefore || 'unverified';
-      delete cell.statusBefore;
+      if (cell.before) { for (const [key, value] of Object.entries(cell.before)) { if (value === undefined) delete cell[key]; else cell[key] = value; } }
+      else cell.status = 'unverified';
+      delete cell.before;
       changes.push(`locked ${entry.platform} ${column}: ${reasons.join('; ')}`);
     } else if (!unlock && material.receipt) {
       held.push(`${entry.platform} ${column}: ${reasons.join('; ')}`);
