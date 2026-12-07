@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:18:02.819Z",
+  "updatedAt": "2026-12-07T21:20:20.989Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1101,7 +1101,7 @@
           }
         },
         "restartReplay": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Reinício + replay no Demo Disc real (mupen64plus): uma sequência de entradas (navegar no menu até a cena 1. Cube Test, segurar o direcional 30 quadros, apertar C-cima) foi gravada a partir de uma partida controlada, o emulador foi fechado e aberto de novo, e o replay chegou exatamente ao mesmo estado em todos os 5 pontos de verificação (boot, menu, três pontos na cena): contador de quadros, registradores, os 8 MiB de RAM, o histórico de leituras do controle do jogo e a imagem final. As 45 leituras com botão apertado chegaram ao jogo. Tirar uma entrada faz o resultado divergir exatamente a partir do ponto seguinte, e a comparação aponta onde. Observação: o replay é feito com a partida controlada do emucap mais a sequência de steps e toques; a divergência é detectada pela comparação dos pontos de verificação.",
           "scopeEn": "Restart + replay on the real Demo Disc (mupen64plus): an input sequence (navigate the menu into 1. Cube Test, hold the D-pad for 30 frames, press C-up) was recorded from a controlled start, the emulator was closed and started again, and the replay reached exactly the same state at all 5 checkpoints (boot, menu, three points in the scene): frame counter, registers, all 8 MiB of RAM, the game's controller-read history and the final picture. All 45 pressed controller reads reached the game. Dropping one input makes the result diverge exactly from the next checkpoint on, and the comparison says where. Note: the replay is emucap's controlled start plus the sequence of steps and taps; divergence is detected by comparing the checkpoints.",
           "source": "data/proof/restartReplay/n64/receipt.json",
@@ -1227,7 +1227,7 @@
           }
         },
         "restartReplay": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Reinício + replay no Demo Disc real (GameCube, Dolphin): uma sequência de entradas (entrar no menu até a cena 1. Cube Test, segurar esquerda 30 quadros para girar a câmera, ligar/desligar a luz) foi gravada a partir de uma partida controlada, o emulador foi fechado e aberto de novo, e o replay chegou exatamente ao mesmo estado nos 5 pontos de verificação (boot, menu, três pontos na cena): contador de quadros, registradores, as duas regiões de RAM (88 MiB) e a imagem final. Tirar a entrada da câmera faz o resultado divergir exatamente a partir do ponto seguinte, o que mostra que as entradas chegam ao jogo, e a comparação aponta onde. Observações: o replay é a partida controlada do emucap mais a sequência de steps e toques; a divergência é detectada comparando os pontos de verificação; Dolphin em single-core.",
           "scopeEn": "Restart + replay on the real Demo Disc (GameCube, Dolphin): an input sequence (enter the menu into 1. Cube Test, hold left for 30 frames to turn the camera, toggle the light) was recorded from a controlled start, the emulator was closed and started again, and the replay reached exactly the same state at all 5 checkpoints (boot, menu, three points in the scene): frame counter, registers, both RAM regions (88 MiB) and the final picture. Dropping the camera input makes the result diverge exactly from the next checkpoint on, which shows the inputs reach the game, and the comparison says where. Notes: the replay is emucap's controlled start plus the sequence of steps and taps; divergence is detected by comparing the checkpoints; Dolphin single-core.",
           "source": "data/proof/restartReplay/gamecube/receipt.json",
@@ -1353,7 +1353,7 @@
           }
         },
         "restartReplay": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Reinício + replay no Demo Disc real (Wii, Dolphin): uma sequência de entradas (entrar no menu até a cena 1. Cube Test, segurar esquerda 30 quadros para girar a câmera, ligar/desligar a luz) foi gravada a partir de uma partida controlada, o emulador foi fechado e aberto de novo, e o replay chegou exatamente ao mesmo estado nos 5 pontos de verificação (boot, menu, três pontos na cena): contador de quadros, registradores, as duas regiões de RAM (88 MiB) e a imagem final. Tirar a entrada da câmera faz o resultado divergir exatamente a partir do ponto seguinte, o que mostra que as entradas chegam ao jogo, e a comparação aponta onde. Observações: o replay é a partida controlada do emucap mais a sequência de steps e toques; a divergência é detectada comparando os pontos de verificação; Dolphin em single-core.",
           "scopeEn": "Restart + replay on the real Demo Disc (Wii, Dolphin): an input sequence (enter the menu into 1. Cube Test, hold left for 30 frames to turn the camera, toggle the light) was recorded from a controlled start, the emulator was closed and started again, and the replay reached exactly the same state at all 5 checkpoints (boot, menu, three points in the scene): frame counter, registers, both RAM regions (88 MiB) and the final picture. Dropping the camera input makes the result diverge exactly from the next checkpoint on, which shows the inputs reach the game, and the comparison says where. Notes: the replay is emucap's controlled start plus the sequence of steps and taps; divergence is detected by comparing the checkpoints; Dolphin single-core.",
           "source": "data/proof/restartReplay/wii/receipt.json",
