@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:27:14.576258+00:00",
+  "updatedAt": "2026-12-07T13:48:44.441168+00:00",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -320,11 +320,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 52/52 verificações em 2 execuções. Pausa confirmada, estado congelado (contador de frames, registradores e RAM completa idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalvas: BIOS aberto (OpenBIOS), não um BIOS Sony; este disco não tem menu, então os ciclos foram em boot e em cenas.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 52/52 checks over 2 launches. Pause acknowledged, state frozen (frame counter, registers and full RAM identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveats: open BIOS (OpenBIOS), not a Sony BIOS; this disc has no menu, so the cycles ran at boot and in scenes.",
+          "source": "helworks-emu/evidence/pause-20261207/ps1/receipt.json [sha256:9efd96d1666f7aac875016dc88d4f5f97bef5717b33fc0bafd663071b2f0b1e1]; emucap/adapters/mednafen/emucap.cpp:3463-3471",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 52/52 comprobaciones en 2 ejecuciones. Pausa confirmada, estado congelado (contador de fotogramas, registros y RAM completa idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedades: BIOS abierto (OpenBIOS), no un BIOS de Sony; este disco no tiene menú, así que los ciclos se hicieron en el arranque y en escenas."
         },
         "frameStep": {
           "status": "supported",
@@ -418,11 +418,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/src/pcsx2_bridge.rs:70-98",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 52/52 verificações em 2 execuções. Pausa confirmada, estado congelado (contador de frames, registradores e RAM completa idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Não observado: RAM do IOP, VRAM do GS e memória das VUs.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 52/52 checks over 2 launches. Pause acknowledged, state frozen (frame counter, registers and full RAM identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Not observed: IOP RAM, GS VRAM and VU memory.",
+          "source": "helworks-emu/evidence/pause-20261207/ps2/receipt.json [sha256:136620d14bcb600afc34478bd3a90586dfafc411f652aff4c70bac6ae678f0f8]; emucap/src/pcsx2_bridge.rs:70-98",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 52/52 comprobaciones en 2 ejecuciones. Pausa confirmada, estado congelado (contador de fotogramas, registros y RAM completa idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. No observado: RAM del IOP, VRAM del GS y memoria de las VU."
         },
         "frameStep": {
           "status": "supported",
@@ -617,11 +617,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/src/ppsspp_bridge.rs:118-147",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 52/52 verificações em 2 execuções. Pausa confirmada, estado congelado (contador de frames, registradores e RAM completa idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Não observado: RAM do kernel, VRAM e Media Engine.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 52/52 checks over 2 launches. Pause acknowledged, state frozen (frame counter, registers and full RAM identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Not observed: kernel RAM, VRAM and Media Engine.",
+          "source": "helworks-emu/evidence/pause-20261207/psp/receipt.json [sha256:03005d346419b36a94b24088987194b0f52a2585bd5ad5040e9ef901daa857e3]; emucap/src/ppsspp_bridge.rs:118-147",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 52/52 comprobaciones en 2 ejecuciones. Pausa confirmada, estado congelado (contador de fotogramas, registros y RAM completa idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. No observado: RAM del kernel, VRAM y Media Engine."
         },
         "frameStep": {
           "status": "supported",

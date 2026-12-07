@@ -4,9 +4,9 @@
  const featured=['pause','frameStep','saveLoad','restartReplay','timelineSeek','codeRerun'];
  const labels={pt:['Pausa','Avanço por frame','Controle de entrada','Leitura de memória','Escrita de memória','Save / load','Reinício + replay','Restaurar em outro processo','Navegar na timeline','Reexecutar código','Hot reload'],en:['Pause','Frame stepping','Input control','Memory read','Memory write','Save / load','Restart + replay','Cross-process restore','Timeline seek','Code rerun','Hot reload']};
  labels.es=['Pausa','Avance por fotogramas','Control de entrada','Lectura de memoria','Escritura de memoria','Guardar / cargar','Reinicio + reproducción','Restaurar en otro proceso','Recorrer la línea de tiempo','Volver a ejecutar código','Hot reload'];
- const statuses={pt:{supported:'Disponível*',experimental:'Experimental',unsupported:'Não suportado',unverified:'Não verificado'},en:{supported:'Available*',experimental:'Experimental',unsupported:'Not supported',unverified:'Unverified'}};
- statuses.es={supported:'Disponible*',experimental:'Experimental',unsupported:'No compatible',unverified:'Sin verificar'};
- const marks={supported:'✓',experimental:'~',unsupported:'−',unverified:'?'};
+ const statuses={pt:{verified:'Provado no Demo Disc',supported:'Disponível*',experimental:'Experimental',unsupported:'Não suportado',unverified:'Não verificado'},en:{verified:'Proven on Demo Disc',supported:'Available*',experimental:'Experimental',unsupported:'Not supported',unverified:'Unverified'}};
+ statuses.es={verified:'Probado en el Demo Disc',supported:'Disponible*',experimental:'Experimental',unsupported:'No compatible',unverified:'Sin verificar'};
+ const marks={verified:'●',supported:'✓',experimental:'~',unsupported:'−',unverified:'?'};
  const lang=()=>['en','es'].includes(document.documentElement.lang)?document.documentElement.lang:'pt',t=(pt,en)=>lang()==='es'?(window.HELWORKS_ES?.[pt]||pt):lang()==='en'?en:pt;
  const localized=(p,key)=>lang()==='es'?(p[key+'Es']||p[key]):lang()==='en'?(p[key+'En']||p[key]):p[key];
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -22,14 +22,14 @@
  }
  function open(p,feature){active={p,feature};fillDialog(p,feature);dialog.showModal();if(feature)dialog.querySelector(`[data-feature="${feature}"]`).scrollIntoView({block:'nearest'});}
  dialog.addEventListener('close',()=>{active=null});
- const shortStatus={pt:{supported:'API',experimental:'Exp.',unsupported:'Não',unverified:'?'},en:{supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'}};
- shortStatus.es={supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'};
+ const shortStatus={pt:{verified:'OK',supported:'API',experimental:'Exp.',unsupported:'Não',unverified:'?'},en:{verified:'OK',supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'}};
+ shortStatus.es={verified:'OK',supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'};
  function updateCoverage(){
   const platforms=window.HELWORKS_CATALOG.map(p=>data.platforms.find(h=>h.platform===p.id));
   for(const node of root.querySelectorAll('[data-harness-coverage]')){
    const fields=node.dataset.harnessCoverage==='all'?keys:[node.dataset.harnessCoverage];
    const total=platforms.length*fields.length;
-   const available=platforms.reduce((n,p)=>n+fields.filter(k=>p?.capabilities[k]?.status==='supported').length,0);
+   const available=platforms.reduce((n,p)=>n+fields.filter(k=>['supported','verified'].includes(p?.capabilities[k]?.status)).length,0);
    const value=total?`${Math.round(available/total*100)}% · ${available}/${total}`:'—';
    if(node.textContent!==value)node.textContent=value;
   }
@@ -51,5 +51,5 @@
  }
  new MutationObserver(update).observe(root,{childList:true,subtree:true});
  new MutationObserver(()=>{update();if(active){const opened=[...dialog.querySelectorAll('details[open]')].map(x=>x.dataset.feature);fillDialog(active.p,active.feature);for(const el of dialog.querySelectorAll('details'))el.open=opened.includes(el.dataset.feature);}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
- fetch('data/harnesses.json?v=es-20261207').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;update();}).catch(()=>{errorNotice=document.createElement('p');errorNotice.className='harness-load-error';errorNotice.dataset.noTranslate='';errorNotice.setAttribute('role','status');root.before(errorNotice);update();});
+ fetch('data/harnesses.json?v=pause-20261207a').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;update();}).catch(()=>{errorNotice=document.createElement('p');errorNotice.className='harness-load-error';errorNotice.dataset.noTranslate='';errorNotice.setAttribute('role','status');root.before(errorNotice);update();});
 })();

@@ -9,3 +9,5 @@
 @media(min-width:600px){.harness-flags{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 .harness-parallel{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 14px}
+.harness-status[data-status=verified]{color:var(--accent);font-weight:700}
+.tracker-page .harness-table-flag[data-status=verified]{background:var(--accent);border-color:var(--accent);color:var(--panel);font-weight:700}
