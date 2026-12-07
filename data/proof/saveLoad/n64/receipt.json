@@ -1,0 +1,11 @@
+{
+ "platform": "n64",
+ "feature": "saveLoad",
+ "passed": 53,
+ "total": 53,
+ "date": "2026-12-07",
+ "summary": "Salvar e carregar no Demo Disc real (mupen64plus), no boot, no menu e numa cena. Atenção: no N64 o \"salvar\" pode rodar o jogo um pouquinho antes de gravar (até o próximo ponto seguro do emulador, no máximo 1 quadro); a resposta diz isso e informa o ponto exato gravado. Carregar volta exatamente a esse ponto (registradores e os 8 MiB de RAM idênticos), o jogo fica congelado, rodar de novo a partir dele dá o mesmo resultado duas vezes, e um save de uma execução carrega numa execução nova. Saves inexistentes, corrompidos, truncados ou de outro console são recusados sem mexer no jogo; salvar/carregar com o jogo rodando é recusado. O contador de quadros do emucap não volta ao carregar (a resposta avisa).",
+ "summaryEn": "Save and load on the real Demo Disc (mupen64plus) at boot, in the menu and in a scene. Note: on N64 \"save\" may run the game a little before saving (to the emulator's next safe point, at most 1 frame); the reply says so and reports the exact saved point. Loading returns exactly to that point (registers and all 8 MiB of RAM identical), the game stays frozen, running on from it twice gives the same result, and a save from one run loads in a fresh run. Missing, corrupted, truncated or other-console saves are rejected without touching the game; save/load while the game runs is rejected. emucap's frame counter is not rewound by a load (the reply says so).",
+ "summaryEs": "Guardar y cargar en el Demo Disc real (mupen64plus), en el arranque, en el menú y en una escena. Atención: en N64 \"guardar\" puede hacer correr el juego un poco antes de grabar (hasta el próximo punto seguro del emulador, como mucho 1 cuadro); la respuesta lo dice e informa el punto exacto guardado. Cargar vuelve exactamente a ese punto (registros y los 8 MiB de RAM idénticos), el juego queda congelado, seguir corriendo desde ahí dos veces da el mismo resultado, y un guardado de una ejecución carga en una ejecución nueva. Los guardados inexistentes, corruptos, truncados o de otra consola se rechazan sin tocar el juego; guardar/cargar con el juego corriendo se rechaza. El contador de cuadros de emucap no retrocede al cargar (la respuesta lo avisa).",
+ "fullReceiptSha256": "08dd3544597db08206128793a9758fd4c5f0ae0a47034f0465a554a2103ab434"
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:04:56.425Z",
+  "updatedAt": "2026-12-07T20:05:45.265Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1010,11 +1010,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 50/50 comprobaciones. Pausa confirmada y estado congelado (registros, 8 MiB de RDRAM, contadores y estado del RSP idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. En esta ronda se corrigió un defecto: la respuesta de la pausa (y la del avance por fotograma) informaba un PC antiguo. La corrección está integrada en emucap, y la pausa se recalificó con el binario nuevo: 50/50."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avança por callbacks de frames renderizados somente com renderer pronto. O avanço de instruções R4300 é uma operação separada.",
-          "scopeEn": "Rendered-frame callback stepping only when renderer-ready; separate R4300 instruction stepping.",
-          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64",
-          "scopeEs": "Avanza mediante callbacks de fotogramas renderizados solo cuando el renderizador está listo. El avance por instrucciones R4300 es una operación independiente."
+          "status": "footage",
+          "scope": "Step quadro a quadro no Demo Disc real (mupen64plus), no boot, no menu e numa cena: step de 1, 2, 10, 60 e 600 quadros avança o contador exatamente esse número e o jogo fica congelado depois (registradores e os 8 MiB de RAM iguais em observações espaçadas). 10 steps de 1 e um step de 10 a partir do mesmo estado salvo chegam ao mesmo estado. Contagens inválidas são recusadas; step com o jogo rodando é recusado e o emucap deixa o jogo pausado. Um botão segurado por 5 quadros chega ao jogo nos 5 quadros exatos. Observações: o Demo Disc desenha uma imagem nova a cada 2 quadros no N64; os contadores de quadro do emucap não voltam ao carregar um estado; binário do host com a correção de save (pause e frames re-verificados nele: 50/50 e 84/84).",
+          "scopeEn": "Frame stepping on the real Demo Disc (mupen64plus) at boot, in the menu and in a scene: steps of 1, 2, 10, 60 and 600 frames advance the frame counter by exactly that number and the game stays frozen afterwards (registers and all 8 MiB of RAM identical across spaced observations). 10 single steps and one step of 10 from the same saved state reach the same state. Invalid counts are rejected; a step while the game runs is rejected and emucap leaves the game paused. A button held for 5 frames reaches the game in exactly those 5 frames. Notes: the Demo Disc draws a new image every 2 frames on N64; emucap's frame counters are not rewound by loading a state; host binary includes the save fix (pause and frames re-checked on it: 50/50 and 84/84).",
+          "source": "data/proof/frameStep/n64/receipt.json",
+          "scopeEs": "Avance cuadro a cuadro en el Demo Disc real (mupen64plus), en el arranque, en el menú y en una escena: steps de 1, 2, 10, 60 y 600 cuadros avanzan el contador exactamente esa cantidad y el juego queda congelado después (registros y los 8 MiB de RAM iguales en observaciones espaciadas). 10 steps de 1 y un step de 10 desde el mismo estado guardado llegan al mismo estado. Las cantidades inválidas se rechazan; un step con el juego corriendo se rechaza y emucap deja el juego pausado. Un botón mantenido 5 cuadros llega al juego en exactamente esos 5 cuadros. Notas: el Demo Disc dibuja una imagen nueva cada 2 cuadros en N64; los contadores de cuadros de emucap no retroceden al cargar un estado; el binario del host incluye la corrección de guardado (pause y frames re-verificados en él: 50/50 y 84/84).",
+          "before": {
+            "status": "supported",
+            "scope": "Avança por callbacks de frames renderizados somente com renderer pronto. O avanço de instruções R4300 é uma operação separada.",
+            "scopeEn": "Rendered-frame callback stepping only when renderer-ready; separate R4300 instruction stepping.",
+            "scopeEs": "Avanza mediante callbacks de fotogramas renderizados solo cuando el renderizador está listo. El avance por instrucciones R4300 es una operación independiente.",
+            "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+          }
         },
         "input": {
           "status": "supported",
@@ -1038,11 +1045,18 @@
           "scopeEs": "Solo RDRAM, con acceso limitado y la ejecución detenida. Escrituras solo en los espacios escribibles anunciados por la sesión; no es hot reload de código."
         },
         "saveLoad": {
-          "status": "supported",
-          "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
-          "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
-          "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64",
-          "scopeEs": "Save/load nativo, específico de la compilación, con la ejecución detenida. Requiere contenido, firmware, perfil y compilación compatibles; no garantiza la restauración entre compilaciones distintas."
+          "status": "footage",
+          "scope": "Salvar e carregar no Demo Disc real (mupen64plus), no boot, no menu e numa cena. Atenção: no N64 o \"salvar\" pode rodar o jogo um pouquinho antes de gravar (até o próximo ponto seguro do emulador, no máximo 1 quadro); a resposta diz isso e informa o ponto exato gravado. Carregar volta exatamente a esse ponto (registradores e os 8 MiB de RAM idênticos), o jogo fica congelado, rodar de novo a partir dele dá o mesmo resultado duas vezes, e um save de uma execução carrega numa execução nova. Saves inexistentes, corrompidos, truncados ou de outro console são recusados sem mexer no jogo; salvar/carregar com o jogo rodando é recusado. O contador de quadros do emucap não volta ao carregar (a resposta avisa).",
+          "scopeEn": "Save and load on the real Demo Disc (mupen64plus) at boot, in the menu and in a scene. Note: on N64 \"save\" may run the game a little before saving (to the emulator's next safe point, at most 1 frame); the reply says so and reports the exact saved point. Loading returns exactly to that point (registers and all 8 MiB of RAM identical), the game stays frozen, running on from it twice gives the same result, and a save from one run loads in a fresh run. Missing, corrupted, truncated or other-console saves are rejected without touching the game; save/load while the game runs is rejected. emucap's frame counter is not rewound by a load (the reply says so).",
+          "source": "data/proof/saveLoad/n64/receipt.json",
+          "scopeEs": "Guardar y cargar en el Demo Disc real (mupen64plus), en el arranque, en el menú y en una escena. Atención: en N64 \"guardar\" puede hacer correr el juego un poco antes de grabar (hasta el próximo punto seguro del emulador, como mucho 1 cuadro); la respuesta lo dice e informa el punto exacto guardado. Cargar vuelve exactamente a ese punto (registros y los 8 MiB de RAM idénticos), el juego queda congelado, seguir corriendo desde ahí dos veces da el mismo resultado, y un guardado de una ejecución carga en una ejecución nueva. Los guardados inexistentes, corruptos, truncados o de otra consola se rechazan sin tocar el juego; guardar/cargar con el juego corriendo se rechaza. El contador de cuadros de emucap no retrocede al cargar (la respuesta lo avisa).",
+          "before": {
+            "status": "supported",
+            "scope": "Save/load nativo, específico do build, com execução congelada. Exige conteúdo, firmware, perfil e build compatíveis; não garante restauração entre builds diferentes.",
+            "scopeEn": "Advertised native/build-specific savestate save/load while frozen; matching content, firmware/profile and native build remain required. This is not universal cross-build restoration.",
+            "scopeEs": "Save/load nativo, específico de la compilación, con la ejecución detenida. Requiere contenido, firmware, perfil y compilación compatibles; no garantiza la restauración entre compilaciones distintas.",
+            "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+          }
         },
         "restartReplay": {
           "status": "unsupported",
