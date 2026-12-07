@@ -4,9 +4,9 @@
  const featured=['pause','frameStep','saveLoad','restartReplay','timelineSeek','codeRerun'];
  const labels={pt:['Pausa','Avanço por frame','Controle de entrada','Leitura de memória','Escrita de memória','Save / load','Reinício + replay','Restaurar em outro processo','Navegar na timeline','Reexecutar código','Hot reload','GPU Tracing'],en:['Pause','Frame stepping','Input control','Memory read','Memory write','Save / load','Restart + replay','Cross-process restore','Timeline seek','Code rerun','Hot reload','GPU Tracing']};
  labels.es=['Pausa','Avance por fotogramas','Control de entrada','Lectura de memoria','Escritura de memoria','Guardar / cargar','Reinicio + reproducción','Restaurar en otro proceso','Recorrer la línea de tiempo','Volver a ejecutar código','Hot reload','GPU Tracing'];
- const statuses={pt:{verified:'Provado no Demo Disc',supported:'Disponível*',experimental:'Experimental',unsupported:'Não suportado',unverified:'Não verificado'},en:{verified:'Proven on Demo Disc',supported:'Available*',experimental:'Experimental',unsupported:'Not supported',unverified:'Unverified'}};
- statuses.es={verified:'Probado en el Demo Disc',supported:'Disponible*',experimental:'Experimental',unsupported:'No compatible',unverified:'Sin verificar'};
- const marks={verified:'',supported:'✓',experimental:'~',unsupported:'−',unverified:'?'};
+ const statuses={pt:{verified:'Provado no Demo Disc',footage:'Provado, falta o vídeo',supported:'Disponível*',experimental:'Experimental',unsupported:'Não suportado',unverified:'Não verificado'},en:{verified:'Proven on Demo Disc',footage:'Proven, footage missing',supported:'Available*',experimental:'Experimental',unsupported:'Not supported',unverified:'Unverified'}};
+ statuses.es={verified:'Probado en el Demo Disc',footage:'Probado, falta el vídeo',supported:'Disponible*',experimental:'Experimental',unsupported:'No compatible',unverified:'Sin verificar'};
+ const marks={verified:'',footage:'',supported:'✓',experimental:'~',unsupported:'−',unverified:'?'};
  const lang=()=>['en','es'].includes(document.documentElement.lang)?document.documentElement.lang:'pt',t=(pt,en)=>lang()==='es'?(window.HELWORKS_ES?.[pt]||pt):lang()==='en'?en:pt;
  const localized=(p,key)=>lang()==='es'?(p[key+'Es']||p[key]):lang()==='en'?(p[key+'En']||p[key]):p[key];
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -42,14 +42,14 @@
  renderPanel();
  function open(p,feature){active={p,feature};fillDialog(p,feature);dialog.showModal();if(feature)dialog.querySelector(`[data-feature="${feature}"]`).scrollIntoView({block:'nearest'});}
  dialog.addEventListener('close',()=>{active=null});
- const shortStatus={pt:{verified:'OK',supported:'API',experimental:'Exp.',unsupported:'Não',unverified:'?'},en:{verified:'OK',supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'}};
- shortStatus.es={verified:'OK',supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'};
+ const shortStatus={pt:{verified:'OK',footage:'MISSING FOOTAGE',supported:'API',experimental:'Exp.',unsupported:'Não',unverified:'?'},en:{verified:'OK',footage:'MISSING FOOTAGE',supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'}};
+ shortStatus.es={verified:'OK',footage:'MISSING FOOTAGE',supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'};
  function updateCoverage(){
   const platforms=window.HELWORKS_CATALOG.map(p=>data.platforms.find(h=>h.platform===p.id));
   for(const node of root.querySelectorAll('[data-harness-coverage]')){
    const fields=node.dataset.harnessCoverage==='all'?keys:[node.dataset.harnessCoverage];
    const total=platforms.length*fields.length;
-   const available=platforms.reduce((n,p)=>n+fields.filter(k=>['supported','verified'].includes(p?.capabilities[k]?.status)).length,0);
+   const available=platforms.reduce((n,p)=>n+fields.filter(k=>['supported','verified','footage'].includes(p?.capabilities[k]?.status)).length,0);
    const value=total?`${Math.round(available/total*100)}% · ${available}/${total}`:'—';
    if(node.textContent!==value)node.textContent=value;
   }

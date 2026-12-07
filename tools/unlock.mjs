@@ -4,7 +4,7 @@
 // tracker cell in data/harnesses.json. It trusts the receipt and checks its form; it does not judge
 // how well a qualification was done.
 //
-// A cell is unlocked ("verified") when all of these hold:
+// A cell is proven when all of these hold ("verified" with a clip, "footage" while the clip is missing):
 //   1. receipt.json exists, names the same platform and column, and has passed === total > 0;
 //   2. if a clip manifest exists, every video it names exists and is at most 2,000,000 bytes;
 //   3. the same platform is already unlocked in the previous column (sprint order).
@@ -18,6 +18,8 @@ const DATA = path.join(ROOT, 'data', 'harnesses.json');
 const PROOF = path.join(ROOT, 'data', 'proof');
 const ORDER = ['pause', 'frameStep', 'saveLoad', 'restartReplay', 'timelineSeek', 'codeRerun'];
 const MAX_CLIP_BYTES = 2_000_000;
+// 'verified' = proven with a clip; 'footage' = proven, clip still missing (shown as MISSING FOOTAGE).
+const MANAGED = ['verified', 'footage'];
 const checkOnly = process.argv.includes('--check');
 
 const readJson = file => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^﻿/, ''));
@@ -36,19 +38,21 @@ function inspect(column, platform) {
   if (!Number.isInteger(passed) || !Number.isInteger(total) || total <= 0) reasons.push('receipt has no integer passed/total');
   else if (passed !== total) reasons.push(`receipt is ${passed}/${total}`);
   const manifestFile = path.join(dir, 'manifest.json');
+  let footage = false;
   if (fs.existsSync(manifestFile)) {
     try {
       const manifest = readJson(manifestFile);
       for (const key of ['video', 'videoFallback']) {
         const name = manifest[key];
         if (!name) { if (key === 'video') reasons.push('manifest names no video'); continue; }
+        if (key === 'video') footage = true;
         const file = path.join(dir, path.basename(name));
         if (!fs.existsSync(file)) reasons.push(`${name} is missing`);
         else if (fs.statSync(file).size > MAX_CLIP_BYTES) reasons.push(`${name} is over ${MAX_CLIP_BYTES} bytes`);
       }
     } catch (e) { reasons.push('manifest.json is not valid JSON'); }
   }
-  return { ok: reasons.length === 0, reasons, receipt };
+  return { ok: reasons.length === 0, reasons, receipt, footage: footage && reasons.length === 0 };
 }
 
 const raw = fs.readFileSync(DATA, 'utf8');
@@ -64,26 +68,30 @@ for (const entry of data.platforms) {
     const material = inspect(column, entry.platform);
     const reasons = [...material.reasons];
     if (material.ok && !previousUnlocked) reasons.push('previous column is not unlocked');
-    const unlock = material.ok && previousUnlocked;
-    if (unlock && cell.status !== 'verified') {
+    const target = material.ok && previousUnlocked ? (material.footage ? 'verified' : 'footage') : null;
+    const managed = MANAGED.includes(cell.status);
+    if (target && !managed) {
       cell.before = { status: cell.status, scope: cell.scope, scopeEn: cell.scopeEn, scopeEs: cell.scopeEs, source: cell.source };
-      cell.status = 'verified';
+      cell.status = target;
       const r = material.receipt;
       const date = typeof r.date === 'string' ? r.date : new Date().toISOString().slice(0, 10);
       cell.scope = r.summary || `Executado em ${date} no Demo Disc: ${r.passed}/${r.total} verificações.`;
       cell.scopeEn = r.summaryEn || `Run on ${date} on the Demo Disc: ${r.passed}/${r.total} checks.`;
       cell.scopeEs = r.summaryEs || `Ejecutado el ${date} en el Demo Disc: ${r.passed}/${r.total} comprobaciones.`;
       cell.source = `data/proof/${column}/${entry.platform}/receipt.json`;
-      changes.push(`unlocked ${entry.platform} ${column} (${r.passed}/${r.total})`);
-    } else if (!unlock && cell.status === 'verified') {
+      changes.push(`${target === 'verified' ? 'unlocked' : 'missing footage'} ${entry.platform} ${column} (${r.passed}/${r.total})`);
+    } else if (target && cell.status !== target) {
+      cell.status = target;
+      changes.push(`${target === 'verified' ? 'unlocked' : 'missing footage'} ${entry.platform} ${column}`);
+    } else if (!target && managed) {
       if (cell.before) { for (const [key, value] of Object.entries(cell.before)) { if (value === undefined) delete cell[key]; else cell[key] = value; } }
       else cell.status = 'unverified';
       delete cell.before;
       changes.push(`locked ${entry.platform} ${column}: ${reasons.join('; ')}`);
-    } else if (!unlock && material.receipt) {
+    } else if (!target && material.receipt) {
       held.push(`${entry.platform} ${column}: ${reasons.join('; ')}`);
     }
-    previousUnlocked = cell.status === 'verified';
+    previousUnlocked = MANAGED.includes(cell.status);
   }
 }
 
