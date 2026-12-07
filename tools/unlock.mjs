@@ -83,6 +83,12 @@ for (const entry of data.platforms) {
     } else if (target && cell.status !== target) {
       cell.status = target;
       changes.push(`${target === 'verified' ? 'unlocked' : 'missing footage'} ${entry.platform} ${column}`);
+    } else if (target && material.receipt.summary && (cell.scope !== material.receipt.summary || cell.scopeEn !== (material.receipt.summaryEn || cell.scopeEn) || cell.scopeEs !== (material.receipt.summaryEs || cell.scopeEs))) {
+      // The receipt's wording changed (for example a correction): keep the cell text in step with it.
+      cell.scope = material.receipt.summary;
+      if (material.receipt.summaryEn) cell.scopeEn = material.receipt.summaryEn;
+      if (material.receipt.summaryEs) cell.scopeEs = material.receipt.summaryEs;
+      changes.push(`reworded ${entry.platform} ${column}`);
     } else if (!target && managed) {
       if (cell.before) { for (const [key, value] of Object.entries(cell.before)) { if (value === undefined) delete cell[key]; else cell[key] = value; } }
       else cell.status = 'unverified';
