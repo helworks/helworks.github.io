@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:46:45.271Z",
+  "updatedAt": "2026-12-07T20:52:52.721Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -979,11 +979,18 @@
           }
         },
         "restartReplay": {
-          "status": "supported",
-          "scope": "load_state inicia perfil/processo novo e reexecuta o prefixo registrado do MESMO artefato. O custo depende do prefixo; não há código novo nem rollback do mundo externo.",
-          "scopeEn": "load_state restarts a fresh profile/process and re-executes the recorded prefix of the SAME artifact; restore cost scales with prefix. No new code or external-world rollback.",
-          "source": "emucap/adapters/vita3k/host/emucap_vita3k.cpp:253-257; emucap/adapters/vita3k/README.md:29-36,70-73,86-102",
-          "scopeEs": "load_state inicia un perfil y un proceso nuevos y vuelve a ejecutar el prefijo registrado del MISMO artefacto. El coste depende del prefijo; no hay código nuevo ni rollback del mundo externo."
+          "status": "footage",
+          "scope": "Gravar e reproduzir (reinício + replay) qualificado no Demo Disc real de Vita (pacote current-rendering.vpk, Vita3K) via emucap: no boot, no menu e dentro do Cube Test, uma sequência de 60 quadros de entradas é gravada, o emulador é reiniciado e a mesma sequência reproduzida dá exatamente o mesmo quadro, os mesmos registradores de todas as threads, o mesmo relógio virtual e o mesmo SHA-256 de toda a RAM alocada nos 3 pontos de verificação; também numa execução nova. As entradas chegam ao jogo e a ferramenta pública verify_determinism confirma 3 reproduções idênticas. Um ponto de partida adulterado é recusado como divergência. Ressalvas: pacote current-rendering.vpk; na divergência a resposta diz só 'emulador não conectado' e o motivo fica no log; sem vídeo porque a janela fica preta neste ambiente.",
+          "scopeEn": "Record and replay (restart + replay) qualified on the real Vita Demo Disc (package current-rendering.vpk, Vita3K) through emucap: at boot, in the menu and inside Cube Test, a 60-frame input sequence is recorded, the emulator is restarted, and replaying the same sequence gives exactly the same frame, the same registers of every thread, the same virtual clock and the same SHA-256 of all allocated RAM at the 3 checkpoints; also in a fresh launch. The inputs reach the game and the public verify_determinism tool confirms 3 identical replays. A tampered starting point is refused as a divergence. Caveats: package current-rendering.vpk; on divergence the reply only says 'emulator not connected' and the reason is in the log; no video because the window stays black in this environment.",
+          "source": "data/proof/restartReplay/psvita/receipt.json",
+          "scopeEs": "Grabar y reproducir (reinicio + replay) calificado en el Demo Disc real de Vita (paquete current-rendering.vpk, Vita3K) vía emucap: en el arranque, en el menú y dentro del Cube Test, se graba una secuencia de 60 cuadros de entradas, el emulador se reinicia y reproducir la misma secuencia da exactamente el mismo cuadro, los mismos registros de todos los hilos, el mismo reloj virtual y el mismo SHA-256 de toda la RAM asignada en los 3 puntos de control; también en una ejecución nueva. Las entradas llegan al juego y la herramienta pública verify_determinism confirma 3 reproducciones idénticas. Un punto de partida adulterado se rechaza como divergencia. Salvedades: paquete current-rendering.vpk; ante una divergencia la respuesta solo dice 'emulador no conectado' y el motivo queda en el log; sin video porque la ventana queda negra en este entorno.",
+          "before": {
+            "status": "supported",
+            "scope": "load_state inicia perfil/processo novo e reexecuta o prefixo registrado do MESMO artefato. O custo depende do prefixo; não há código novo nem rollback do mundo externo.",
+            "scopeEn": "load_state restarts a fresh profile/process and re-executes the recorded prefix of the SAME artifact; restore cost scales with prefix. No new code or external-world rollback.",
+            "scopeEs": "load_state inicia un perfil y un proceso nuevos y vuelve a ejecutar el prefijo registrado del MISMO artefacto. El coste depende del prefijo; no hay código nuevo ni rollback del mundo externo.",
+            "source": "emucap/adapters/vita3k/host/emucap_vita3k.cpp:253-257; emucap/adapters/vita3k/README.md:29-36,70-73,86-102"
+          }
         },
         "crossProcessRestore": {
           "status": "experimental",
