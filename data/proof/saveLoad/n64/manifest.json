@@ -1,0 +1,454 @@
+{
+ "feature": "saveLoad",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T21:09:35.457Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.172,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.172,
+   "t1": 2.219,
+   "state": "saved"
+  },
+  {
+   "t0": 2.219,
+   "t1": 4.942,
+   "state": "running"
+  },
+  {
+   "t0": 4.942,
+   "t1": 6.047,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.047,
+   "t1": 7.096,
+   "state": "loaded"
+  },
+  {
+   "t0": 7.096,
+   "t1": 9.813,
+   "state": "running"
+  },
+  {
+   "t0": 9.813,
+   "t1": 10.601,
+   "state": "frozen"
+  }
+ ],
+ "actions": [
+  {
+   "t": 1.172,
+   "action": "save_state",
+   "requestUtc": "2026-12-07T21:09:36.434Z",
+   "ackUtc": "2026-12-07T21:09:36.630Z",
+   "guestFrameBefore": 2558,
+   "guestFrameAfter": 2558,
+   "reply": {
+    "advanced": true,
+    "bytes": 1020762,
+    "frame": 2558,
+    "frame_before": 2558,
+    "saved_point": {
+     "cp0_count": 2097253522,
+     "frame": 2558,
+     "input_polls": 2557,
+     "pc": 2147484032,
+     "vi_count": 2558
+    },
+    "sha256": "33741a5d01e960b5caa99c9ff53507a23420adb3e3faf83db61f1016176d353d",
+    "status": "completed",
+    "stop_point": {
+     "cp0_count": 2097248484,
+     "frame": 2558,
+     "input_polls": 2557,
+     "pc": 2147484032,
+     "vi_count": 2558
+    }
+   }
+  },
+  {
+   "t": 2.219,
+   "action": "resume",
+   "requestUtc": "2026-12-07T21:09:37.675Z",
+   "ackUtc": "2026-12-07T21:09:37.677Z",
+   "guestFrameBefore": 2558,
+   "guestFrameAfter": 2558,
+   "reply": {
+    "status": "completed"
+   }
+  },
+  {
+   "t": 4.942,
+   "action": "pause",
+   "requestUtc": "2026-12-07T21:09:40.393Z",
+   "ackUtc": "2026-12-07T21:09:40.400Z",
+   "guestFrameBefore": 2720,
+   "guestFrameAfter": 2721,
+   "reply": {
+    "frame": 2721,
+    "status": "completed"
+   }
+  },
+  {
+   "t": 6.047,
+   "action": "load_state",
+   "requestUtc": "2026-12-07T21:09:41.445Z",
+   "ackUtc": "2026-12-07T21:09:41.505Z",
+   "guestFrameBefore": 2721,
+   "guestFrameAfter": 2721,
+   "reply": {
+    "frame": 2721,
+    "frame_before": 2721,
+    "frame_counter_continuous": false,
+    "status": "completed"
+   }
+  },
+  {
+   "t": 7.096,
+   "action": "resume",
+   "requestUtc": "2026-12-07T21:09:42.552Z",
+   "ackUtc": "2026-12-07T21:09:42.554Z",
+   "guestFrameBefore": 2721,
+   "guestFrameAfter": 2721,
+   "reply": {
+    "status": "completed"
+   }
+  },
+  {
+   "t": 9.813,
+   "action": "pause",
+   "requestUtc": "2026-12-07T21:09:45.268Z",
+   "ackUtc": "2026-12-07T21:09:45.271Z",
+   "guestFrameBefore": 2883,
+   "guestFrameAfter": 2883,
+   "reply": {
+    "frame": 2883,
+    "status": "completed"
+   }
+  }
+ ],
+ "frames": [
+  {
+   "t": -0.059,
+   "guestFrame": 2558
+  },
+  {
+   "t": 0.199,
+   "guestFrame": 2558
+  },
+  {
+   "t": 0.456,
+   "guestFrame": 2558
+  },
+  {
+   "t": 0.714,
+   "guestFrame": 2558
+  },
+  {
+   "t": 1.074,
+   "guestFrame": 2558
+  },
+  {
+   "t": 1.183,
+   "guestFrame": 2558
+  },
+  {
+   "t": 1.44,
+   "guestFrame": 2558
+  },
+  {
+   "t": 1.698,
+   "guestFrame": 2558
+  },
+  {
+   "t": 1.956,
+   "guestFrame": 2558
+  },
+  {
+   "t": 2.218,
+   "guestFrame": 2558
+  },
+  {
+   "t": 2.231,
+   "guestFrame": 2558
+  },
+  {
+   "t": 2.441,
+   "guestFrame": 2570
+  },
+  {
+   "t": 2.65,
+   "guestFrame": 2583
+  },
+  {
+   "t": 2.857,
+   "guestFrame": 2596
+  },
+  {
+   "t": 3.064,
+   "guestFrame": 2608
+  },
+  {
+   "t": 3.271,
+   "guestFrame": 2620
+  },
+  {
+   "t": 3.478,
+   "guestFrame": 2633
+  },
+  {
+   "t": 3.686,
+   "guestFrame": 2645
+  },
+  {
+   "t": 3.894,
+   "guestFrame": 2658
+  },
+  {
+   "t": 4.101,
+   "guestFrame": 2671
+  },
+  {
+   "t": 4.308,
+   "guestFrame": 2682
+  },
+  {
+   "t": 4.514,
+   "guestFrame": 2695
+  },
+  {
+   "t": 4.722,
+   "guestFrame": 2708
+  },
+  {
+   "t": 4.939,
+   "guestFrame": 2721
+  },
+  {
+   "t": 4.953,
+   "guestFrame": 2721
+  },
+  {
+   "t": 5.211,
+   "guestFrame": 2721
+  },
+  {
+   "t": 5.467,
+   "guestFrame": 2721
+  },
+  {
+   "t": 5.724,
+   "guestFrame": 2721
+  },
+  {
+   "t": 6.017,
+   "guestFrame": 2721
+  },
+  {
+   "t": 6.059,
+   "guestFrame": 2721
+  },
+  {
+   "t": 6.319,
+   "guestFrame": 2721
+  },
+  {
+   "t": 6.578,
+   "guestFrame": 2721
+  },
+  {
+   "t": 6.834,
+   "guestFrame": 2721
+  },
+  {
+   "t": 7.095,
+   "guestFrame": 2721
+  },
+  {
+   "t": 7.106,
+   "guestFrame": 2721
+  },
+  {
+   "t": 7.314,
+   "guestFrame": 2733
+  },
+  {
+   "t": 7.521,
+   "guestFrame": 2746
+  },
+  {
+   "t": 7.73,
+   "guestFrame": 2759
+  },
+  {
+   "t": 7.938,
+   "guestFrame": 2771
+  },
+  {
+   "t": 8.144,
+   "guestFrame": 2783
+  },
+  {
+   "t": 8.35,
+   "guestFrame": 2795
+  },
+  {
+   "t": 8.556,
+   "guestFrame": 2808
+  },
+  {
+   "t": 8.764,
+   "guestFrame": 2820
+  },
+  {
+   "t": 8.974,
+   "guestFrame": 2833
+  },
+  {
+   "t": 9.183,
+   "guestFrame": 2845
+  },
+  {
+   "t": 9.391,
+   "guestFrame": 2858
+  },
+  {
+   "t": 9.598,
+   "guestFrame": 2870
+  },
+  {
+   "t": 9.812,
+   "guestFrame": 2883
+  },
+  {
+   "t": 9.825,
+   "guestFrame": 2883
+  },
+  {
+   "t": 10.082,
+   "guestFrame": 2883
+  },
+  {
+   "t": 10.34,
+   "guestFrame": 2883
+  },
+  {
+   "t": 10.598,
+   "guestFrame": 2883
+  }
+ ],
+ "framesSource": "guest frame counter read through emucap status during the recording (real samples only)",
+ "caption": "Gravação real e contínua da janela do mupen64plus rodando o Demo Disc. Aos 1,2 s o emucap salva o estado (save_state) com o jogo congelado, o jogo roda e é pausado; aos 6,0 s o emucap carrega o estado salvo (load_state) e, ao rodar de novo, o cubo volta exatamente à posição do momento salvo e repete o mesmo movimento (das primeiras 40 imagens depois do load, as que também aparecem depois do save vêm na mesma ordem, a partir do ponto salvo). No N64, salvar pode rodar o jogo um pouquinho até o próximo ponto seguro do emulador antes de gravar; a resposta do emucap informa isso.",
+ "captionEn": "Real continuous recording of the mupen64plus window running the Demo Disc. At 1.2 s emucap saves the state (save_state) with the game frozen, the game runs and is paused; at 6.0 s emucap loads the saved state (load_state) and, when it runs again, the cube jumps back to where it was at the save and repeats the same motion (of the first 40 images after the load, those also seen after the save come in the same order, starting at the saved point). On N64, save may run the game a little to the emulator's next safe point before saving; emucap's reply says so.",
+ "captionEs": "Grabación real y continua de la ventana de mupen64plus ejecutando el Demo Disc. A los 1,2 s emucap guarda el estado (save_state) con el juego congelado, el juego corre y se pausa; a los 6,0 s emucap carga el estado guardado (load_state) y, al correr de nuevo, el cubo vuelve exactamente a la posición del momento guardado y repite el mismo movimiento (de las primeras 40 imágenes después de la carga, las que también aparecen después del guardado vienen en el mismo orden, desde el punto guardado). En N64, guardar puede hacer correr el juego un poco hasta el próximo punto seguro del emulador antes de grabar; la respuesta de emucap lo indica.",
+ "videoSaveLoadCheck": {
+  "imagesComparedAfterSaveAndAfterLoad": 40,
+  "sequenceAfterLoadRepeatsSequenceAfterSave": true,
+  "imagesAfterLoadFoundAfterSave": 39,
+  "foundInSameOrder": true,
+  "firstMatchIndexAfterSave": 1,
+  "identicalPrefixImages": 21,
+  "distinctImagesAfterSave": 82,
+  "distinctImagesAfterLoad": 83,
+  "pictureJumpsBack": true,
+  "frozenIntervalsStable": {
+   "beforeSave": true,
+   "midAfterPause": true,
+   "afterLoadBeforeResume": true,
+   "tail": true
+  },
+  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0; consecutive duplicate images collapsed; the picture already on screen at each resume is skipped; of the first N new images after resuming from the loaded state, each is matched to the next occurrence within 6 images in the sequence after the save (the saved-point picture counts as its first image); at least 75% must match in order and the first match must be at the save point (index <= 3); x11grab can miss single images of a free-running display"
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  642x507+640+360  +640+360",
+   "frame": "0x200175 (has no name): ()  642x507+640+360  +640+360",
+   "decorated": true,
+   "x": 640,
+   "y": 360,
+   "w": 642,
+   "h": 506,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 642,
+    "h": 507
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "n64",
+ "adapter": "mupen64plus (emucap, angrylion RDP + cxd4 RSP, LLE)",
+ "emulatorSha256": "2b7bb59254c31cb9de7c460c2814b0db95e0e6efb71ca59d48b7210eab72fd40",
+ "discSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
+ "scene": "1. Cube Test (rotating cube)",
+ "notes": [
+  "No screenshot is taken in the recorded window; the picture check is framemd5 of the lossless recording."
+ ],
+ "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-saveload-20261207\\n64\receipt.json",
+ "clipSha256": "f457709e3dafe5a910f8cdb9aaa65d78e7481a6aa9b4d088ef9b5848680f5790",
+ "clipH264Sha256": "483c448d0e515b3a7a7c4cb56ed584ba7c4e4b1520c5fc5a5631fcf324a0257f",
+ "bytes": 295804,
+ "fallbackBytes": 326785,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "638"
+    }
+   ],
+   "format": {
+    "duration": "10.633333",
+    "size": "295804"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "638"
+    }
+   ],
+   "format": {
+    "duration": "10.633333",
+    "size": "326785"
+   }
+  },
+  "filter": "trim=start=0.000000:end=10.617954,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     295804
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     326785
+    ]
+   ]
+  }
+ }
+}
