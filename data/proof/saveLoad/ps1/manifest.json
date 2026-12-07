@@ -1,0 +1,255 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "feature": "saveLoad",
+ "recordedUtc": "2026-12-07T20:20:30.116Z",
+ "events": [
+  {
+   "t": 1.202,
+   "tool": "save_state",
+   "tag": "save",
+   "requestUtc": "2026-12-07T20:20:31.319Z",
+   "ackUtc": "2026-12-07T20:20:31.399Z",
+   "guestFrameBefore": 1395,
+   "guestFrameAfter": 1395,
+   "stateAfter": "frozen",
+   "ack": {
+    "status": "completed"
+   }
+  },
+  {
+   "t": 2.308,
+   "tool": "resume",
+   "tag": "resume-1",
+   "requestUtc": "2026-12-07T20:20:32.425Z",
+   "ackUtc": "2026-12-07T20:20:32.430Z",
+   "guestFrameBefore": 1395,
+   "guestFrameAfter": 1395,
+   "stateAfter": "running",
+   "ack": {
+    "state": "running"
+   }
+  },
+  {
+   "t": 4.515,
+   "tool": "pause",
+   "tag": "pause",
+   "requestUtc": "2026-12-07T20:20:34.632Z",
+   "ackUtc": "2026-12-07T20:20:34.648Z",
+   "guestFrameBefore": 1526,
+   "guestFrameAfter": 1528,
+   "stateAfter": "frozen",
+   "ack": {
+    "state": "frozen"
+   }
+  },
+  {
+   "t": 5.551,
+   "tool": "load_state",
+   "tag": "load",
+   "requestUtc": "2026-12-07T20:20:35.668Z",
+   "ackUtc": "2026-12-07T20:20:35.733Z",
+   "guestFrameBefore": 1528,
+   "guestFrameAfter": 1528,
+   "stateAfter": "frozen",
+   "ack": {
+    "frame_counter": "host_session",
+    "frame_counter_rewound": false,
+    "output_history": "restored",
+    "status": "completed"
+   }
+  },
+  {
+   "t": 7.151,
+   "tool": "resume",
+   "tag": "resume-2",
+   "requestUtc": "2026-12-07T20:20:37.268Z",
+   "ackUtc": "2026-12-07T20:20:37.270Z",
+   "guestFrameBefore": 1528,
+   "guestFrameAfter": 1528,
+   "stateAfter": "running",
+   "ack": {
+    "state": "running"
+   }
+  },
+  {
+   "t": 8.709,
+   "tool": "pause",
+   "tag": "pause-end",
+   "requestUtc": "2026-12-07T20:20:38.826Z",
+   "ackUtc": "2026-12-07T20:20:38.839Z",
+   "guestFrameBefore": 1620,
+   "guestFrameAfter": 1622,
+   "stateAfter": "frozen",
+   "ack": {
+    "state": "frozen"
+   }
+  }
+ ],
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 2.313,
+   "state": "frozen",
+   "note": "save_state at 1.202 s"
+  },
+  {
+   "t0": 2.313,
+   "t1": 4.531,
+   "state": "running"
+  },
+  {
+   "t0": 4.531,
+   "t1": 5.551,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.551,
+   "t1": 5.616,
+   "state": "loading"
+  },
+  {
+   "t0": 5.616,
+   "t1": 7.153,
+   "state": "frozen",
+   "note": "loaded state"
+  },
+  {
+   "t0": 7.153,
+   "t1": 9.0,
+   "state": "running"
+  }
+ ],
+ "videoLoadCheck": {
+  "frozenBeforeSaveIdentical": true,
+  "frozenAfterSaveIdentical": true,
+  "runningDistinctImages": 131,
+  "pausedBeforeLoadSettleMs": 0,
+  "pausedBeforeLoadIdenticalAfterSettle": true,
+  "pictureBeforeLoadDiffersFromSaved": true,
+  "loadSettleMs": 0,
+  "afterLoadIdenticalAfterSettle": true,
+  "afterLoadEqualsSavedPicture": true,
+  "runningAfterLoadDistinctImages": 91,
+  "settleToleranceMs": 200.0,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=962:742:0:0"
+ },
+ "guestStateCheck": {
+  "registersEqualSavePoint": true,
+  "ramEqualSavePoint": true,
+  "ram": {
+   "gpu.bin": {
+    "sha256": "19c28b400645c75f207af48382b94f2f6f1e9030e6dba7c08b9b0736c179bf79",
+    "bytes": 1048576
+   },
+   "ram.bin": {
+    "sha256": "b8c539f26fe1d030e51947038020133876bcd2a42456dbd12195fbfd643e04ff",
+    "bytes": 2097152
+   },
+   "spu.bin": {
+    "sha256": "c29c1eaa32b56262135f753920e2a7a7dcee947306afbd450da2862bf1f29ac5",
+    "bytes": 524288
+   }
+  },
+  "registersSha256": "6ea9021b984d68e30405ddb9be54e639a9c36c46d115002b55bfa160f3ad625d",
+  "when": "the same state file loaded again right after the recording, same launch, compared with the frozen save point observed before the recording"
+ },
+ "stateFile": {
+  "path": "/tmp/helworks-saveload-20261207/ps1/rec/proof.state",
+  "sha256": "a16ac1d34bc40b91d240bf913d7c1940daa3197023fbac92f5c6c5d48a106755",
+  "bytes": 8919852
+ },
+ "caption": "Gravação real e contínua da janela do Mednafen com o Demo Disc de PS1. O jogo está pausado; aos 1,2 s um save_state real grava o estado (a imagem não muda). Aos 2,3 s o jogo volta a rodar e o cubo gira por ~2 s; aos 4,5 s pausa. Aos 5,6 s um load_state real volta ao estado salvo: a imagem salta de volta exatamente para a do momento do save e fica parada. Aos 7,2 s o jogo volta a rodar a partir dali. O número de quadros do emulador continua contando para frente depois do load; registradores e memória voltam. BIOS: OpenBIOS.",
+ "captionEn": "Real continuous recording of the Mednafen window with the PS1 Demo Disc. The game is paused; at 1.2 s a real save_state stores the state (the picture does not change). At 2.3 s the game runs again and the cube turns for ~2 s; at 4.5 s it pauses. At 5.6 s a real load_state goes back to the saved state: the picture jumps back to exactly the one at the save and stays still. At 7.2 s the game runs again from there. The emulator's frame number keeps counting forward after the load; registers and memory go back. BIOS: OpenBIOS.",
+ "captionEs": "Grabación real y continua de la ventana de Mednafen con el Demo Disc de PS1. El juego está en pausa; a los 1,2 s un save_state real guarda el estado (la imagen no cambia). A los 2,3 s el juego vuelve a correr y el cubo gira ~2 s; a los 4,5 s se pausa. A los 5,6 s un load_state real vuelve al estado guardado: la imagen salta exactamente a la del momento del save y queda quieta. A los 7,2 s el juego vuelve a correr desde ahí. El número de cuadros del emulador sigue contando hacia adelante tras el load; registros y memoria vuelven. BIOS: OpenBIOS.",
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  962x743+480+240  +480+240",
+   "frame": "0x200175 (has no name): ()  962x743+480+240  +480+240",
+   "decorated": true,
+   "x": 480,
+   "y": 240,
+   "w": 962,
+   "h": 742,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 962,
+    "h": 743
+   }
+  },
+  "display": ":3"
+ },
+ "platform": "ps1",
+ "adapter": "mednafen (emucap fork)",
+ "emulatorSha256": "da8aca4b6f0f4da60823920b9e8026207cf29f30eda27981cb6a3ec6757ecef7",
+ "discSha256": "4ba2b4f42332cd89d7d5064991aa3e20d33377aade8372a49ab8ec40bd6d62a3",
+ "scene": "rotating cube scene after two Cross presses (this disc has no menu)",
+ "notes": [
+  "Mednafen SDL window (launch display:true) with openbox decorations on a private Xvfb display; same Mednafen binary as the save/load qualification, which differs from the Frames/pause binary only in the load_state reply declaring frame_counter_rewound:false.",
+  "BIOS: OpenBIOS (pcsx-redux), because no Sony PS1 BIOS is available on the recording host.",
+  "Mednafen's frame counter is a host-session counter: after the load it keeps counting forward (1528), while registers and memory return to the saved point (checked after the recording with full RAM, SPU RAM and VRAM digests).",
+  "The video check compares the whole decorated window (the window finder matched the openbox frame)."
+ ],
+ "contentName": "current-rendering/helengine_ps1.cue (discSha256 is the .bin track)",
+ "clipSha256": "61fd76695679f30cda9855d14d0d335f38ce5acdc795fa884d15e15c3cbe2b8c",
+ "clipH264Sha256": "e028ec7dcbf1ee43b9a1dd5de889a1522f008f9840002b614ce7087835ad0ebc",
+ "bytes": 260885,
+ "fallbackBytes": 255663,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 934,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "541"
+    }
+   ],
+   "format": {
+    "duration": "9.016667",
+    "size": "260885"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 934,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "541"
+    }
+   ],
+   "format": {
+    "duration": "9.016667",
+    "size": "255663"
+   }
+  },
+  "filter": "trim=start=0.000000:end=9.016667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     260885
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     255663
+    ]
+   ]
+  }
+ }
+}
