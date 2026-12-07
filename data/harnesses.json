@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:48:44.441168+00:00",
+  "updatedAt": "2026-12-07T13:54:13.712216+00:00",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1604,11 +1604,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/flycast/README.md:39-87",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 25/25 verificações. Pausa confirmada e estado congelado (registradores do SH-4, RAM, VRAM e RAM do AICA completas e imagem idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. O ARM7 do AICA só é coberto pelo digest da sua RAM.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 25/25 checks. Pause acknowledged and state frozen (SH-4 registers, full RAM, VRAM and AICA RAM, and the image identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. The AICA ARM7 is covered only through its RAM digest.",
+          "source": "helworks-emu/evidence/pause-20261207/dreamcast/receipt.json [sha256:6f0b6170217db0b1defc65fb8408f0a0891a1fc69aceb80d9145d9b65ea848ea]; emucap/adapters/flycast/README.md:39-87",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 25/25 comprobaciones. Pausa confirmada y estado congelado (registros del SH-4, RAM, VRAM y RAM del AICA completas e imagen idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. El ARM7 del AICA solo queda cubierto por el digest de su RAM."
         },
         "frameStep": {
           "status": "supported",
@@ -1702,11 +1702,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/src/xemu_bridge.rs:41-70",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 34/34 verificações. Pausa confirmada e estado congelado (registradores, 64 MiB de RAM, imagem, estado da VM, contagem de instruções e relógio virtual idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. A VM inteira para, não só uma vCPU.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 34/34 checks. Pause acknowledged and state frozen (registers, 64 MiB of RAM, the image, VM run state, instruction count and virtual clock identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. The whole VM stops, not just one vCPU.",
+          "source": "helworks-emu/evidence/pause-20261207/xbox/receipt.json [sha256:32a4ff964eb53ad0691160f79945df11347446e0f3ab5f9f386d638eabb43f5b]; emucap/src/xemu_bridge.rs:41-70",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 34/34 comprobaciones. Pausa confirmada y estado congelado (registros, 64 MiB de RAM, imagen, estado de la VM, recuento de instrucciones y reloj virtual idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Se detiene toda la VM, no solo una vCPU."
         },
         "frameStep": {
           "status": "supported",
@@ -1800,11 +1800,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "supported",
-          "scope": "Pausa e retomada síncronas na fronteira congelada do adapter. Exige sessão conectada, build e perfil compatíveis; a fronteira não é idêntica entre emuladores.",
-          "scopeEn": "Advertised synchronous pause/resume at the adapter frozen boundary. Requires a connected matched build/profile; not a claim of identical boundaries across emulators.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935",
-          "scopeEs": "Pausa y reanudación síncronas en el punto de detención del adaptador. Requiere una sesión conectada, una compilación y un perfil compatibles; el punto de detención no es idéntico entre emuladores."
+          "status": "verified",
+          "scope": "Executado em 2026-12-07 no Demo Disc: 26/26 verificações. Pausa confirmada e estado congelado (registradores, 512 MiB de RAM e o digest completo do estado do guest idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalvas: este título tem uma única thread de guest; a pausa só age numa troca de frame, então o boot antes do primeiro frame não pode ser pausado.",
+          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 26/26 checks. Pause acknowledged and state frozen (registers, 512 MiB of RAM and the full guest state digest identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveats: this title has a single guest thread; pause only takes effect at a frame swap, so boot before the first frame cannot be paused.",
+          "source": "helworks-emu/evidence/pause-20261207/x360/receipt.json [sha256:40a1b0ca7a23aaf8a243b11ea2fbeb80334128733b7190022d1ebf0af4c953f9]; emucap/adapters/_common/emucap_producer.cpp:878-935",
+          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 26/26 comprobaciones. Pausa confirmada y estado congelado (registros, 512 MiB de RAM y el digest completo del estado del guest idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedades: este título tiene un único hilo de guest; la pausa solo actúa en un cambio de fotograma, así que el arranque antes del primer fotograma no se puede pausar."
         },
         "frameStep": {
           "status": "supported",
