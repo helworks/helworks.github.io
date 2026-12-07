@@ -1,0 +1,406 @@
+{
+ "feature": "frameStep",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T19:46:44.900Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.498,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.498,
+   "t1": 8.154,
+   "state": "stepping"
+  },
+  {
+   "t0": 8.154,
+   "t1": 9.65,
+   "state": "frozen"
+  }
+ ],
+ "steps": [
+  {
+   "t": 1.574,
+   "frames": 4,
+   "guestFrameBefore": 1330,
+   "guestFrameAfter": 1334,
+   "requestUtc": "2026-12-07T19:46:46.398Z",
+   "ackUtc": "2026-12-07T19:46:46.474Z"
+  },
+  {
+   "t": 2.08,
+   "frames": 4,
+   "guestFrameBefore": 1334,
+   "guestFrameAfter": 1338,
+   "requestUtc": "2026-12-07T19:46:46.910Z",
+   "ackUtc": "2026-12-07T19:46:46.980Z"
+  },
+  {
+   "t": 2.598,
+   "frames": 4,
+   "guestFrameBefore": 1338,
+   "guestFrameAfter": 1342,
+   "requestUtc": "2026-12-07T19:46:47.421Z",
+   "ackUtc": "2026-12-07T19:46:47.498Z"
+  },
+  {
+   "t": 3.113,
+   "frames": 4,
+   "guestFrameBefore": 1342,
+   "guestFrameAfter": 1346,
+   "requestUtc": "2026-12-07T19:46:47.935Z",
+   "ackUtc": "2026-12-07T19:46:48.013Z"
+  },
+  {
+   "t": 3.627,
+   "frames": 4,
+   "guestFrameBefore": 1346,
+   "guestFrameAfter": 1350,
+   "requestUtc": "2026-12-07T19:46:48.446Z",
+   "ackUtc": "2026-12-07T19:46:48.527Z"
+  },
+  {
+   "t": 4.13,
+   "frames": 4,
+   "guestFrameBefore": 1350,
+   "guestFrameAfter": 1354,
+   "requestUtc": "2026-12-07T19:46:48.959Z",
+   "ackUtc": "2026-12-07T19:46:49.030Z"
+  },
+  {
+   "t": 4.65,
+   "frames": 4,
+   "guestFrameBefore": 1354,
+   "guestFrameAfter": 1358,
+   "requestUtc": "2026-12-07T19:46:49.474Z",
+   "ackUtc": "2026-12-07T19:46:49.550Z"
+  },
+  {
+   "t": 5.164,
+   "frames": 4,
+   "guestFrameBefore": 1358,
+   "guestFrameAfter": 1362,
+   "requestUtc": "2026-12-07T19:46:49.986Z",
+   "ackUtc": "2026-12-07T19:46:50.064Z"
+  },
+  {
+   "t": 5.675,
+   "frames": 4,
+   "guestFrameBefore": 1362,
+   "guestFrameAfter": 1366,
+   "requestUtc": "2026-12-07T19:46:50.498Z",
+   "ackUtc": "2026-12-07T19:46:50.575Z"
+  },
+  {
+   "t": 6.177,
+   "frames": 4,
+   "guestFrameBefore": 1366,
+   "guestFrameAfter": 1370,
+   "requestUtc": "2026-12-07T19:46:51.007Z",
+   "ackUtc": "2026-12-07T19:46:51.077Z"
+  },
+  {
+   "t": 6.693,
+   "frames": 4,
+   "guestFrameBefore": 1370,
+   "guestFrameAfter": 1374,
+   "requestUtc": "2026-12-07T19:46:51.515Z",
+   "ackUtc": "2026-12-07T19:46:51.593Z"
+  },
+  {
+   "t": 7.205,
+   "frames": 4,
+   "guestFrameBefore": 1374,
+   "guestFrameAfter": 1378,
+   "requestUtc": "2026-12-07T19:46:52.028Z",
+   "ackUtc": "2026-12-07T19:46:52.105Z"
+  },
+  {
+   "t": 8.149,
+   "frames": 30,
+   "guestFrameBefore": 1378,
+   "guestFrameAfter": 1408,
+   "requestUtc": "2026-12-07T19:46:52.540Z",
+   "ackUtc": "2026-12-07T19:46:53.049Z"
+  }
+ ],
+ "caption": "Gravação real e contínua da janela do Flycast rodando o Demo Disc, congelado na cena do cubo. Depois de ~1,5 s parado, recebe 12 comandos reais de avanço do emucap, um a cada ~0,5 s, cada um de 4 quadros do console, e por fim um avanço de 30 quadros. A cada avanço a imagem anda para a frente e fica parada até o próximo. Cada avanço é de 4 quadros porque o Demo Disc desenha uma imagem nova a cada ~3 quadros do Dreamcast (~20 imagens/s, não exatamente regular): um avanço de 1 quadro muitas vezes não muda a imagem, e com 3 quadros um dos 12 avanços de um teste não mudou a imagem; com 4 todos mudam. O Flycast usado aqui inclui uma correção do emucap feita hoje (avanço de 0 quadros agora é recusado), por isso é um binário diferente do usado no vídeo de pausa.",
+ "captionEn": "Real continuous recording of the Flycast window running the Demo Disc, frozen in the cube scene. After ~1.5 s frozen it receives 12 real emucap step commands, one every ~0.5 s, each of 4 console frames, and finally one step of 30 frames. At each step the picture moves forward and then holds still until the next one. Each step is 4 frames because the Demo Disc draws a new picture about every 3 Dreamcast frames (~20 pictures/s, not perfectly regular): a 1-frame step often does not change the picture, and with 3-frame steps one of 12 steps in a test take did not; with 4 every step does. The Flycast build used here includes an emucap fix made today (a 0-frame step is now rejected), so it is a different binary from the one in the pause clip.",
+ "captionEs": "Grabación real y continua de la ventana de Flycast ejecutando el Demo Disc, congelado en la escena del cubo. Tras ~1,5 s detenido recibe 12 comandos reales de avance de emucap, uno cada ~0,5 s, cada uno de 4 cuadros de la consola, y al final un avance de 30 cuadros. En cada avance la imagen avanza y queda quieta hasta el siguiente. Cada avance es de 4 cuadros porque el Demo Disc dibuja una imagen nueva cada ~3 cuadros de Dreamcast (~20 imágenes/s, no exactamente regular): un avance de 1 cuadro a menudo no cambia la imagen, y con avances de 3 uno de 12 en una toma de prueba no la cambió; con 4 todos la cambian. El Flycast usado aquí incluye una corrección de emucap hecha hoy (un avance de 0 cuadros ahora se rechaza), por eso es un binario distinto del del video de pausa.",
+ "videoStepCheck": {
+  "stepsIssued": 13,
+  "singleStepSize": 4,
+  "imageChangesCounted": 13,
+  "imageChangesOnSingleSteps": 12,
+  "singleStepsIssued": 12,
+  "identicalBetweenSteps": true,
+  "frozenLeadIdentical": true,
+  "frozenLeadRecordedFrames": 118,
+  "settleToleranceMs": 120.0,
+  "intervals": [
+   {
+    "index": 0,
+    "frames": 4,
+    "guestFrameBefore": 1330,
+    "guestFrameAfter": 1334,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -24.0
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 1,
+    "frames": 4,
+    "guestFrameBefore": 1334,
+    "guestFrameAfter": 1338,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -30.0
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 2,
+    "frames": 4,
+    "guestFrameBefore": 1338,
+    "guestFrameAfter": 1342,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -48.0,
+     2.0
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 3,
+    "frames": 4,
+    "guestFrameBefore": 1342,
+    "guestFrameAfter": 1346,
+    "recordedFrames": 30,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -13.0
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 4,
+    "frames": 4,
+    "guestFrameBefore": 1346,
+    "guestFrameAfter": 1350,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -43.7
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 5,
+    "frames": 4,
+    "guestFrameBefore": 1350,
+    "guestFrameAfter": 1354,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     3.3
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 6,
+    "frames": 4,
+    "guestFrameBefore": 1354,
+    "guestFrameAfter": 1358,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -16.7
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 7,
+    "frames": 4,
+    "guestFrameBefore": 1358,
+    "guestFrameAfter": 1362,
+    "recordedFrames": 30,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -30.7
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 8,
+    "frames": 4,
+    "guestFrameBefore": 1362,
+    "guestFrameAfter": 1366,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -58.3,
+     -8.3
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 9,
+    "frames": 4,
+    "guestFrameBefore": 1366,
+    "guestFrameAfter": 1370,
+    "recordedFrames": 30,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -10.3
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 10,
+    "frames": 4,
+    "guestFrameBefore": 1370,
+    "guestFrameAfter": 1374,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -26.3
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 11,
+    "frames": 4,
+    "guestFrameBefore": 1374,
+    "guestFrameAfter": 1378,
+    "recordedFrames": 31,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -55.0,
+     -5.0
+    ],
+    "identicalAfterSettle": true
+   },
+   {
+    "index": 12,
+    "frames": 30,
+    "guestFrameBefore": 1378,
+    "guestFrameAfter": 1408,
+    "recordedFrames": 121,
+    "pictureChanged": true,
+    "changeMsAfterAck": [
+     -449.0,
+     -399.0,
+     -349.0,
+     -299.0,
+     -249.0,
+     -199.0,
+     -149.0,
+     -82.3,
+     -32.3
+    ],
+    "identicalAfterSettle": true
+   }
+  ],
+  "wholeWindowIdenticalAfterLastStep": true,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0 of the recorded window"
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  642x507+639+338  +639+338",
+   "frame": "0x200175 (has no name): ()  642x507+639+338  +639+338",
+   "decorated": true,
+   "x": 639,
+   "y": 338,
+   "w": 642,
+   "h": 506,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 642,
+    "h": 507
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "dc",
+ "adapter": "flycast (native emucap adapter)",
+ "emulatorSha256": "815edf5fbea8ea118ed864bddf5c9b0f13a7ed58e1cfa6fe84e400e032d08b0c",
+ "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+ "contentName": "current-rendering.runtime.elf",
+ "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
+ "qualification": "docs/cpu-tracing-frames-20261207/dreamcast/receipt.json",
+ "notes": [
+  "Flycast window with openbox decorations on a private Xvfb display, software GL, emulator in the emucap-consoles:v1 container.",
+  "Only status (frame counter, state) is read between steps; no screenshot or memory read inside the recorded window. Full-memory step checks are in the qualification receipt.",
+  "Qualification: 10 single 1-frame steps in this scene produced 3 new pictures (the title's ~20 fps render rate).",
+  "A test take with 3-frame steps (same session setup) showed 11 picture changes for 12 steps; it was not used."
+ ],
+ "durationS": 9.65,
+ "clipSha256": "b81cf6c5c3e1cc1d77302af2dc7b7f5c223226a72933b2cbb86ba6de97d80806",
+ "clipH264Sha256": "5d9771dee259b396865a0234ad206fdaf8ea2796a23cae6b4994579974267207",
+ "bytes": 94776,
+ "fallbackBytes": 66405,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "580"
+    }
+   ],
+   "format": {
+    "duration": "9.666667",
+    "size": "94776"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "580"
+    }
+   ],
+   "format": {
+    "duration": "9.666667",
+    "size": "66405"
+   }
+  },
+  "filter": "trim=start=0.466667:end=10.133334,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     94776
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     66405
+    ]
+   ]
+  }
+ }
+}
