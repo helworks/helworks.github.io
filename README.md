@@ -14,7 +14,7 @@ Execute `python -m http.server 8767 --bind 127.0.0.1` neste diretório e abra ht
 
 ## Publicar
 
-O conteúdo está pronto para GitHub Pages como site estático. O repositório se chama `-helworks.github.io`, portanto não se deve presumir que ele seja o repositório especial `helworks.github.io`. Confirme a URL de publicação nas configurações do Pages.
+Site publicado em https://helworks.github.io/ pelo repositório `helworks/helworks.github.io`. A branch `gh-pages`, na raiz, é a fonte do GitHub Pages.
 
 ## Dados
 
