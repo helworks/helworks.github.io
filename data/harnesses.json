@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:39:07.040Z",
+  "updatedAt": "2026-12-07T21:49:41.372Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1841,11 +1841,18 @@
           }
         },
         "restartReplay": {
-          "status": "unsupported",
-          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
-          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
-          "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56",
-          "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas."
+          "status": "verified",
+          "scope": "Reiniciar e repetir no Azahar com o Demo Disc, pelo caminho real do emucap. Atenção: o comando reset derruba o emulador se a cena 3D já foi aberta; o replay foi feito fechando e abrindo o emulador (defeito aberto, com evidência guardada). Uma execução gravada liga o console, chega ao menu, navega (baixo, baixo, cima, cima), entra no submenu e na cena Cube Test, com 11 pontos de controle (registradores, toda a memória, 256 MiB de FCRAM e 6 MiB de VRAM, e a imagem). Depois de fechar e abrir o emulador, o mesmo roteiro dá exatamente o mesmo estado em todos os pontos, incluindo o número do quadro, e a mesma imagem. As entradas chegam ao jogo: sem elas o estado diverge a partir do primeiro toque. Uma repetição com um toque trocado é apontada como divergente exatamente no ponto da troca. A repetição própria do emucap (verify_determinism, 3 vezes, a partir do estado de quando o console liga) diz reproduzível para estado, memória e imagem. Outros avisos: os núcleos 1 a 3 da CPU sempre mostram registradores zerados; a cena Cube Test aparece magenta e preta (problema conhecido); o Azahar roda a uns 20% da velocidade real nesta máquina; a memória da verificação própria do emucap cobre 64 KiB (as verificações completas cobrem toda a memória); o host usado foi recompilado hoje, não é o binário da pausa.",
+          "scopeEn": "Restart and replay on Azahar with the Demo Disc, through the real emucap path. Note: the reset command crashes the emulator if the 3D scene was already opened; the replay was done by closing and reopening the emulator (open defect, evidence kept). A recorded run powers on the console, reaches the menu, navigates (Down, Down, Up, Up), enters the submenu and the Cube Test scene, with 11 checkpoints (registers, all memory, 256 MiB FCRAM and 6 MiB VRAM, and the picture). After closing and reopening the emulator, the same script gives exactly the same state at every checkpoint, including the frame number, and the same picture. The inputs reach the game: without them the state diverges from the first tap on. A replay with one tap changed is reported divergent exactly at the point of the change. emucap's own replay (verify_determinism, 3 times, from the power-on state) reports reproducible for state, memory and picture. Other caveats: CPU cores 1 to 3 always show zero registers; the Cube Test scene shows magenta and black (known problem); Azahar runs at about 20% of real speed on this machine; the memory in emucap's own check covers 64 KiB (the full checks cover all memory); the host used was rebuilt today, not the pause binary.",
+          "source": "data/proof/restartReplay/3ds/receipt.json",
+          "scopeEs": "Reiniciar y repetir en Azahar con el Demo Disc, por la ruta real de emucap. Atención: el comando reset tumba el emulador si la escena 3D ya se abrió; el replay se hizo cerrando y abriendo el emulador (defecto abierto, con evidencia guardada). Una ejecución grabada enciende la consola, llega al menú, navega (abajo, abajo, arriba, arriba), entra al submenú y a la escena Cube Test, con 11 puntos de control (registros, toda la memoria, 256 MiB de FCRAM y 6 MiB de VRAM, y la imagen). Después de cerrar y abrir el emulador, el mismo guion da exactamente el mismo estado en todos los puntos, incluido el número de cuadro, y la misma imagen. Las entradas llegan al juego: sin ellas el estado diverge desde el primer toque. Una repetición con un toque cambiado se marca como divergente exactamente en el punto del cambio. La repetición propia de emucap (verify_determinism, 3 veces, desde el estado al encender la consola) dice reproducible para estado, memoria e imagen. Otros avisos: los núcleos 1 a 3 de la CPU siempre muestran registros en cero; la escena Cube Test se ve magenta y negra (problema conocido); Azahar corre a un 20% de la velocidad real en esta máquina; la memoria de la verificación propia de emucap cubre 64 KiB (las verificaciones completas cubren toda la memoria); el host usado se recompiló hoy, no es el binario de la pausa.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+            "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+            "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
+            "source": "emucap/adapters/_common/emucap_producer.cpp:878-935; emucap/adapters/azahar/README.md:44-56"
+          }
         },
         "crossProcessRestore": {
           "status": "unverified",

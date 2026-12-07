@@ -1,0 +1,456 @@
+{
+ "feature": "restartReplay",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T21:25:12.875Z",
+ "durationS": 130.971,
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.003,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.003,
+   "t1": 63.188,
+   "state": "recording",
+   "note": "input script played with exact steps and taps"
+  },
+  {
+   "t0": 63.188,
+   "t1": 65.66,
+   "state": "frozen",
+   "note": "stop of the first emulator process"
+  },
+  {
+   "t0": 65.66,
+   "t1": 66.662,
+   "state": "frozen",
+   "note": "second emulator process launched start_frozen; nothing presented until the guest advances"
+  },
+  {
+   "t0": 66.662,
+   "t1": 129.569,
+   "state": "replaying"
+  },
+  {
+   "t0": 129.569,
+   "t1": 130.971,
+   "state": "frozen"
+  }
+ ],
+ "inputs": [
+  {
+   "t": 48.105,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:26:00.980Z",
+   "guestFrameAfter": 646,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 53.34,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:26:06.215Z",
+   "guestFrameAfter": 700,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 55.629,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:26:08.504Z",
+   "guestFrameAfter": 724,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 57.916,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:26:10.792Z",
+   "guestFrameAfter": 748,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 59.711,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:26:12.587Z",
+   "guestFrameAfter": 772,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 62.443,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "record",
+   "ackUtc": "2026-12-07T21:26:15.318Z",
+   "guestFrameAfter": 826,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 114.52,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:27:07.395Z",
+   "guestFrameAfter": 646,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 119.622,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "down"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:27:12.497Z",
+   "guestFrameAfter": 700,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 121.927,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:27:14.803Z",
+   "guestFrameAfter": 724,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 124.219,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:27:17.094Z",
+   "guestFrameAfter": 748,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 126.023,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:27:18.898Z",
+   "guestFrameAfter": 772,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 128.837,
+   "action": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 4,
+    "after_frames": 20
+   },
+   "run": "replay",
+   "ackUtc": "2026-12-07T21:27:21.712Z",
+   "guestFrameAfter": 826,
+   "stateAfter": "frozen"
+  }
+ ],
+ "eventsSource": "every real emucap call in the recorded window (step, tap, reset) with its ack time; the status call after each ack gives the guest frame and state; all step calls are in capture.json",
+ "script": [
+  [
+   "step",
+   622
+  ],
+  [
+   "tap",
+   "down",
+   4,
+   20
+  ],
+  [
+   "step",
+   30
+  ],
+  [
+   "tap",
+   "down",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "up",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "up",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "a",
+   4,
+   20
+  ],
+  [
+   "step",
+   30
+  ],
+  [
+   "tap",
+   "a",
+   4,
+   20
+  ],
+  [
+   "step",
+   60
+  ]
+ ],
+ "pacing": "steps split into exact 2-frame steps with 0.0s between them; taps run as one call",
+ "videoCheck": {
+  "method": "framemd5 of the lossless 60 fps timeline (recording.mkv)",
+  "recordedFrames": 7859,
+  "imageChanges": 1493,
+  "imageChangesWhileFrozen": [],
+  "frozenIntervalsIdentical": true,
+  "replay": {
+   "framesRecorded": 886,
+   "framesReplayed": 886,
+   "pixelIdenticalByPosition": 886,
+   "tagOffset": [
+    0
+   ],
+   "recordTags": [
+    1,
+    886
+   ],
+   "replayTags": [
+    1,
+    886
+   ],
+   "framesPresentedByReset": 0
+  },
+  "framesPresentedByHostWhileFrozen": 0
+ },
+ "streamCheck": {
+  "frameSize": [
+   400,
+   480
+  ],
+  "framesPresentedInRecordedWindow": 1772,
+  "framesDroppedByHost": 0,
+  "streamFiles": [
+   "frames.efs",
+   "frames2.efs"
+  ],
+  "framesPresentedWhileFrozen": 0
+ },
+ "capture": {
+  "method": "host frame stream (EMUCAP_FRAME_STREAM): every presented frame with its host timestamps, laid on a 60 fps wall-clock grid (each slot shows the latest presented frame); lossless intermediate",
+  "display": null
+ },
+ "captureMethod": "host frame stream (EMUCAP_FRAME_STREAM)",
+ "windowDecorations": false,
+ "clipSha256": "2466a782c961ab3ec8a9cf4c068503b3b322988b7dfc90985f2f48eb9cc45fbf",
+ "clipH264Sha256": "394debeae8c26dd93c5705da6729a8733f73e148060cfa120ce9c5a1216cc6dd",
+ "recordingLosslessSha256": "1d6eca15a3911de7d8d0b95c05d94fb3088e54873cf3ecee3175bbeadd8a7401",
+ "bytes": 1689104,
+ "fallbackBytes": 1753656,
+ "encode": {
+  "filter": "fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     6004724
+    ],
+    [
+     26,
+     4565105
+    ],
+    [
+     30,
+     3365988
+    ],
+    [
+     34,
+     2444369
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     5971109
+    ],
+    [
+     24,
+     4478692
+    ],
+    [
+     28,
+     3204519
+    ],
+    [
+     32,
+     2166691
+    ]
+   ],
+   "clip.mp4 (second ladder)": [
+    [
+     36,
+     2055735
+    ],
+    [
+     38,
+     1689104
+    ]
+   ],
+   "clip-h264.mp4 (second ladder)": [
+    [
+     34,
+     1753656
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 600,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "7859"
+     }
+    ],
+    "format": {
+     "duration": "130.983333",
+     "size": "1689104"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 600,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "7859"
+     }
+    ],
+    "format": {
+     "duration": "130.983333",
+     "size": "1753656"
+    }
+   }
+  }
+ },
+ "emulatorSha256": "4a007db96b74bec7a0d4ce3e14c6e06052602529febc12b9a58aced5167e962b",
+ "discSha256": "190aacd907d8de3bfa12f2ee908838e6bfab68746c33d8709523d8c50c8a24a2",
+ "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+ "platform": "3ds",
+ "adapter": "azahar (emucap-azahar-host, rebuilt with the VRAM-after-load fix and the frame stream; libretro core unchanged)",
+ "contentName": "helengine_3ds.3dsx (Demo Disc, games/3ds)",
+ "scene": "Power-on and boot to the main menu, menu navigation (Down, Down, Up, Up), A into the Rendering submenu, A into Cube Test (renders magenta/black on this build).",
+ "restart": "stop + fresh start_frozen launch (the emulator process is closed and a new one is started); `reset` was not used because it crashes the emulator after the 3D scene (open defect, see openDefects)",
+ "openDefects": [
+  "o comando reset derruba o emulador se a cena 3D já foi aberta; o replay foi feito fechando e abrindo o emulador. (EN: the reset command crashes the emulator if the 3D scene was already opened; the replay was done by closing and reopening the emulator.) Crash in azahar_libretro.so SwRenderer::Framebuffer::SetDepth after retro_reset; evidence /home/helena/dev/helworks-emu/evidence/sprint-20261207/3ds/reset-crash/"
+ ],
+ "caption": "Gravação real e contínua da imagem do Azahar (host emucap sem janela, as duas telas do 3DS empilhadas) com o Demo Disc. De 1,0 s a 63,2 s a primeira execução: o console liga, o jogo chega ao menu e recebe toques reais via emucap (baixo aos 48,1 s, baixo, cima, cima, A no submenu aos 59,7 s e A no Cube Test aos 62,4 s; a cena aparece magenta e preta, problema conhecido de renderização). Entre 63,2 s e 65,7 s o emulador é fechado e aberto de novo (a imagem fica parada no último quadro mostrado); de 66,7 s a 129,6 s o mesmo roteiro é repetido no emulador novo: os 886 quadros mostrados são idênticos pixel a pixel aos da primeira vez, com os mesmos números de quadro. Atenção: o comando reset derruba o emulador se a cena 3D já foi aberta; por isso o replay foi feito fechando e abrindo o emulador. O Azahar roda a uns 20% da velocidade real nesta máquina, por isso cada execução leva cerca de 1 minuto. Este host foi recompilado hoje com fluxo de quadros e com a correção da VRAM; não é o binário qualificado para pausa.",
+ "captionEn": "Real continuous recording of the Azahar picture (windowless emucap host, the two 3DS screens stacked) with the Demo Disc. From 1.0 s to 63.2 s the first run: the console powers on, the game reaches the menu and gets real inputs through emucap (Down at 48.1 s, Down, Up, Up, A into the submenu at 59.7 s and A into Cube Test at 62.4 s; the scene shows magenta and black, a known rendering problem). Between 63.2 s and 65.7 s the emulator is closed and opened again (the picture holds the last frame shown); from 66.7 s to 129.6 s the same script is played in the new emulator: the 886 frames shown are pixel-identical to the first time, with the same frame numbers. Note: the reset command crashes the emulator if the 3D scene was already opened; that is why the replay was done by closing and reopening the emulator. Azahar runs at about 20% of real speed on this machine, so each run takes about a minute. This host was rebuilt today with a frame stream and the VRAM fix; it is not the binary qualified for pause.",
+ "captionEs": "Grabación real y continua de la imagen de Azahar (host emucap sin ventana, las dos pantallas del 3DS apiladas) con el Demo Disc. De 1,0 s a 63,2 s la primera ejecución: la consola arranca, el juego llega al menú y recibe entradas reales vía emucap (abajo a los 48,1 s, abajo, arriba, arriba, A al submenú a los 59,7 s y A al Cube Test a los 62,4 s; la escena se ve magenta y negra, problema conocido de renderizado). Entre 63,2 s y 65,7 s el emulador se cierra y se abre de nuevo (la imagen queda en el último cuadro mostrado); de 66,7 s a 129,6 s se repite el mismo guion en el emulador nuevo: los 886 cuadros mostrados son idénticos píxel a píxel a los de la primera vez, con los mismos números de cuadro. Atención: el comando reset tumba el emulador si la escena 3D ya se abrió; por eso el replay se hizo cerrando y abriendo el emulador. Azahar corre a un 20% de la velocidad real en esta máquina, por eso cada ejecución tarda cerca de un minuto. Este host se recompiló hoy con flujo de cuadros y con la corrección de la VRAM; no es el binario calificado para pausa.",
+ "qualification": "docs/cpu-tracing-replay-20261207/3ds/receipt.json (sha256 eb4fe0df99bf7dafdaba1c11765aebf9b6bce026110f4313b473f14eda3cb1e4): 11/11 checks with this binary, restart as stop + fresh launch",
+ "build": {
+  "host": {
+   "path": "/tmp/helworks-frames-20261207/3ds/hostfix/build/emucap-azahar-host",
+   "sha256": "4a007db96b74bec7a0d4ce3e14c6e06052602529febc12b9a58aced5167e962b"
+  },
+  "core": {
+   "sha256": "954b1f632c8502ac5cdaf2d2970df914c3c4c773ffa29cd6db7bf97ebc13baef"
+  },
+  "launchOverride": "EMUCAP_AZAHAR_BIN=<host.path>, EMUCAP_FRAME_STREAM=<run>/frames.efs (first process) and <run>/frames2.efs (second process), launch(system=3ds, start_frozen=true)"
+ },
+ "notes": [
+  "One continuous wall-clock timeline across two emulator processes: each process wrote its own frame stream with CLOCK_REALTIME present stamps; both streams are laid on one 60 fps grid (each slot shows the latest presented frame). During the restart no process presents anything, so the last frame of the first run is held; nothing is drawn or synthesized.",
+  "Long steps were split into exact 2-frame steps to keep the run visible; each tap advances 24 frames in one call.",
+  "Encoded with a higher CRF (HEVC 38, H.264 34) to stay under 2,000,000 bytes for a 131 s clip."
+ ]
+}
