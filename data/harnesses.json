@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:53:38.151Z",
+  "updatedAt": "2026-12-07T19:55:31.443Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -458,11 +458,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 52/52 comprobaciones en 2 ejecuciones. Pausa confirmada, estado congelado (contador de fotogramas, registros y RAM completa idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedades: BIOS abierto (OpenBIOS), no un BIOS de Sony; este disco no tiene menú, así que los ciclos se hicieron en el arranque y en escenas."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
-          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
-          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471",
-          "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión."
+          "status": "verified",
+          "scope": "Avanço quadro a quadro (step) testado no Demo Disc real de PS1 (Mednafen) pelo caminho real do emucap, em três momentos: logo após o boot, na primeira cena (este disco não tem menu) e numa segunda cena depois de dois toques em X. Em cada um: step de 1, 2, 10 e 60 quadros avança o contador exatamente esse número, o jogo fica congelado depois (registradores e memória completa iguais em observações espaçadas no tempo) e nada avança escondido. A partir do mesmo estado salvo, 10 steps de 1 e um step de 10 dão exatamente o mesmo estado (registradores, RAM, RAM de som e VRAM), repetidamente. Step 0, negativo ou absurdo é recusado sem avançar; step de 600 é exato; step seguido de resume volta a rodar e pause congela de novo. Um botão segurado durante 3 steps chega ao controle nesses 3 quadros e é solto depois. Ressalvas: BIOS é o OpenBIOS (não há BIOS da Sony no computador de teste); step com o jogo rodando é recusado (not_frozen) mas o emucap deixa o jogo pausado depois, sem dizer isso na resposta; o contador de quadros não volta com load_state, então a comparação usa diferenças de quadros.",
+          "scopeEn": "Frame stepping (step) tested on the real PS1 Demo Disc (Mednafen) through the real emucap path, at three moments: right after boot, in the first scene (this disc has no menu) and in a second scene after two Cross presses. At each: steps of 1, 2, 10 and 60 frames move the counter by exactly that number, the game is frozen afterwards (registers and full memory identical across observations spread over time) and nothing advances in hidden ways. From one saved state, 10 single steps and one step of 10 give exactly the same state (registers, RAM, sound RAM and VRAM), repeatedly. Step 0, negative or absurd counts are refused without advancing; a 600-frame step is exact; step then resume runs again and pause freezes again. A button held across 3 steps reaches the pad on those 3 frames and is released afterwards. Caveats: the BIOS is OpenBIOS (no Sony BIOS on the test machine); a step while the game runs is refused (not_frozen) but emucap leaves the game paused afterwards without saying so in the reply; the frame counter is not restored by load_state, so comparisons use frame deltas.",
+          "source": "data/proof/frameStep/ps1/receipt.json",
+          "scopeEs": "El avance cuadro a cuadro (step) se probó en el Demo Disc real de PS1 (Mednafen) por el camino real de emucap, en tres momentos: justo tras el arranque, en la primera escena (este disco no tiene menú) y en una segunda escena tras dos pulsaciones de X. En cada uno: steps de 1, 2, 10 y 60 cuadros mueven el contador exactamente ese número, el juego queda congelado después (registros y memoria completa iguales en observaciones separadas en el tiempo) y nada avanza a escondidas. Desde un mismo estado guardado, 10 steps de 1 y un step de 10 dan exactamente el mismo estado (registros, RAM, RAM de sonido y VRAM), de forma repetida. Step 0, negativo o absurdo se rechaza sin avanzar; un step de 600 es exacto; step seguido de resume vuelve a correr y pause congela de nuevo. Un botón mantenido durante 3 steps llega al mando en esos 3 cuadros y se suelta después. Salvedades: la BIOS es OpenBIOS (no hay BIOS de Sony en la máquina de prueba); un step con el juego corriendo se rechaza (not_frozen) pero emucap deja el juego pausado después sin decirlo en la respuesta; load_state no restaura el contador de cuadros, así que las comparaciones usan diferencias de cuadros.",
+          "before": {
+            "status": "supported",
+            "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+            "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+            "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión.",
+            "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+          }
         },
         "input": {
           "status": "supported",

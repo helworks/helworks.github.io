@@ -1,0 +1,561 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "feature": "frameStep",
+ "recordedUtc": "2026-12-07T19:53:29.100Z",
+ "steps": [
+  {
+   "t": 1.192,
+   "frames": 1,
+   "guestFrameBefore": 1394,
+   "guestFrameAfter": 1395,
+   "requestUtc": "2026-12-07T19:53:30.292Z",
+   "ackUtc": "2026-12-07T19:53:30.328Z"
+  },
+  {
+   "t": 1.698,
+   "frames": 1,
+   "guestFrameBefore": 1395,
+   "guestFrameAfter": 1396,
+   "requestUtc": "2026-12-07T19:53:30.798Z",
+   "ackUtc": "2026-12-07T19:53:30.840Z"
+  },
+  {
+   "t": 2.195,
+   "frames": 1,
+   "guestFrameBefore": 1396,
+   "guestFrameAfter": 1397,
+   "requestUtc": "2026-12-07T19:53:31.295Z",
+   "ackUtc": "2026-12-07T19:53:31.329Z"
+  },
+  {
+   "t": 2.704,
+   "frames": 1,
+   "guestFrameBefore": 1397,
+   "guestFrameAfter": 1398,
+   "requestUtc": "2026-12-07T19:53:31.804Z",
+   "ackUtc": "2026-12-07T19:53:31.842Z"
+  },
+  {
+   "t": 3.206,
+   "frames": 1,
+   "guestFrameBefore": 1398,
+   "guestFrameAfter": 1399,
+   "requestUtc": "2026-12-07T19:53:32.306Z",
+   "ackUtc": "2026-12-07T19:53:32.344Z"
+  },
+  {
+   "t": 3.707,
+   "frames": 1,
+   "guestFrameBefore": 1399,
+   "guestFrameAfter": 1400,
+   "requestUtc": "2026-12-07T19:53:32.807Z",
+   "ackUtc": "2026-12-07T19:53:32.832Z"
+  },
+  {
+   "t": 4.214,
+   "frames": 1,
+   "guestFrameBefore": 1400,
+   "guestFrameAfter": 1401,
+   "requestUtc": "2026-12-07T19:53:33.314Z",
+   "ackUtc": "2026-12-07T19:53:33.347Z"
+  },
+  {
+   "t": 4.726,
+   "frames": 1,
+   "guestFrameBefore": 1401,
+   "guestFrameAfter": 1402,
+   "requestUtc": "2026-12-07T19:53:33.826Z",
+   "ackUtc": "2026-12-07T19:53:33.857Z"
+  },
+  {
+   "t": 5.233,
+   "frames": 1,
+   "guestFrameBefore": 1402,
+   "guestFrameAfter": 1403,
+   "requestUtc": "2026-12-07T19:53:34.333Z",
+   "ackUtc": "2026-12-07T19:53:34.372Z"
+  },
+  {
+   "t": 5.743,
+   "frames": 1,
+   "guestFrameBefore": 1403,
+   "guestFrameAfter": 1404,
+   "requestUtc": "2026-12-07T19:53:34.843Z",
+   "ackUtc": "2026-12-07T19:53:34.893Z"
+  },
+  {
+   "t": 6.239,
+   "frames": 1,
+   "guestFrameBefore": 1404,
+   "guestFrameAfter": 1405,
+   "requestUtc": "2026-12-07T19:53:35.339Z",
+   "ackUtc": "2026-12-07T19:53:35.371Z"
+  },
+  {
+   "t": 6.745,
+   "frames": 1,
+   "guestFrameBefore": 1405,
+   "guestFrameAfter": 1406,
+   "requestUtc": "2026-12-07T19:53:35.845Z",
+   "ackUtc": "2026-12-07T19:53:35.883Z"
+  },
+  {
+   "t": 7.755,
+   "frames": 30,
+   "guestFrameBefore": 1406,
+   "guestFrameAfter": 1436,
+   "requestUtc": "2026-12-07T19:53:36.855Z",
+   "ackUtc": "2026-12-07T19:53:37.376Z"
+  }
+ ],
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.192,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.192,
+   "t1": 1.228,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.228,
+   "t1": 1.698,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.698,
+   "t1": 1.74,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.74,
+   "t1": 2.195,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.195,
+   "t1": 2.229,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.229,
+   "t1": 2.704,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.704,
+   "t1": 2.742,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.742,
+   "t1": 3.206,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.206,
+   "t1": 3.244,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.244,
+   "t1": 3.707,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.707,
+   "t1": 3.732,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.732,
+   "t1": 4.214,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.214,
+   "t1": 4.247,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.247,
+   "t1": 4.726,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.726,
+   "t1": 4.757,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.757,
+   "t1": 5.233,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.233,
+   "t1": 5.272,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.272,
+   "t1": 5.743,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.743,
+   "t1": 5.793,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.793,
+   "t1": 6.239,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.239,
+   "t1": 6.271,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.271,
+   "t1": 6.745,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.745,
+   "t1": 6.783,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.783,
+   "t1": 7.755,
+   "state": "frozen"
+  },
+  {
+   "t0": 7.755,
+   "t1": 8.276,
+   "state": "stepping",
+   "frames": 30
+  },
+  {
+   "t0": 8.276,
+   "t1": 9.483,
+   "state": "frozen"
+  }
+ ],
+ "videoStepCheck": {
+  "stepsIssued": 13,
+  "singleStepsIssued": 12,
+  "singleStepsWithImageChange": 12,
+  "imageChangesTotal": 41,
+  "imageChangesBeforeFirstStep": 0,
+  "changesLaterThanSettle": 0,
+  "identicalBetweenSteps": true,
+  "settleToleranceMs": 150.0,
+  "perStep": [
+   {
+    "tag": "single-1",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 58.0,
+    "lastChangeMsAfterAck": 22.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 27
+   },
+   {
+    "tag": "single-2",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 52.0,
+    "lastChangeMsAfterAck": 10.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 27
+   },
+   {
+    "tag": "single-3",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 55.0,
+    "lastChangeMsAfterAck": 21.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 28
+   },
+   {
+    "tag": "single-4",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 46.0,
+    "lastChangeMsAfterAck": 8.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 28
+   },
+   {
+    "tag": "single-5",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 44.0,
+    "lastChangeMsAfterAck": 6.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 28
+   },
+   {
+    "tag": "single-6",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 43.0,
+    "lastChangeMsAfterAck": 18.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 28
+   },
+   {
+    "tag": "single-7",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 52.7,
+    "lastChangeMsAfterAck": 19.7,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 28
+   },
+   {
+    "tag": "single-8",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 57.3,
+    "lastChangeMsAfterAck": 26.3,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 27
+   },
+   {
+    "tag": "single-9",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 50.3,
+    "lastChangeMsAfterAck": 11.3,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 28
+   },
+   {
+    "tag": "single-10",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 57.0,
+    "lastChangeMsAfterAck": 7.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 27
+   },
+   {
+    "tag": "single-11",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 44.3,
+    "lastChangeMsAfterAck": 12.3,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 28
+   },
+   {
+    "tag": "single-12",
+    "frames": 1,
+    "imageChanges": 1,
+    "firstChangeMsAfterRequest": 55.0,
+    "lastChangeMsAfterAck": 17.0,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 58
+   },
+   {
+    "tag": "step-30",
+    "frames": 30,
+    "imageChanges": 29,
+    "firstChangeMsAfterRequest": 45.0,
+    "lastChangeMsAfterAck": 7.3,
+    "changesLaterThanSettle": 0,
+    "identicalUntilNextStep": true,
+    "recordedFramesHeld": 73
+   }
+  ],
+  "wholeWindowChanges": 41,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=962:742:0:0"
+ },
+ "caption": "Gravação real e contínua da janela do Mednafen rodando o Demo Disc de PS1, com o jogo congelado por uma pausa real do emucap. Aos 1,2 s começam 12 comandos step reais, um a cada ~0,5 s: cada um avança exatamente 1 quadro do jogo (contador 1394 → 1406) e o cubo gira um pouco e para. Aos 7,8 s um step de 30 quadros (1406 → 1436) faz o cubo girar ~1/2 s de jogo de uma vez; depois fica parado até o fim (9,5 s). Entre os steps a imagem não muda. BIOS: OpenBIOS (sem BIOS da Sony no computador de gravação).",
+ "captionEn": "Real continuous recording of the Mednafen window running the PS1 Demo Disc, with the game frozen by a real emucap pause. From 1.2 s, 12 real step commands, one every ~0.5 s: each advances exactly 1 game frame (counter 1394 → 1406) and the cube turns a little and stops. At 7.8 s one 30-frame step (1406 → 1436) turns the cube by ~1/2 s of game time at once; it then stays still to the end (9.5 s). Between steps the picture does not change. BIOS: OpenBIOS (no Sony BIOS on the recording machine).",
+ "captionEs": "Grabación real y continua de la ventana de Mednafen ejecutando el Demo Disc de PS1, con el juego congelado por una pausa real de emucap. Desde 1,2 s, 12 comandos step reales, uno cada ~0,5 s: cada uno avanza exactamente 1 cuadro del juego (contador 1394 → 1406) y el cubo gira un poco y se detiene. A los 7,8 s un step de 30 cuadros (1406 → 1436) gira el cubo ~1/2 s de juego de una vez; luego queda quieto hasta el final (9,5 s). Entre steps la imagen no cambia. BIOS: OpenBIOS (sin BIOS de Sony en la máquina de grabación).",
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  962x743+480+240  +480+240",
+   "frame": "0x200175 (has no name): ()  962x743+480+240  +480+240",
+   "decorated": true,
+   "x": 480,
+   "y": 240,
+   "w": 962,
+   "h": 742,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 962,
+    "h": 743
+   }
+  },
+  "display": ":3"
+ },
+ "preRecordObservation": {
+  "label": "pre-record",
+  "host_ms": 1796673208721,
+  "state": "frozen",
+  "frame": 1394,
+  "registers_sha256": "a8c86b0763313cbc166cf8026bf116803281918efddbee1def6c745bb64cb335",
+  "ram": {
+   "gpu.bin": {
+    "sha256": "fbabf1ea5373c29e1ca556a43d765076ffed19a72337f92ef1279c07379c10f3",
+    "bytes": 1048576
+   },
+   "ram.bin": {
+    "sha256": "83bf803b0977d09495413305084e286be372ea59db021f464e5c800ec2d41147",
+    "bytes": 2097152
+   },
+   "spu.bin": {
+    "sha256": "7c6e980a4a50708d519267116df9849dda7ec93d11483459a815388d3fdd88cc",
+    "bytes": 524288
+   }
+  },
+  "status_fields": {},
+  "state_after": "frozen",
+  "frame_after": 1394,
+  "dumped_files": [
+   "gpu.bin",
+   "ram.bin",
+   "regions.json",
+   "spu.bin",
+   "state.json"
+  ]
+ },
+ "postRecordObservation": {
+  "label": "post-record",
+  "host_ms": 1796673219478,
+  "state": "frozen",
+  "frame": 1436,
+  "registers_sha256": "9d503d95695d15b9d16d250039dd525c447c93e0156891b09aa4b8df232e303b",
+  "ram": {
+   "gpu.bin": {
+    "sha256": "57a5c044648b7fe7a8a1c080c739ccfb7c226f42817bd5af17d2db16cfdb97a0",
+    "bytes": 1048576
+   },
+   "ram.bin": {
+    "sha256": "56d02af6fcddaaaa3508ccb9f1594f1fa9249b9afd2ecdfe06b9a72edb100a6d",
+    "bytes": 2097152
+   },
+   "spu.bin": {
+    "sha256": "e90a9c604b3b5c2fe8f01d767e1581b50859449b8ed86b88a4e0170ca3276a36",
+    "bytes": 524288
+   }
+  },
+  "status_fields": {},
+  "state_after": "frozen",
+  "frame_after": 1436,
+  "dumped_files": [
+   "gpu.bin",
+   "ram.bin",
+   "regions.json",
+   "spu.bin",
+   "state.json"
+  ]
+ },
+ "guestFramesAdvancedTotal": 42,
+ "platform": "ps1",
+ "adapter": "mednafen (emucap fork)",
+ "emulatorSha256": "ce15c7720c22461afbda90c8a7c79eee4cef9e25860b5b574309c59fc7ae2c32",
+ "discSha256": "4ba2b4f42332cd89d7d5064991aa3e20d33377aade8372a49ab8ec40bd6d62a3",
+ "scene": "rotating cube scene after two Cross presses, as in the qualification (this disc has no menu)",
+ "notes": [
+  "Mednafen SDL window (launch display:true) with openbox decorations on a private Xvfb display; the qualification used the same binary with headless dummy video.",
+  "BIOS: OpenBIOS (pcsx-redux), because no Sony PS1 BIOS is available on the recording host.",
+  "The video check compares the whole decorated window (the window finder matched the openbox frame), so the title bar is inside the compared area; it never changed between steps."
+ ],
+ "contentName": "current-rendering/helengine_ps1.cue (discSha256 is the .bin track)",
+ "clipSha256": "84db56cc0a476cd705ef51c8ff4da70a0817c9f0f92145aeb731c13bdeed2b1f",
+ "clipH264Sha256": "e6b10ad996242c48107c8d54632b65df792433edcd5ecb52a41ad446f568fbf1",
+ "bytes": 129256,
+ "fallbackBytes": 114008,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 934,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "570"
+    }
+   ],
+   "format": {
+    "duration": "9.500000",
+    "size": "129256"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 934,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "570"
+    }
+   ],
+   "format": {
+    "duration": "9.500000",
+    "size": "114008"
+   }
+  },
+  "filter": "trim=start=0.266667:end=9.766667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     129256
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     114008
+    ]
+   ]
+  }
+ }
+}
