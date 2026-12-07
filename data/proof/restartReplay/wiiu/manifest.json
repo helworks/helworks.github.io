@@ -1,0 +1,1483 @@
+{
+ "feature": "restartReplay",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T20:52:30.631Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.0,
+   "state": "frozen-base"
+  },
+  {
+   "t0": 1.0,
+   "t1": 11.437,
+   "state": "record-movie"
+  },
+  {
+   "t0": 11.437,
+   "t1": 13.166,
+   "state": "frozen-recorded"
+  },
+  {
+   "t0": 13.166,
+   "t1": 42.407,
+   "state": "restart"
+  },
+  {
+   "t0": 42.407,
+   "t1": 44.076,
+   "state": "frozen-restarted"
+  },
+  {
+   "t0": 44.076,
+   "t1": 51.358,
+   "state": "replay-movie"
+  },
+  {
+   "t0": 51.358,
+   "t1": 53.569,
+   "state": "frozen-replayed"
+  }
+ ],
+ "movie": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "steps": [
+  {
+   "t": 1.127,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 331,
+   "guestFrameAfter": 332,
+   "ackUtc": "2026-12-07T20:52:31.758Z"
+  },
+  {
+   "t": 1.302,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 332,
+   "guestFrameAfter": 333,
+   "ackUtc": "2026-12-07T20:52:31.933Z"
+  },
+  {
+   "t": 1.48,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 333,
+   "guestFrameAfter": 334,
+   "ackUtc": "2026-12-07T20:52:32.111Z"
+  },
+  {
+   "t": 1.649,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 334,
+   "guestFrameAfter": 335,
+   "ackUtc": "2026-12-07T20:52:32.280Z"
+  },
+  {
+   "t": 1.831,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 335,
+   "guestFrameAfter": 336,
+   "ackUtc": "2026-12-07T20:52:32.462Z"
+  },
+  {
+   "t": 2.008,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 336,
+   "guestFrameAfter": 337,
+   "ackUtc": "2026-12-07T20:52:32.639Z"
+  },
+  {
+   "t": 2.186,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 337,
+   "guestFrameAfter": 338,
+   "ackUtc": "2026-12-07T20:52:32.817Z"
+  },
+  {
+   "t": 2.355,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 338,
+   "guestFrameAfter": 339,
+   "ackUtc": "2026-12-07T20:52:32.986Z"
+  },
+  {
+   "t": 2.531,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 339,
+   "guestFrameAfter": 340,
+   "ackUtc": "2026-12-07T20:52:33.162Z"
+  },
+  {
+   "t": 2.717,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 340,
+   "guestFrameAfter": 341,
+   "ackUtc": "2026-12-07T20:52:33.348Z"
+  },
+  {
+   "t": 2.89,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 341,
+   "guestFrameAfter": 342,
+   "ackUtc": "2026-12-07T20:52:33.521Z"
+  },
+  {
+   "t": 3.064,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 342,
+   "guestFrameAfter": 343,
+   "ackUtc": "2026-12-07T20:52:33.695Z"
+  },
+  {
+   "t": 3.261,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 343,
+   "guestFrameAfter": 344,
+   "ackUtc": "2026-12-07T20:52:33.892Z"
+  },
+  {
+   "t": 3.429,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 344,
+   "guestFrameAfter": 345,
+   "ackUtc": "2026-12-07T20:52:34.060Z"
+  },
+  {
+   "t": 3.605,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 345,
+   "guestFrameAfter": 346,
+   "ackUtc": "2026-12-07T20:52:34.236Z"
+  },
+  {
+   "t": 3.79,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 346,
+   "guestFrameAfter": 347,
+   "ackUtc": "2026-12-07T20:52:34.421Z"
+  },
+  {
+   "t": 3.981,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 347,
+   "guestFrameAfter": 348,
+   "ackUtc": "2026-12-07T20:52:34.612Z"
+  },
+  {
+   "t": 4.153,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 348,
+   "guestFrameAfter": 349,
+   "ackUtc": "2026-12-07T20:52:34.784Z"
+  },
+  {
+   "t": 4.319,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 349,
+   "guestFrameAfter": 350,
+   "ackUtc": "2026-12-07T20:52:34.950Z"
+  },
+  {
+   "t": 4.498,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 350,
+   "guestFrameAfter": 351,
+   "ackUtc": "2026-12-07T20:52:35.129Z"
+  },
+  {
+   "t": 4.681,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 351,
+   "guestFrameAfter": 352,
+   "ackUtc": "2026-12-07T20:52:35.312Z"
+  },
+  {
+   "t": 4.861,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 352,
+   "guestFrameAfter": 353,
+   "ackUtc": "2026-12-07T20:52:35.492Z"
+  },
+  {
+   "t": 5.028,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 353,
+   "guestFrameAfter": 354,
+   "ackUtc": "2026-12-07T20:52:35.659Z"
+  },
+  {
+   "t": 5.192,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 354,
+   "guestFrameAfter": 355,
+   "ackUtc": "2026-12-07T20:52:35.823Z"
+  },
+  {
+   "t": 5.364,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 355,
+   "guestFrameAfter": 356,
+   "ackUtc": "2026-12-07T20:52:35.995Z"
+  },
+  {
+   "t": 5.554,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 356,
+   "guestFrameAfter": 357,
+   "ackUtc": "2026-12-07T20:52:36.185Z"
+  },
+  {
+   "t": 5.718,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 357,
+   "guestFrameAfter": 358,
+   "ackUtc": "2026-12-07T20:52:36.349Z"
+  },
+  {
+   "t": 5.905,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 358,
+   "guestFrameAfter": 359,
+   "ackUtc": "2026-12-07T20:52:36.536Z"
+  },
+  {
+   "t": 6.089,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 359,
+   "guestFrameAfter": 360,
+   "ackUtc": "2026-12-07T20:52:36.720Z"
+  },
+  {
+   "t": 6.267,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 360,
+   "guestFrameAfter": 361,
+   "ackUtc": "2026-12-07T20:52:36.898Z"
+  },
+  {
+   "t": 6.429,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 361,
+   "guestFrameAfter": 362,
+   "ackUtc": "2026-12-07T20:52:37.060Z"
+  },
+  {
+   "t": 6.606,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 362,
+   "guestFrameAfter": 363,
+   "ackUtc": "2026-12-07T20:52:37.237Z"
+  },
+  {
+   "t": 6.766,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 363,
+   "guestFrameAfter": 364,
+   "ackUtc": "2026-12-07T20:52:37.397Z"
+  },
+  {
+   "t": 6.939,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 364,
+   "guestFrameAfter": 365,
+   "ackUtc": "2026-12-07T20:52:37.570Z"
+  },
+  {
+   "t": 7.126,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 365,
+   "guestFrameAfter": 366,
+   "ackUtc": "2026-12-07T20:52:37.757Z"
+  },
+  {
+   "t": 7.283,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 366,
+   "guestFrameAfter": 367,
+   "ackUtc": "2026-12-07T20:52:37.914Z"
+  },
+  {
+   "t": 7.439,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 367,
+   "guestFrameAfter": 368,
+   "ackUtc": "2026-12-07T20:52:38.070Z"
+  },
+  {
+   "t": 7.608,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 368,
+   "guestFrameAfter": 369,
+   "ackUtc": "2026-12-07T20:52:38.239Z"
+  },
+  {
+   "t": 7.797,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 369,
+   "guestFrameAfter": 370,
+   "ackUtc": "2026-12-07T20:52:38.428Z"
+  },
+  {
+   "t": 7.986,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 370,
+   "guestFrameAfter": 371,
+   "ackUtc": "2026-12-07T20:52:38.617Z"
+  },
+  {
+   "t": 8.163,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 371,
+   "guestFrameAfter": 372,
+   "ackUtc": "2026-12-07T20:52:38.794Z"
+  },
+  {
+   "t": 8.331,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 372,
+   "guestFrameAfter": 373,
+   "ackUtc": "2026-12-07T20:52:38.962Z"
+  },
+  {
+   "t": 8.509,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 373,
+   "guestFrameAfter": 374,
+   "ackUtc": "2026-12-07T20:52:39.140Z"
+  },
+  {
+   "t": 8.674,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 374,
+   "guestFrameAfter": 375,
+   "ackUtc": "2026-12-07T20:52:39.305Z"
+  },
+  {
+   "t": 8.79,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 375,
+   "guestFrameAfter": 376,
+   "ackUtc": "2026-12-07T20:52:39.421Z"
+  },
+  {
+   "t": 8.913,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 376,
+   "guestFrameAfter": 377,
+   "ackUtc": "2026-12-07T20:52:39.544Z"
+  },
+  {
+   "t": 9.081,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 377,
+   "guestFrameAfter": 378,
+   "ackUtc": "2026-12-07T20:52:39.712Z"
+  },
+  {
+   "t": 9.252,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 378,
+   "guestFrameAfter": 379,
+   "ackUtc": "2026-12-07T20:52:39.883Z"
+  },
+  {
+   "t": 9.437,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 379,
+   "guestFrameAfter": 380,
+   "ackUtc": "2026-12-07T20:52:40.068Z"
+  },
+  {
+   "t": 9.604,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 380,
+   "guestFrameAfter": 381,
+   "ackUtc": "2026-12-07T20:52:40.235Z"
+  },
+  {
+   "t": 9.784,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 381,
+   "guestFrameAfter": 382,
+   "ackUtc": "2026-12-07T20:52:40.415Z"
+  },
+  {
+   "t": 9.968,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 382,
+   "guestFrameAfter": 383,
+   "ackUtc": "2026-12-07T20:52:40.599Z"
+  },
+  {
+   "t": 10.142,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 383,
+   "guestFrameAfter": 384,
+   "ackUtc": "2026-12-07T20:52:40.773Z"
+  },
+  {
+   "t": 10.311,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 384,
+   "guestFrameAfter": 385,
+   "ackUtc": "2026-12-07T20:52:40.942Z"
+  },
+  {
+   "t": 10.484,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 385,
+   "guestFrameAfter": 386,
+   "ackUtc": "2026-12-07T20:52:41.115Z"
+  },
+  {
+   "t": 10.67,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 386,
+   "guestFrameAfter": 387,
+   "ackUtc": "2026-12-07T20:52:41.301Z"
+  },
+  {
+   "t": 10.856,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 387,
+   "guestFrameAfter": 388,
+   "ackUtc": "2026-12-07T20:52:41.487Z"
+  },
+  {
+   "t": 11.025,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 388,
+   "guestFrameAfter": 389,
+   "ackUtc": "2026-12-07T20:52:41.656Z"
+  },
+  {
+   "t": 11.2,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 389,
+   "guestFrameAfter": 390,
+   "ackUtc": "2026-12-07T20:52:41.831Z"
+  },
+  {
+   "t": 11.386,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 390,
+   "guestFrameAfter": 391,
+   "ackUtc": "2026-12-07T20:52:42.017Z"
+  },
+  {
+   "t": 44.148,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 331,
+   "guestFrameAfter": 332,
+   "ackUtc": "2026-12-07T20:53:14.779Z"
+  },
+  {
+   "t": 44.269,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 332,
+   "guestFrameAfter": 333,
+   "ackUtc": "2026-12-07T20:53:14.900Z"
+  },
+  {
+   "t": 44.396,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 333,
+   "guestFrameAfter": 334,
+   "ackUtc": "2026-12-07T20:53:15.027Z"
+  },
+  {
+   "t": 44.519,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 334,
+   "guestFrameAfter": 335,
+   "ackUtc": "2026-12-07T20:53:15.150Z"
+  },
+  {
+   "t": 44.638,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 335,
+   "guestFrameAfter": 336,
+   "ackUtc": "2026-12-07T20:53:15.269Z"
+  },
+  {
+   "t": 44.761,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 336,
+   "guestFrameAfter": 337,
+   "ackUtc": "2026-12-07T20:53:15.392Z"
+  },
+  {
+   "t": 44.874,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 337,
+   "guestFrameAfter": 338,
+   "ackUtc": "2026-12-07T20:53:15.505Z"
+  },
+  {
+   "t": 44.992,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 338,
+   "guestFrameAfter": 339,
+   "ackUtc": "2026-12-07T20:53:15.623Z"
+  },
+  {
+   "t": 45.115,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 339,
+   "guestFrameAfter": 340,
+   "ackUtc": "2026-12-07T20:53:15.746Z"
+  },
+  {
+   "t": 45.243,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 340,
+   "guestFrameAfter": 341,
+   "ackUtc": "2026-12-07T20:53:15.874Z"
+  },
+  {
+   "t": 45.362,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 341,
+   "guestFrameAfter": 342,
+   "ackUtc": "2026-12-07T20:53:15.993Z"
+  },
+  {
+   "t": 45.473,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 342,
+   "guestFrameAfter": 343,
+   "ackUtc": "2026-12-07T20:53:16.104Z"
+  },
+  {
+   "t": 45.594,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 343,
+   "guestFrameAfter": 344,
+   "ackUtc": "2026-12-07T20:53:16.225Z"
+  },
+  {
+   "t": 45.709,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 344,
+   "guestFrameAfter": 345,
+   "ackUtc": "2026-12-07T20:53:16.340Z"
+  },
+  {
+   "t": 45.828,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 345,
+   "guestFrameAfter": 346,
+   "ackUtc": "2026-12-07T20:53:16.459Z"
+  },
+  {
+   "t": 45.944,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 346,
+   "guestFrameAfter": 347,
+   "ackUtc": "2026-12-07T20:53:16.575Z"
+  },
+  {
+   "t": 46.07,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 347,
+   "guestFrameAfter": 348,
+   "ackUtc": "2026-12-07T20:53:16.701Z"
+  },
+  {
+   "t": 46.183,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 348,
+   "guestFrameAfter": 349,
+   "ackUtc": "2026-12-07T20:53:16.814Z"
+  },
+  {
+   "t": 46.302,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 349,
+   "guestFrameAfter": 350,
+   "ackUtc": "2026-12-07T20:53:16.933Z"
+  },
+  {
+   "t": 46.428,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 350,
+   "guestFrameAfter": 351,
+   "ackUtc": "2026-12-07T20:53:17.059Z"
+  },
+  {
+   "t": 46.551,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 351,
+   "guestFrameAfter": 352,
+   "ackUtc": "2026-12-07T20:53:17.182Z"
+  },
+  {
+   "t": 46.672,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 352,
+   "guestFrameAfter": 353,
+   "ackUtc": "2026-12-07T20:53:17.303Z"
+  },
+  {
+   "t": 46.788,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 353,
+   "guestFrameAfter": 354,
+   "ackUtc": "2026-12-07T20:53:17.419Z"
+  },
+  {
+   "t": 46.912,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 354,
+   "guestFrameAfter": 355,
+   "ackUtc": "2026-12-07T20:53:17.543Z"
+  },
+  {
+   "t": 47.029,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 355,
+   "guestFrameAfter": 356,
+   "ackUtc": "2026-12-07T20:53:17.660Z"
+  },
+  {
+   "t": 47.146,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 356,
+   "guestFrameAfter": 357,
+   "ackUtc": "2026-12-07T20:53:17.777Z"
+  },
+  {
+   "t": 47.265,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 357,
+   "guestFrameAfter": 358,
+   "ackUtc": "2026-12-07T20:53:17.896Z"
+  },
+  {
+   "t": 47.38,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 358,
+   "guestFrameAfter": 359,
+   "ackUtc": "2026-12-07T20:53:18.011Z"
+  },
+  {
+   "t": 47.49,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 359,
+   "guestFrameAfter": 360,
+   "ackUtc": "2026-12-07T20:53:18.121Z"
+  },
+  {
+   "t": 47.604,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 360,
+   "guestFrameAfter": 361,
+   "ackUtc": "2026-12-07T20:53:18.235Z"
+  },
+  {
+   "t": 47.723,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 361,
+   "guestFrameAfter": 362,
+   "ackUtc": "2026-12-07T20:53:18.354Z"
+  },
+  {
+   "t": 47.842,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 362,
+   "guestFrameAfter": 363,
+   "ackUtc": "2026-12-07T20:53:18.473Z"
+  },
+  {
+   "t": 47.957,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 363,
+   "guestFrameAfter": 364,
+   "ackUtc": "2026-12-07T20:53:18.588Z"
+  },
+  {
+   "t": 48.078,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 364,
+   "guestFrameAfter": 365,
+   "ackUtc": "2026-12-07T20:53:18.709Z"
+  },
+  {
+   "t": 48.198,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 365,
+   "guestFrameAfter": 366,
+   "ackUtc": "2026-12-07T20:53:18.829Z"
+  },
+  {
+   "t": 48.314,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 366,
+   "guestFrameAfter": 367,
+   "ackUtc": "2026-12-07T20:53:18.945Z"
+  },
+  {
+   "t": 48.427,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 367,
+   "guestFrameAfter": 368,
+   "ackUtc": "2026-12-07T20:53:19.058Z"
+  },
+  {
+   "t": 48.542,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 368,
+   "guestFrameAfter": 369,
+   "ackUtc": "2026-12-07T20:53:19.173Z"
+  },
+  {
+   "t": 48.665,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 369,
+   "guestFrameAfter": 370,
+   "ackUtc": "2026-12-07T20:53:19.296Z"
+  },
+  {
+   "t": 48.786,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 370,
+   "guestFrameAfter": 371,
+   "ackUtc": "2026-12-07T20:53:19.417Z"
+  },
+  {
+   "t": 48.9,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 371,
+   "guestFrameAfter": 372,
+   "ackUtc": "2026-12-07T20:53:19.531Z"
+  },
+  {
+   "t": 49.016,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 372,
+   "guestFrameAfter": 373,
+   "ackUtc": "2026-12-07T20:53:19.647Z"
+  },
+  {
+   "t": 49.132,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 373,
+   "guestFrameAfter": 374,
+   "ackUtc": "2026-12-07T20:53:19.763Z"
+  },
+  {
+   "t": 49.25,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 374,
+   "guestFrameAfter": 375,
+   "ackUtc": "2026-12-07T20:53:19.881Z"
+  },
+  {
+   "t": 49.368,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 375,
+   "guestFrameAfter": 376,
+   "ackUtc": "2026-12-07T20:53:19.999Z"
+  },
+  {
+   "t": 49.488,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 376,
+   "guestFrameAfter": 377,
+   "ackUtc": "2026-12-07T20:53:20.119Z"
+  },
+  {
+   "t": 49.61,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 377,
+   "guestFrameAfter": 378,
+   "ackUtc": "2026-12-07T20:53:20.241Z"
+  },
+  {
+   "t": 49.729,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 378,
+   "guestFrameAfter": 379,
+   "ackUtc": "2026-12-07T20:53:20.360Z"
+  },
+  {
+   "t": 49.845,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 379,
+   "guestFrameAfter": 380,
+   "ackUtc": "2026-12-07T20:53:20.476Z"
+  },
+  {
+   "t": 49.958,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 380,
+   "guestFrameAfter": 381,
+   "ackUtc": "2026-12-07T20:53:20.589Z"
+  },
+  {
+   "t": 50.072,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 381,
+   "guestFrameAfter": 382,
+   "ackUtc": "2026-12-07T20:53:20.703Z"
+  },
+  {
+   "t": 50.201,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 382,
+   "guestFrameAfter": 383,
+   "ackUtc": "2026-12-07T20:53:20.832Z"
+  },
+  {
+   "t": 50.32,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 383,
+   "guestFrameAfter": 384,
+   "ackUtc": "2026-12-07T20:53:20.951Z"
+  },
+  {
+   "t": 50.445,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 384,
+   "guestFrameAfter": 385,
+   "ackUtc": "2026-12-07T20:53:21.076Z"
+  },
+  {
+   "t": 50.585,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 385,
+   "guestFrameAfter": 386,
+   "ackUtc": "2026-12-07T20:53:21.216Z"
+  },
+  {
+   "t": 50.704,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 386,
+   "guestFrameAfter": 387,
+   "ackUtc": "2026-12-07T20:53:21.335Z"
+  },
+  {
+   "t": 50.849,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 387,
+   "guestFrameAfter": 388,
+   "ackUtc": "2026-12-07T20:53:21.480Z"
+  },
+  {
+   "t": 50.988,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 388,
+   "guestFrameAfter": 389,
+   "ackUtc": "2026-12-07T20:53:21.619Z"
+  },
+  {
+   "t": 51.149,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 389,
+   "guestFrameAfter": 390,
+   "ackUtc": "2026-12-07T20:53:21.780Z"
+  },
+  {
+   "t": 51.308,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 390,
+   "guestFrameAfter": 391,
+   "ackUtc": "2026-12-07T20:53:21.939Z"
+  }
+ ],
+ "restart": {
+  "requestUtc": "2026-12-07T20:52:43.797Z",
+  "ackUtc": "2026-12-07T20:53:13.038Z",
+  "ack": {
+   "frame": 331,
+   "frame_before": 391,
+   "path": "/tmp/helworks-replay-20261207/wiiu/clip/rec1/base.mss",
+   "restored_by": "restart",
+   "sha256": "db2ecaf9d165796167ccc1d5a141baf83164f1c08057fb1d62bc995eca02c94f",
+   "state": "frozen",
+   "status": "completed"
+  }
+ },
+ "caption": "Gravação real e contínua de 53,6 s. De 1,0 s a 11,4 s uma sequência de entradas de 60 quadros é gravada (quadro 331 a 391, um quadro por vez via emucap). Aos 13,2 s o emulador é reiniciado e volta ao quadro 331; de 44,1 s a 51,4 s a mesma sequência é reproduzida e termina exatamente na mesma imagem e no mesmo estado. A sequência aperta Baixo duas vezes no menu principal. No Cemu o reinício fecha e reabre a janela e refaz a partida até o ponto de partida, por isso o jogo corre rápido durante o reinício. Cemu roda em modo determinístico a ~26% da velocidade real nesta máquina.",
+ "captionEn": "Real continuous recording, 53.6 s. From 1.0 s to 11.4 s a 60-frame input sequence is recorded (frame 331 to 391, one frame at a time via emucap). At 13.2 s the emulator is restarted and is back at frame 331; from 44.1 s to 51.4 s the same sequence is replayed and ends on exactly the same picture and state. The sequence presses Down twice on the main menu. On Cemu the restart closes and reopens the window and replays the run up to the starting point, so the game runs quickly during the restart. Cemu runs in deterministic mode at ~26% of real-time speed on this host.",
+ "captionEs": "Grabación real y continua de 53,6 s. De 1,0 s a 11,4 s se graba una secuencia de entradas de 60 cuadros (cuadro 331 a 391, un cuadro por vez vía emucap). A los 13,2 s el emulador se reinicia y vuelve al cuadro 331; de 44,1 s a 51,4 s la misma secuencia se reproduce y termina exactamente en la misma imagen y el mismo estado. La secuencia pulsa Abajo dos veces en el menú principal. En Cemu el reinicio cierra y reabre la ventana y rehace la partida hasta el punto de partida, por eso el juego corre rápido durante el reinicio. Cemu corre en modo determinista a ~26% de la velocidad real en esta máquina.",
+ "replayCheck": {
+  "restart_equals_base": true,
+  "replay_equals_record": true,
+  "record_changed_state": true,
+  "frames": {
+   "base": 331,
+   "recorded": 391,
+   "restarted": 331,
+   "replayed": 391
+  },
+  "compared_keys": [
+   "frame",
+   "registers_sha256",
+   "ram",
+   "state"
+  ]
+ },
+ "videoReplayCheck": {
+  "basePictureEqualsRestarted": true,
+  "recordedPictureEqualsReplayed": true,
+  "recordChangesPicture": true,
+  "changesDuringRecord": 70,
+  "changesDuringReplay": 60,
+  "stillAfterRecord": true,
+  "stillAfterReplay": true,
+  "restartSeconds": 29.24,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=1280:744:1:22 of the first window"
+ },
+ "observations": {
+  "observation_base": {
+   "label": "base",
+   "host_ms": 1796676750078,
+   "state": "frozen",
+   "frame": 331,
+   "registers_sha256": "4cc3e38df7bb864d68af4fc0a400e362582560b3b07f6ad00da6a60c0b982155",
+   "ram": {
+    "cemu_guest_digest": {
+     "source": "save_state CEMURPL2 live guest_digest (all accessible MiB of MEM2 0x10000000+1GiB and MEM1 0xF4000000+32MiB) + PPC context/cycle digest",
+     "frame": 331,
+     "mem1_mem2_fnv": "242ab49437023851",
+     "ppc_context_cycle_fnv": "9c1160d3ec85b855",
+     "journal_events": 0,
+     "bytes": 1107296256
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "db2ecaf9d165796167ccc1d5a141baf83164f1c08057fb1d62bc995eca02c94f",
+    "mss_bytes": 61
+   },
+   "state_after": "frozen",
+   "frame_after": 331
+  },
+  "observation_recorded": {
+   "label": "recorded-end",
+   "host_ms": 1796676762259,
+   "state": "frozen",
+   "frame": 391,
+   "registers_sha256": "6ceda40bd7ba135d32907dc9e177902c7622bc206d9917c92522e320cd98a608",
+   "ram": {
+    "cemu_guest_digest": {
+     "source": "save_state CEMURPL2 live guest_digest (all accessible MiB of MEM2 0x10000000+1GiB and MEM1 0xF4000000+32MiB) + PPC context/cycle digest",
+     "frame": 391,
+     "mem1_mem2_fnv": "c856a02b9cfcdd2a",
+     "ppc_context_cycle_fnv": "5c2f2fcb26c113dd",
+     "journal_events": 4,
+     "bytes": 1107296256
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "e9c1456f4d4b22bd868a5d21d8de2360f86b8fdbe248df83ef801319d7affe6e",
+    "mss_bytes": 129
+   },
+   "state_after": "frozen",
+   "frame_after": 391
+  },
+  "observation_restarted": {
+   "label": "restarted",
+   "host_ms": 1796676793189,
+   "state": "frozen",
+   "frame": 331,
+   "registers_sha256": "4cc3e38df7bb864d68af4fc0a400e362582560b3b07f6ad00da6a60c0b982155",
+   "ram": {
+    "cemu_guest_digest": {
+     "source": "save_state CEMURPL2 live guest_digest (all accessible MiB of MEM2 0x10000000+1GiB and MEM1 0xF4000000+32MiB) + PPC context/cycle digest",
+     "frame": 331,
+     "mem1_mem2_fnv": "242ab49437023851",
+     "ppc_context_cycle_fnv": "9c1160d3ec85b855",
+     "journal_events": 0,
+     "bytes": 1107296256
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "db2ecaf9d165796167ccc1d5a141baf83164f1c08057fb1d62bc995eca02c94f",
+    "mss_bytes": 61
+   },
+   "state_after": "frozen",
+   "frame_after": 331
+  },
+  "observation_replayed": {
+   "label": "replayed-end",
+   "host_ms": 1796676802161,
+   "state": "frozen",
+   "frame": 391,
+   "registers_sha256": "6ceda40bd7ba135d32907dc9e177902c7622bc206d9917c92522e320cd98a608",
+   "ram": {
+    "cemu_guest_digest": {
+     "source": "save_state CEMURPL2 live guest_digest (all accessible MiB of MEM2 0x10000000+1GiB and MEM1 0xF4000000+32MiB) + PPC context/cycle digest",
+     "frame": 391,
+     "mem1_mem2_fnv": "c856a02b9cfcdd2a",
+     "ppc_context_cycle_fnv": "5c2f2fcb26c113dd",
+     "journal_events": 4,
+     "bytes": 1107296256
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "e9c1456f4d4b22bd868a5d21d8de2360f86b8fdbe248df83ef801319d7affe6e",
+    "mss_bytes": 129
+   },
+   "state_after": "frozen",
+   "frame_after": 391
+  }
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window region on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x400004 \"Cemu a6fb0a4 - FPS: 9.01 [OpenGL] [Generic] [TitleId: 0005000f-7dd6d7c4] helengine_wiiu [v0]\": (\"Cemu_release\" \"Cemu\")  1280x745+1+22  +320+236",
+   "frame": "0x200175 (has no name): ()  1282x772+319+214  +319+214",
+   "decorated": true,
+   "x": 319,
+   "y": 214,
+   "w": 1282,
+   "h": 772,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 1280,
+    "h": 745
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "wiiu",
+ "adapter": "cemu (emucap host, deterministic mode)",
+ "emulatorSha256": "13c21e71169b1a9b80c24aca5f6beb49a19b0116932c4f505d9f01645ce77b4e",
+ "discSha256": "c83ee3e677e2a48f1c786d7f9b682e93233a2bc920f161ed87cf9b88f5e40944",
+ "contentName": "helengine_wiiu.wuhb",
+ "scene": "Demo Disc main menu; the input sequence presses Down twice (frames 5-8 and 30-33), moving the highlight from Rendering to Games",
+ "notes": [
+  "Same binaries/launcher as the Wii U replay qualification (Cemu_release 13c21e71..., emucap-cemu-host, emucap-mcp 461ce387..., EMUCAP_DETERMINISTIC=1, start_frozen).",
+  "Inside the recorded window only status samples, debug set_input, step, save_state-witness observations and load_state calls were made; no screenshot."
+ ],
+ "ramDigestDescription": "Observations at base, end of record, after restart and end of replay: frame, get_state registers and the save_state CEMURPL2 witness (live FNV over MEM2 1 GiB + MEM1 32 MiB + PPC context/cycle digest).",
+ "displayMode": "Cemu main window (OpenGL, software llvmpipe) on a private Xvfb display with openbox decorations",
+ "clipSha256": "e8c205137e212601b79e22afbc2c32fdb7232eeada45c4d5af267dd6532dd97c",
+ "clipH264Sha256": "15de1546c56ea7fb20b22c4f67e5937703d31157d886299638f5830467df13b9",
+ "bytes": 1864325,
+ "fallbackBytes": 1897469,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "3215"
+    }
+   ],
+   "format": {
+    "duration": "53.583333",
+    "size": "1864325"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "3215"
+    }
+   ],
+   "format": {
+    "duration": "53.583333",
+    "size": "1897469"
+   }
+  },
+  "filter": "trim=start=0.464333:end=54.050000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     24,
+     2396885
+    ],
+    [
+     26,
+     1864325
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     22,
+     3307796
+    ],
+    [
+     24,
+     2733453
+    ],
+    [
+     26,
+     2283097
+    ],
+    [
+     28,
+     1897469
+    ]
+   ]
+  }
+ }
+}
