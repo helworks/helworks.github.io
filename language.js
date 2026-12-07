@@ -4,6 +4,7 @@
  const strings = {
  'API: disponível conforme build e perfil · Exp.: experimental · Não: não suportado · ?: não verificado.':'API: available depending on build and profile · Exp.: experimental · No: not supported · ?: unverified.',
  'Progresso por plataforma':'Progress by platform','Demo Disc · Progresso por plataforma':'Demo Disc · Progress by platform',
+ 'Percentuais: cobertura de API nas 21 plataformas, sem contar experimental ou não aferido como disponível. Os filtros não alteram o total.':'Percentages: API coverage across all 21 platforms; experimental and unverified features are not counted as available. Filters do not change the total.',
  'Foco atual · todas as plataformas':'Current focus · all platforms','Em desenvolvimento':'In development','Planejado':'Planned','Plataforma':'Platform','Capturas':'Captures','Informações':'Information',
  'Pausa':'Pause','Código':'Code','Detalhes':'Details','Critérios e targets':'Criteria and targets','21 plataformas':'21 platforms',
 

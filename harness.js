@@ -24,8 +24,19 @@
  dialog.addEventListener('close',()=>{active=null});
  const shortStatus={pt:{supported:'API',experimental:'Exp.',unsupported:'Não',unverified:'?'},en:{supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'}};
  shortStatus.es={supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'};
+ function updateCoverage(){
+  const platforms=window.HELWORKS_CATALOG.map(p=>data.platforms.find(h=>h.platform===p.id));
+  for(const node of root.querySelectorAll('[data-harness-coverage]')){
+   const fields=node.dataset.harnessCoverage==='all'?keys:[node.dataset.harnessCoverage];
+   const total=platforms.length*fields.length;
+   const available=platforms.reduce((n,p)=>n+fields.filter(k=>p?.capabilities[k]?.status==='supported').length,0);
+   const value=total?`${Math.round(available/total*100)}% · ${available}/${total}`:'—';
+   if(node.textContent!==value)node.textContent=value;
+  }
+ }
  function update(){
   if(!data){if(errorNotice){const message=t('Não foi possível carregar os recursos dos harnesses. Recarregue para tentar novamente.','Harness capabilities could not be loaded. Reload to retry.');if(errorNotice.textContent!==message)errorNotice.textContent=message;const unavailable=t('Indisponível','Unavailable');for(const cell of root.querySelectorAll('.harness-cell,.harness-all'))if(cell.textContent!==unavailable)cell.textContent=unavailable;}return;}const locale=lang();
+  updateCoverage();
   for(const row of root.querySelectorAll('.platform-row')){
    if(row.dataset.harnessLocale===locale)continue;
    const p=data.platforms.find(x=>x.platform===row.dataset.platform);if(!p)continue;

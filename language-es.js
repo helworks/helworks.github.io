@@ -4,6 +4,7 @@ window.HELWORKS_ES = {
   "Progresso por plataforma": "Progreso por plataforma",
   "Demo Disc · Progresso por plataforma": "Demo Disc · Progreso por plataforma",
   "Foco atual · todas as plataformas": "Prioridad actual · todas las plataformas",
+  "Percentuais: cobertura de API nas 21 plataformas, sem contar experimental ou não aferido como disponível. Os filtros não alteram o total.": "Porcentajes: cobertura de API en las 21 plataformas; las funciones experimentales o sin verificar no cuentan como disponibles. Los filtros no cambian el total.",
   "Em desenvolvimento": "En desarrollo",
   "Planejado": "Planificado",
   "Plataforma": "Plataforma",

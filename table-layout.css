@@ -1,4 +1,5 @@
 /* Helworks colors, Cortex table density: shared edges and no outer table gutter. */
+.platform-table .column-coverage{display:block;font-size:var(--table-small);font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}.platform-table .cpu-coverage{font-weight:600;color:var(--text)}
 .tracker-page{--table-gap:4px;--table-cell-x:8px;--table-cell-y:4px;--table-control:28px;--table-radius:0px;--table-logo-width:64px;--table-logo-height:32px;--table-font:12px;--table-small:12px;font-family:"Segoe UI",system-ui,sans-serif;font-size:var(--table-font);line-height:1.4;font-variant-numeric:tabular-nums}
 .tracker-page header{max-width:none;margin:0;padding:6px 8px;gap:8px;min-height:44px;border-bottom:1px solid var(--line)}
 .tracker-page header .brand{font-size:17px;gap:6px}.tracker-page header .brand img{width:26px;height:26px}.tracker-page .brand-label{font-size:12px;letter-spacing:.03em;max-width:none;line-height:1.2}.tracker-page header nav{margin-left:auto}.tracker-page header nav a{font-size:var(--table-font)}
