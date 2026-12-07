@@ -1,0 +1,35 @@
+{
+  "collection": "Simple Icons",
+  "catalog": "https://icon-sets.iconify.design/simple-icons/",
+  "upstream": "https://github.com/simple-icons/simple-icons",
+  "license": "CC0-1.0 (icon artwork; trademarks belong to their owners)",
+  "symbols": {
+    "windows": "windows",
+    "webgpu": "webgpu",
+    "android": "android",
+    "ps1": "playstation",
+    "ps2": "playstation2",
+    "ps3": "playstation3",
+    "psp": "playstationportable",
+    "psvita": "playstationvita",
+    "n64": "nintendo",
+    "gamecube": "nintendogamecube",
+    "wii": "wii",
+    "wiiu": "wiiu",
+    "switch": "nintendoswitch",
+    "ds": "nintendods",
+    "3ds": "nintendo3ds",
+    "snes": "nintendo",
+    "dc": "sega",
+    "xbox": "xbox",
+    "x360": "xbox",
+    "linux": "linux",
+    "apple": "apple"
+  },
+  "familySymbols": [
+    "n64",
+    "snes",
+    "dc",
+    "x360"
+  ]
+}

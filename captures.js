@@ -123,7 +123,10 @@
     for (const [id, name] of [['all', t('all')], ...catalog]) {
       const count = id === 'all' ? data.captures.length : counts.get(id) || 0;
       const button = element('button', 'capture-platform'); button.type = 'button'; button.dataset.platform = id; button.setAttribute('aria-pressed', String(platform === id));
-      button.append(element('span', '', name), element('span', 'capture-count', number(count, 0))); button.setAttribute('aria-label', `${name}, ${imageCount(count)}`);
+      const label = element('span', 'capture-platform-label');
+      if (id !== 'all') { const symbol = element('span', 'platform-symbol'); symbol.setAttribute('aria-hidden', 'true'); symbol.style.setProperty('--platform-symbol', `url(assets/platforms/${id}.svg)`); label.append(symbol); }
+      label.append(element('span', '', name));
+      button.append(label, element('span', 'capture-count', number(count, 0))); button.setAttribute('aria-label', `${name}, ${imageCount(count)}`);
       button.addEventListener('click', () => choosePlatform(id)); host.append(button);
     }
     $('#platform-current').textContent = platform === 'all' ? t('all') : names.get(platform);
