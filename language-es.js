@@ -3,6 +3,7 @@ window.HELWORKS_ES = {
   "API: disponível conforme build e perfil · Exp.: experimental · Não: não suportado · ?: não verificado.": "API: disponible según la compilación y el perfil · Exp.: experimental · No: no compatible · ?: sin verificar.",
   "Progresso por plataforma": "Progreso por plataforma",
   "Demo Disc · Progresso por plataforma": "Demo Disc · Progreso por plataforma",
+  "Foco atual · todas as plataformas": "Prioridad actual · todas las plataformas",
   "Em desenvolvimento": "En desarrollo",
   "Planejado": "Planificado",
   "Plataforma": "Plataforma",

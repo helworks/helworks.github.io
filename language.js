@@ -4,7 +4,7 @@
  const strings = {
  'API: disponível conforme build e perfil · Exp.: experimental · Não: não suportado · ?: não verificado.':'API: available depending on build and profile · Exp.: experimental · No: not supported · ?: unverified.',
  'Progresso por plataforma':'Progress by platform','Demo Disc · Progresso por plataforma':'Demo Disc · Progress by platform',
- 'Em desenvolvimento':'In development','Planejado':'Planned','Plataforma':'Platform','Capturas':'Captures','Informações':'Information',
+ 'Foco atual · todas as plataformas':'Current focus · all platforms','Em desenvolvimento':'In development','Planejado':'Planned','Plataforma':'Platform','Capturas':'Captures','Informações':'Information',
  'Pausa':'Pause','Código':'Code','Detalhes':'Details','Critérios e targets':'Criteria and targets','21 plataformas':'21 platforms',
 
  'Targets em paralelo':'Parallel targets',
