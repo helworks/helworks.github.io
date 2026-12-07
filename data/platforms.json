@@ -1,0 +1,1103 @@
+{
+  "updatedAt": "2026-12-07",
+  "platforms": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "family": "Outros",
+      "kind": "desktop",
+      "repo": "https://github.com/helworks/helengine-windows",
+      "summary": "Host Windows e integração de build da HelEngine, com suporte documentado a múltiplas janelas.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#windows"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#windows"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#windows"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#windows"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#windows"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-windows/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#windows"
+        }
+      ]
+    },
+    {
+      "id": "webgpu",
+      "name": "WebGPU",
+      "family": "Outros",
+      "kind": "web",
+      "repo": "https://github.com/helworks/helengine-webgpu",
+      "summary": "Destino de navegador com C++/WASM e WebGPU. O README registra validação do DemoDisc, entrada e áudio Web Audio.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#webgpu"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#webgpu"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#webgpu"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#webgpu"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#webgpu"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-webgpu/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#webgpu"
+        }
+      ]
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "family": "Outros",
+      "kind": "mobile",
+      "repo": "https://github.com/helworks/helengine-android",
+      "summary": "Exportação de APKs com Core gerado, renderização Vulkan e mixer AAudio. O README descreve o catálogo DemoDisc.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#android"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#android"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#android"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#android"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#android"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-android/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#android"
+        }
+      ]
+    },
+    {
+      "id": "ps1",
+      "name": "PlayStation 1",
+      "family": "Sony",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-ps1",
+      "summary": "Destino PlayStation 1 registrado no catálogo de plataformas da HelEngine.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps1"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps1"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps1"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps1"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps1"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#ps1"
+        }
+      ]
+    },
+    {
+      "id": "ps2",
+      "name": "PlayStation 2",
+      "family": "Sony",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-ps2",
+      "summary": "Host PlayStation 2 com integração de build e empacotamento de disco ISO.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps2"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps2"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps2"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps2"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps2"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-ps2/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#ps2"
+        }
+      ]
+    },
+    {
+      "id": "ps3",
+      "name": "PlayStation 3",
+      "family": "Sony",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-ps3",
+      "summary": "Host nativo PlayStation 3. O README descreve um cubo diagnóstico RSX e integração inicial do ciclo de vida do Core.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps3"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps3"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps3"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps3"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ps3"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-ps3/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#ps3"
+        }
+      ]
+    },
+    {
+      "id": "psp",
+      "name": "PlayStation Portable",
+      "family": "Sony",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-psp",
+      "summary": "Host PlayStation Portable com integração de build e empacotamento EBOOT.PBP.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psp"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psp"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psp"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psp"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psp"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-psp/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#psp"
+        }
+      ]
+    },
+    {
+      "id": "psvita",
+      "name": "PlayStation Vita",
+      "family": "Sony",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-vita",
+      "summary": "Host PlayStation Vita. O README descreve um scaffold VitaSDK, pacote VPK e primeiro boot com tela de cor sólida.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psvita"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psvita"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psvita"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psvita"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#psvita"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-vita/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#psvita"
+        }
+      ]
+    },
+    {
+      "id": "n64",
+      "name": "Nintendo 64",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-n64",
+      "summary": "Destino Nintendo 64 registrado no catálogo de plataformas da HelEngine.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#n64"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#n64"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#n64"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#n64"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#n64"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#n64"
+        }
+      ]
+    },
+    {
+      "id": "gamecube",
+      "name": "GameCube",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-gc",
+      "summary": "Host GameCube com integração de build e empacotamento GCM.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#gamecube"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#gamecube"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#gamecube"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#gamecube"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#gamecube"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-gc/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#gamecube"
+        }
+      ]
+    },
+    {
+      "id": "wii",
+      "name": "Wii",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-wii",
+      "summary": "Host Wii com integração de build e empacotamento ISO.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wii"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wii"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wii"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wii"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wii"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-wii/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#wii"
+        }
+      ]
+    },
+    {
+      "id": "wiiu",
+      "name": "Wii U",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-wiiu",
+      "summary": "Host Wii U com integração de build, pacote WUHB e cena de inicialização textured_cube_grid documentada.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wiiu"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wiiu"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wiiu"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wiiu"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#wiiu"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-wiiu/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#wiiu"
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "name": "Nintendo Switch",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-switch",
+      "summary": "Host Nintendo Switch com integração de build e empacotamento NRO.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#switch"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#switch"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#switch"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#switch"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#switch"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-switch/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#switch"
+        }
+      ]
+    },
+    {
+      "id": "ds",
+      "name": "Nintendo DS",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-ds",
+      "summary": "Host Nintendo DS com integração de build, pacote NDS e traces de inicialização documentados.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ds"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ds"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ds"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ds"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#ds"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-ds/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#ds"
+        }
+      ]
+    },
+    {
+      "id": "3ds",
+      "name": "Nintendo 3DS",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-3ds",
+      "summary": "Host Nintendo 3DS com integração de build e pacote 3DSX. O áudio documentado depende do componente DSP.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#3ds"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#3ds"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#3ds"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#3ds"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#3ds"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-3ds/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#3ds"
+        }
+      ]
+    },
+    {
+      "id": "snes",
+      "name": "Super Nintendo",
+      "family": "Nintendo",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-snes",
+      "summary": "Host Super Nintendo em marco diagnóstico: ROM com quadrado vermelho sobre fundo preto e toolchain llvm-mos-65816.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#snes"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#snes"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#snes"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#snes"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#snes"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-snes/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#snes"
+        }
+      ]
+    },
+    {
+      "id": "dc",
+      "name": "Dreamcast",
+      "family": "Sega",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-dreamcast",
+      "summary": "Destino Dreamcast registrado no catálogo de plataformas da HelEngine.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#dc"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#dc"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#dc"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#dc"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#dc"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#dc"
+        }
+      ]
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox",
+      "family": "Microsoft",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-xbox",
+      "summary": "Host Xbox original com diagnóstico nativo e caminho para cenas autoradas, texturas e sprites documentados.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#xbox"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#xbox"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#xbox"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#xbox"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#xbox"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-xbox/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#xbox"
+        }
+      ]
+    },
+    {
+      "id": "x360",
+      "name": "Xbox 360",
+      "family": "Microsoft",
+      "kind": "console",
+      "repo": "https://github.com/helworks/helengine-xbox360",
+      "summary": "Destino Xbox 360 registrado no catálogo de plataformas da HelEngine.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#x360"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#x360"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#x360"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#x360"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#x360"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#x360"
+        }
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux Vulkan",
+      "family": "Outros",
+      "kind": "desktop",
+      "repo": "https://github.com/helworks/helengine-linux",
+      "summary": "Backend Linux com SDL3 e Vulkan. O README registra validação do DemoDisc, cenas de renderização e entrada por gamepad.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#linux"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#linux"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#linux"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#linux"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#linux"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-linux/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#linux"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple macOS and iOS Metal",
+      "family": "Outros",
+      "kind": "desktop",
+      "repo": "https://github.com/helworks/helengine-apple",
+      "summary": "Backend compartilhado macOS/iOS com SDL3 e Metal. O README registra execução macOS; compilação iOS não comprova execução.",
+      "milestones": {
+        "build": {
+          "verified": false,
+          "note": "Compilação: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#apple"
+        },
+        "boot": {
+          "verified": false,
+          "note": "Inicialização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#apple"
+        },
+        "render": {
+          "verified": false,
+          "note": "Renderização: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#apple"
+        },
+        "input": {
+          "verified": false,
+          "note": "Entrada: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#apple"
+        },
+        "audio": {
+          "verified": false,
+          "note": "Áudio: não verificado nesta edição inicial do catálogo. Isso não significa que o recurso esteja ausente.",
+          "source": "docs/sources.md#apple"
+        }
+      },
+      "benchmarks": [],
+      "limitations": [
+        "Inventário inicial baseado no catálogo e em leitura limitada dos READMEs; os marcos de execução ainda aguardam auditoria de evidências.",
+        "macOS e iOS compartilham esta entrada; os resultados de um sistema não certificam o outro."
+      ],
+      "sources": [
+        {
+          "label": "Catálogo de plataformas",
+          "url": "https://github.com/helworks/helengine/blob/main/scripts/workspace-repositories.json"
+        },
+        {
+          "label": "README da plataforma",
+          "url": "https://github.com/helworks/helengine-apple/blob/main/README.md"
+        },
+        {
+          "label": "Escopo desta edição",
+          "url": "docs/sources.md#apple"
+        }
+      ]
+    }
+  ]
+}

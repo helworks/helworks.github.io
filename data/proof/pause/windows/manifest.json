@@ -1,0 +1,435 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T19:37:50.601Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.001,
+   "state": "running"
+  },
+  {
+   "t0": 3.001,
+   "t1": 6.983,
+   "state": "paused"
+  },
+  {
+   "t0": 6.983,
+   "t1": 9.983,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.011,
+   "guestFrame": 2561
+  },
+  {
+   "t": 0.214,
+   "guestFrame": 2609
+  },
+  {
+   "t": 0.414,
+   "guestFrame": 2657
+  },
+  {
+   "t": 0.615,
+   "guestFrame": 2705
+  },
+  {
+   "t": 0.818,
+   "guestFrame": 2754
+  },
+  {
+   "t": 1.022,
+   "guestFrame": 2803
+  },
+  {
+   "t": 1.225,
+   "guestFrame": 2852
+  },
+  {
+   "t": 1.427,
+   "guestFrame": 2900
+  },
+  {
+   "t": 1.63,
+   "guestFrame": 2949
+  },
+  {
+   "t": 1.834,
+   "guestFrame": 2998
+  },
+  {
+   "t": 2.036,
+   "guestFrame": 3046
+  },
+  {
+   "t": 2.238,
+   "guestFrame": 3095
+  },
+  {
+   "t": 2.441,
+   "guestFrame": 3144
+  },
+  {
+   "t": 2.642,
+   "guestFrame": 3192
+  },
+  {
+   "t": 2.843,
+   "guestFrame": 3240
+  },
+  {
+   "t": 3.001,
+   "guestFrame": 3278
+  },
+  {
+   "t": 3.001,
+   "guestFrame": 3278
+  },
+  {
+   "t": 6.928,
+   "guestFrame": 3278
+  },
+  {
+   "t": 7.187,
+   "guestFrame": 3329
+  },
+  {
+   "t": 7.402,
+   "guestFrame": 3381
+  },
+  {
+   "t": 7.603,
+   "guestFrame": 3429
+  },
+  {
+   "t": 7.807,
+   "guestFrame": 3478
+  },
+  {
+   "t": 8.011,
+   "guestFrame": 3527
+  },
+  {
+   "t": 8.215,
+   "guestFrame": 3576
+  },
+  {
+   "t": 8.417,
+   "guestFrame": 3625
+  },
+  {
+   "t": 8.619,
+   "guestFrame": 3673
+  },
+  {
+   "t": 8.824,
+   "guestFrame": 3722
+  },
+  {
+   "t": 9.026,
+   "guestFrame": 3771
+  },
+  {
+   "t": 9.229,
+   "guestFrame": 3820
+  },
+  {
+   "t": 9.431,
+   "guestFrame": 3868
+  },
+  {
+   "t": 9.634,
+   "guestFrame": 3917
+  },
+  {
+   "t": 9.839,
+   "guestFrame": 3966
+  }
+ ],
+ "framesSource": "engine frame counter Win32Application::RenderedFrameCount read from the player process memory (ReadProcessMemory) about every 0.2 s while running and at the pause start and end (real samples only).",
+ "caption": "Gravação real e contínua da janela do player nativo de Windows (DirectX 11) rodando o Demo Disc (Cube Test). Roda por 3,0 s, pausa por 4,0 s e retoma por mais 3,0 s. A pausa é feita por um depurador externo, que congela o processo inteiro; o jogo não tem comando de pausa. O veredito usa a definição \"o jogo não avança\": contadores de quadro e registradores das threads ficam idênticos durante esta pausa, e a memória do jogo ficou idêntica em todas as pausas dos testes de qualificação. Ruído do Windows e do driver de vídeo é relatado à parte e não decide. A verificação da imagem é feita em vídeo com perdas (HEVC).",
+ "captionEn": "Real continuous recording of the native Windows player window (DirectX 11) running the Demo Disc (Cube Test). Runs for 3.0 s, pauses for 4.0 s and resumes for 3.0 more seconds. The pause is made by an external debugger that freezes the whole process; the game has no pause command. The verdict uses the definition \"the game does not advance\": frame counters and thread registers stay identical during this pause, and the game's memory stayed identical in every pause of the qualification runs. Windows and video-driver noise is reported separately and does not decide. The image check is done on lossy (HEVC) video.",
+ "captionEs": "Grabación real y continua de la ventana del reproductor nativo de Windows (DirectX 11) ejecutando el Demo Disc (Cube Test). Corre 3,0 s, se pausa 4,0 s y se reanuda 3,0 s más. La pausa la hace un depurador externo que congela todo el proceso; el juego no tiene comando de pausa. El veredicto usa la definición \"el juego no avanza\": los contadores de cuadros y los registros de los hilos quedan idénticos durante esta pausa, y la memoria del juego quedó idéntica en todas las pausas de las pruebas de calificación. El ruido de Windows y del controlador de vídeo se informa aparte y no decide. La verificación de la imagen se hace sobre vídeo con pérdida (HEVC).",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T19:37:53.602Z",
+  "ackUtc": "2026-12-07T19:37:53.602Z",
+  "ackFrame": 3278,
+  "ackLatencyMs": 0.197,
+  "ack": "EXCEPTION_BREAKPOINT debug event from DebugBreakProcess received and HELD (not continued): the kernel keeps every thread of the process frozen while it is outstanding",
+  "stop": {
+   "break_thread_id": 44256,
+   "exception_address": "0x7ffd12db6ae0",
+   "is_ntdll_DbgBreakPoint": true,
+   "first_chance": true
+  },
+  "resumeRequestUtc": "2026-12-07T19:37:57.584Z",
+  "resumeAckUtc": "2026-12-07T19:37:57.584Z",
+  "resumeAck": "ContinueDebugEvent(DBG_CONTINUE) returned TRUE",
+  "mechanism": "external debugger (Win32 debug API); no engine change, no pause command in the game"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "observationUtc": [
+   "2026-12-07T19:37:53.654Z",
+   "2026-12-07T19:37:57.528Z"
+  ],
+  "frameCounters": [
+   {
+    "rendered": 3278,
+    "idle": 0,
+    "active": 3278
+   },
+   {
+    "rendered": 3278,
+    "idle": 0,
+    "active": 3278
+   }
+  ],
+  "frameCountersEqual": true,
+  "threadsAtAck": 64,
+  "preExistingThreadContextsEqual": true,
+  "preExistingThreadRipsEqual": true,
+  "newThreadsAtPauseEnd": [],
+  "windowReportedHungAtPauseEnd": false,
+  "frameCounterAdvancedAfterResume": true,
+  "frameAfterResume": {
+   "rendered": 4149,
+   "idle": 0,
+   "active": 4149
+  },
+  "memoryDigest": "not taken inside the recorded pause",
+  "definition": "game-state definition (\"the game does not advance\"), decided by the game's own state; OS/driver noise reported, not deciding",
+  "fullQualification": "docs/cpu-tracing-pause-20261207/windows/run4/receipt.json (sha256 e3f48f09cd7e1a1ba756a2bfa17808f057005542d182ba12b35e538d81626d75, verdict PROVEN, 79/79)",
+  "passed": true
+ },
+ "videoFreezeCheck": {
+  "onLossyVideo": true,
+  "note": "Measured on the recorder ORIGINAL output, which is lossy HEVC (NVENC); unlike the console clips (lossless x11grab + framemd5) exact hashes are not expected, so a robust per-pixel difference threshold is used.",
+  "method": "luma of the game area crop=1596:896:3:40 (client area of the window, 2 px inset) of the original recording; |diff| per pixel, a pixel counts as changed above 12/255",
+  "pixelThreshold": 12,
+  "settleToleranceMs": 50.0,
+  "nearIdenticalRule": "a frame counts as changed when more than 0.01 % of the game-area pixels (143 px) differ by more than 12/255; paused frames are near-identical when every one of them, compared with the reference frame (first frame >= pause ack + 50 ms), stays at or under that and has mean |diff| < 0.5",
+  "pausedWindow": "pause ack + settle .. resume REQUEST (the guest may run again from the moment the resume is sent)",
+  "pausedIntervalRecordedFrames": 235,
+  "pausedVsReference": {
+   "maxMeanAbsDiff": 0.0016,
+   "maxAbsDiff": 8,
+   "maxChangedPixels": 0,
+   "pixelsInArea": 1430016
+  },
+  "pausedFrameToFrame": {
+   "maxMeanAbsDiff": 0.0016,
+   "maxAbsDiff": 8,
+   "framesWithChangedPixels": 0
+  },
+  "strictFromPauseAckChangedFrames": 2,
+  "runningFrameToFrame": {
+   "medianMeanAbsDiff": 0.1169,
+   "medianChangedPixels": 2219
+  },
+  "recordedFramesBefore": 180,
+  "changedFramesBefore": 180,
+  "recordedFramesAfter": 179,
+  "changedFramesAfter": 177,
+  "lastImageChangeMsAfterPauseAck": 48.8,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 50.4,
+  "wholeWindowChangedFramesWhilePaused": 0,
+  "wholeWindowMaxChangedPixelsWhilePaused": 0,
+  "freezedetect": {
+   "filter": "freezedetect=n=-60dB:d=0.3 on the same crop",
+   "intervals_video_s": [
+    [
+     5.6,
+     9.616667
+    ]
+   ],
+   "pause_ack_video_s": 5.585,
+   "resume_ack_video_s": 9.566,
+   "intervals_ms_after_pause_ack": [
+    [
+     15.5,
+     4032.2
+    ]
+   ],
+   "host_pause_request_ms_after_ack": 0.0,
+   "host_resume_request_ms_after_ack": 3981.7,
+   "host_resume_ack_ms_after_ack": 3981.7
+  },
+  "pausedIntervalFramesNearIdentical": true,
+  "pausedFramesStrictlyIdenticalAboveThreshold": true,
+  "framesDifferBeforeAndAfter": true,
+  "lossyVideoNote": "This check runs on the recorder ORIGINAL output, which is lossy HEVC from NVENC, so a static image is not bit-identical from frame to frame; the threshold rule (max |diff| <= 12/255 per pixel count rule, mean < 0.5) is used.",
+  "ghostingCheck": "Windows replaces a window that stops pumping messages with a whitened \"Not Responding\" ghost after about 5 s; the pause is kept to about 4 s, IsHungAppWindow is recorded at the pause end, and the whole recorded window (title bar included) must show no changed frame while paused.",
+  "timeMapping": {
+   "origin_host_utc": "2026-12-07T19:37:48.017Z",
+   "origin_minus_startedAtUtc_ms": 113.2,
+   "startedAtUtc_minus_start_post_return_ms": -29.1,
+   "start_post_latency_ms": 2081.4,
+   "stop_post_latency_ms": 2090.9,
+   "method": "origin = stop-recording RETURN host time - RecordingDurationSeconds (the service answered both recording POSTs ~2 s after they were sent, and StartedAtUtc equals the start POST return, so the handlers run at the return, not at the request); frame k shows the newest capture before origin + k/60 s",
+   "bracket_ms": [
+    -113.2,
+    0.0
+   ],
+   "uncertainty": "origin is at most (origin - StartedAtUtc) early: StartedAtUtc is a hard lower bound (the recorder origin follows the first captured frame); encoder finalisation before the stop return makes the estimate slightly late"
+  },
+  "originalRecording": {
+   "sha256": "13a87fa7b0f70ed630b97b93368940341db0bae9a97f6ed191b03b7ce430b95b",
+   "bytes": 1194582,
+   "stream": {
+    "codec_name": "hevc",
+    "codec_tag_string": "hvc1",
+    "width": 1602,
+    "height": 940,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "nb_frames": "917"
+   },
+   "kept": false
+  },
+  "passed": true
+ },
+ "platform": "windows",
+ "adapter": "external debugger, Win32 debug API (docs/cpu-tracing-pause-20261207/windows/run4/driver/hwpause_win.py)",
+ "executableSha256": "f974d146c966abac05cf3614a305b4f265a88d30db026262c902d44da8f73b9d",
+ "pdbSha256": "5ddf24714c5e2f9bdc6b73ad001706b8abf7282b1527a329d07228c5f31b97db",
+ "contentName": "builds/windows/package/helengine_windows.exe (Demo Disc, profiler build of 2026-10-18)",
+ "scene": "cube_test (launched with --scene cube_test)",
+ "launchArgs": [
+  "--idle-throttle",
+  "off",
+  "--frames",
+  "2000000000",
+  "--scene",
+  "cube_test"
+ ],
+ "notes": [
+  "Own player process, visible normal window (SW_SHOWNOACTIVATE), stopped by PID afterwards.",
+  "The frame counters only count when the player is given --frames N, so --frames 2000000000 is passed.",
+  "Windows and video-driver noise during pauses (system-created threads that never run, driver memory changes, a clock tick charged to a driver thread in run 3) is listed in the qualification receipt and does not decide the verdict."
+ ],
+ "captureMethod": "HelenUI NavigatorService window recorder (HEVC 60 fps, NVENC)",
+ "windowDecorations": true,
+ "capture": {
+  "method": "HelenUI NavigatorService window recorder (HEVC 60 fps, NVENC): Windows Graphics Capture of the one attached top-level window (title bar included), constant 60 fps output slots",
+  "window": {
+   "frame": [
+    367,
+    358,
+    1602,
+    940
+   ],
+   "window_rect": [
+    358,
+    358,
+    1620,
+    949
+   ],
+   "client_screen": [
+    368,
+    396,
+    1600,
+    900
+   ],
+   "client_in_frame": [
+    1,
+    38,
+    1600,
+    900
+   ],
+   "iconic": false,
+   "visible": true,
+   "foreground": false,
+   "dpi": 96
+  },
+  "recorder": {
+   "Encoder": "hevc_nvenc",
+   "AdapterName": "NVIDIA GeForce RTX 4090",
+   "SourceWidth": 1602,
+   "SourceHeight": 940,
+   "EncodedFrames": 917,
+   "RepeatedFrames": 238,
+   "RecordingDurationSeconds": 15.2748413,
+   "StopReason": "StopRequested"
+  },
+  "navigatorService": "http://localhost:38400, profile C:\\dev\\helenui\\firefox.json used only as a capture carrier",
+  "serviceLatencyMs": {
+   "attach": 2344,
+   "startRecording": 2081.4,
+   "stopRecording": 2090.9
+  },
+  "windowVisibleSeconds": 32.5
+ },
+ "bytes": 176478,
+ "fallbackBytes": 157935,
+ "clipSha256": "c4b3266190ba9f13a3c72d33abbcc0b88fb437d9b2e040f3d8a0d81d5a8cda8b",
+ "clipH264Sha256": "990cb84d6b787259bc50099ed621a252490897aa25f0d66f022390d8fe109799",
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1228,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "avg_frame_rate": "60/1",
+     "nb_frames": "599"
+    }
+   ],
+   "format": {
+    "duration": "9.983333",
+    "size": "176478"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1228,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "avg_frame_rate": "60/1",
+     "nb_frames": "599"
+    }
+   ],
+   "format": {
+    "duration": "9.983333",
+    "size": "157935"
+   }
+  },
+  "filter": "trim=start=2.583333:end=12.566667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     176478
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     157935
+    ]
+   ]
+  },
+  "trimOfOriginal": [
+   2.5833333333333335,
+   12.566666666666666
+  ],
+  "tool": "C:\\env\\ffmpeg-8.1.1-full_build-shared\\bin\\ffmpeg.exe (libx265 -tag:v hvc1 / libx264, -an, -movflags +faststart)"
+ },
+ "scripts": "docs/cpu-tracing-pause-20261207/windows/run4/clip/"
+}
