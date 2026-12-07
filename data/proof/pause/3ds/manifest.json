@@ -1,0 +1,392 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T18:01:03.950Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.096,
+   "state": "running"
+  },
+  {
+   "t0": 3.096,
+   "t1": 7.136,
+   "state": "paused"
+  },
+  {
+   "t0": 7.136,
+   "t1": 10.133,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.093,
+   "guestFrame": 473
+  },
+  {
+   "t": 0.296,
+   "guestFrame": 475
+  },
+  {
+   "t": 0.499,
+   "guestFrame": 478
+  },
+  {
+   "t": 0.703,
+   "guestFrame": 480
+  },
+  {
+   "t": 0.905,
+   "guestFrame": 483
+  },
+  {
+   "t": 1.107,
+   "guestFrame": 486
+  },
+  {
+   "t": 1.31,
+   "guestFrame": 488
+  },
+  {
+   "t": 1.545,
+   "guestFrame": 491
+  },
+  {
+   "t": 1.78,
+   "guestFrame": 493
+  },
+  {
+   "t": 1.982,
+   "guestFrame": 496
+  },
+  {
+   "t": 2.185,
+   "guestFrame": 498
+  },
+  {
+   "t": 2.388,
+   "guestFrame": 501
+  },
+  {
+   "t": 2.59,
+   "guestFrame": 503
+  },
+  {
+   "t": 2.792,
+   "guestFrame": 506
+  },
+  {
+   "t": 2.995,
+   "guestFrame": 508
+  },
+  {
+   "t": 3.097,
+   "guestFrame": 510
+  },
+  {
+   "t": 3.107,
+   "guestFrame": 510
+  },
+  {
+   "t": 3.608,
+   "guestFrame": 510
+  },
+  {
+   "t": 4.111,
+   "guestFrame": 510
+  },
+  {
+   "t": 4.613,
+   "guestFrame": 510
+  },
+  {
+   "t": 5.115,
+   "guestFrame": 510
+  },
+  {
+   "t": 5.618,
+   "guestFrame": 510
+  },
+  {
+   "t": 6.12,
+   "guestFrame": 510
+  },
+  {
+   "t": 6.622,
+   "guestFrame": 510
+  },
+  {
+   "t": 7.133,
+   "guestFrame": 510
+  },
+  {
+   "t": 7.138,
+   "guestFrame": 510
+  },
+  {
+   "t": 7.34,
+   "guestFrame": 513
+  },
+  {
+   "t": 7.561,
+   "guestFrame": 516
+  },
+  {
+   "t": 7.782,
+   "guestFrame": 518
+  },
+  {
+   "t": 7.984,
+   "guestFrame": 521
+  },
+  {
+   "t": 8.187,
+   "guestFrame": 523
+  },
+  {
+   "t": 8.389,
+   "guestFrame": 526
+  },
+  {
+   "t": 8.592,
+   "guestFrame": 528
+  },
+  {
+   "t": 8.794,
+   "guestFrame": 531
+  },
+  {
+   "t": 8.997,
+   "guestFrame": 533
+  },
+  {
+   "t": 9.2,
+   "guestFrame": 536
+  },
+  {
+   "t": 9.402,
+   "guestFrame": 538
+  },
+  {
+   "t": 9.605,
+   "guestFrame": 541
+  },
+  {
+   "t": 9.807,
+   "guestFrame": 544
+  },
+  {
+   "t": 10.011,
+   "guestFrame": 546
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da imagem do Azahar (host emucap sem janela, duas telas) rodando o Demo Disc, no menu principal com o logo animado; o Cube Test no 3DS aparece todo magenta e preto (problema real de renderização), por isso não foi usado. Roda por 3,1 s, pausa aos 3,1 s por 4,0 s (pause real via emucap) e retoma por mais 3,0 s. O Azahar (renderizador por software) rodou este menu a ~20% da velocidade real nesta máquina (contador de quadros a ~12/s em vez de 60/s), então o logo se move devagar. Este clipe vem de um host recompilado hoje com um fluxo de quadros (não é o binário qualificado de manhã); a pausa foi reverificada com ele: o clipe confere contador de quadros, registradores e a imagem, e a memória completa foi conferida fora do trecho gravado.",
+ "captionEn": "Real continuous recording of the Azahar picture (windowless emucap host, both screens) running the Demo Disc, at the main menu with the animated logo; Cube Test on 3DS shows solid magenta and black (a real rendering problem), so it was not used. Runs for 3.1 s, pauses at 3.1 s for 4.0 s (a real emucap pause) and resumes for 3.0 more seconds. Azahar (software renderer) ran this menu at ~20% of real-time speed on this host (frame counter ~12/s instead of 60/s), so the logo moves slowly. This clip comes from a host rebuilt today with a frame stream (not the binary qualified this morning); pause was re-verified with it: the clip checks frame counter, registers and the image, and full memory was checked outside the recorded part.",
+ "captionEs": "Grabación real y continua de la imagen de Azahar (host emucap sin ventana, dos pantallas) ejecutando el Demo Disc, en el menú principal con el logo animado; el Cube Test en 3DS aparece todo magenta y negro (un problema real de renderizado), por eso no se usó. Corre 3,1 s, se pausa a los 3,1 s durante 4,0 s (pausa real vía emucap) y se reanuda 3,0 s más. Azahar (renderizador por software) corrió este menú a ~20% de la velocidad real en esta máquina (contador de cuadros ~12/s en lugar de 60/s), así que el logo se mueve despacio. Este clip viene de un host recompilado hoy con un flujo de cuadros (no es el binario calificado por la mañana); la pausa se volvió a verificar con él: el clip comprueba contador de cuadros, registros y la imagen, y la memoria completa se comprobó fuera del tramo grabado.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T18:01:06.946Z",
+  "ackUtc": "2026-12-07T18:01:07.046Z",
+  "ackFrame": 510,
+  "resumeRequestUtc": "2026-12-07T18:01:11.084Z",
+  "resumeAckUtc": "2026-12-07T18:01:11.086Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigest": "not taken in this clip",
+  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/3ds/receipt.json (sha256 b845e487a7d3f320fe62f90397b9d45c362348e3e52b521d553b4f3b3cb71d6d), qualified with the previous host binary",
+  "observationUtc": [
+   "2026-12-07T18:01:07.054Z",
+   "2026-12-07T18:01:11.081Z"
+  ],
+  "frozenFrame": 510,
+  "registersSha256": "544ed05de29be9e6c4c127a7086823a37e430fe11b48ba1c9ff9f7770be4b747",
+  "cpuTargets": [
+   "arm11",
+   "arm11_core1",
+   "arm11_core2",
+   "arm11_core3"
+  ],
+  "statusFieldsCompared": []
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 243,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 4.0,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 243,
+  "distinctFramesBefore": 36,
+  "distinctFramesAfter": 37,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 180,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": 4.0,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 47.3,
+  "method": "framemd5 of the lossless x11grab recording, whole recorded window",
+  "framesPresentedByHostDuringPause": 0
+ },
+ "captureRateFps": {
+  "before": 12.13,
+  "after": 12.47
+ },
+ "presentedFps": {
+  "before": 12.07,
+  "after": 12.4
+ },
+ "capture": {
+  "method": "host frame stream (EMUCAP_FRAME_STREAM): every presented frame with its host timestamps, laid on a 60 fps wall-clock grid (each slot shows the latest presented frame); lossless intermediate",
+  "display": null
+ },
+ "platform": "3ds",
+ "adapter": "azahar (emucap-azahar-host, frame-stream build; azahar_libretro core unchanged)",
+ "emulatorSha256": "fd9acb9769f0b22f24434aeff57c32bbae2b7b28a555837548242d66d6a242f6",
+ "discSha256": "190aacd907d8de3bfa12f2ee908838e6bfab68746c33d8709523d8c50c8a24a2",
+ "scene": "Main menu with the animated helengine cat logo (top screen; bottom screen: menu list). Cube Test was not used: on 3DS it renders a solid magenta top screen over a black bottom screen (a real rendering problem of this Demo Disc build under Azahar's software renderer, also seen in the qualification).",
+ "streamCheck": {
+  "format": "EFS1 (56-byte header per frame: width, height, format, guest frame, CLOCK_MONOTONIC ns, CLOCK_REALTIME ns, drops)",
+  "frameSize": [
+   400,
+   480
+  ],
+  "pixelFormat": "RGB24",
+  "framesInStream": 556,
+  "framesDroppedByHost": 0,
+  "framesPresentedDuringPause": 0,
+  "lastFrameBeforePause": {
+   "guestFrame": 510,
+   "msBeforePauseAck": 0.9
+  },
+  "firstFrameAfterResume": {
+   "guestFrame": 511,
+   "msAfterResumeAck": 27.7
+  },
+  "presentedFramesPerSecond": {
+   "before": 12.13,
+   "after": 12.47
+  },
+  "timeline": "60 fps grid on host wall-clock time; each slot shows the latest frame the host presented at or before it"
+ },
+ "postBuildFullMemoryCheck": {
+  "observations": 2,
+  "ramMode": "batch",
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 274726912,
+  "identical": true,
+  "hostSpreadS": 14.053,
+  "frozenFrame": 402,
+  "registersSha256": "1d3933a647f88f91030278fd3bc5b33f8ac0b3e49b7d3ff9900eae52d57e26aa",
+  "ram": {
+   "fcram@0x0": {
+    "sha256": "411fc9e1919f517842f5e673f230ea894d62d7e5f9a099d9102d29edbe10ee65",
+    "bytes": 268435456,
+    "boundaries": [
+     "{\"clocks\": [{\"domain\": \"frame\", \"value\": 402}], \"kind\": \"frame_boundary\", \"memory_mapping_epoch\": \"f402#s1\", \"runtime_generation\": \"launch-01m98tkamwpk3ppzk45twd7w8j\", \"stop_epoch\": \"f402#s1\"}"
+    ]
+   },
+   "vram@0x0": {
+    "sha256": "77eee0a93c0601207f6ec040e9b24de9ece5f9e24e196ac3a1a29e5b88d23cea",
+    "bytes": 6291456,
+    "boundaries": [
+     "{\"clocks\": [{\"domain\": \"frame\", \"value\": 402}], \"kind\": \"frame_boundary\", \"memory_mapping_epoch\": \"f402#s1\", \"runtime_generation\": \"launch-01m98tkamwpk3ppzk45twd7w8j\", \"stop_epoch\": \"f402#s1\"}"
+    ]
+   }
+  },
+  "observationUtc": [
+   "2026-12-07T18:00:44.186Z",
+   "2026-12-07T18:00:58.239Z"
+  ],
+  "when": "outside the recorded window (during navigation, before recording started), same launch"
+ },
+ "notes": [
+  "Light in-clip freeze check: at the start and the end of the pause, status (frame counter, state) and get_state of every advertised CPU target are read and digested. The full-memory check with this new binary was done in the same launch outside the recorded window (postBuildFullMemoryCheck).",
+  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While paused the host presents nothing, so the last frame repeats for exactly the real pause duration (no frames were synthesized or interpolated).",
+  "Speed: guest frame counter ~12.2/s at the main menu (Azahar software renderer, 2 CPUs); the host presented 12.1-12.5 frames/s, all of them streamed (0 dropped). In the magenta Cube Test the same host ran at 59.9/s."
+ ],
+ "contentName": "helengine_3ds.3dsx",
+ "captureMethod": "host frame stream (EMUCAP_FRAME_STREAM)",
+ "windowDecorations": false,
+ "build": {
+  "what": "emucap-azahar-host rebuilt with an opt-in frame stream (EMUCAP_FRAME_STREAM); the azahar_libretro.so core is the qualified one, copied unchanged (sha256 954b1f632c8502ac5cdaf2d2970df914c3c4c773ffa29cd6db7bf97ebc13baef)",
+  "sourceChanges": {
+   "adapters/azahar/host/emucap_libretro_host.cpp": "+81 lines (FrameStream class, presented-frame counter in video_refresh, 7-line hook after retro_run, stop at exit), sha256 a7cf54cb97cac3525db5c970add19e0cfe6d4adc919dee695cb46f448d036065",
+   "adapters/azahar/README.md": "+1 line"
+  },
+  "base": "emucap checkout /home/helena/dev/helworks-emu/emucap at HEAD ffcdb1cc9d7258b00eee7505b4dbb877e185c6bf plus uncommitted work already present in that checkout; these edits are uncommitted",
+  "buildCommand": "the host step of adapters/azahar/build.sh (same cmake -S adapters/azahar/host invocation, EMUCAP_COMMON, LIBRETRO_INCLUDE from adapters/azahar/work/azahar) with output /tmp/helworks-proof-20261207/3ds/build, in image emucap-new-build:v2; core not rebuilt",
+  "newBinary": {
+   "path": "/tmp/helworks-proof-20261207/3ds/build/emucap-azahar-host",
+   "sha256": "fd9acb9769f0b22f24434aeff57c32bbae2b7b28a555837548242d66d6a242f6",
+   "buildId": "ffcdb1cc9d72-framestream@azahar-9701a3d8743b"
+  },
+  "qualifiedBinary": {
+   "path": "adapters/azahar/work/build/emucap-azahar-host",
+   "sha256": "b6853c10273cf1afc8bc09f2b30dd1764d79abf88c391cfc3145eac056a6ed57",
+   "replaced": false,
+   "backup": "/tmp/helworks-proof-20261207/3ds/backup/emucap-azahar-host"
+  },
+  "launchOverride": "EMUCAP_AZAHAR_BIN=<newBinary.path> (core loaded from beside it)"
+ },
+ "clipSha256": "e497c002430484c5759423b258d347e5c28b3aba1dd81fe594ea03bdc3edd13a",
+ "clipH264Sha256": "4a1537a3e471efdb77a23ea772313ed7a2dcdf091072d4d81743ebd6884fbf8b",
+ "bytes": 416268,
+ "fallbackBytes": 310820,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 600,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "609"
+    }
+   ],
+   "format": {
+    "duration": "10.150000",
+    "size": "416268"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 600,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "609"
+    }
+   ],
+   "format": {
+    "duration": "10.150000",
+    "size": "310820"
+   }
+  },
+  "filter": "trim=start=0.716667:end=10.866667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     416268
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     310820
+    ]
+   ]
+  }
+ }
+}

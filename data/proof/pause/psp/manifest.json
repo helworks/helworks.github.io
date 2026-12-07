@@ -1,0 +1,356 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T18:02:49.750Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.014,
+   "state": "running"
+  },
+  {
+   "t0": 3.014,
+   "t1": 7.045,
+   "state": "paused"
+  },
+  {
+   "t0": 7.045,
+   "t1": 10.033,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.154,
+   "guestFrame": 1513
+  },
+  {
+   "t": 0.372,
+   "guestFrame": 1526
+  },
+  {
+   "t": 0.59,
+   "guestFrame": 1539
+  },
+  {
+   "t": 0.806,
+   "guestFrame": 1552
+  },
+  {
+   "t": 1.022,
+   "guestFrame": 1565
+  },
+  {
+   "t": 1.238,
+   "guestFrame": 1578
+  },
+  {
+   "t": 1.456,
+   "guestFrame": 1591
+  },
+  {
+   "t": 1.68,
+   "guestFrame": 1604
+  },
+  {
+   "t": 1.905,
+   "guestFrame": 1618
+  },
+  {
+   "t": 2.123,
+   "guestFrame": 1631
+  },
+  {
+   "t": 2.34,
+   "guestFrame": 1644
+  },
+  {
+   "t": 2.557,
+   "guestFrame": 1657
+  },
+  {
+   "t": 2.775,
+   "guestFrame": 1670
+  },
+  {
+   "t": 2.991,
+   "guestFrame": 1683
+  },
+  {
+   "t": 3.033,
+   "guestFrame": 1683
+  },
+  {
+   "t": 3.184,
+   "guestFrame": 1683
+  },
+  {
+   "t": 3.719,
+   "guestFrame": 1683
+  },
+  {
+   "t": 4.254,
+   "guestFrame": 1683
+  },
+  {
+   "t": 4.79,
+   "guestFrame": 1683
+  },
+  {
+   "t": 5.325,
+   "guestFrame": 1683
+  },
+  {
+   "t": 5.861,
+   "guestFrame": 1683
+  },
+  {
+   "t": 6.396,
+   "guestFrame": 1683
+  },
+  {
+   "t": 7.014,
+   "guestFrame": 1683
+  },
+  {
+   "t": 7.056,
+   "guestFrame": 1685
+  },
+  {
+   "t": 7.276,
+   "guestFrame": 1698
+  },
+  {
+   "t": 7.492,
+   "guestFrame": 1711
+  },
+  {
+   "t": 7.71,
+   "guestFrame": 1724
+  },
+  {
+   "t": 7.925,
+   "guestFrame": 1737
+  },
+  {
+   "t": 8.142,
+   "guestFrame": 1750
+  },
+  {
+   "t": 8.36,
+   "guestFrame": 1763
+  },
+  {
+   "t": 8.576,
+   "guestFrame": 1776
+  },
+  {
+   "t": 8.793,
+   "guestFrame": 1789
+  },
+  {
+   "t": 9.009,
+   "guestFrame": 1802
+  },
+  {
+   "t": 9.227,
+   "guestFrame": 1815
+  },
+  {
+   "t": 9.453,
+   "guestFrame": 1828
+  },
+  {
+   "t": 9.684,
+   "guestFrame": 1842
+  },
+  {
+   "t": 9.91,
+   "guestFrame": 1856
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da janela do PPSSPP rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 4,0 s (pause real via emucap) e retoma por mais 3,0 s. Esta janela é o PPSSPPSDL compilado hoje (o qualificado de manhã foi o PPSSPPHeadless, sem janela); a pausa foi reverificada com ele: o clipe confere contador de quadros, registradores e a imagem, e a memória completa foi conferida fora do trecho gravado.",
+ "captionEn": "Real continuous recording of the PPSSPP window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 4.0 s (a real emucap pause) and resumes for 3.0 more seconds. This window is PPSSPPSDL built today (the binary qualified this morning was the windowless PPSSPPHeadless); pause was re-verified with it: the clip checks frame counter, registers and the image, and full memory was checked outside the recorded part.",
+ "captionEs": "Grabación real y continua de la ventana de PPSSPP ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 4,0 s (pausa real vía emucap) y se reanuda 3,0 s más. Esta ventana es PPSSPPSDL compilado hoy (el binario calificado por la mañana fue PPSSPPHeadless, sin ventana); la pausa se volvió a verificar con él: el clip comprueba contador de cuadros, registros y la imagen, y la memoria completa se comprobó fuera del tramo grabado.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-07T18:02:52.749Z",
+  "ackUtc": "2026-12-07T18:02:52.764Z",
+  "ackFrame": 1683,
+  "resumeRequestUtc": "2026-12-07T18:02:56.781Z",
+  "resumeAckUtc": "2026-12-07T18:02:56.795Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigest": "not taken in this clip",
+  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/psp/receipt.json (sha256 03005d346419b36a94b24088987194b0f52a2585bd5ad5040e9ef901daa857e3), qualified with PPSSPPHeadless",
+  "observationUtc": [
+   "2026-12-07T18:02:52.881Z",
+   "2026-12-07T18:02:56.712Z"
+  ],
+  "frozenFrame": 1683,
+  "registersSha256": "f116c59e177f4eb2d9dc9867a95fed1807a88eb874e6a54817bff546c62ee365",
+  "cpuTargets": [
+   "main"
+  ],
+  "statusFieldsCompared": []
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 241,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 2.7,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 241,
+  "distinctFramesBefore": 176,
+  "distinctFramesAfter": 178,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 180,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": 2.7,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 38.3,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=962:570:0:0 of the recorded window",
+  "wholeWindowIdenticalAfterSettle": true,
+  "wholeWindowChangesWhilePaused": 0
+ },
+ "captureRateFps": {
+  "before": 60.34,
+  "after": 60.34
+ },
+ "presentedFps": {
+  "before": 58.99,
+  "after": 59.66
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  962x571+479+314  +479+314",
+   "frame": "0x200175 (has no name): ()  962x571+479+314  +479+314",
+   "decorated": true,
+   "x": 479,
+   "y": 314,
+   "w": 962,
+   "h": 570,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 962,
+    "h": 571
+   }
+  },
+  "display": ":186"
+ },
+ "platform": "psp",
+ "adapter": "ppsspp (emucap PPSSPPSDL display:true build + PSP-qualified emucap-mcp/bridge)",
+ "emulatorSha256": "566c8a84fef541971f4b109526f7167df8314caac252fa3b6dc42ea7781d95a5",
+ "discSha256": "c620c6d63b7a9abd3a690e5e2ad56638934e8fff73bb357f63f7d1401bc0a529",
+ "scene": "Rendering (rotating cube) reached from the main menu with two A presses, as in the qualification",
+ "postBuildFullMemoryCheck": {
+  "observations": 2,
+  "ramMode": "dump_memory",
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 25165824,
+  "identical": true,
+  "hostSpreadS": 5.654,
+  "frozenFrame": 1394,
+  "registersSha256": "f116c59e177f4eb2d9dc9867a95fed1807a88eb874e6a54817bff546c62ee365",
+  "ram": {
+   "main.bin": {
+    "sha256": "e743a46208c88173f0a13a3f55263977f63a3d00f68ffe57dc4e0a5444c81fbc",
+    "bytes": 25165824
+   }
+  },
+  "observationUtc": [
+   "2026-12-07T18:02:42.241Z",
+   "2026-12-07T18:02:47.895Z"
+  ],
+  "when": "outside the recorded window (during navigation, before recording started), same launch"
+ },
+ "notes": [
+  "Light in-clip freeze check: at the start and the end of the pause, status (frame counter, state) and get_state of every advertised CPU target are read and digested. The full-memory check with this new binary (debug.dump_memory, as in the PSP qualification) was done in the same launch outside the recorded window (postBuildFullMemoryCheck).",
+  "PPSSPPSDL window with openbox decorations on a private Xvfb display; guest frame counter ~59.9/s (full speed)."
+ ],
+ "contentName": "HELENGINE/EBOOT.PBP",
+ "captureMethod": "ffmpeg x11grab of the decorated PPSSPPSDL window (openbox) on a private Xvfb display",
+ "windowDecorations": true,
+ "build": {
+  "what": "PPSSPPSDL (PPSSPP's windowed SDL frontend, the adapter's display:true target) built from the same pinned PPSSPP commit and the same emucap patch stack as the qualified PPSSPPHeadless; no source edits by me",
+  "pinnedCommit": "f70df399ab3fd58ac36aae79622f55717d137d13",
+  "patchStack": "adapters/ppsspp/patches/*.patch, PPSSPP_PATCHSET_SHA256 0c36227c9e6201ea9e2ebd09b554ce5ad4de2f1062dd08317a8ddda12b85c2fd (checked by build.sh against upstream.lock)",
+  "source": "copy of the qualified checkout build/ppsspp-rendering-work/ppsspp (submodules included, build dirs excluded) under /tmp; build.sh reset it to the pinned commit and re-applied the patch stack",
+  "dependencies": "SDL3 3.4.18 (libSDL3.so.0 sha256 170f58d7fd782e9e925d8062f567ce3c2162932fa404647f3e1ec360dec2aedf) and SDL3_ttf 3.2.2 (libSDL3_ttf.so.0 sha256 36b7c2d95ae14c7a72dc9bc466b9059661a51f9fd3281b3e4afba3e020ee039e) built by the adapter's own adapters/ppsspp/build-sdl.sh from its pinned, sha256-checked release archives into /tmp/helworks-proof-20261207/psp/sdl-prefix (SDL3_ttf dev files existed nowhere on the host or in the images); nothing installed system-wide",
+  "buildCommand": "EMUCAP_PPSSPP_WORK=/tmp/helworks-proof-20261207/psp/work EMUCAP_PPSSPP_REQUIRE_GUI=1 CMAKE_PREFIX_PATH=<sdl-prefix> adapters/ppsspp/build.sh, in image emucap-new-build:v2 (12 CPUs)",
+  "newBinary": {
+   "path": "/tmp/helworks-proof-20261207/psp/work/ppsspp/build-headless/PPSSPPSDL",
+   "sha256": "566c8a84fef541971f4b109526f7167df8314caac252fa3b6dc42ea7781d95a5"
+  },
+  "qualifiedBinary": {
+   "path": "build/ppsspp-rendering-work/ppsspp/build-headless/PPSSPPHeadless",
+   "sha256": "5b38af23abda2774d62f01325b5a1778789ade4413fbfb35c4653cef7ac9a8fd",
+   "replaced": false
+  },
+  "launchOverride": "EMUCAP_PPSSPP_GUI_BIN=<newBinary.path> with launch display:true (EMUCAP_PPSSPP_BIN still names the qualified PPSSPPHeadless)",
+  "runtime": "emucap-mcp and emucap-ppsspp-bridge from /tmp/helworks-pause-20261207/ps2/target/release (the ones used by the PSP qualification), run in emucap-new-build:v2; software GL on Xvfb"
+ },
+ "clipSha256": "3bc7ab36b97557ad45486f9226539cd0600beb323dcc634767e35393a4482996",
+ "clipH264Sha256": "f1f2213412d1331a7528da65437f6637925bde48b5204e8a0c4b219cb3c9c36b",
+ "bytes": 163232,
+ "fallbackBytes": 151854,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1216,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "603"
+    }
+   ],
+   "format": {
+    "duration": "10.050000",
+    "size": "163232"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1216,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "603"
+    }
+   ],
+   "format": {
+    "duration": "10.050000",
+    "size": "151854"
+   }
+  },
+  "filter": "trim=start=0.666667:end=10.716667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     163232
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     151854
+    ]
+   ]
+  }
+ }
+}
