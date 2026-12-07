@@ -1,0 +1,249 @@
+{
+ "feature": "saveLoad",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T20:58:29.512Z",
+ "durationS": 19.577,
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 2.927,
+   "state": "frozen",
+   "note": "saved point"
+  },
+  {
+   "t0": 2.927,
+   "t1": 3.931,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.931,
+   "t1": 9.666,
+   "state": "running"
+  },
+  {
+   "t0": 9.666,
+   "t1": 12.135,
+   "state": "frozen"
+  },
+  {
+   "t0": 12.135,
+   "t1": 12.837,
+   "state": "frozen",
+   "note": "loaded; host presents no frame until the guest advances"
+  },
+  {
+   "t0": 12.837,
+   "t1": 12.997,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 12.997,
+   "t1": 14.499,
+   "state": "frozen"
+  },
+  {
+   "t0": 14.499,
+   "t1": 18.374,
+   "state": "running"
+  },
+  {
+   "t0": 18.374,
+   "t1": 19.577,
+   "state": "frozen"
+  }
+ ],
+ "events": [
+  {
+   "t": 2.927,
+   "action": "save_state",
+   "ackUtc": "2026-12-07T20:58:32.439Z",
+   "guestFrameAfter": 622,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 3.933,
+   "action": "resume",
+   "ackUtc": "2026-12-07T20:58:33.445Z",
+   "guestFrameAfter": 622,
+   "stateAfter": "running"
+  },
+  {
+   "t": 9.666,
+   "action": "pause",
+   "ackUtc": "2026-12-07T20:58:39.178Z",
+   "guestFrameAfter": 668,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 12.135,
+   "action": "load_state",
+   "ackUtc": "2026-12-07T20:58:41.647Z",
+   "guestFrameAfter": 622,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 12.997,
+   "action": "step",
+   "ackUtc": "2026-12-07T20:58:42.509Z",
+   "guestFrameAfter": 623,
+   "stateAfter": "frozen"
+  },
+  {
+   "t": 14.502,
+   "action": "resume",
+   "ackUtc": "2026-12-07T20:58:44.014Z",
+   "guestFrameAfter": 623,
+   "stateAfter": "running"
+  },
+  {
+   "t": 18.374,
+   "action": "pause",
+   "ackUtc": "2026-12-07T20:58:47.886Z",
+   "guestFrameAfter": 669,
+   "stateAfter": "frozen"
+  }
+ ],
+ "eventsSource": "every real emucap call in the recorded window (save_state, resume, pause, load_state, step) with its ack time; the status call right after each ack gives the guest frame and state",
+ "savedFrame": 622,
+ "captureChecks": {
+  "save_ok_frozen_unchanged": true,
+  "ran_on": true,
+  "load_back_to_saved_frame": true,
+  "step_after_load_exact": true,
+  "rerun_frozen_after_pause": true
+ },
+ "videoCheck": {
+  "method": "framemd5 of the lossless 60 fps timeline (recording.mkv)",
+  "recordedFrames": 1175,
+  "imageChanges": 93,
+  "imageChangesWhileFrozen": [],
+  "frozenIntervalsIdentical": true,
+  "jumpBack": {
+   "presentedOnStep": [
+    623
+   ],
+   "pixelEqualToFirstRunSameFrame": true
+  },
+  "rerunIdentical": {
+   "framesFirstRun": 46,
+   "framesSecondRun": 46,
+   "sameTagFrames": 45,
+   "pixelIdentical": 45,
+   "tagsFirstRun": [
+    623,
+    668
+   ],
+   "tagsSecondRun": [
+    624,
+    669
+   ]
+  },
+  "framesPresentedByHostWhileFrozen": 0
+ },
+ "streamCheck": {
+  "frameSize": [
+   400,
+   480
+  ],
+  "framesPresentedInRecordedWindow": 93,
+  "framesDroppedByHost": 0,
+  "framesPresentedWhileFrozen": 0
+ },
+ "capture": {
+  "method": "host frame stream (EMUCAP_FRAME_STREAM): every presented frame with its host timestamps, laid on a 60 fps wall-clock grid (each slot shows the latest presented frame); lossless intermediate",
+  "display": null
+ },
+ "captureMethod": "host frame stream (EMUCAP_FRAME_STREAM)",
+ "windowDecorations": false,
+ "clipSha256": "a248ab9e938ac8ac521e55094eb7e784932a300b5a4135a13c549e00bdcd98e2",
+ "clipH264Sha256": "d8e1f15479a4f9be057d5b45034436987291daea253c4a21af7e6c6b3a7d2fc3",
+ "recordingLosslessSha256": "3e6bfee7b388d4cd340a1c460b23d95e48b6c439007fa587d343d8e34f71e6bd",
+ "bytes": 539865,
+ "fallbackBytes": 538257,
+ "encode": {
+  "filter": "fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     539865
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     538257
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 600,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "1175"
+     }
+    ],
+    "format": {
+     "duration": "19.583333",
+     "size": "539865"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 600,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "1175"
+     }
+    ],
+    "format": {
+     "duration": "19.583333",
+     "size": "538257"
+    }
+   }
+  }
+ },
+ "emulatorSha256": "4a007db96b74bec7a0d4ce3e14c6e06052602529febc12b9a58aced5167e962b",
+ "discSha256": "190aacd907d8de3bfa12f2ee908838e6bfab68746c33d8709523d8c50c8a24a2",
+ "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+ "platform": "3ds",
+ "adapter": "azahar (emucap-azahar-host, rebuilt with the VRAM-after-load fix and the frame stream; libretro core unchanged)",
+ "contentName": "helengine_3ds.3dsx (Demo Disc, games/3ds)",
+ "scene": "Main menu with the animated helengine cat logo (top screen; bottom screen: menu list).",
+ "caption": "Gravação real e contínua da imagem do Azahar (host emucap sem janela, as duas telas do 3DS empilhadas) com o Demo Disc no menu principal com o gato animado. Congelado no quadro 622; um save_state real termina aos 2,9 s (salvar leva cerca de 1,4 s no Azahar); aos 3,9 s o jogo volta a rodar e o gato se mexe até o quadro 668 (pausa aos 9,7 s); aos 12,1 s um load_state real volta o jogo ao quadro 622. O host só mostra imagem nova quando o jogo avança, então a imagem volta aos 13,0 s, quando um step de 1 quadro mostra o quadro 623, idêntico pixel a pixel ao quadro 623 da primeira vez; dali o jogo roda de novo e repete a mesma animação (45 quadros idênticos à primeira vez). O jogo roda devagar (cerca de 8 quadros por segundo aqui) porque o Azahar fica a uns 20% da velocidade real nesta máquina. Este host foi recompilado hoje com fluxo de quadros e com uma correção da leitura da VRAM depois de um load; não é o binário qualificado para pausa.",
+ "captionEn": "Real continuous recording of the Azahar picture (windowless emucap host, the two 3DS screens stacked) with the Demo Disc at the main menu with the animated cat. Frozen at frame 622; a real save_state finishes at 2.9 s (saving takes about 1.4 s on Azahar); at 3.9 s the game runs again and the cat moves until frame 668 (paused at 9.7 s); at 12.1 s a real load_state takes the game back to frame 622. The host only shows a new picture when the game advances, so the picture jumps back at 13.0 s, when a 1-frame step shows frame 623, pixel-identical to frame 623 the first time; from there the game runs again and replays the same animation (45 frames identical to the first time). The game runs slowly (about 8 frames per second here) because Azahar runs at about 20% of real speed on this machine. This host was rebuilt today with a frame stream and a fix for reading VRAM after a load; it is not the binary qualified for pause.",
+ "captionEs": "Grabación real y continua de la imagen de Azahar (host emucap sin ventana, las dos pantallas del 3DS apiladas) con el Demo Disc en el menú principal con el gato animado. Congelado en el cuadro 622; un save_state real termina a los 2,9 s (guardar tarda unos 1,4 s en Azahar); a los 3,9 s el juego vuelve a correr y el gato se mueve hasta el cuadro 668 (pausa a los 9,7 s); a los 12,1 s un load_state real devuelve el juego al cuadro 622. El host solo muestra imagen nueva cuando el juego avanza, así que la imagen vuelve a los 13,0 s, cuando un step de 1 cuadro muestra el cuadro 623, idéntico píxel a píxel al cuadro 623 de la primera vez; desde ahí el juego corre de nuevo y repite la misma animación (45 cuadros idénticos a la primera vez). El juego corre lento (unos 8 cuadros por segundo aquí) porque Azahar va a un 20% de la velocidad real en esta máquina. Este host se recompiló hoy con flujo de cuadros y con una corrección de la lectura de la VRAM después de un load; no es el binario calificado para pausa.",
+ "qualification": "docs/cpu-tracing-saveload-20261207/3ds/receipt.json (sha256 7d0a65fb6bb46f11c6cf776d8c8ba9a2844b79d02673912d182cc69924a97f70): 29/29 checks with this binary",
+ "build": {
+  "host": {
+   "path": "/tmp/helworks-frames-20261207/3ds/hostfix/build/emucap-azahar-host",
+   "sha256": "4a007db96b74bec7a0d4ce3e14c6e06052602529febc12b9a58aced5167e962b",
+   "source": "emucap main 1e8da4e + uncommitted fix in adapters/azahar/host/emucap_libretro_host.cpp"
+  },
+  "core": {
+   "path": "/tmp/helworks-frames-20261207/3ds/hostfix/build/azahar_libretro.so",
+   "sha256": "954b1f632c8502ac5cdaf2d2970df914c3c4c773ffa29cd6db7bf97ebc13baef"
+  },
+  "launchOverride": "EMUCAP_AZAHAR_BIN=<host.path>, EMUCAP_FRAME_STREAM=<run>/frames.efs, launch(system=3ds, start_frozen=true)"
+ },
+ "notes": [
+  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While frozen (and right after load_state) the host presents nothing, so the last frame repeats.",
+  "No screenshot calls inside the recorded window; navigation to frame 622 used exact step calls before recording."
+ ]
+}
