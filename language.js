@@ -2,8 +2,13 @@
 (() => {
  'use strict';
  const strings = {
- 'Controle de execução em paralelo':'Execution control in parallel',
- 'O harness pode controlar a execução desde o boot. Menu, cenas e testes podem usar esses recursos ou não. As flags mostram o suporte do harness; o uso em cada situação precisa de evidência própria e não altera o score.':'The harness can control execution from boot. Menus, scenes and tests may use these capabilities or not. Flags describe harness support; use in each situation requires its own evidence and does not change the score.',
+ 'API: disponível conforme build e perfil · Exp.: experimental · Não: não suportado · ?: não verificado.':'API: available depending on build and profile · Exp.: experimental · No: not supported · ?: unverified.',
+ 'Progresso por plataforma':'Progress by platform','Demo Disc · Progresso por plataforma':'Demo Disc · Progress by platform',
+ 'Em desenvolvimento':'In development','Planejado':'Planned','Plataforma':'Platform','Capturas':'Captures','Informações':'Information',
+ 'Pausa':'Pause','Código':'Code','Detalhes':'Details','Critérios e targets':'Criteria and targets','21 plataformas':'21 platforms',
+
+ 'Targets em paralelo':'Parallel targets',
+ 'CPU Tracing reúne controle de execução, inspeção e replay, desde o boot. As flags mostram os recursos atuais de cada harness. GPU Tracing é um target planejado para inspecionar a GPU nativa passo a passo, no estilo RenderDoc. Os dois ficam fora do score.':'CPU Tracing covers execution control, inspection and replay, from boot. The flags show the current capabilities of each harness. GPU Tracing is a planned target for step-by-step inspection of the native GPU, in the style of RenderDoc. Both are separate from the score.',
  'Controle de execução':'Execution control',
  'Pausar, avançar por frame, salvar e restaurar, navegar na timeline e reexecutar código com estado controlado. Suporte parcial fica nas flags; este marco ainda não foi validado em nenhuma plataforma.':'Pause, step frames, save and restore, navigate the timeline and rerun code with controlled state. Partial support is shown in the flags; this milestone has not yet been validated on any platform.',
  'Scores baseados em 5 relatos.':'Scores based on 5 reports.',

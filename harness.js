@@ -7,7 +7,7 @@
  const marks={supported:'✓',experimental:'~',unsupported:'−',unverified:'?'};
  const lang=()=>document.documentElement.lang==='en'?'en':'pt',t=(pt,en)=>lang()==='en'?en:pt;
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- let data,active=null;const dialog=document.createElement('dialog');dialog.className='harness-dialog';dialog.dataset.noTranslate='';dialog.setAttribute('aria-labelledby','harness-title');document.body.append(dialog);
+ let data,active=null,errorNotice=null;const dialog=document.createElement('dialog');dialog.className='harness-dialog';dialog.dataset.noTranslate='';dialog.setAttribute('aria-labelledby','harness-title');document.body.append(dialog);
  const label=k=>labels[lang()][keys.indexOf(k)];
  const badge=c=>`<span class="harness-status" data-status="${esc(c.status)}"><span aria-hidden="true">${marks[c.status]}</span> ${statuses[lang()][c.status]}</span>`;
  const auditNote=()=>t('* Disponível na API, com requisitos de build e perfil. Auditoria de código; não é um novo teste do Demo Disc.','* Available in the API, subject to build and profile requirements. Source audit; not a new Demo Disc test.');
@@ -19,6 +19,22 @@
  }
  function open(p,feature){active={p,feature};fillDialog(p,feature);dialog.showModal();if(feature)dialog.querySelector(`[data-feature="${feature}"]`).scrollIntoView({block:'nearest'});}
  dialog.addEventListener('close',()=>{active=null});
- function update(){if(!data)return;const locale=lang();for(const card of root.querySelectorAll('.platform-card')){const id=card.querySelector('.details-button')?.dataset.id,p=data.platforms.find(x=>x.platform===id);if(!p)continue;let box=card.querySelector('.harness-panel');if(box?.dataset.locale===locale)continue;if(!box){box=document.createElement('section');box.className='harness-panel';box.dataset.noTranslate='';card.querySelector('.milestone-track').after(box);}box.dataset.locale=locale;box.innerHTML=`<div class="harness-heading"><h4>${t('Controle de execução','Execution control')}</h4><button class="harness-more">${t('Todos os 11 recursos','All 11 capabilities')} ↗</button></div><p class="harness-name">${esc(p.harness)}</p><p class="harness-parallel">${t('Em paralelo, desde o boot. Menu e cenas podem usar estes recursos ou não.','In parallel, from boot. Menus and scenes may use these capabilities or not.')}</p><div class="harness-flags">${featured.map(k=>`<button class="harness-flag" data-feature="${k}" aria-label="${esc(label(k)+' · '+statuses[locale][p.capabilities[k].status])}"><span>${label(k)}</span>${badge(p.capabilities[k])}</button>`).join('')}</div><p class="harness-scope-note">${auditNote()}</p>`;box.querySelector('.harness-more').onclick=()=>open(p);box.querySelectorAll('[data-feature]').forEach(b=>b.onclick=()=>open(p,b.dataset.feature));}}
- fetch('data/harnesses.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;update();new MutationObserver(update).observe(root,{childList:true,subtree:true});new MutationObserver(()=>{update();if(active){const opened=[...dialog.querySelectorAll('details[open]')].map(x=>x.dataset.feature);fillDialog(active.p,active.feature);for(const el of dialog.querySelectorAll('details'))el.open=opened.includes(el.dataset.feature);}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});}).catch(()=>{const p=document.createElement('p');p.textContent=t('Não foi possível carregar os recursos dos harnesses. Recarregue para tentar novamente.','Harness capabilities could not be loaded. Reload to retry.');root.before(p);});
+ const shortStatus={pt:{supported:'API',experimental:'Exp.',unsupported:'Não',unverified:'?'},en:{supported:'API',experimental:'Exp.',unsupported:'No',unverified:'?'}};
+ function update(){
+  if(!data){if(errorNotice){const message=t('Não foi possível carregar os recursos dos harnesses. Recarregue para tentar novamente.','Harness capabilities could not be loaded. Reload to retry.');if(errorNotice.textContent!==message)errorNotice.textContent=message;const unavailable=t('Indisponível','Unavailable');for(const cell of root.querySelectorAll('.harness-cell,.harness-all'))if(cell.textContent!==unavailable)cell.textContent=unavailable;}return;}const locale=lang();
+  for(const row of root.querySelectorAll('.platform-row')){
+   if(row.dataset.harnessLocale===locale)continue;
+   const p=data.platforms.find(x=>x.platform===row.dataset.platform);if(!p)continue;
+   row.dataset.harnessLocale=locale;
+   for(const cell of row.querySelectorAll('.harness-cell')){
+    const k=cell.dataset.feature,c=p.capabilities[k],name=label(k)+' · '+statuses[locale][c.status];
+    cell.innerHTML=`<button class="harness-table-flag" data-status="${esc(c.status)}" aria-label="${esc(name)}" title="${esc(name)}">${shortStatus[locale][c.status]}</button>`;
+    cell.querySelector('button').onclick=()=>open(p,k);
+   }
+   const all=row.querySelector('.harness-all');all.innerHTML=`<button class="harness-table-more" aria-label="${esc(t('Todos os 11 recursos','All 11 capabilities')+' · '+p.harness)}">${t('11 recursos','11 capabilities')}</button>`;all.querySelector('button').onclick=()=>open(p);
+  }
+ }
+ new MutationObserver(update).observe(root,{childList:true,subtree:true});
+ new MutationObserver(()=>{update();if(active){const opened=[...dialog.querySelectorAll('details[open]')].map(x=>x.dataset.feature);fillDialog(active.p,active.feature);for(const el of dialog.querySelectorAll('details'))el.open=opened.includes(el.dataset.feature);}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ fetch('data/harnesses.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;update();}).catch(()=>{errorNotice=document.createElement('p');errorNotice.className='harness-load-error';errorNotice.dataset.noTranslate='';errorNotice.setAttribute('role','status');root.before(errorNotice);update();});
 })();
