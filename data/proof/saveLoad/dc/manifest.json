@@ -1,0 +1,220 @@
+{
+ "feature": "saveLoad",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-07T20:07:36.859Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 2.262,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.262,
+   "t1": 4.953,
+   "state": "running"
+  },
+  {
+   "t0": 4.953,
+   "t1": 7.588,
+   "state": "frozen"
+  },
+  {
+   "t0": 7.588,
+   "t1": 10.267,
+   "state": "running"
+  },
+  {
+   "t0": 10.267,
+   "t1": 11.178,
+   "state": "frozen"
+  }
+ ],
+ "events": [
+  {
+   "event": "save",
+   "t": 0.733,
+   "requestUtc": "2026-12-07T20:07:37.489Z",
+   "ackUtc": "2026-12-07T20:07:37.592Z",
+   "guestFrameAfter": 1331,
+   "stateAfter": "frozen",
+   "ack": {
+    "status": "completed"
+   }
+  },
+  {
+   "event": "resume1",
+   "t": 2.262,
+   "requestUtc": "2026-12-07T20:07:39.117Z",
+   "ackUtc": "2026-12-07T20:07:39.121Z",
+   "guestFrameAfter": 1331,
+   "stateAfter": "running",
+   "ack": null
+  },
+  {
+   "event": "pause1",
+   "t": 4.953,
+   "requestUtc": "2026-12-07T20:07:41.777Z",
+   "ackUtc": "2026-12-07T20:07:41.812Z",
+   "guestFrameAfter": 1481,
+   "stateAfter": "frozen",
+   "ack": null
+  },
+  {
+   "event": "load",
+   "t": 6.038,
+   "requestUtc": "2026-12-07T20:07:42.836Z",
+   "ackUtc": "2026-12-07T20:07:42.897Z",
+   "guestFrameAfter": 1481,
+   "stateAfter": "frozen",
+   "ack": {
+    "frame": 1481,
+    "frame_counter": "session vblank count; not restored by load_state",
+    "frame_counter_continuous": false,
+    "state": "frozen",
+    "status": "completed"
+   }
+  },
+  {
+   "event": "resume2",
+   "t": 7.588,
+   "requestUtc": "2026-12-07T20:07:44.431Z",
+   "ackUtc": "2026-12-07T20:07:44.447Z",
+   "guestFrameAfter": 1481,
+   "stateAfter": "running",
+   "ack": null
+  },
+  {
+   "event": "pause2",
+   "t": 10.267,
+   "requestUtc": "2026-12-07T20:07:47.115Z",
+   "ackUtc": "2026-12-07T20:07:47.126Z",
+   "guestFrameAfter": 1627,
+   "stateAfter": "frozen",
+   "ack": null
+  }
+ ],
+ "caption": "Gravação real e contínua da janela do Flycast rodando o Demo Disc na cena do cubo. Com o jogo congelado, o emucap salva o estado (save_state); o jogo roda ~2,5 s e o cubo gira; pausa; o emucap carrega o estado salvo (load_state) e o jogo roda de novo ~2,5 s: o cubo volta para a posição do momento salvo e repete exatamente o mesmo giro. Logo depois do load a janela ainda mostra a última imagem desenhada (o Flycast só redesenha quando o jogo apresenta um quadro novo), então o salto para trás aparece na primeira imagem depois de retomar. Depois do load o número do quadro continua contando para a frente; registradores e memória voltam. Binário do Flycast reconstruído hoje com duas correções do emucap (avanço de 0 quadros recusado; resposta do load declara o contador de quadros), diferente do usado no vídeo de pausa.",
+ "captionEn": "Real continuous recording of the Flycast window running the Demo Disc in the cube scene. With the game frozen, emucap saves the state (save_state); the game runs ~2.5 s and the cube turns; pause; emucap loads the saved state (load_state) and the game runs again ~2.5 s: the cube goes back to where it was at the save and repeats exactly the same turn. Right after the load the window still shows its last drawn picture (Flycast only redraws when the game presents a new frame), so the jump back appears at the first picture after resuming. After a load the frame number keeps counting forward; registers and memory go back. Flycast binary rebuilt today with two emucap fixes (0-frame step rejected; load reply declares the frame counter), different from the one in the pause clip.",
+ "captionEs": "Grabación real y continua de la ventana de Flycast ejecutando el Demo Disc en la escena del cubo. Con el juego congelado, emucap guarda el estado (save_state); el juego corre ~2,5 s y el cubo gira; pausa; emucap carga el estado guardado (load_state) y el juego corre otra vez ~2,5 s: el cubo vuelve a la posición del momento guardado y repite exactamente el mismo giro. Justo después del load la ventana aún muestra la última imagen dibujada (Flycast solo redibuja cuando el juego presenta un cuadro nuevo), así que el salto atrás aparece en la primera imagen tras reanudar. Tras un load el número de cuadro sigue contando hacia adelante; registros y memoria vuelven. Binario de Flycast reconstruido hoy con dos correcciones de emucap (avance de 0 cuadros rechazado; la respuesta del load declara el contador de cuadros), distinto del del video de pausa.",
+ "videoSaveLoadCheck": {
+  "frozenIntervalsIdentical": {
+   "before_save_to_resume1": true,
+   "pause1_to_load": true,
+   "load_to_resume2": true,
+   "after_pause2": true
+  },
+  "frozenIntervalRecordedFrames": {
+   "before_save_to_resume1": 135,
+   "pause1_to_load": 53,
+   "load_to_resume2": 83,
+   "after_pause2": 46
+  },
+  "pictureAtSave": "edff643ee70bd1b153e2a96a8fd16074",
+  "pictureAfterRunOn": "60635793f5e6fa443d3cb8743fc9545e",
+  "pictureAfterLoad": "60635793f5e6fa443d3cb8743fc9545e",
+  "pictureAfterLoadEqualsSave": false,
+  "pictureAfterRunOnDiffersFromSave": true,
+  "distinctPicturesRun1": 58,
+  "distinctPicturesRun2": 48,
+  "picturesComparedAfterLoad": 47,
+  "replayPicturesInSameOrder": true,
+  "firstNewPictureAfterSaveResume": "b5ed32a9c237d932b070d6b4fa959339",
+  "firstNewPictureAfterLoadResume": "b5ed32a9c237d932b070d6b4fa959339",
+  "replayAfterLoadMatchesRunAfterSave": true,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0",
+  "loadPictureNote": "Flycast's window keeps its last presented picture after a load until the guest presents again; the jump back is visible at the first picture after resume."
+ },
+ "registersRestoredLightCheck": true,
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x200175 (has no name): ()  642x507+639+338  +639+338",
+   "frame": "0x200175 (has no name): ()  642x507+639+338  +639+338",
+   "decorated": true,
+   "x": 639,
+   "y": 338,
+   "w": 642,
+   "h": 506,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 642,
+    "h": 507
+   }
+  },
+  "display": ":3"
+ },
+ "platform": "dc",
+ "adapter": "flycast (native emucap adapter)",
+ "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
+ "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+ "contentName": "current-rendering.runtime.elf",
+ "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
+ "qualification": "docs/cpu-tracing-saveload-20261207/dreamcast/receipt.json",
+ "notes": [
+  "Flycast window with openbox decorations on a private Xvfb display, software GL, emulator in the emucap-consoles:v1 container.",
+  "Video check: every picture shown after load+resume was also shown after save+resume, in the same order, starting with the same first new picture; x11grab at 60 fps can miss single presented pictures of a 20 fps title, so the check is an ordered-subsequence match, not frame-by-frame equality.",
+  "Inside the recorded window only status and one get_state (registers equal to the saved point after load) are read; full-memory save/load checks are in the qualification receipt."
+ ],
+ "durationS": 11.178,
+ "clipSha256": "5803fc504ebee8d2609c965f4b8ca2dda277ce94cc23d149c80d002b24afe73e",
+ "clipH264Sha256": "26037ed44af95fa4431339adccf8845af6fa529a6dcd989303883b246606e0b0",
+ "bytes": 154006,
+ "fallbackBytes": 130494,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "671"
+    }
+   ],
+   "format": {
+    "duration": "11.183333",
+    "size": "154006"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "671"
+    }
+   ],
+   "format": {
+    "duration": "11.183333",
+    "size": "130494"
+   }
+  },
+  "filter": "trim=start=0.300000:end=11.477678,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     154006
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     130494
+    ]
+   ]
+  }
+ }
+}
