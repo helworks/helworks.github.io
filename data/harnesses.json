@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:57:59.965Z",
+  "updatedAt": "2026-12-07T20:00:40.785Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -790,11 +790,18 @@
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 52/52 comprobaciones en 2 ejecuciones. Pausa confirmada, estado congelado (contador de fotogramas, registros y RAM completa idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. No observado: RAM del kernel, VRAM y Media Engine."
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
-          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
-          "source": "emucap/src/ppsspp_bridge.rs:118-147",
-          "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión."
+          "status": "verified",
+          "scope": "Avanço quadro a quadro (step) testado no Demo Disc real de PSP (PPSSPP) pelo caminho real do emucap, em dois executáveis: o PPSSPPHeadless qualificado para a pausa e o PPSSPPSDL com janela usado no vídeo. No boot, no menu principal e na cena de renderização: step de 1, 2, 10 e 60 quadros avança o contador (VBlank do PSP) exatamente esse número, o jogo fica congelado depois (registradores e RAM de usuário iguais em observações espaçadas no tempo) e nada avança escondido. 10 steps de 1 e um step de 10 avançam o contador igualmente. Step 0, negativo ou absurdo é recusado sem avançar; step com o jogo rodando pausa e avança exatamente 1 quadro, como o contrato do PPSSPP diz; step de 600 é exato; step, resume e pause funcionam em sequência. Ressalvas: o PSP não repete o mesmo estado a partir de um estado carregado, então a soma 10×1 = 1×10 foi provada só no contador, não no estado; step 0 avançava um quadro escondido, corrigido hoje no bridge (ainda não publicado) e os testes usam o bridge corrigido; só a RAM de usuário e os registradores são observáveis.",
+          "scopeEn": "Frame stepping (step) tested on the real PSP Demo Disc (PPSSPP) through the real emucap path, on two executables: the PPSSPPHeadless qualified for pause and the windowed PPSSPPSDL used in the video. At boot, in the main menu and in the rendering scene: steps of 1, 2, 10 and 60 frames move the counter (PSP VBlank) by exactly that number, the game is frozen afterwards (registers and user RAM identical across observations spread over time) and nothing advances in hidden ways. 10 single steps and one step of 10 advance the counter equally. Step 0, negative or absurd counts are refused without advancing; a step while the game runs pauses and advances exactly 1 frame, as PPSSPP's contract says; a 600-frame step is exact; step, resume and pause work in sequence. Caveats: the PSP does not repeat the same state from a loaded state, so 10×1 = 1×10 was proven on the counter only, not on the state; step 0 used to advance one hidden frame, fixed today in the bridge (not yet published) and the tests use the fixed bridge; only user RAM and registers are observable.",
+          "source": "data/proof/frameStep/psp/receipt.json",
+          "scopeEs": "El avance cuadro a cuadro (step) se probó en el Demo Disc real de PSP (PPSSPP) por el camino real de emucap, en dos ejecutables: el PPSSPPHeadless calificado para la pausa y el PPSSPPSDL con ventana usado en el video. En el arranque, en el menú principal y en la escena de renderizado: steps de 1, 2, 10 y 60 cuadros mueven el contador (VBlank de la PSP) exactamente ese número, el juego queda congelado después (registros y RAM de usuario iguales en observaciones separadas en el tiempo) y nada avanza a escondidas. 10 steps de 1 y un step de 10 avanzan el contador igual. Step 0, negativo o absurdo se rechaza sin avanzar; un step con el juego corriendo pausa y avanza exactamente 1 cuadro, como dice el contrato de PPSSPP; un step de 600 es exacto; step, resume y pause funcionan en secuencia. Salvedades: la PSP no repite el mismo estado desde un estado cargado, así que 10×1 = 1×10 se probó solo en el contador, no en el estado; step 0 avanzaba un cuadro oculto, corregido hoy en el bridge (aún no publicado) y las pruebas usan el bridge corregido; solo la RAM de usuario y los registros son observables.",
+          "before": {
+            "status": "supported",
+            "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+            "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+            "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión.",
+            "source": "emucap/src/ppsspp_bridge.rs:118-147"
+          }
         },
         "input": {
           "status": "supported",
