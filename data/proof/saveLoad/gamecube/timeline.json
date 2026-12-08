@@ -5,167 +5,814 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.633,
+    "durationS": 10.967,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T21:10:17.758Z",
+  "recordedUtc": "2026-12-08T19:16:08.883Z",
   "subject": {
     "adapter": "dolphin (emucap, single-core controlled start)",
     "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
-    "discSha256": "d1b01aaf5ab82a05eedec4449f94b9fec40c13a2980183c8963b66281b320324",
-    "scene": "1. Cube Test (rotating cube)"
+    "contentName": "game.gcm",
+    "contentSha256": "d1b01aaf5ab82a05eedec4449f94b9fec40c13a2980183c8963b66281b320324",
+    "scene": "1. Cube Test (rotating cube)",
+    "emucapServerBuild": "e89eec6-dirty",
+    "emucapMcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae"
   },
   "start": {
-    "frame": 1070,
+    "frame": 1073,
     "state": "frozen"
   },
   "completeness": "full",
   "completenessNote": null,
-  "source": "manifest.json",
+  "source": "recording",
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.089,
+      "t": 0.0,
+      "tEnd": 2.535,
       "type": "state",
       "state": "frozen"
     },
     {
-      "t": 0,
-      "tEnd": 0.997,
+      "t": 0.0,
+      "frame": null,
+      "type": "note",
+      "what": "Relógio deste registro: o tempo 0 do vídeo é 2026-12-08T19:16:08.883Z (UTC, relógio do computador que gravou; horário de captura do primeiro quadro do vídeo). Todos os tempos abaixo são o horário de envio de cada comando menos esse instante.",
+      "whatEn": "Clock of this log: video time 0 is 2026-12-08T19:16:08.883Z (UTC, clock of the recording computer; capture time of the video's first frame). Every time below is the moment each command was sent minus that instant.",
+      "whatEs": "Reloj de este registro: el tiempo 0 del vídeo es 2026-12-08T19:16:08.883Z (UTC, reloj del ordenador que grabó; hora de captura del primer cuadro del vídeo). Todos los tiempos de abajo son la hora de envío de cada comando menos ese instante."
+    },
+    {
+      "t": 0.0,
+      "tEnd": 1.361,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do save",
-      "whatEn": "In the recording, the picture stays still before the save",
-      "whatEs": "En la grabación, la imagen queda quieta antes del save"
+      "what": "Vídeo: a imagem fica parada antes do save",
+      "whatEn": "Video: the picture stays still before the save",
+      "whatEs": "Vídeo: la imagen queda quieta antes del guardado"
     },
     {
-      "t": 0.997,
-      "tEnd": 1.09,
-      "waitedS": 0.093,
-      "frame": 1070,
-      "frameAfter": 1070,
-      "type": "save"
-    },
-    {
-      "t": 1.089,
-      "tEnd": 2.182,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 2.171,
-      "tEnd": 2.183,
+      "t": 0.297,
+      "tEnd": 0.309,
       "waitedS": 0.012,
-      "frame": 1070,
-      "frameAfter": 1070,
-      "type": "resume"
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
     },
     {
-      "t": 2.182,
-      "tEnd": 4.785,
-      "type": "state",
-      "state": "running"
-    },
-    {
-      "t": 4.773,
-      "tEnd": 4.786,
+      "t": 0.559,
+      "tEnd": 0.572,
       "waitedS": 0.013,
-      "frame": 1225,
-      "frameAfter": 1225,
-      "type": "pause"
-    },
-    {
-      "t": 4.785,
-      "tEnd": 6.1,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 4.786,
-      "tEnd": 5.866,
+      "frame": 1073,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
-      "whatEn": "In the recording, the picture stays still between the pause and the load",
-      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
     },
     {
-      "t": 5.866,
-      "tEnd": 6.101,
-      "waitedS": 0.235,
-      "frame": 1225,
-      "frameAfter": 1070,
-      "type": "load"
-    },
-    {
-      "t": 6.1,
-      "tEnd": 7.192,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 6.101,
-      "tEnd": 7.181,
+      "t": 0.822,
+      "tEnd": 0.835,
+      "waitedS": 0.013,
+      "frame": 1073,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
-      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
-      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
     },
     {
-      "t": 7.181,
-      "tEnd": 7.193,
+      "t": 1.085,
+      "tEnd": 1.098,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 1.348,
+      "tEnd": 1.361,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do save_state: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read before save_state: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído antes del save_state: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 1.361,
+      "tEnd": 1.454,
+      "waitedS": 0.093,
+      "frame": 1073,
+      "frameAfter": 1073,
+      "type": "save",
+      "sha256": "373487a3f4d6f5617e4b7f95a55dd94f6e8117749eec21cf00156f2a48ea232b"
+    },
+    {
+      "t": 1.454,
+      "tEnd": 1.466,
       "waitedS": 0.012,
-      "frame": 1070,
-      "frameAfter": 1070,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do save_state (mesmo quadro de antes): congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read after save_state (same frame as before): frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído después del save_state (mismo cuadro que antes): congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 1.469,
+      "tEnd": 1.482,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 1.733,
+      "tEnd": 1.745,
+      "waitedS": 0.012,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 1.995,
+      "tEnd": 2.008,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 2.258,
+      "tEnd": 2.272,
+      "waitedS": 0.014,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 2.522,
+      "tEnd": 2.535,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do resume: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read before resume: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído antes del resume: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 2.535,
+      "tEnd": 2.548,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "frameAfter": 1074,
       "type": "resume"
     },
     {
-      "t": 7.181,
-      "tEnd": 9.802,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem volta para a do momento salvo",
-      "whatEn": "In the recording, the picture goes back to the saved moment",
-      "whatEs": "En la grabación, la imagen vuelve a la del momento guardado"
-    },
-    {
-      "t": 7.181,
-      "tEnd": 9.802,
-      "type": "check",
-      "ok": true,
-      "what": "Depois do load o jogo repete, na mesma ordem e a partir do ponto salvo, as imagens que mostrou depois do save",
-      "whatEn": "After the load the game repeats, in the same order and from the saved point, the pictures it showed after the save",
-      "whatEs": "Después del load el juego repite, en el mismo orden y desde el punto guardado, las imágenes que mostró después del save"
-    },
-    {
-      "t": 7.192,
-      "tEnd": 9.801,
+      "t": 2.548,
+      "tEnd": 5.129,
       "type": "state",
       "state": "running"
     },
     {
-      "t": 9.79,
-      "tEnd": 9.802,
+      "t": 2.548,
+      "tEnd": 2.56,
       "waitedS": 0.012,
-      "frame": 1225,
-      "frameAfter": 1226,
+      "frame": 1074,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do resume: rodando, quadro 1074",
+      "whatEn": "State read after resume: running, frame 1074",
+      "whatEs": "Estado leído después del resume: corriendo, cuadro 1074"
+    },
+    {
+      "t": 2.548,
+      "tEnd": 5.129,
+      "type": "check",
+      "ok": true,
+      "what": "Enquanto roda, o contador de quadros lido avança de 1074 para 1228 (14 leituras)",
+      "whatEn": "While running, the frame counter read goes forward from 1074 to 1228 (14 reads)",
+      "whatEs": "Mientras corre, el contador de cuadros leído avanza de 1074 a 1228 (14 lecturas)"
+    },
+    {
+      "t": 2.56,
+      "tEnd": 2.573,
+      "waitedS": 0.013,
+      "frame": 1075,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1075 (leitura anterior: 1074)",
+      "whatEn": "State read: running, frame 1075 (previous read: 1074)",
+      "whatEs": "Estado leído: corriendo, cuadro 1075 (lectura anterior: 1074)"
+    },
+    {
+      "t": 2.774,
+      "tEnd": 2.787,
+      "waitedS": 0.013,
+      "frame": 1088,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1088 (leitura anterior: 1075)",
+      "whatEn": "State read: running, frame 1088 (previous read: 1075)",
+      "whatEs": "Estado leído: corriendo, cuadro 1088 (lectura anterior: 1075)"
+    },
+    {
+      "t": 2.987,
+      "tEnd": 2.999,
+      "waitedS": 0.012,
+      "frame": 1100,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1100 (leitura anterior: 1088)",
+      "whatEn": "State read: running, frame 1100 (previous read: 1088)",
+      "whatEs": "Estado leído: corriendo, cuadro 1100 (lectura anterior: 1088)"
+    },
+    {
+      "t": 3.2,
+      "tEnd": 3.213,
+      "waitedS": 0.013,
+      "frame": 1113,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1113 (leitura anterior: 1100)",
+      "whatEn": "State read: running, frame 1113 (previous read: 1100)",
+      "whatEs": "Estado leído: corriendo, cuadro 1113 (lectura anterior: 1100)"
+    },
+    {
+      "t": 3.413,
+      "tEnd": 3.426,
+      "waitedS": 0.013,
+      "frame": 1126,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1126 (leitura anterior: 1113)",
+      "whatEn": "State read: running, frame 1126 (previous read: 1113)",
+      "whatEs": "Estado leído: corriendo, cuadro 1126 (lectura anterior: 1113)"
+    },
+    {
+      "t": 3.626,
+      "tEnd": 3.638,
+      "waitedS": 0.012,
+      "frame": 1139,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1139 (leitura anterior: 1126)",
+      "whatEn": "State read: running, frame 1139 (previous read: 1126)",
+      "whatEs": "Estado leído: corriendo, cuadro 1139 (lectura anterior: 1126)"
+    },
+    {
+      "t": 3.839,
+      "tEnd": 3.851,
+      "waitedS": 0.012,
+      "frame": 1152,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1152 (leitura anterior: 1139)",
+      "whatEn": "State read: running, frame 1152 (previous read: 1139)",
+      "whatEs": "Estado leído: corriendo, cuadro 1152 (lectura anterior: 1139)"
+    },
+    {
+      "t": 4.051,
+      "tEnd": 4.064,
+      "waitedS": 0.013,
+      "frame": 1164,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1164 (leitura anterior: 1152)",
+      "whatEn": "State read: running, frame 1164 (previous read: 1152)",
+      "whatEs": "Estado leído: corriendo, cuadro 1164 (lectura anterior: 1152)"
+    },
+    {
+      "t": 4.265,
+      "tEnd": 4.277,
+      "waitedS": 0.012,
+      "frame": 1177,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1177 (leitura anterior: 1164)",
+      "whatEn": "State read: running, frame 1177 (previous read: 1164)",
+      "whatEs": "Estado leído: corriendo, cuadro 1177 (lectura anterior: 1164)"
+    },
+    {
+      "t": 4.477,
+      "tEnd": 4.49,
+      "waitedS": 0.013,
+      "frame": 1190,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1190 (leitura anterior: 1177)",
+      "whatEn": "State read: running, frame 1190 (previous read: 1177)",
+      "whatEs": "Estado leído: corriendo, cuadro 1190 (lectura anterior: 1177)"
+    },
+    {
+      "t": 4.69,
+      "tEnd": 4.703,
+      "waitedS": 0.013,
+      "frame": 1203,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1203 (leitura anterior: 1190)",
+      "whatEn": "State read: running, frame 1203 (previous read: 1190)",
+      "whatEs": "Estado leído: corriendo, cuadro 1203 (lectura anterior: 1190)"
+    },
+    {
+      "t": 4.904,
+      "tEnd": 4.917,
+      "waitedS": 0.013,
+      "frame": 1215,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1215 (leitura anterior: 1203)",
+      "whatEn": "State read: running, frame 1215 (previous read: 1203)",
+      "whatEs": "Estado leído: corriendo, cuadro 1215 (lectura anterior: 1203)"
+    },
+    {
+      "t": 5.117,
+      "tEnd": 5.129,
+      "waitedS": 0.012,
+      "frame": 1228,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do pause: rodando, quadro 1228 (leitura anterior: 1215)",
+      "whatEn": "State read before pause: running, frame 1228 (previous read: 1215)",
+      "whatEs": "Estado leído antes del pause: corriendo, cuadro 1228 (lectura anterior: 1215)"
+    },
+    {
+      "t": 5.129,
+      "tEnd": 5.141,
+      "waitedS": 0.012,
+      "frame": 1228,
+      "frameAfter": 1229,
       "type": "pause"
     },
     {
-      "t": 9.801,
-      "tEnd": 10.619,
+      "t": 5.141,
+      "tEnd": 6.217,
       "type": "state",
       "state": "frozen"
     },
     {
-      "t": 9.802,
-      "tEnd": 10.633,
+      "t": 5.141,
+      "tEnd": 6.217,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois da última pausa",
-      "whatEn": "In the recording, the picture stays still after the last pause",
-      "whatEs": "En la grabación, la imagen queda quieta después de la última pausa"
+      "what": "Vídeo: a imagem fica parada depois do pause, até o load",
+      "whatEn": "Video: the picture stays still after the pause, until the load",
+      "whatEs": "Vídeo: la imagen queda quieta después del pause, hasta la carga"
+    },
+    {
+      "t": 5.142,
+      "tEnd": 5.154,
+      "waitedS": 0.012,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do pause: congelado no quadro 1229",
+      "whatEn": "State read after pause: frozen at frame 1229",
+      "whatEs": "Estado leído después del pause: congelado en el cuadro 1229"
+    },
+    {
+      "t": 5.154,
+      "tEnd": 5.166,
+      "waitedS": 0.012,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 5.416,
+      "tEnd": 5.428,
+      "waitedS": 0.012,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 5.679,
+      "tEnd": 5.691,
+      "waitedS": 0.012,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 5.941,
+      "tEnd": 5.954,
+      "waitedS": 0.013,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 6.204,
+      "tEnd": 6.217,
+      "waitedS": 0.013,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do load_state: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read before load_state: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído antes del load_state: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 6.217,
+      "tEnd": 6.44,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 6.217,
+      "tEnd": 6.44,
+      "waitedS": 0.223,
+      "frame": 1229,
+      "frameAfter": 1073,
+      "type": "load",
+      "sha256": "373487a3f4d6f5617e4b7f95a55dd94f6e8117749eec21cf00156f2a48ea232b"
+    },
+    {
+      "t": 6.44,
+      "tEnd": 7.519,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 6.44,
+      "tEnd": 6.453,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do load_state (de volta ao quadro salvo 1073): congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read after load_state (back at the saved frame 1073): frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído después del load_state (de vuelta al cuadro guardado 1073): congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 6.44,
+      "tEnd": 7.519,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: depois do load e antes do resume aparecem no máximo 2 imagens (a da pausa e a do ponto salvo)",
+      "whatEn": "Video: after the load and before the resume at most 2 pictures are shown (the paused one and the saved point)",
+      "whatEs": "Vídeo: después de la carga y antes del resume aparecen como máximo 2 imágenes (la de la pausa y la del punto guardado)"
+    },
+    {
+      "t": 6.455,
+      "tEnd": 6.468,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 6.718,
+      "tEnd": 6.73,
+      "waitedS": 0.012,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 6.981,
+      "tEnd": 6.993,
+      "waitedS": 0.012,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 7.244,
+      "tEnd": 7.256,
+      "waitedS": 0.012,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 7.506,
+      "tEnd": 7.519,
+      "waitedS": 0.013,
+      "frame": 1073,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do resume: congelado no quadro 1073 (esperado 1073, parado)",
+      "whatEn": "State read before resume: frozen at frame 1073 (expected 1073, not moving)",
+      "whatEs": "Estado leído antes del resume: congelado en el cuadro 1073 (esperado 1073, quieto)"
+    },
+    {
+      "t": 7.519,
+      "tEnd": 7.531,
+      "waitedS": 0.012,
+      "frame": 1073,
+      "frameAfter": 1074,
+      "type": "resume"
+    },
+    {
+      "t": 7.531,
+      "tEnd": 10.113,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 7.531,
+      "tEnd": 7.543,
+      "waitedS": 0.012,
+      "frame": 1074,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do resume: rodando, quadro 1074",
+      "whatEn": "State read after resume: running, frame 1074",
+      "whatEs": "Estado leído después del resume: corriendo, cuadro 1074"
+    },
+    {
+      "t": 7.531,
+      "tEnd": 10.113,
+      "type": "check",
+      "ok": true,
+      "what": "Enquanto roda, o contador de quadros lido avança de 1074 para 1228 (14 leituras)",
+      "whatEn": "While running, the frame counter read goes forward from 1074 to 1228 (14 reads)",
+      "whatEs": "Mientras corre, el contador de cuadros leído avanza de 1074 a 1228 (14 lecturas)"
+    },
+    {
+      "t": 7.531,
+      "tEnd": 10.113,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: ao rodar depois do load, a imagem volta ao ponto salvo (não continua de onde a pausa parou)",
+      "whatEn": "Video: when running after the load, the picture jumps back to the saved point (it does not continue from where the pause stopped)",
+      "whatEs": "Vídeo: al correr después de la carga, la imagen vuelve al punto guardado (no sigue desde donde paró la pausa)"
+    },
+    {
+      "t": 7.531,
+      "tEnd": 10.113,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: das primeiras 40 imagens novas depois do load, 40 também aparecem depois do save, na mesma ordem, a partir do ponto salvo (critério: pelo menos 75%; a captura de tela pode perder imagens isoladas)",
+      "whatEn": "Video: of the first 40 new pictures after the load, 40 also appear after the save, in the same order, starting at the saved point (criterion: at least 75%; screen capture can miss single pictures)",
+      "whatEs": "Vídeo: de las primeras 40 imágenes nuevas después de la carga, 40 también aparecen después del guardado, en el mismo orden, desde el punto guardado (criterio: al menos 75%; la captura de pantalla puede perder imágenes sueltas)"
+    },
+    {
+      "t": 7.543,
+      "tEnd": 7.556,
+      "waitedS": 0.013,
+      "frame": 1074,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1074 (leitura anterior: 1074)",
+      "whatEn": "State read: running, frame 1074 (previous read: 1074)",
+      "whatEs": "Estado leído: corriendo, cuadro 1074 (lectura anterior: 1074)"
+    },
+    {
+      "t": 7.756,
+      "tEnd": 7.769,
+      "waitedS": 0.013,
+      "frame": 1088,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1088 (leitura anterior: 1074)",
+      "whatEn": "State read: running, frame 1088 (previous read: 1074)",
+      "whatEs": "Estado leído: corriendo, cuadro 1088 (lectura anterior: 1074)"
+    },
+    {
+      "t": 7.969,
+      "tEnd": 7.982,
+      "waitedS": 0.013,
+      "frame": 1100,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1100 (leitura anterior: 1088)",
+      "whatEn": "State read: running, frame 1100 (previous read: 1088)",
+      "whatEs": "Estado leído: corriendo, cuadro 1100 (lectura anterior: 1088)"
+    },
+    {
+      "t": 8.182,
+      "tEnd": 8.195,
+      "waitedS": 0.013,
+      "frame": 1113,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1113 (leitura anterior: 1100)",
+      "whatEn": "State read: running, frame 1113 (previous read: 1100)",
+      "whatEs": "Estado leído: corriendo, cuadro 1113 (lectura anterior: 1100)"
+    },
+    {
+      "t": 8.395,
+      "tEnd": 8.408,
+      "waitedS": 0.013,
+      "frame": 1126,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1126 (leitura anterior: 1113)",
+      "whatEn": "State read: running, frame 1126 (previous read: 1113)",
+      "whatEs": "Estado leído: corriendo, cuadro 1126 (lectura anterior: 1113)"
+    },
+    {
+      "t": 8.609,
+      "tEnd": 8.622,
+      "waitedS": 0.013,
+      "frame": 1139,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1139 (leitura anterior: 1126)",
+      "whatEn": "State read: running, frame 1139 (previous read: 1126)",
+      "whatEs": "Estado leído: corriendo, cuadro 1139 (lectura anterior: 1126)"
+    },
+    {
+      "t": 8.822,
+      "tEnd": 8.834,
+      "waitedS": 0.012,
+      "frame": 1152,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1152 (leitura anterior: 1139)",
+      "whatEn": "State read: running, frame 1152 (previous read: 1139)",
+      "whatEs": "Estado leído: corriendo, cuadro 1152 (lectura anterior: 1139)"
+    },
+    {
+      "t": 9.035,
+      "tEnd": 9.048,
+      "waitedS": 0.013,
+      "frame": 1164,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1164 (leitura anterior: 1152)",
+      "whatEn": "State read: running, frame 1164 (previous read: 1152)",
+      "whatEs": "Estado leído: corriendo, cuadro 1164 (lectura anterior: 1152)"
+    },
+    {
+      "t": 9.248,
+      "tEnd": 9.261,
+      "waitedS": 0.013,
+      "frame": 1177,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1177 (leitura anterior: 1164)",
+      "whatEn": "State read: running, frame 1177 (previous read: 1164)",
+      "whatEs": "Estado leído: corriendo, cuadro 1177 (lectura anterior: 1164)"
+    },
+    {
+      "t": 9.461,
+      "tEnd": 9.473,
+      "waitedS": 0.012,
+      "frame": 1190,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1190 (leitura anterior: 1177)",
+      "whatEn": "State read: running, frame 1190 (previous read: 1177)",
+      "whatEs": "Estado leído: corriendo, cuadro 1190 (lectura anterior: 1177)"
+    },
+    {
+      "t": 9.674,
+      "tEnd": 9.686,
+      "waitedS": 0.012,
+      "frame": 1203,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1203 (leitura anterior: 1190)",
+      "whatEn": "State read: running, frame 1203 (previous read: 1190)",
+      "whatEs": "Estado leído: corriendo, cuadro 1203 (lectura anterior: 1190)"
+    },
+    {
+      "t": 9.887,
+      "tEnd": 9.899,
+      "waitedS": 0.012,
+      "frame": 1215,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: rodando, quadro 1215 (leitura anterior: 1203)",
+      "whatEn": "State read: running, frame 1215 (previous read: 1203)",
+      "whatEs": "Estado leído: corriendo, cuadro 1215 (lectura anterior: 1203)"
+    },
+    {
+      "t": 10.099,
+      "tEnd": 10.113,
+      "waitedS": 0.014,
+      "frame": 1228,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do pause: rodando, quadro 1228 (leitura anterior: 1215)",
+      "whatEn": "State read before pause: running, frame 1228 (previous read: 1215)",
+      "whatEs": "Estado leído antes del pause: corriendo, cuadro 1228 (lectura anterior: 1215)"
+    },
+    {
+      "t": 10.113,
+      "tEnd": 10.126,
+      "waitedS": 0.013,
+      "frame": 1228,
+      "frameAfter": 1229,
+      "type": "pause"
+    },
+    {
+      "t": 10.126,
+      "tEnd": 10.967,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 10.126,
+      "tEnd": 10.139,
+      "waitedS": 0.013,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do pause: congelado no quadro 1229",
+      "whatEn": "State read after pause: frozen at frame 1229",
+      "whatEs": "Estado leído después del pause: congelado en el cuadro 1229"
+    },
+    {
+      "t": 10.126,
+      "tEnd": 10.967,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem fica parada depois da última pausa",
+      "whatEn": "Video: the picture stays still after the last pause",
+      "whatEs": "Vídeo: la imagen queda quieta después de la última pausa"
+    },
+    {
+      "t": 10.139,
+      "tEnd": 10.151,
+      "waitedS": 0.012,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 10.402,
+      "tEnd": 10.415,
+      "waitedS": 0.013,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 10.665,
+      "tEnd": 10.678,
+      "waitedS": 0.013,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
+    },
+    {
+      "t": 10.928,
+      "tEnd": 10.94,
+      "waitedS": 0.012,
+      "frame": 1229,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1229 (esperado 1229, parado)",
+      "whatEn": "State read: frozen at frame 1229 (expected 1229, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1229 (esperado 1229, quieto)"
     }
   ]
 }
