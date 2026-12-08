@@ -1,0 +1,497 @@
+{
+ "feature": "timelineSeek",
+ "platform": "ds",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T20:25:50.179Z",
+ "durationS": 54.79,
+ "timelineSource": "recording",
+ "timeline": "timeline.json",
+ "timelineSha256": "330ef0b2e84f2b05b440d6512e2555673820f0f019fecc69d4fd7eebe1d8f989",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.502,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.502,
+   "t1": 32.487,
+   "state": "recording",
+   "note": "timeline_advance in exact 2-frame steps and taps, timeline frames 240 to 564"
+  },
+  {
+   "t0": 32.487,
+   "t1": 35.18,
+   "state": "frozen"
+  },
+  {
+   "t0": 35.18,
+   "t1": 36.226,
+   "state": "seeking",
+   "to": 280,
+   "checkpointUsed": 270,
+   "framesRerun": 10
+  },
+  {
+   "t0": 36.226,
+   "t1": 39.593,
+   "state": "frozen"
+  },
+  {
+   "t0": 39.593,
+   "t1": 41.171,
+   "state": "seeking",
+   "to": 500,
+   "checkpointUsed": 480,
+   "framesRerun": 20
+  },
+  {
+   "t0": 41.171,
+   "t1": 44.553,
+   "state": "frozen"
+  },
+  {
+   "t0": 44.553,
+   "t1": 46.237,
+   "state": "seeking",
+   "to": 410,
+   "checkpointUsed": 390,
+   "framesRerun": 20
+  },
+  {
+   "t0": 46.237,
+   "t1": 49.608,
+   "state": "frozen"
+  },
+  {
+   "t0": 49.608,
+   "t1": 51.418,
+   "state": "seeking",
+   "to": 564,
+   "checkpointUsed": 540,
+   "framesRerun": 24
+  },
+  {
+   "t0": 51.418,
+   "t1": 54.79,
+   "state": "frozen"
+  }
+ ],
+ "seeks": [
+  {
+   "t": 35.18,
+   "tAck": 36.226,
+   "ackUtc": "2026-12-08T20:26:26.405Z",
+   "target": 280,
+   "timelineFrameBefore": 564,
+   "timelineFrameAfter": 280,
+   "emulatorFrameAfter": 280,
+   "stateAfter": "frozen",
+   "checkpointUsed": 270,
+   "framesRerun": 10,
+   "cost": {
+    "frames_stepped": 10,
+    "full_digests": 6,
+    "host_ms_informational": 1042,
+    "loads": 1
+   },
+   "load": {
+    "frame": 270,
+    "frame_before": 564,
+    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000270.state",
+    "sha256": "c1d668744dbdc690c430cfa2cb48d84ab61a50ec1f6de0ef763854ac571b305b",
+    "state": "frozen",
+    "status": "completed"
+   },
+   "digest": "389bc4ac98f029d620e4680f8385f2af10c363860625e4810afc7de8506ba959",
+   "digestEqualsRecorded": true,
+   "driverObservationEqualsRecording": true,
+   "frozenAfter": true
+  },
+  {
+   "t": 39.593,
+   "tAck": 41.171,
+   "ackUtc": "2026-12-08T20:26:31.349Z",
+   "target": 500,
+   "timelineFrameBefore": 280,
+   "timelineFrameAfter": 500,
+   "emulatorFrameAfter": 500,
+   "stateAfter": "frozen",
+   "checkpointUsed": 480,
+   "framesRerun": 20,
+   "cost": {
+    "frames_stepped": 20,
+    "full_digests": 11,
+    "host_ms_informational": 1574,
+    "loads": 1
+   },
+   "load": {
+    "frame": 480,
+    "frame_before": 280,
+    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000480.state",
+    "sha256": "cc6f596d50ee368cef6e77ad6370386cb9fb97f79486930566b01ab7edc10c6a",
+    "state": "frozen",
+    "status": "completed"
+   },
+   "digest": "f6839c361d0daaf50b30d9f2f2ba7cab62645ad2b5094ff13bd00a1ace9a7f7f",
+   "digestEqualsRecorded": true,
+   "driverObservationEqualsRecording": true,
+   "frozenAfter": true
+  },
+  {
+   "t": 44.553,
+   "tAck": 46.237,
+   "ackUtc": "2026-12-08T20:26:36.416Z",
+   "target": 410,
+   "timelineFrameBefore": 500,
+   "timelineFrameAfter": 410,
+   "emulatorFrameAfter": 410,
+   "stateAfter": "frozen",
+   "checkpointUsed": 390,
+   "framesRerun": 20,
+   "cost": {
+    "frames_stepped": 20,
+    "full_digests": 11,
+    "host_ms_informational": 1680,
+    "loads": 1
+   },
+   "load": {
+    "frame": 390,
+    "frame_before": 500,
+    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000390.state",
+    "sha256": "ee596e44f670125eaa05760ca6133e1b4d9d70cf8ce25705dada7dcdeb86bb5a",
+    "state": "frozen",
+    "status": "completed"
+   },
+   "digest": "3d068ddb72d0fa4bdbbdcc6e546b44a135ba507207531f1d4328232c4f93f5fb",
+   "digestEqualsRecorded": true,
+   "driverObservationEqualsRecording": true,
+   "frozenAfter": true
+  },
+  {
+   "t": 49.608,
+   "tAck": 51.418,
+   "ackUtc": "2026-12-08T20:26:41.597Z",
+   "target": 564,
+   "timelineFrameBefore": 410,
+   "timelineFrameAfter": 564,
+   "emulatorFrameAfter": 564,
+   "stateAfter": "frozen",
+   "checkpointUsed": 540,
+   "framesRerun": 24,
+   "cost": {
+    "frames_stepped": 24,
+    "full_digests": 13,
+    "host_ms_informational": 1806,
+    "loads": 1
+   },
+   "load": {
+    "frame": 540,
+    "frame_before": 410,
+    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000540.state",
+    "sha256": "bbb2d6f485fb28b6ff03d1cfa22c3a25f3a55b5c0f4ddd205411ba786a6b1699",
+    "state": "frozen",
+    "status": "completed"
+   },
+   "digest": "571dd889186eceb8f3f4ce392258200a4efb7449d45942ca2f86a0dce403d2c4",
+   "digestEqualsRecorded": true,
+   "driverObservationEqualsRecording": true,
+   "frozenAfter": true
+  }
+ ],
+ "recording": {
+  "checkpointInterval": 30,
+  "chunk": 2,
+  "beforeClip": [
+   [
+    "frames",
+    240
+   ]
+  ],
+  "inClip": [
+   [
+    "tap",
+    "down",
+    4,
+    20
+   ],
+   [
+    "frames",
+    30
+   ],
+   [
+    "tap",
+    "down",
+    4,
+    20
+   ],
+   [
+    "tap",
+    "up",
+    4,
+    20
+   ],
+   [
+    "tap",
+    "up",
+    4,
+    20
+   ],
+   [
+    "tap",
+    "a",
+    4,
+    20
+   ],
+   [
+    "frames",
+    30
+   ],
+   [
+    "tap",
+    "a",
+    4,
+    20
+   ],
+   [
+    "frames",
+    120
+   ]
+  ],
+  "timelineStart": {
+   "frame": 0,
+   "emulator_frame": 0,
+   "checkpoint": {
+    "bytes": 19235977,
+    "frame": 0
+   },
+   "checkpoint_interval": 30,
+   "frame_numbering": "frames advanced through the timeline since timeline_start (counted by emucap, not by the emulator)"
+  },
+  "advanceCallsInClip": 96,
+  "recordedEnd": 564
+ },
+ "videoCheck": {
+  "stream": {
+   "frameSize": [
+    256,
+    384
+   ],
+   "framesPresentedInRecordedWindow": 398,
+   "framesDroppedByHost": 0,
+   "framesPresentedWhileFrozen": 0
+  },
+  "seekPictureChecks": [
+   {
+    "target": 280,
+    "t_ack_s": 1796761586.4050486,
+    "checkpointUsed": 270,
+    "framesRerun": 10,
+    "framesPresented": 10,
+    "presentedEqualsRerun": true,
+    "lastPictureEqualsRecordedPictureAtTarget": true,
+    "recordedPictureKnown": true,
+    "pictureBeforeSeekDiffers": true,
+    "hostTagsPresented": [
+     271,
+     280
+    ]
+   },
+   {
+    "target": 500,
+    "t_ack_s": 1796761591.349706,
+    "checkpointUsed": 480,
+    "framesRerun": 20,
+    "framesPresented": 20,
+    "presentedEqualsRerun": true,
+    "lastPictureEqualsRecordedPictureAtTarget": true,
+    "recordedPictureKnown": true,
+    "pictureBeforeSeekDiffers": true,
+    "hostTagsPresented": [
+     481,
+     500
+    ]
+   },
+   {
+    "target": 410,
+    "t_ack_s": 1796761596.416304,
+    "checkpointUsed": 390,
+    "framesRerun": 20,
+    "framesPresented": 20,
+    "presentedEqualsRerun": true,
+    "lastPictureEqualsRecordedPictureAtTarget": true,
+    "recordedPictureKnown": true,
+    "pictureBeforeSeekDiffers": true,
+    "hostTagsPresented": [
+     391,
+     410
+    ]
+   },
+   {
+    "target": 564,
+    "t_ack_s": 1796761601.5971613,
+    "checkpointUsed": 540,
+    "framesRerun": 24,
+    "framesPresented": 24,
+    "presentedEqualsRerun": true,
+    "lastPictureEqualsRecordedPictureAtTarget": true,
+    "recordedPictureKnown": true,
+    "pictureBeforeSeekDiffers": true,
+    "hostTagsPresented": [
+     541,
+     564
+    ]
+   }
+  ],
+  "videoCheck": {
+   "method": "framemd5 of the lossless 60 fps timeline (recording.mkv)",
+   "recordedFrames": 3288,
+   "imageChanges": 159,
+   "imageChangesWhileFrozen": [],
+   "frozenIntervalsIdentical": true
+  },
+  "durationS": 54.79
+ },
+ "capture": null,
+ "window": [
+  [
+   "tap",
+   "down",
+   4,
+   20
+  ],
+  [
+   "frames",
+   30
+  ],
+  [
+   "tap",
+   "down",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "up",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "up",
+   4,
+   20
+  ],
+  [
+   "tap",
+   "a",
+   4,
+   20
+  ],
+  [
+   "frames",
+   30
+  ],
+  [
+   "tap",
+   "a",
+   4,
+   20
+  ],
+  [
+   "frames",
+   120
+  ]
+ ],
+ "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
+ "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
+ "mcpSha256": "fe27cd0e6aa17b21038da0d59ca6b74c780304c8339221d89d2ac1181a11e5f6",
+ "recorderSha256": "97100d0243249a90bbf71edfb40d879957cae9d9137d1f5af7d0a165fa02ea75",
+ "emulatorBuild": "1e8da4e251e7@melonds-b86390e4428b",
+ "launchArgs": {
+  "content_path": "/home/helena/dev/helworks-emu/harness/continuation/ds-menu-fix/rom/helengine_ds-nullguard.nds",
+  "name": "nds_session",
+  "nds_backend": "melonds",
+  "start_frozen": true,
+  "system": "nds"
+ },
+ "env": null,
+ "caption": "Gravação real e contínua da imagem do melonDS (host emucap sem janela, as duas telas) com o Demo Disc nullguard. O jogo já estava no menu principal (quadro 240 da linha do tempo). De 1,5 s a 32,5 s a linha do tempo é gravada: o jogo avança em passos exatos de 2 quadros e recebe toques reais (baixo, baixo, cima, cima, A no submenu Rendering, A no Cube Test, que no DS é um quadrado cinza parado) até o quadro 564. Em quatro quadros (280, 410, 500, 564) o jogo para um instante para uma leitura própria de toda a memória. Depois vêm quatro saltos: aos 35,2 s para o quadro 280 (a imagem volta ao menu principal), aos 39,6 s para o 500 (Cube Test), aos 44,6 s para o 410 (submenu Rendering) e aos 49,6 s para o 564 (fim). Durante cada salto (1,0 a 1,8 s) o emucap carrega o ponto de retorno mais próximo e refaz 10 a 24 quadros, que o emulador mostra rapidamente; depois o jogo fica congelado. Em cada salto, a resposta do emucap, a leitura própria de registradores e de toda a memória, e a imagem ficaram idênticas às do momento em que a gravação passou por aquele quadro.",
+ "captionEn": "Real continuous recording of the melonDS picture (windowless emucap host, both screens) with the nullguard Demo Disc. The game was already at the main menu (timeline frame 240). From 1.5 s to 32.5 s the timeline is recorded: the game advances in exact 2-frame steps and gets real taps (Down, Down, Up, Up, A into the Rendering submenu, A into Cube Test, which on DS is a still grey square) up to frame 564. At four frames (280, 410, 500, 564) the game holds briefly for our own read of all memory. Then come four seeks: at 35.2 s to frame 280 (the picture goes back to the main menu), at 39.6 s to 500 (Cube Test), at 44.6 s to 410 (Rendering submenu) and at 49.6 s to 564 (the end). During each seek (1.0 to 1.8 s) emucap loads the nearest checkpoint and re-runs 10 to 24 frames, which the emulator shows quickly; then the game stays frozen. At every seek, emucap's reply, our own read of the registers and all memory, and the picture were identical to the moment the recording passed that frame.",
+ "captionEs": "Grabación real y continua de la imagen de melonDS (host emucap sin ventana, las dos pantallas) con el Demo Disc nullguard. El juego ya estaba en el menú principal (cuadro 240 de la línea de tiempo). De 1,5 s a 32,5 s se graba la línea de tiempo: el juego avanza en pasos exactos de 2 cuadros y recibe toques reales (abajo, abajo, arriba, arriba, A al submenú Rendering, A al Cube Test, que en DS es un cuadrado gris quieto) hasta el cuadro 564. En cuatro cuadros (280, 410, 500, 564) el juego se detiene un instante para una lectura propia de toda la memoria. Después vienen cuatro saltos: a los 35,2 s al cuadro 280 (la imagen vuelve al menú principal), a los 39,6 s al 500 (Cube Test), a los 44,6 s al 410 (submenú Rendering) y a los 49,6 s al 564 (el final). Durante cada salto (1,0 a 1,8 s) emucap carga el punto de retorno más cercano y rehace de 10 a 24 cuadros, que el emulador muestra rápidamente; después el juego queda congelado. En cada salto, la respuesta de emucap, la lectura propia de registros y de toda la memoria, y la imagen fueron idénticas a las del momento en que la grabación pasó por ese cuadro.",
+ "clipSha256": "d14fc61f74f7c692e3b1a948aadb97ecc3456bdc8f4b6c9617816843a19e686f",
+ "clipH264Sha256": "ec562fbe42811fc3ffaa6c5931707d5be89df3beb14fd76806ba9ae7a908578f",
+ "recordingLosslessSha256": "b3277ad69de437ed28753f15c6548c2bab0f47d4315f0438c99e334aa7d5424e",
+ "bytes": 543535,
+ "fallbackBytes": 462359,
+ "encode": {
+  "filter": "fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     543535
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     462359
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 480,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "3288"
+     }
+    ],
+    "format": {
+     "duration": "54.800000",
+     "size": "543535"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 480,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "3288"
+     }
+    ],
+    "format": {
+     "duration": "54.800000",
+     "size": "462359"
+    }
+   }
+  }
+ },
+ "adapter": "melonds (emucap-melonds-host, frame stream)",
+ "contentName": "helengine_ds-nullguard.nds (nullguard-patched Demo Disc)",
+ "scene": "Main menu navigation, the Rendering submenu and 1. Cube Test (a still grey square on DS)",
+ "qualification": "docs/cpu-tracing-timeline-20261207/ds/receipt.json (sha256 3a058e2a4d5c91e52d366cc9e092b8fdaa77dd2a60b8d067b1a82602ada2dda6): 68/68 scored checks, run with the earlier server build (emucap-mcp sha256 fb3088fa..., a5a1c64-dirty)",
+ "notes": [
+  "The clip was recorded with the current server build (emucap-mcp sha256 fe27cd0e..., built from e1f3104); the 68 qualification checks ran on the earlier build fb3088fa (a5a1c64-dirty). Same melonDS host (9e753d8d...) and disc.",
+  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While frozen the host presents nothing, so the last frame repeats.",
+  "No screenshot calls inside the recorded window. Checkpoint interval 30 frames for the clip (60 in the qualification).",
+  "Frame numbers are timeline frames (counted by emucap since timeline_start at the controlled start). On DS the emulator's own counter equals the timeline frame during recording and after every seek.",
+  "Known limit: between two full checks the seek compares CPU registers on every frame, and all memory only at checkpoints and at the target."
+ ],
+ "rawLogs": "docs/cpu-tracing-timeline-20261207/ds/clip-20261208/ (calls.jsonl, capture.json, requests.jsonl, clip.log, build.log, recording.mkv, tools)"
+}

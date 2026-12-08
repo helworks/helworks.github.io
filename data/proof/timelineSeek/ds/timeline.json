@@ -1,0 +1,1416 @@
+{
+ "format": "helworks-proof-timeline/1",
+ "platform": "ds",
+ "feature": "timelineSeek",
+ "video": {
+  "file": "clip.mp4",
+  "fallback": "clip-h264.mp4",
+  "durationS": 54.79,
+  "fps": 60
+ },
+ "recordedUtc": "2026-12-08T20:25:50.179Z",
+ "subject": {
+  "adapter": "melonDS (emucap host, frame stream)",
+  "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
+  "emulatorBuild": "1e8da4e251e7@melonds-b86390e4428b",
+  "mcpSha256": "fe27cd0e6aa17b21038da0d59ca6b74c780304c8339221d89d2ac1181a11e5f6",
+  "contentName": "helengine_ds-nullguard.nds (Helworks Demo Disc, DS)",
+  "contentSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
+  "scene": "Main menu navigation, the Rendering submenu and 1. Cube Test (a static grey square on DS)"
+ },
+ "start": {
+  "frame": 240,
+  "state": "frozen"
+ },
+ "completeness": "full",
+ "completenessNote": "Every emucap request sent inside the clip is in calls.jsonl with its send and acknowledgement time. The 96 timeline_advance and 4 timeline_seek requests are listed one by one (as step and seek events). Frame numbers are TIMELINE frames: frames advanced through the timeline since timeline_start (counted by emucap), whose frame 0 is the controlled start (start_frozen). Read-only requests are not listed one by one: 125 status reads (one after every command; their frame is the frameAfter of the command before them) and 840 get_state / read_memory_batch reads that make up the driver's own observations, each group shown as one note or check spanning its time; 0 debug describe reads (capability revision) if any. Each of the 6 button taps is ONE timeline_advance request carrying a short input movie (button held for the press frames, then released for the after frames): its press is at the send time and its release time is the host presentation time of the last held guest frame (frame stream), because emucap releases inside the same request; frameAfter is the timeline frame after the whole request. Inputs before the clip (power-on to here) were recorded into the same timeline before the clip started. While a seek runs (state \"loading\") emucap loads the checkpoint and re-runs the recorded frames up to the target; the emulator shows those re-run frames. Clip time origin: t0 = 2026-12-08T20:25:50.179Z UTC (unix 1796761550.179138, CLOCK_REALTIME), logged by the driver before the first command; the video is the host frame stream (CLOCK_REALTIME present stamps) laid on a 60 fps grid whose slot k is t0 + k/60, so clip seconds = host time - t0.",
+ "source": "recording",
+ "events": [
+  {
+   "t": 0.0,
+   "tEnd": 1.502,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 0.0,
+   "tEnd": 54.79,
+   "type": "check",
+   "ok": true,
+   "what": "Na gravação sem perdas, a imagem só muda enquanto um comando está fazendo o jogo avançar ou saltar; congelado, ela nunca muda (0 mudanças fora dos comandos, de 159)",
+   "whatEn": "In the lossless recording, the picture changes only while a command is advancing or seeking the game; while frozen it never changes (0 changes outside commands, of 159)",
+   "whatEs": "En la grabación sin pérdida, la imagen solo cambia mientras un comando hace avanzar o saltar el juego; congelado nunca cambia (0 cambios fuera de los comandos, de 159)"
+  },
+  {
+   "t": 0.0,
+   "tEnd": 54.79,
+   "type": "check",
+   "ok": true,
+   "what": "O emulador não mostrou nenhum quadro novo enquanto o jogo estava congelado (0 de 398 quadros mostrados)",
+   "whatEn": "The emulator showed no new frame while the game was frozen (0 of 398 frames shown)",
+   "whatEs": "El emulador no mostró ningún cuadro nuevo mientras el juego estaba congelado (0 de 398 cuadros mostrados)"
+  },
+  {
+   "t": 1.502,
+   "tEnd": 32.487,
+   "type": "note",
+   "what": "Gravação da linha do tempo: o jogo avança em passos exatos de 2 quadros e em toques de botão (timeline_advance), do quadro 240 ao 564; entre os passos fica congelado",
+   "whatEn": "Timeline recording: the game advances in exact 2-frame steps and button taps (timeline_advance), from frame 240 to 564; between steps it is frozen",
+   "whatEs": "Grabación de la línea de tiempo: el juego avanza en pasos exactos de 2 cuadros y en toques de botón (timeline_advance), del cuadro 240 al 564; entre pasos queda congelado"
+  },
+  {
+   "t": 1.502,
+   "tEnd": 2.003,
+   "waitedS": 0.5005,
+   "frame": 240,
+   "frameAfter": 264,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "down"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 1.659,
+   "frame": 244,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "down"
+   ]
+  },
+  {
+   "t": 2.005,
+   "tEnd": 2.258,
+   "waitedS": 0.2533,
+   "frame": 264,
+   "frameAfter": 266,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.26,
+   "tEnd": 2.513,
+   "waitedS": 0.2533,
+   "frame": 266,
+   "frameAfter": 268,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.517,
+   "tEnd": 3.065,
+   "waitedS": 0.5486,
+   "frame": 268,
+   "frameAfter": 270,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.067,
+   "tEnd": 3.328,
+   "waitedS": 0.2611,
+   "frame": 270,
+   "frameAfter": 272,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.33,
+   "tEnd": 3.589,
+   "waitedS": 0.2591,
+   "frame": 272,
+   "frameAfter": 274,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.591,
+   "tEnd": 3.846,
+   "waitedS": 0.2554,
+   "frame": 274,
+   "frameAfter": 276,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.848,
+   "tEnd": 4.106,
+   "waitedS": 0.2577,
+   "frame": 276,
+   "frameAfter": 278,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.108,
+   "tEnd": 4.375,
+   "waitedS": 0.2674,
+   "frame": 278,
+   "frameAfter": 280,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.378,
+   "tEnd": 4.575,
+   "frame": 280,
+   "type": "note",
+   "what": "O jogo parado no quadro 280: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
+   "whatEn": "Game held at frame 280: our own read of every register and all memory, kept to compare after the seek",
+   "whatEs": "Juego detenido en el cuadro 280: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
+  },
+  {
+   "t": 4.576,
+   "tEnd": 4.877,
+   "waitedS": 0.3018,
+   "frame": 280,
+   "frameAfter": 282,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.881,
+   "tEnd": 5.152,
+   "waitedS": 0.2711,
+   "frame": 282,
+   "frameAfter": 284,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.154,
+   "tEnd": 5.416,
+   "waitedS": 0.2621,
+   "frame": 284,
+   "frameAfter": 286,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.418,
+   "tEnd": 5.691,
+   "waitedS": 0.2728,
+   "frame": 286,
+   "frameAfter": 288,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.692,
+   "tEnd": 5.991,
+   "waitedS": 0.2984,
+   "frame": 288,
+   "frameAfter": 290,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.993,
+   "tEnd": 6.261,
+   "waitedS": 0.2676,
+   "frame": 290,
+   "frameAfter": 292,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.263,
+   "tEnd": 6.547,
+   "waitedS": 0.2845,
+   "frame": 292,
+   "frameAfter": 294,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.549,
+   "tEnd": 7.433,
+   "waitedS": 0.8837,
+   "frame": 294,
+   "frameAfter": 318,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "down"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 6.7,
+   "frame": 298,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "down"
+   ]
+  },
+  {
+   "t": 7.435,
+   "tEnd": 8.338,
+   "waitedS": 0.9027,
+   "frame": 318,
+   "frameAfter": 342,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "up"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 7.603,
+   "frame": 322,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "up"
+   ]
+  },
+  {
+   "t": 8.34,
+   "tEnd": 9.288,
+   "waitedS": 0.9484,
+   "frame": 342,
+   "frameAfter": 366,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "up"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 8.516,
+   "frame": 346,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "up"
+   ]
+  },
+  {
+   "t": 9.29,
+   "tEnd": 10.082,
+   "waitedS": 0.792,
+   "frame": 366,
+   "frameAfter": 390,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "a"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 9.457,
+   "frame": 370,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "a"
+   ]
+  },
+  {
+   "t": 10.085,
+   "tEnd": 10.339,
+   "waitedS": 0.2544,
+   "frame": 390,
+   "frameAfter": 392,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.341,
+   "tEnd": 10.614,
+   "waitedS": 0.2732,
+   "frame": 392,
+   "frameAfter": 394,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.616,
+   "tEnd": 10.873,
+   "waitedS": 0.2566,
+   "frame": 394,
+   "frameAfter": 396,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.875,
+   "tEnd": 11.13,
+   "waitedS": 0.2551,
+   "frame": 396,
+   "frameAfter": 398,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.132,
+   "tEnd": 11.393,
+   "waitedS": 0.2613,
+   "frame": 398,
+   "frameAfter": 400,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.395,
+   "tEnd": 11.672,
+   "waitedS": 0.2769,
+   "frame": 400,
+   "frameAfter": 402,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.674,
+   "tEnd": 11.938,
+   "waitedS": 0.2643,
+   "frame": 402,
+   "frameAfter": 404,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.94,
+   "tEnd": 12.199,
+   "waitedS": 0.259,
+   "frame": 404,
+   "frameAfter": 406,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.201,
+   "tEnd": 12.459,
+   "waitedS": 0.258,
+   "frame": 406,
+   "frameAfter": 408,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.461,
+   "tEnd": 12.722,
+   "waitedS": 0.2605,
+   "frame": 408,
+   "frameAfter": 410,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.724,
+   "tEnd": 12.918,
+   "frame": 410,
+   "type": "note",
+   "what": "O jogo parado no quadro 410: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
+   "whatEn": "Game held at frame 410: our own read of every register and all memory, kept to compare after the seek",
+   "whatEs": "Juego detenido en el cuadro 410: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
+  },
+  {
+   "t": 12.918,
+   "tEnd": 13.162,
+   "waitedS": 0.2441,
+   "frame": 410,
+   "frameAfter": 412,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.164,
+   "tEnd": 13.419,
+   "waitedS": 0.2546,
+   "frame": 412,
+   "frameAfter": 414,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.421,
+   "tEnd": 13.684,
+   "waitedS": 0.2625,
+   "frame": 414,
+   "frameAfter": 416,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.686,
+   "tEnd": 13.931,
+   "waitedS": 0.2448,
+   "frame": 416,
+   "frameAfter": 418,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.932,
+   "tEnd": 14.458,
+   "waitedS": 0.5252,
+   "frame": 418,
+   "frameAfter": 420,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 14.46,
+   "tEnd": 15.038,
+   "waitedS": 0.5784,
+   "frame": 420,
+   "frameAfter": 444,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "a"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 14.636,
+   "frame": 424,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "a"
+   ]
+  },
+  {
+   "t": 15.04,
+   "tEnd": 15.343,
+   "waitedS": 0.3035,
+   "frame": 444,
+   "frameAfter": 446,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 15.346,
+   "tEnd": 15.649,
+   "waitedS": 0.3033,
+   "frame": 446,
+   "frameAfter": 448,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 15.651,
+   "tEnd": 16.208,
+   "waitedS": 0.5567,
+   "frame": 448,
+   "frameAfter": 450,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.21,
+   "tEnd": 16.469,
+   "waitedS": 0.2591,
+   "frame": 450,
+   "frameAfter": 452,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.471,
+   "tEnd": 16.746,
+   "waitedS": 0.2757,
+   "frame": 452,
+   "frameAfter": 454,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.749,
+   "tEnd": 16.993,
+   "waitedS": 0.2446,
+   "frame": 454,
+   "frameAfter": 456,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.995,
+   "tEnd": 17.247,
+   "waitedS": 0.2516,
+   "frame": 456,
+   "frameAfter": 458,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.249,
+   "tEnd": 17.49,
+   "waitedS": 0.2415,
+   "frame": 458,
+   "frameAfter": 460,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.492,
+   "tEnd": 17.721,
+   "waitedS": 0.2286,
+   "frame": 460,
+   "frameAfter": 462,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.723,
+   "tEnd": 17.958,
+   "waitedS": 0.2356,
+   "frame": 462,
+   "frameAfter": 464,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.96,
+   "tEnd": 18.201,
+   "waitedS": 0.2407,
+   "frame": 464,
+   "frameAfter": 466,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.203,
+   "tEnd": 18.445,
+   "waitedS": 0.2424,
+   "frame": 466,
+   "frameAfter": 468,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.448,
+   "tEnd": 18.696,
+   "waitedS": 0.2479,
+   "frame": 468,
+   "frameAfter": 470,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.698,
+   "tEnd": 18.942,
+   "waitedS": 0.244,
+   "frame": 470,
+   "frameAfter": 472,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.944,
+   "tEnd": 19.19,
+   "waitedS": 0.2463,
+   "frame": 472,
+   "frameAfter": 474,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.192,
+   "tEnd": 19.449,
+   "waitedS": 0.2566,
+   "frame": 474,
+   "frameAfter": 476,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.451,
+   "tEnd": 19.738,
+   "waitedS": 0.2871,
+   "frame": 476,
+   "frameAfter": 478,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.74,
+   "tEnd": 20.291,
+   "waitedS": 0.5506,
+   "frame": 478,
+   "frameAfter": 480,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.293,
+   "tEnd": 20.564,
+   "waitedS": 0.2706,
+   "frame": 480,
+   "frameAfter": 482,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.566,
+   "tEnd": 20.833,
+   "waitedS": 0.2674,
+   "frame": 482,
+   "frameAfter": 484,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.836,
+   "tEnd": 21.089,
+   "waitedS": 0.2534,
+   "frame": 484,
+   "frameAfter": 486,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.091,
+   "tEnd": 21.341,
+   "waitedS": 0.2497,
+   "frame": 486,
+   "frameAfter": 488,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.343,
+   "tEnd": 21.575,
+   "waitedS": 0.232,
+   "frame": 488,
+   "frameAfter": 490,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.577,
+   "tEnd": 21.804,
+   "waitedS": 0.2276,
+   "frame": 490,
+   "frameAfter": 492,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.806,
+   "tEnd": 22.05,
+   "waitedS": 0.2439,
+   "frame": 492,
+   "frameAfter": 494,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.052,
+   "tEnd": 22.305,
+   "waitedS": 0.2529,
+   "frame": 494,
+   "frameAfter": 496,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.307,
+   "tEnd": 22.618,
+   "waitedS": 0.3104,
+   "frame": 496,
+   "frameAfter": 498,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.62,
+   "tEnd": 22.876,
+   "waitedS": 0.2554,
+   "frame": 498,
+   "frameAfter": 500,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.878,
+   "tEnd": 23.087,
+   "frame": 500,
+   "type": "note",
+   "what": "O jogo parado no quadro 500: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
+   "whatEn": "Game held at frame 500: our own read of every register and all memory, kept to compare after the seek",
+   "whatEs": "Juego detenido en el cuadro 500: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
+  },
+  {
+   "t": 23.088,
+   "tEnd": 23.359,
+   "waitedS": 0.2717,
+   "frame": 500,
+   "frameAfter": 502,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.362,
+   "tEnd": 23.668,
+   "waitedS": 0.3067,
+   "frame": 502,
+   "frameAfter": 504,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.671,
+   "tEnd": 23.973,
+   "waitedS": 0.3022,
+   "frame": 504,
+   "frameAfter": 506,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.975,
+   "tEnd": 24.262,
+   "waitedS": 0.2866,
+   "frame": 506,
+   "frameAfter": 508,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 24.264,
+   "tEnd": 24.835,
+   "waitedS": 0.5708,
+   "frame": 508,
+   "frameAfter": 510,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 24.838,
+   "tEnd": 25.114,
+   "waitedS": 0.2764,
+   "frame": 510,
+   "frameAfter": 512,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 25.116,
+   "tEnd": 25.38,
+   "waitedS": 0.2637,
+   "frame": 512,
+   "frameAfter": 514,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 25.382,
+   "tEnd": 25.648,
+   "waitedS": 0.2652,
+   "frame": 514,
+   "frameAfter": 516,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 25.65,
+   "tEnd": 25.906,
+   "waitedS": 0.2562,
+   "frame": 516,
+   "frameAfter": 518,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 25.908,
+   "tEnd": 26.161,
+   "waitedS": 0.2534,
+   "frame": 518,
+   "frameAfter": 520,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.163,
+   "tEnd": 26.418,
+   "waitedS": 0.2554,
+   "frame": 520,
+   "frameAfter": 522,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.421,
+   "tEnd": 26.695,
+   "waitedS": 0.2744,
+   "frame": 522,
+   "frameAfter": 524,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.697,
+   "tEnd": 26.961,
+   "waitedS": 0.2638,
+   "frame": 524,
+   "frameAfter": 526,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.963,
+   "tEnd": 27.242,
+   "waitedS": 0.2789,
+   "frame": 526,
+   "frameAfter": 528,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 27.244,
+   "tEnd": 27.53,
+   "waitedS": 0.2861,
+   "frame": 528,
+   "frameAfter": 530,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 27.532,
+   "tEnd": 27.796,
+   "waitedS": 0.2636,
+   "frame": 530,
+   "frameAfter": 532,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 27.798,
+   "tEnd": 28.08,
+   "waitedS": 0.2824,
+   "frame": 532,
+   "frameAfter": 534,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.082,
+   "tEnd": 28.359,
+   "waitedS": 0.2765,
+   "frame": 534,
+   "frameAfter": 536,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.361,
+   "tEnd": 28.645,
+   "waitedS": 0.2844,
+   "frame": 536,
+   "frameAfter": 538,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.648,
+   "tEnd": 29.24,
+   "waitedS": 0.5922,
+   "frame": 538,
+   "frameAfter": 540,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 29.242,
+   "tEnd": 29.555,
+   "waitedS": 0.3126,
+   "frame": 540,
+   "frameAfter": 542,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 29.557,
+   "tEnd": 29.825,
+   "waitedS": 0.2677,
+   "frame": 542,
+   "frameAfter": 544,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 29.827,
+   "tEnd": 30.106,
+   "waitedS": 0.2783,
+   "frame": 544,
+   "frameAfter": 546,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 30.108,
+   "tEnd": 30.406,
+   "waitedS": 0.2979,
+   "frame": 546,
+   "frameAfter": 548,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 30.408,
+   "tEnd": 30.714,
+   "waitedS": 0.3057,
+   "frame": 548,
+   "frameAfter": 550,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 30.718,
+   "tEnd": 30.989,
+   "waitedS": 0.2706,
+   "frame": 550,
+   "frameAfter": 552,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 30.991,
+   "tEnd": 31.269,
+   "waitedS": 0.2772,
+   "frame": 552,
+   "frameAfter": 554,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 31.271,
+   "tEnd": 31.521,
+   "waitedS": 0.2497,
+   "frame": 554,
+   "frameAfter": 556,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 31.523,
+   "tEnd": 31.763,
+   "waitedS": 0.2397,
+   "frame": 556,
+   "frameAfter": 558,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 31.764,
+   "tEnd": 32.004,
+   "waitedS": 0.2392,
+   "frame": 558,
+   "frameAfter": 560,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 32.006,
+   "tEnd": 32.241,
+   "waitedS": 0.2356,
+   "frame": 560,
+   "frameAfter": 562,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 32.244,
+   "tEnd": 32.487,
+   "waitedS": 0.2437,
+   "frame": 562,
+   "frameAfter": 564,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 32.487,
+   "tEnd": 35.18,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 32.489,
+   "tEnd": 32.68,
+   "frame": 564,
+   "type": "note",
+   "what": "O jogo parado no quadro 564: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
+   "whatEn": "Game held at frame 564: our own read of every register and all memory, kept to compare after the seek",
+   "whatEs": "Juego detenido en el cuadro 564: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
+  },
+  {
+   "t": 35.18,
+   "tEnd": 36.226,
+   "type": "state",
+   "state": "loading"
+  },
+  {
+   "t": 35.18,
+   "tEnd": 36.226,
+   "waitedS": 1.0455,
+   "frame": 564,
+   "frameAfter": 280,
+   "type": "seek",
+   "target": 280,
+   "checkpoint": 270,
+   "framesRerun": 10
+  },
+  {
+   "t": 36.226,
+   "tEnd": 39.593,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 36.226,
+   "frame": 280,
+   "type": "check",
+   "ok": true,
+   "what": "O salto para o quadro 280 terminou (completed), o jogo está no quadro 280 e congelado (ponto de retorno 270, 10 quadros refeitos)",
+   "whatEn": "The seek to frame 280 finished (completed); the game is at frame 280 and frozen (checkpoint 270, 10 frames re-run)",
+   "whatEs": "El salto al cuadro 280 terminó (completed); el juego está en el cuadro 280 y congelado (punto de retorno 270, 10 cuadros rehechos)"
+  },
+  {
+   "t": 36.226,
+   "frame": 280,
+   "type": "check",
+   "ok": true,
+   "sha256": "389bc4ac98f029d620e4680f8385f2af10c363860625e4810afc7de8506ba959",
+   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 280",
+   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 280",
+   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 280"
+  },
+  {
+   "t": 36.226,
+   "frame": 280,
+   "type": "check",
+   "ok": true,
+   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 280",
+   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 280",
+   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 280"
+  },
+  {
+   "t": 36.228,
+   "tEnd": 37.093,
+   "frame": 280,
+   "type": "check",
+   "ok": true,
+   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 280 durante a gravação",
+   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 280 during the recording",
+   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 280 durante la grabación"
+  },
+  {
+   "t": 37.093,
+   "frame": 280,
+   "type": "check",
+   "ok": true,
+   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
+   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
+   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
+  },
+  {
+   "t": 39.593,
+   "tEnd": 41.171,
+   "type": "state",
+   "state": "loading"
+  },
+  {
+   "t": 39.593,
+   "tEnd": 41.171,
+   "waitedS": 1.5775,
+   "frame": 280,
+   "frameAfter": 500,
+   "type": "seek",
+   "target": 500,
+   "checkpoint": 480,
+   "framesRerun": 20
+  },
+  {
+   "t": 41.171,
+   "tEnd": 44.553,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 41.171,
+   "frame": 500,
+   "type": "check",
+   "ok": true,
+   "what": "O salto para o quadro 500 terminou (completed), o jogo está no quadro 500 e congelado (ponto de retorno 480, 20 quadros refeitos)",
+   "whatEn": "The seek to frame 500 finished (completed); the game is at frame 500 and frozen (checkpoint 480, 20 frames re-run)",
+   "whatEs": "El salto al cuadro 500 terminó (completed); el juego está en el cuadro 500 y congelado (punto de retorno 480, 20 cuadros rehechos)"
+  },
+  {
+   "t": 41.171,
+   "frame": 500,
+   "type": "check",
+   "ok": true,
+   "sha256": "f6839c361d0daaf50b30d9f2f2ba7cab62645ad2b5094ff13bd00a1ace9a7f7f",
+   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 500",
+   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 500",
+   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 500"
+  },
+  {
+   "t": 41.171,
+   "frame": 500,
+   "type": "check",
+   "ok": true,
+   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 500",
+   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 500",
+   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 500"
+  },
+  {
+   "t": 41.172,
+   "tEnd": 42.053,
+   "frame": 500,
+   "type": "check",
+   "ok": true,
+   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 500 durante a gravação",
+   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 500 during the recording",
+   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 500 durante la grabación"
+  },
+  {
+   "t": 42.053,
+   "frame": 500,
+   "type": "check",
+   "ok": true,
+   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
+   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
+   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
+  },
+  {
+   "t": 44.553,
+   "tEnd": 46.237,
+   "type": "state",
+   "state": "loading"
+  },
+  {
+   "t": 44.553,
+   "tEnd": 46.237,
+   "waitedS": 1.6838,
+   "frame": 500,
+   "frameAfter": 410,
+   "type": "seek",
+   "target": 410,
+   "checkpoint": 390,
+   "framesRerun": 20
+  },
+  {
+   "t": 46.237,
+   "tEnd": 49.608,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 46.237,
+   "frame": 410,
+   "type": "check",
+   "ok": true,
+   "what": "O salto para o quadro 410 terminou (completed), o jogo está no quadro 410 e congelado (ponto de retorno 390, 20 quadros refeitos)",
+   "whatEn": "The seek to frame 410 finished (completed); the game is at frame 410 and frozen (checkpoint 390, 20 frames re-run)",
+   "whatEs": "El salto al cuadro 410 terminó (completed); el juego está en el cuadro 410 y congelado (punto de retorno 390, 20 cuadros rehechos)"
+  },
+  {
+   "t": 46.237,
+   "frame": 410,
+   "type": "check",
+   "ok": true,
+   "sha256": "3d068ddb72d0fa4bdbbdcc6e546b44a135ba507207531f1d4328232c4f93f5fb",
+   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 410",
+   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 410",
+   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 410"
+  },
+  {
+   "t": 46.237,
+   "frame": 410,
+   "type": "check",
+   "ok": true,
+   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 410",
+   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 410",
+   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 410"
+  },
+  {
+   "t": 46.239,
+   "tEnd": 47.108,
+   "frame": 410,
+   "type": "check",
+   "ok": true,
+   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 410 durante a gravação",
+   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 410 during the recording",
+   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 410 durante la grabación"
+  },
+  {
+   "t": 47.108,
+   "frame": 410,
+   "type": "check",
+   "ok": true,
+   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
+   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
+   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
+  },
+  {
+   "t": 49.608,
+   "tEnd": 51.418,
+   "type": "state",
+   "state": "loading"
+  },
+  {
+   "t": 49.608,
+   "tEnd": 51.418,
+   "waitedS": 1.8101,
+   "frame": 410,
+   "frameAfter": 564,
+   "type": "seek",
+   "target": 564,
+   "checkpoint": 540,
+   "framesRerun": 24
+  },
+  {
+   "t": 51.418,
+   "tEnd": 54.79,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 51.418,
+   "frame": 564,
+   "type": "check",
+   "ok": true,
+   "what": "O salto para o quadro 564 terminou (completed), o jogo está no quadro 564 e congelado (ponto de retorno 540, 24 quadros refeitos)",
+   "whatEn": "The seek to frame 564 finished (completed); the game is at frame 564 and frozen (checkpoint 540, 24 frames re-run)",
+   "whatEs": "El salto al cuadro 564 terminó (completed); el juego está en el cuadro 564 y congelado (punto de retorno 540, 24 cuadros rehechos)"
+  },
+  {
+   "t": 51.418,
+   "frame": 564,
+   "type": "check",
+   "ok": true,
+   "sha256": "571dd889186eceb8f3f4ce392258200a4efb7449d45942ca2f86a0dce403d2c4",
+   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 564",
+   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 564",
+   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 564"
+  },
+  {
+   "t": 51.418,
+   "frame": 564,
+   "type": "check",
+   "ok": true,
+   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 564",
+   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 564",
+   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 564"
+  },
+  {
+   "t": 51.421,
+   "tEnd": 52.289,
+   "frame": 564,
+   "type": "check",
+   "ok": true,
+   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 564 durante a gravação",
+   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 564 during the recording",
+   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 564 durante la grabación"
+  },
+  {
+   "t": 52.289,
+   "frame": 564,
+   "type": "check",
+   "ok": true,
+   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
+   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
+   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
+  }
+ ]
+}
