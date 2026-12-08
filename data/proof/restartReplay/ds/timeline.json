@@ -1,225 +1,4053 @@
 {
-  "format": "helworks-proof-timeline/1",
-  "platform": "ds",
-  "feature": "restartReplay",
-  "video": {
-    "file": "clip.mp4",
-    "fallback": "clip-h264.mp4",
-    "durationS": 29.417,
-    "fps": 60
+ "format": "helworks-proof-timeline/1",
+ "platform": "ds",
+ "feature": "restartReplay",
+ "video": {
+  "file": "clip.mp4",
+  "fallback": "clip-h264.mp4",
+  "durationS": 30.263,
+  "fps": 60
+ },
+ "recordedUtc": "2026-12-08T19:04:00.514Z",
+ "subject": {
+  "adapter": "melonds (emucap-melonds-host, rebuilt with the rejected-load fix and the frame stream)",
+  "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
+  "emulatorBuild": "1e8da4e251e7@melonds-b86390e4428b",
+  "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+  "contentName": "helengine_ds-nullguard.nds (the nullguard-patched Demo Disc from harness/continuation/ds-menu-fix)",
+  "contentSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
+  "scene": "Boot to the main menu, menu navigation (Down, Down, Up, Up), A into the Rendering submenu, A into Cube Test (a static grey square on DS)."
+ },
+ "start": {
+  "frame": 0,
+  "state": "frozen"
+ },
+ "completeness": "full",
+ "completenessNote": "Every emucap request sent inside the clip is logged with its send and acknowledgement time. The 375 status reads (one after each command, plus one at the start of each run) are not listed as separate events: their guest frame is the frameAfter of the command before them. A tap is one emucap command (press, hold, release, advance); its press is at the send time, its release time is the host presentation time of the last held guest frame (frame stream), because emucap releases inside the same call; the tap then advances its after-release frames (frameAfter). Between commands the guest is frozen. Clip time origin: the driver took t0 = 2026-12-08T19:04:00.514Z UTC (unix 1796756640.514985, CLOCK_REALTIME) one second after the frozen launch and before the first command; the video is the host frame stream (CLOCK_REALTIME present stamps) laid on a 60 fps grid whose slot k is t0 + k/60, so clip seconds = wall time - t0.",
+ "source": "recording",
+ "events": [
+  {
+   "t": 0.0,
+   "tEnd": 1.004,
+   "type": "state",
+   "state": "frozen"
   },
-  "recordedUtc": "2026-12-07T21:03:44.568Z",
-  "subject": {
-    "adapter": "melonds (emucap-melonds-host, rebuilt with the rejected-load fix and the frame stream)",
-    "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
-    "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
-    "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
-    "contentName": "helengine_ds-nullguard.nds (the nullguard-patched Demo Disc from harness/continuation/ds-menu-fix)",
-    "scene": "Boot to the main menu, menu navigation (Down, Down, Up, Up), A into the Rendering submenu, A into Cube Test (a static grey square on DS)."
+  {
+   "t": 0.0,
+   "tEnd": 30.263,
+   "type": "check",
+   "ok": true,
+   "what": "Na gravação sem perdas, a imagem só muda enquanto um comando está fazendo o jogo avançar; congelado, ela nunca muda (0 mudanças fora dos comandos, de 502)",
+   "whatEn": "In the lossless recording, the picture changes only while a command is advancing the game; while frozen it never changes (0 changes outside commands, of 502)",
+   "whatEs": "En la grabación sin pérdida, la imagen solo cambia mientras un comando hace avanzar el juego; congelado nunca cambia (0 cambios fuera de los comandos, de 502)"
   },
-  "start": {
-    "frame": null,
-    "state": "frozen"
+  {
+   "t": 0.0,
+   "tEnd": 30.263,
+   "type": "check",
+   "ok": true,
+   "what": "O emulador não mostrou nenhum quadro novo enquanto o jogo estava congelado (0 de 1008 quadros mostrados)",
+   "whatEn": "The emulator showed no new frame while the game was frozen (0 of 1008 frames shown)",
+   "whatEs": "El emulador no mostró ningún cuadro nuevo mientras el juego estaba congelado (0 de 1008 cuadros mostrados)"
   },
-  "completeness": "partial",
-  "completenessNote": "The step calls of both runs (4 step items of the script per run; pacing: \"steps split into exact 2-frame steps with 0.02s between them; taps run as one call\") have no times in the manifest (eventsSource: \"every real emucap call in the recorded window (step, tap, reset) with its ack time; the status call after each ack gives the guest frame and state; all step calls are in capture.json\"), so they are not listed. Input and reset times are the acknowledgement times (the manifest does not log when each was sent).",
-  "source": "manifest.json",
-  "events": [
-    {
-      "t": 0,
-      "tEnd": 1.002,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 0,
-      "tEnd": 29.417,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem nunca muda enquanto o jogo está congelado",
-      "whatEn": "In the recording, the picture never changes while the game is frozen",
-      "whatEs": "En la grabación, la imagen nunca cambia mientras el juego está congelado"
-    },
-    {
-      "t": 1.002,
-      "tEnd": 13.232,
-      "type": "note",
-      "what": "Primeira execução: o roteiro de entradas é tocado",
-      "whatEn": "First run: the input script is played",
-      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
-    },
-    {
-      "t": 6.831,
-      "frame": null,
-      "frameAfter": 264,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "down"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 8.476,
-      "frame": null,
-      "frameAfter": 318,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "down"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 9.095,
-      "frame": null,
-      "frameAfter": 342,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "up"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 9.715,
-      "frame": null,
-      "frameAfter": 366,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "up"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 10.3,
-      "frame": null,
-      "frameAfter": 390,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "a"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 11.947,
-      "frame": null,
-      "frameAfter": 444,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "a"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 13.232,
-      "tEnd": 14.767,
-      "type": "state",
-      "state": "restarting"
-    },
-    {
-      "t": 14.767,
-      "tEnd": 15.772,
-      "type": "state",
-      "state": "restarting"
-    },
-    {
-      "t": 14.767,
-      "frame": null,
-      "frameAfter": 504,
-      "type": "restart"
-    },
-    {
-      "t": 15.772,
-      "tEnd": 27.995,
-      "type": "note",
-      "what": "Segunda execução: o mesmo roteiro é repetido",
-      "whatEn": "Second run: the same script is replayed",
-      "whatEs": "Segunda ejecución: se repite el mismo guion"
-    },
-    {
-      "t": 15.772,
-      "tEnd": 27.995,
-      "type": "check",
-      "ok": true,
-      "what": "Cada quadro mostrado na repetição é idêntico, pixel a pixel e com o mesmo número de quadro, ao da primeira execução",
-      "whatEn": "Every frame shown in the replay is pixel-identical, with the same frame number, to the first run",
-      "whatEs": "Cada cuadro mostrado en la repetición es idéntico, píxel a píxel y con el mismo número de cuadro, al de la primera ejecución"
-    },
-    {
-      "t": 21.568,
-      "frame": null,
-      "frameAfter": 768,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "down"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 23.213,
-      "frame": null,
-      "frameAfter": 822,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "down"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 23.829,
-      "frame": null,
-      "frameAfter": 846,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "up"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 24.439,
-      "frame": null,
-      "frameAfter": 870,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "up"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 25.022,
-      "frame": null,
-      "frameAfter": 894,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "a"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 26.694,
-      "frame": null,
-      "frameAfter": 948,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "a"
-      ],
-      "frames": 4
-    },
-    {
-      "t": 27.995,
-      "tEnd": 29.417,
-      "type": "state",
-      "state": "frozen"
-    }
-  ]
+  {
+   "t": 1.004,
+   "tEnd": 1.063,
+   "waitedS": 0.0588,
+   "frame": 0,
+   "frameAfter": 2,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.004,
+   "tEnd": 13.216,
+   "type": "note",
+   "what": "Primeira execução: o roteiro de entradas é tocado",
+   "whatEn": "First run: the input script is played",
+   "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+  },
+  {
+   "t": 1.088,
+   "tEnd": 1.119,
+   "waitedS": 0.0305,
+   "frame": 2,
+   "frameAfter": 4,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.142,
+   "tEnd": 1.173,
+   "waitedS": 0.0309,
+   "frame": 4,
+   "frameAfter": 6,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.199,
+   "tEnd": 1.217,
+   "waitedS": 0.0183,
+   "frame": 6,
+   "frameAfter": 8,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.241,
+   "tEnd": 1.259,
+   "waitedS": 0.0179,
+   "frame": 8,
+   "frameAfter": 10,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.282,
+   "tEnd": 1.296,
+   "waitedS": 0.0141,
+   "frame": 10,
+   "frameAfter": 12,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.319,
+   "tEnd": 1.336,
+   "waitedS": 0.0173,
+   "frame": 12,
+   "frameAfter": 14,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.358,
+   "tEnd": 1.374,
+   "waitedS": 0.0161,
+   "frame": 14,
+   "frameAfter": 16,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.398,
+   "tEnd": 1.417,
+   "waitedS": 0.0185,
+   "frame": 16,
+   "frameAfter": 18,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.441,
+   "tEnd": 1.46,
+   "waitedS": 0.019,
+   "frame": 18,
+   "frameAfter": 20,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.484,
+   "tEnd": 1.501,
+   "waitedS": 0.0166,
+   "frame": 20,
+   "frameAfter": 22,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.524,
+   "tEnd": 1.54,
+   "waitedS": 0.0164,
+   "frame": 22,
+   "frameAfter": 24,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.564,
+   "tEnd": 1.578,
+   "waitedS": 0.0138,
+   "frame": 24,
+   "frameAfter": 26,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.601,
+   "tEnd": 1.629,
+   "waitedS": 0.0287,
+   "frame": 26,
+   "frameAfter": 28,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.653,
+   "tEnd": 1.682,
+   "waitedS": 0.029,
+   "frame": 28,
+   "frameAfter": 30,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.705,
+   "tEnd": 1.732,
+   "waitedS": 0.0274,
+   "frame": 30,
+   "frameAfter": 32,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.755,
+   "tEnd": 1.784,
+   "waitedS": 0.0295,
+   "frame": 32,
+   "frameAfter": 34,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.809,
+   "tEnd": 1.837,
+   "waitedS": 0.0274,
+   "frame": 34,
+   "frameAfter": 36,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.861,
+   "tEnd": 1.886,
+   "waitedS": 0.0253,
+   "frame": 36,
+   "frameAfter": 38,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.909,
+   "tEnd": 1.946,
+   "waitedS": 0.0372,
+   "frame": 38,
+   "frameAfter": 40,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 1.97,
+   "tEnd": 2.003,
+   "waitedS": 0.0333,
+   "frame": 40,
+   "frameAfter": 42,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.026,
+   "tEnd": 2.055,
+   "waitedS": 0.0283,
+   "frame": 42,
+   "frameAfter": 44,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.079,
+   "tEnd": 2.116,
+   "waitedS": 0.0368,
+   "frame": 44,
+   "frameAfter": 46,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.139,
+   "tEnd": 2.162,
+   "waitedS": 0.0227,
+   "frame": 46,
+   "frameAfter": 48,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.186,
+   "tEnd": 2.213,
+   "waitedS": 0.0271,
+   "frame": 48,
+   "frameAfter": 50,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.236,
+   "tEnd": 2.273,
+   "waitedS": 0.0373,
+   "frame": 50,
+   "frameAfter": 52,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.299,
+   "tEnd": 2.333,
+   "waitedS": 0.0336,
+   "frame": 52,
+   "frameAfter": 54,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.357,
+   "tEnd": 2.392,
+   "waitedS": 0.0346,
+   "frame": 54,
+   "frameAfter": 56,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.415,
+   "tEnd": 2.443,
+   "waitedS": 0.0283,
+   "frame": 56,
+   "frameAfter": 58,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.466,
+   "tEnd": 2.5,
+   "waitedS": 0.0338,
+   "frame": 58,
+   "frameAfter": 60,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.525,
+   "tEnd": 2.56,
+   "waitedS": 0.0355,
+   "frame": 60,
+   "frameAfter": 62,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.584,
+   "tEnd": 2.618,
+   "waitedS": 0.0338,
+   "frame": 62,
+   "frameAfter": 64,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.642,
+   "tEnd": 2.677,
+   "waitedS": 0.0347,
+   "frame": 64,
+   "frameAfter": 66,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.701,
+   "tEnd": 2.733,
+   "waitedS": 0.0326,
+   "frame": 66,
+   "frameAfter": 68,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.757,
+   "tEnd": 2.787,
+   "waitedS": 0.0293,
+   "frame": 68,
+   "frameAfter": 70,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.81,
+   "tEnd": 2.839,
+   "waitedS": 0.029,
+   "frame": 70,
+   "frameAfter": 72,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.864,
+   "tEnd": 2.897,
+   "waitedS": 0.0326,
+   "frame": 72,
+   "frameAfter": 74,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.921,
+   "tEnd": 2.951,
+   "waitedS": 0.0307,
+   "frame": 74,
+   "frameAfter": 76,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 2.975,
+   "tEnd": 3.0,
+   "waitedS": 0.0259,
+   "frame": 76,
+   "frameAfter": 78,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.023,
+   "tEnd": 3.048,
+   "waitedS": 0.0241,
+   "frame": 78,
+   "frameAfter": 80,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.071,
+   "tEnd": 3.097,
+   "waitedS": 0.026,
+   "frame": 80,
+   "frameAfter": 82,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.12,
+   "tEnd": 3.149,
+   "waitedS": 0.0292,
+   "frame": 82,
+   "frameAfter": 84,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.173,
+   "tEnd": 3.196,
+   "waitedS": 0.0231,
+   "frame": 84,
+   "frameAfter": 86,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.22,
+   "tEnd": 3.254,
+   "waitedS": 0.0335,
+   "frame": 86,
+   "frameAfter": 88,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.277,
+   "tEnd": 3.303,
+   "waitedS": 0.026,
+   "frame": 88,
+   "frameAfter": 90,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.326,
+   "tEnd": 3.352,
+   "waitedS": 0.0262,
+   "frame": 90,
+   "frameAfter": 92,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.374,
+   "tEnd": 3.403,
+   "waitedS": 0.029,
+   "frame": 92,
+   "frameAfter": 94,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.428,
+   "tEnd": 3.446,
+   "waitedS": 0.0182,
+   "frame": 94,
+   "frameAfter": 96,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.468,
+   "tEnd": 3.487,
+   "waitedS": 0.0187,
+   "frame": 96,
+   "frameAfter": 98,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.509,
+   "tEnd": 3.528,
+   "waitedS": 0.0196,
+   "frame": 98,
+   "frameAfter": 100,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.55,
+   "tEnd": 3.569,
+   "waitedS": 0.0184,
+   "frame": 100,
+   "frameAfter": 102,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.59,
+   "tEnd": 3.608,
+   "waitedS": 0.0178,
+   "frame": 102,
+   "frameAfter": 104,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.63,
+   "tEnd": 3.648,
+   "waitedS": 0.0178,
+   "frame": 104,
+   "frameAfter": 106,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.67,
+   "tEnd": 3.688,
+   "waitedS": 0.0184,
+   "frame": 106,
+   "frameAfter": 108,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.71,
+   "tEnd": 3.727,
+   "waitedS": 0.0172,
+   "frame": 108,
+   "frameAfter": 110,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.749,
+   "tEnd": 3.767,
+   "waitedS": 0.0173,
+   "frame": 110,
+   "frameAfter": 112,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.788,
+   "tEnd": 3.806,
+   "waitedS": 0.0175,
+   "frame": 112,
+   "frameAfter": 114,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.828,
+   "tEnd": 3.847,
+   "waitedS": 0.0191,
+   "frame": 114,
+   "frameAfter": 116,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.869,
+   "tEnd": 3.887,
+   "waitedS": 0.0182,
+   "frame": 116,
+   "frameAfter": 118,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.909,
+   "tEnd": 3.927,
+   "waitedS": 0.0175,
+   "frame": 118,
+   "frameAfter": 120,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.949,
+   "tEnd": 3.967,
+   "waitedS": 0.0173,
+   "frame": 120,
+   "frameAfter": 122,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 3.988,
+   "tEnd": 4.005,
+   "waitedS": 0.0168,
+   "frame": 122,
+   "frameAfter": 124,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.028,
+   "tEnd": 4.045,
+   "waitedS": 0.0172,
+   "frame": 124,
+   "frameAfter": 126,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.067,
+   "tEnd": 4.085,
+   "waitedS": 0.0185,
+   "frame": 126,
+   "frameAfter": 128,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.107,
+   "tEnd": 4.124,
+   "waitedS": 0.0169,
+   "frame": 128,
+   "frameAfter": 130,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.146,
+   "tEnd": 4.163,
+   "waitedS": 0.0171,
+   "frame": 130,
+   "frameAfter": 132,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.185,
+   "tEnd": 4.202,
+   "waitedS": 0.0169,
+   "frame": 132,
+   "frameAfter": 134,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.224,
+   "tEnd": 4.241,
+   "waitedS": 0.017,
+   "frame": 134,
+   "frameAfter": 136,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.263,
+   "tEnd": 4.28,
+   "waitedS": 0.0174,
+   "frame": 136,
+   "frameAfter": 138,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.303,
+   "tEnd": 4.32,
+   "waitedS": 0.0169,
+   "frame": 138,
+   "frameAfter": 140,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.342,
+   "tEnd": 4.358,
+   "waitedS": 0.0167,
+   "frame": 140,
+   "frameAfter": 142,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.38,
+   "tEnd": 4.398,
+   "waitedS": 0.0174,
+   "frame": 142,
+   "frameAfter": 144,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.42,
+   "tEnd": 4.437,
+   "waitedS": 0.0171,
+   "frame": 144,
+   "frameAfter": 146,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.459,
+   "tEnd": 4.477,
+   "waitedS": 0.0182,
+   "frame": 146,
+   "frameAfter": 148,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.5,
+   "tEnd": 4.518,
+   "waitedS": 0.0182,
+   "frame": 148,
+   "frameAfter": 150,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.54,
+   "tEnd": 4.557,
+   "waitedS": 0.0171,
+   "frame": 150,
+   "frameAfter": 152,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.579,
+   "tEnd": 4.597,
+   "waitedS": 0.0178,
+   "frame": 152,
+   "frameAfter": 154,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.619,
+   "tEnd": 4.636,
+   "waitedS": 0.0174,
+   "frame": 154,
+   "frameAfter": 156,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.658,
+   "tEnd": 4.678,
+   "waitedS": 0.0192,
+   "frame": 156,
+   "frameAfter": 158,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.7,
+   "tEnd": 4.718,
+   "waitedS": 0.018,
+   "frame": 158,
+   "frameAfter": 160,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.74,
+   "tEnd": 4.758,
+   "waitedS": 0.0178,
+   "frame": 160,
+   "frameAfter": 162,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.78,
+   "tEnd": 4.798,
+   "waitedS": 0.0182,
+   "frame": 162,
+   "frameAfter": 164,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.821,
+   "tEnd": 4.841,
+   "waitedS": 0.0205,
+   "frame": 164,
+   "frameAfter": 166,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.863,
+   "tEnd": 4.882,
+   "waitedS": 0.0184,
+   "frame": 166,
+   "frameAfter": 168,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.904,
+   "tEnd": 4.922,
+   "waitedS": 0.0177,
+   "frame": 168,
+   "frameAfter": 170,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.944,
+   "tEnd": 4.962,
+   "waitedS": 0.0178,
+   "frame": 170,
+   "frameAfter": 172,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 4.984,
+   "tEnd": 5.002,
+   "waitedS": 0.0176,
+   "frame": 172,
+   "frameAfter": 174,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.024,
+   "tEnd": 5.041,
+   "waitedS": 0.0179,
+   "frame": 174,
+   "frameAfter": 176,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.063,
+   "tEnd": 5.082,
+   "waitedS": 0.0189,
+   "frame": 176,
+   "frameAfter": 178,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.104,
+   "tEnd": 5.123,
+   "waitedS": 0.0189,
+   "frame": 178,
+   "frameAfter": 180,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.145,
+   "tEnd": 5.164,
+   "waitedS": 0.0187,
+   "frame": 180,
+   "frameAfter": 182,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.186,
+   "tEnd": 5.204,
+   "waitedS": 0.0177,
+   "frame": 182,
+   "frameAfter": 184,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.226,
+   "tEnd": 5.244,
+   "waitedS": 0.0182,
+   "frame": 184,
+   "frameAfter": 186,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.266,
+   "tEnd": 5.285,
+   "waitedS": 0.0185,
+   "frame": 186,
+   "frameAfter": 188,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.307,
+   "tEnd": 5.324,
+   "waitedS": 0.0172,
+   "frame": 188,
+   "frameAfter": 190,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.346,
+   "tEnd": 5.363,
+   "waitedS": 0.0175,
+   "frame": 190,
+   "frameAfter": 192,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.385,
+   "tEnd": 5.402,
+   "waitedS": 0.0177,
+   "frame": 192,
+   "frameAfter": 194,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.424,
+   "tEnd": 5.442,
+   "waitedS": 0.018,
+   "frame": 194,
+   "frameAfter": 196,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.464,
+   "tEnd": 5.483,
+   "waitedS": 0.019,
+   "frame": 196,
+   "frameAfter": 198,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.505,
+   "tEnd": 5.523,
+   "waitedS": 0.0177,
+   "frame": 198,
+   "frameAfter": 200,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.545,
+   "tEnd": 5.568,
+   "waitedS": 0.0228,
+   "frame": 200,
+   "frameAfter": 202,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.59,
+   "tEnd": 5.609,
+   "waitedS": 0.0197,
+   "frame": 202,
+   "frameAfter": 204,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.632,
+   "tEnd": 5.651,
+   "waitedS": 0.0194,
+   "frame": 204,
+   "frameAfter": 206,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.673,
+   "tEnd": 5.692,
+   "waitedS": 0.019,
+   "frame": 206,
+   "frameAfter": 208,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.714,
+   "tEnd": 5.732,
+   "waitedS": 0.0177,
+   "frame": 208,
+   "frameAfter": 210,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.754,
+   "tEnd": 5.771,
+   "waitedS": 0.0176,
+   "frame": 210,
+   "frameAfter": 212,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.794,
+   "tEnd": 5.814,
+   "waitedS": 0.0195,
+   "frame": 212,
+   "frameAfter": 214,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.836,
+   "tEnd": 5.853,
+   "waitedS": 0.0178,
+   "frame": 214,
+   "frameAfter": 216,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.875,
+   "tEnd": 5.894,
+   "waitedS": 0.0185,
+   "frame": 216,
+   "frameAfter": 218,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.916,
+   "tEnd": 5.933,
+   "waitedS": 0.0177,
+   "frame": 218,
+   "frameAfter": 220,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.955,
+   "tEnd": 5.974,
+   "waitedS": 0.0191,
+   "frame": 220,
+   "frameAfter": 222,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 5.997,
+   "tEnd": 6.014,
+   "waitedS": 0.0178,
+   "frame": 222,
+   "frameAfter": 224,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.036,
+   "tEnd": 6.054,
+   "waitedS": 0.0176,
+   "frame": 224,
+   "frameAfter": 226,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.076,
+   "tEnd": 6.094,
+   "waitedS": 0.0176,
+   "frame": 226,
+   "frameAfter": 228,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.116,
+   "tEnd": 6.133,
+   "waitedS": 0.0177,
+   "frame": 228,
+   "frameAfter": 230,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.157,
+   "tEnd": 6.176,
+   "waitedS": 0.0195,
+   "frame": 230,
+   "frameAfter": 232,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.198,
+   "tEnd": 6.216,
+   "waitedS": 0.0177,
+   "frame": 232,
+   "frameAfter": 234,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.238,
+   "tEnd": 6.257,
+   "waitedS": 0.0189,
+   "frame": 234,
+   "frameAfter": 236,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.279,
+   "tEnd": 6.297,
+   "waitedS": 0.018,
+   "frame": 236,
+   "frameAfter": 238,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.319,
+   "tEnd": 6.336,
+   "waitedS": 0.0173,
+   "frame": 238,
+   "frameAfter": 240,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 6.758,
+   "tEnd": 6.953,
+   "waitedS": 0.1955,
+   "frame": 240,
+   "frameAfter": 264,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "down"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 6.795,
+   "frame": 244,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "down"
+   ]
+  },
+  {
+   "t": 7.355,
+   "tEnd": 7.374,
+   "waitedS": 0.0188,
+   "frame": 264,
+   "frameAfter": 266,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.396,
+   "tEnd": 7.415,
+   "waitedS": 0.0189,
+   "frame": 266,
+   "frameAfter": 268,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.438,
+   "tEnd": 7.456,
+   "waitedS": 0.0181,
+   "frame": 268,
+   "frameAfter": 270,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.478,
+   "tEnd": 7.496,
+   "waitedS": 0.0187,
+   "frame": 270,
+   "frameAfter": 272,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.518,
+   "tEnd": 7.536,
+   "waitedS": 0.0175,
+   "frame": 272,
+   "frameAfter": 274,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.558,
+   "tEnd": 7.577,
+   "waitedS": 0.0192,
+   "frame": 274,
+   "frameAfter": 276,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.599,
+   "tEnd": 7.617,
+   "waitedS": 0.0179,
+   "frame": 276,
+   "frameAfter": 278,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.639,
+   "tEnd": 7.657,
+   "waitedS": 0.0176,
+   "frame": 278,
+   "frameAfter": 280,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.679,
+   "tEnd": 7.697,
+   "waitedS": 0.0184,
+   "frame": 280,
+   "frameAfter": 282,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.719,
+   "tEnd": 7.737,
+   "waitedS": 0.0179,
+   "frame": 282,
+   "frameAfter": 284,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.76,
+   "tEnd": 7.779,
+   "waitedS": 0.0186,
+   "frame": 284,
+   "frameAfter": 286,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.801,
+   "tEnd": 7.82,
+   "waitedS": 0.0198,
+   "frame": 286,
+   "frameAfter": 288,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.842,
+   "tEnd": 7.861,
+   "waitedS": 0.0185,
+   "frame": 288,
+   "frameAfter": 290,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.89,
+   "tEnd": 7.909,
+   "waitedS": 0.0193,
+   "frame": 290,
+   "frameAfter": 292,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 7.931,
+   "tEnd": 7.949,
+   "waitedS": 0.0184,
+   "frame": 292,
+   "frameAfter": 294,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 8.371,
+   "tEnd": 8.575,
+   "waitedS": 0.204,
+   "frame": 294,
+   "frameAfter": 318,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "down"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 8.409,
+   "frame": 298,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "down"
+   ]
+  },
+  {
+   "t": 8.978,
+   "tEnd": 9.18,
+   "waitedS": 0.2027,
+   "frame": 318,
+   "frameAfter": 342,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "up"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 9.014,
+   "frame": 322,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "up"
+   ]
+  },
+  {
+   "t": 9.583,
+   "tEnd": 9.782,
+   "waitedS": 0.1988,
+   "frame": 342,
+   "frameAfter": 366,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "up"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 9.618,
+   "frame": 346,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "up"
+   ]
+  },
+  {
+   "t": 10.184,
+   "tEnd": 10.355,
+   "waitedS": 0.1719,
+   "frame": 366,
+   "frameAfter": 390,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "a"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 10.217,
+   "frame": 370,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "a"
+   ]
+  },
+  {
+   "t": 10.758,
+   "tEnd": 10.773,
+   "waitedS": 0.0155,
+   "frame": 390,
+   "frameAfter": 392,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.795,
+   "tEnd": 10.811,
+   "waitedS": 0.0153,
+   "frame": 392,
+   "frameAfter": 394,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.833,
+   "tEnd": 10.849,
+   "waitedS": 0.0163,
+   "frame": 394,
+   "frameAfter": 396,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.871,
+   "tEnd": 10.887,
+   "waitedS": 0.016,
+   "frame": 396,
+   "frameAfter": 398,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.909,
+   "tEnd": 10.924,
+   "waitedS": 0.0146,
+   "frame": 398,
+   "frameAfter": 400,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.946,
+   "tEnd": 10.962,
+   "waitedS": 0.016,
+   "frame": 400,
+   "frameAfter": 402,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 10.984,
+   "tEnd": 10.999,
+   "waitedS": 0.0154,
+   "frame": 402,
+   "frameAfter": 404,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.021,
+   "tEnd": 11.036,
+   "waitedS": 0.015,
+   "frame": 404,
+   "frameAfter": 406,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.058,
+   "tEnd": 11.074,
+   "waitedS": 0.0154,
+   "frame": 406,
+   "frameAfter": 408,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.096,
+   "tEnd": 11.112,
+   "waitedS": 0.0155,
+   "frame": 408,
+   "frameAfter": 410,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.134,
+   "tEnd": 11.149,
+   "waitedS": 0.0156,
+   "frame": 410,
+   "frameAfter": 412,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.171,
+   "tEnd": 11.187,
+   "waitedS": 0.0161,
+   "frame": 412,
+   "frameAfter": 414,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.209,
+   "tEnd": 11.224,
+   "waitedS": 0.0146,
+   "frame": 414,
+   "frameAfter": 416,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.246,
+   "tEnd": 11.26,
+   "waitedS": 0.0146,
+   "frame": 416,
+   "frameAfter": 418,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.282,
+   "tEnd": 11.297,
+   "waitedS": 0.015,
+   "frame": 418,
+   "frameAfter": 420,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 11.719,
+   "tEnd": 11.957,
+   "waitedS": 0.2372,
+   "frame": 420,
+   "frameAfter": 444,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "a"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 11.762,
+   "frame": 424,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "a"
+   ]
+  },
+  {
+   "t": 12.358,
+   "tEnd": 12.386,
+   "waitedS": 0.0277,
+   "frame": 444,
+   "frameAfter": 446,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.409,
+   "tEnd": 12.424,
+   "waitedS": 0.0152,
+   "frame": 446,
+   "frameAfter": 448,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.446,
+   "tEnd": 12.464,
+   "waitedS": 0.0182,
+   "frame": 448,
+   "frameAfter": 450,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.486,
+   "tEnd": 12.51,
+   "waitedS": 0.0243,
+   "frame": 450,
+   "frameAfter": 452,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.533,
+   "tEnd": 12.553,
+   "waitedS": 0.0203,
+   "frame": 452,
+   "frameAfter": 454,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.576,
+   "tEnd": 12.581,
+   "waitedS": 0.005,
+   "frame": 454,
+   "frameAfter": 456,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.603,
+   "tEnd": 12.609,
+   "waitedS": 0.0057,
+   "frame": 456,
+   "frameAfter": 458,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.631,
+   "tEnd": 12.636,
+   "waitedS": 0.0054,
+   "frame": 458,
+   "frameAfter": 460,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.659,
+   "tEnd": 12.663,
+   "waitedS": 0.0046,
+   "frame": 460,
+   "frameAfter": 462,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.686,
+   "tEnd": 12.69,
+   "waitedS": 0.0041,
+   "frame": 462,
+   "frameAfter": 464,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.712,
+   "tEnd": 12.716,
+   "waitedS": 0.004,
+   "frame": 464,
+   "frameAfter": 466,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.738,
+   "tEnd": 12.742,
+   "waitedS": 0.0042,
+   "frame": 466,
+   "frameAfter": 468,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.764,
+   "tEnd": 12.768,
+   "waitedS": 0.0039,
+   "frame": 468,
+   "frameAfter": 470,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.79,
+   "tEnd": 12.794,
+   "waitedS": 0.0042,
+   "frame": 470,
+   "frameAfter": 472,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.816,
+   "tEnd": 12.82,
+   "waitedS": 0.004,
+   "frame": 472,
+   "frameAfter": 474,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.842,
+   "tEnd": 12.848,
+   "waitedS": 0.0053,
+   "frame": 474,
+   "frameAfter": 476,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.87,
+   "tEnd": 12.874,
+   "waitedS": 0.0047,
+   "frame": 476,
+   "frameAfter": 478,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.897,
+   "tEnd": 12.901,
+   "waitedS": 0.004,
+   "frame": 478,
+   "frameAfter": 480,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.923,
+   "tEnd": 12.928,
+   "waitedS": 0.0043,
+   "frame": 480,
+   "frameAfter": 482,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.95,
+   "tEnd": 12.954,
+   "waitedS": 0.0044,
+   "frame": 482,
+   "frameAfter": 484,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 12.976,
+   "tEnd": 12.981,
+   "waitedS": 0.0047,
+   "frame": 484,
+   "frameAfter": 486,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.003,
+   "tEnd": 13.008,
+   "waitedS": 0.0046,
+   "frame": 486,
+   "frameAfter": 488,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.029,
+   "tEnd": 13.033,
+   "waitedS": 0.0037,
+   "frame": 488,
+   "frameAfter": 490,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.055,
+   "tEnd": 13.059,
+   "waitedS": 0.004,
+   "frame": 490,
+   "frameAfter": 492,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.081,
+   "tEnd": 13.085,
+   "waitedS": 0.0041,
+   "frame": 492,
+   "frameAfter": 494,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.107,
+   "tEnd": 13.111,
+   "waitedS": 0.0041,
+   "frame": 494,
+   "frameAfter": 496,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.133,
+   "tEnd": 13.137,
+   "waitedS": 0.004,
+   "frame": 496,
+   "frameAfter": 498,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.16,
+   "tEnd": 13.164,
+   "waitedS": 0.0042,
+   "frame": 498,
+   "frameAfter": 500,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.186,
+   "tEnd": 13.19,
+   "waitedS": 0.004,
+   "frame": 500,
+   "frameAfter": 502,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.212,
+   "tEnd": 13.216,
+   "waitedS": 0.0039,
+   "frame": 502,
+   "frameAfter": 504,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 13.216,
+   "tEnd": 14.638,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 13.216,
+   "type": "check",
+   "ok": true,
+   "what": "Nesta execução, cada um dos 180 avanços pedidos andou exatamente o número de quadros pedido e deixou o jogo congelado (180 de 180)",
+   "whatEn": "In this run, each of the 180 requested advances moved exactly the requested number of frames and left the game frozen (180 of 180)",
+   "whatEs": "En esta ejecución, cada uno de los 180 avances pedidos avanzó exactamente el número de cuadros pedido y dejó el juego congelado (180 de 180)"
+  },
+  {
+   "t": 14.638,
+   "tEnd": 14.761,
+   "type": "state",
+   "state": "restarting"
+  },
+  {
+   "t": 14.638,
+   "tEnd": 14.759,
+   "waitedS": 0.1212,
+   "frame": 504,
+   "frameAfter": 504,
+   "type": "restart"
+  },
+  {
+   "t": 14.761,
+   "tEnd": 15.764,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 15.764,
+   "tEnd": 15.811,
+   "waitedS": 0.0473,
+   "frame": 504,
+   "frameAfter": 506,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 15.764,
+   "tEnd": 28.838,
+   "type": "note",
+   "what": "Segunda execução: o mesmo roteiro é repetido",
+   "whatEn": "Second run: the same script is replayed",
+   "whatEs": "Segunda ejecución: se repite el mismo guion"
+  },
+  {
+   "t": 15.764,
+   "tEnd": 28.842,
+   "type": "check",
+   "ok": true,
+   "what": "Cada quadro mostrado na repetição é idêntico, pixel a pixel e na mesma ordem, ao da primeira execução (504 de 504; a repetição mostrou 504)",
+   "whatEn": "Every frame shown in the replay is pixel-identical, in the same order, to the first run (504 of 504; the replay showed 504)",
+   "whatEs": "Cada cuadro mostrado en la repetición es idéntico, píxel a píxel y en el mismo orden, al de la primera ejecución (504 de 504; la repetición mostró 504)"
+  },
+  {
+   "t": 15.833,
+   "tEnd": 15.859,
+   "waitedS": 0.0261,
+   "frame": 506,
+   "frameAfter": 508,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 15.882,
+   "tEnd": 15.91,
+   "waitedS": 0.0285,
+   "frame": 508,
+   "frameAfter": 510,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 15.933,
+   "tEnd": 15.949,
+   "waitedS": 0.0155,
+   "frame": 510,
+   "frameAfter": 512,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 15.971,
+   "tEnd": 15.988,
+   "waitedS": 0.0167,
+   "frame": 512,
+   "frameAfter": 514,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.011,
+   "tEnd": 16.03,
+   "waitedS": 0.0193,
+   "frame": 514,
+   "frameAfter": 516,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.053,
+   "tEnd": 16.071,
+   "waitedS": 0.0183,
+   "frame": 516,
+   "frameAfter": 518,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.094,
+   "tEnd": 16.108,
+   "waitedS": 0.0142,
+   "frame": 518,
+   "frameAfter": 520,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.131,
+   "tEnd": 16.144,
+   "waitedS": 0.0137,
+   "frame": 520,
+   "frameAfter": 522,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.166,
+   "tEnd": 16.182,
+   "waitedS": 0.0153,
+   "frame": 522,
+   "frameAfter": 524,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.205,
+   "tEnd": 16.222,
+   "waitedS": 0.0169,
+   "frame": 524,
+   "frameAfter": 526,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.244,
+   "tEnd": 16.261,
+   "waitedS": 0.0164,
+   "frame": 526,
+   "frameAfter": 528,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.283,
+   "tEnd": 16.299,
+   "waitedS": 0.0152,
+   "frame": 528,
+   "frameAfter": 530,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.321,
+   "tEnd": 16.35,
+   "waitedS": 0.0289,
+   "frame": 530,
+   "frameAfter": 532,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.373,
+   "tEnd": 16.409,
+   "waitedS": 0.0361,
+   "frame": 532,
+   "frameAfter": 534,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.432,
+   "tEnd": 16.465,
+   "waitedS": 0.0332,
+   "frame": 534,
+   "frameAfter": 536,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.489,
+   "tEnd": 16.517,
+   "waitedS": 0.0278,
+   "frame": 536,
+   "frameAfter": 538,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.54,
+   "tEnd": 16.568,
+   "waitedS": 0.028,
+   "frame": 538,
+   "frameAfter": 540,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.591,
+   "tEnd": 16.617,
+   "waitedS": 0.0265,
+   "frame": 540,
+   "frameAfter": 542,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.639,
+   "tEnd": 16.666,
+   "waitedS": 0.0265,
+   "frame": 542,
+   "frameAfter": 544,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.688,
+   "tEnd": 16.714,
+   "waitedS": 0.0257,
+   "frame": 544,
+   "frameAfter": 546,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.736,
+   "tEnd": 16.758,
+   "waitedS": 0.0221,
+   "frame": 546,
+   "frameAfter": 548,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.78,
+   "tEnd": 16.804,
+   "waitedS": 0.0238,
+   "frame": 548,
+   "frameAfter": 550,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.827,
+   "tEnd": 16.845,
+   "waitedS": 0.0181,
+   "frame": 550,
+   "frameAfter": 552,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.867,
+   "tEnd": 16.89,
+   "waitedS": 0.0232,
+   "frame": 552,
+   "frameAfter": 554,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.913,
+   "tEnd": 16.94,
+   "waitedS": 0.0274,
+   "frame": 554,
+   "frameAfter": 556,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 16.963,
+   "tEnd": 16.988,
+   "waitedS": 0.0252,
+   "frame": 556,
+   "frameAfter": 558,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.01,
+   "tEnd": 17.045,
+   "waitedS": 0.0341,
+   "frame": 558,
+   "frameAfter": 560,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.068,
+   "tEnd": 17.102,
+   "waitedS": 0.034,
+   "frame": 560,
+   "frameAfter": 562,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.125,
+   "tEnd": 17.155,
+   "waitedS": 0.0294,
+   "frame": 562,
+   "frameAfter": 564,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.177,
+   "tEnd": 17.206,
+   "waitedS": 0.0284,
+   "frame": 564,
+   "frameAfter": 566,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.23,
+   "tEnd": 17.257,
+   "waitedS": 0.0278,
+   "frame": 566,
+   "frameAfter": 568,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.281,
+   "tEnd": 17.31,
+   "waitedS": 0.0287,
+   "frame": 568,
+   "frameAfter": 570,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.333,
+   "tEnd": 17.356,
+   "waitedS": 0.0226,
+   "frame": 570,
+   "frameAfter": 572,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.378,
+   "tEnd": 17.408,
+   "waitedS": 0.0302,
+   "frame": 572,
+   "frameAfter": 574,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.43,
+   "tEnd": 17.457,
+   "waitedS": 0.0273,
+   "frame": 574,
+   "frameAfter": 576,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.481,
+   "tEnd": 17.509,
+   "waitedS": 0.0288,
+   "frame": 576,
+   "frameAfter": 578,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.532,
+   "tEnd": 17.56,
+   "waitedS": 0.028,
+   "frame": 578,
+   "frameAfter": 580,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.586,
+   "tEnd": 17.61,
+   "waitedS": 0.0244,
+   "frame": 580,
+   "frameAfter": 582,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.634,
+   "tEnd": 17.654,
+   "waitedS": 0.0199,
+   "frame": 582,
+   "frameAfter": 584,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.677,
+   "tEnd": 17.699,
+   "waitedS": 0.0223,
+   "frame": 584,
+   "frameAfter": 586,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.721,
+   "tEnd": 17.743,
+   "waitedS": 0.0219,
+   "frame": 586,
+   "frameAfter": 588,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.766,
+   "tEnd": 17.789,
+   "waitedS": 0.023,
+   "frame": 588,
+   "frameAfter": 590,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.813,
+   "tEnd": 17.843,
+   "waitedS": 0.0299,
+   "frame": 590,
+   "frameAfter": 592,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.866,
+   "tEnd": 17.895,
+   "waitedS": 0.0296,
+   "frame": 592,
+   "frameAfter": 594,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.918,
+   "tEnd": 17.946,
+   "waitedS": 0.0278,
+   "frame": 594,
+   "frameAfter": 596,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 17.97,
+   "tEnd": 17.997,
+   "waitedS": 0.028,
+   "frame": 596,
+   "frameAfter": 598,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.02,
+   "tEnd": 18.044,
+   "waitedS": 0.0237,
+   "frame": 598,
+   "frameAfter": 600,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.066,
+   "tEnd": 18.089,
+   "waitedS": 0.0224,
+   "frame": 600,
+   "frameAfter": 602,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.113,
+   "tEnd": 18.135,
+   "waitedS": 0.0224,
+   "frame": 602,
+   "frameAfter": 604,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.157,
+   "tEnd": 18.181,
+   "waitedS": 0.024,
+   "frame": 604,
+   "frameAfter": 606,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.204,
+   "tEnd": 18.226,
+   "waitedS": 0.0223,
+   "frame": 606,
+   "frameAfter": 608,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.249,
+   "tEnd": 18.271,
+   "waitedS": 0.0223,
+   "frame": 608,
+   "frameAfter": 610,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.295,
+   "tEnd": 18.319,
+   "waitedS": 0.024,
+   "frame": 610,
+   "frameAfter": 612,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.341,
+   "tEnd": 18.363,
+   "waitedS": 0.0215,
+   "frame": 612,
+   "frameAfter": 614,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.387,
+   "tEnd": 18.41,
+   "waitedS": 0.0236,
+   "frame": 614,
+   "frameAfter": 616,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.433,
+   "tEnd": 18.455,
+   "waitedS": 0.0223,
+   "frame": 616,
+   "frameAfter": 618,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.478,
+   "tEnd": 18.505,
+   "waitedS": 0.0277,
+   "frame": 618,
+   "frameAfter": 620,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.529,
+   "tEnd": 18.554,
+   "waitedS": 0.0254,
+   "frame": 620,
+   "frameAfter": 622,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.577,
+   "tEnd": 18.6,
+   "waitedS": 0.0228,
+   "frame": 622,
+   "frameAfter": 624,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.623,
+   "tEnd": 18.645,
+   "waitedS": 0.0226,
+   "frame": 624,
+   "frameAfter": 626,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.67,
+   "tEnd": 18.692,
+   "waitedS": 0.0228,
+   "frame": 626,
+   "frameAfter": 628,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.715,
+   "tEnd": 18.735,
+   "waitedS": 0.0207,
+   "frame": 628,
+   "frameAfter": 630,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.759,
+   "tEnd": 18.783,
+   "waitedS": 0.024,
+   "frame": 630,
+   "frameAfter": 632,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.806,
+   "tEnd": 18.828,
+   "waitedS": 0.0217,
+   "frame": 632,
+   "frameAfter": 634,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.851,
+   "tEnd": 18.877,
+   "waitedS": 0.0265,
+   "frame": 634,
+   "frameAfter": 636,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.904,
+   "tEnd": 18.931,
+   "waitedS": 0.027,
+   "frame": 636,
+   "frameAfter": 638,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 18.954,
+   "tEnd": 18.978,
+   "waitedS": 0.0239,
+   "frame": 638,
+   "frameAfter": 640,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.004,
+   "tEnd": 19.029,
+   "waitedS": 0.0247,
+   "frame": 640,
+   "frameAfter": 642,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.053,
+   "tEnd": 19.079,
+   "waitedS": 0.0264,
+   "frame": 642,
+   "frameAfter": 644,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.104,
+   "tEnd": 19.127,
+   "waitedS": 0.0231,
+   "frame": 644,
+   "frameAfter": 646,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.15,
+   "tEnd": 19.171,
+   "waitedS": 0.0205,
+   "frame": 646,
+   "frameAfter": 648,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.195,
+   "tEnd": 19.219,
+   "waitedS": 0.024,
+   "frame": 648,
+   "frameAfter": 650,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.243,
+   "tEnd": 19.269,
+   "waitedS": 0.0263,
+   "frame": 650,
+   "frameAfter": 652,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.294,
+   "tEnd": 19.315,
+   "waitedS": 0.0214,
+   "frame": 652,
+   "frameAfter": 654,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.338,
+   "tEnd": 19.361,
+   "waitedS": 0.0231,
+   "frame": 654,
+   "frameAfter": 656,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.386,
+   "tEnd": 19.41,
+   "waitedS": 0.0244,
+   "frame": 656,
+   "frameAfter": 658,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.433,
+   "tEnd": 19.455,
+   "waitedS": 0.0219,
+   "frame": 658,
+   "frameAfter": 660,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.477,
+   "tEnd": 19.499,
+   "waitedS": 0.0219,
+   "frame": 660,
+   "frameAfter": 662,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.522,
+   "tEnd": 19.545,
+   "waitedS": 0.0231,
+   "frame": 662,
+   "frameAfter": 664,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.567,
+   "tEnd": 19.591,
+   "waitedS": 0.0237,
+   "frame": 664,
+   "frameAfter": 666,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.614,
+   "tEnd": 19.641,
+   "waitedS": 0.0263,
+   "frame": 666,
+   "frameAfter": 668,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.665,
+   "tEnd": 19.689,
+   "waitedS": 0.0246,
+   "frame": 668,
+   "frameAfter": 670,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.712,
+   "tEnd": 19.736,
+   "waitedS": 0.0242,
+   "frame": 670,
+   "frameAfter": 672,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.761,
+   "tEnd": 19.788,
+   "waitedS": 0.0262,
+   "frame": 672,
+   "frameAfter": 674,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.811,
+   "tEnd": 19.837,
+   "waitedS": 0.0263,
+   "frame": 674,
+   "frameAfter": 676,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.86,
+   "tEnd": 19.883,
+   "waitedS": 0.023,
+   "frame": 676,
+   "frameAfter": 678,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.908,
+   "tEnd": 19.931,
+   "waitedS": 0.0234,
+   "frame": 678,
+   "frameAfter": 680,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 19.954,
+   "tEnd": 19.984,
+   "waitedS": 0.0301,
+   "frame": 680,
+   "frameAfter": 682,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.009,
+   "tEnd": 20.03,
+   "waitedS": 0.0215,
+   "frame": 682,
+   "frameAfter": 684,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.053,
+   "tEnd": 20.075,
+   "waitedS": 0.0212,
+   "frame": 684,
+   "frameAfter": 686,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.098,
+   "tEnd": 20.122,
+   "waitedS": 0.0241,
+   "frame": 686,
+   "frameAfter": 688,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.149,
+   "tEnd": 20.172,
+   "waitedS": 0.0231,
+   "frame": 688,
+   "frameAfter": 690,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.196,
+   "tEnd": 20.22,
+   "waitedS": 0.0239,
+   "frame": 690,
+   "frameAfter": 692,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.242,
+   "tEnd": 20.266,
+   "waitedS": 0.0244,
+   "frame": 692,
+   "frameAfter": 694,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.289,
+   "tEnd": 20.312,
+   "waitedS": 0.023,
+   "frame": 694,
+   "frameAfter": 696,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.335,
+   "tEnd": 20.358,
+   "waitedS": 0.0234,
+   "frame": 696,
+   "frameAfter": 698,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.381,
+   "tEnd": 20.406,
+   "waitedS": 0.0257,
+   "frame": 698,
+   "frameAfter": 700,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.43,
+   "tEnd": 20.452,
+   "waitedS": 0.0222,
+   "frame": 700,
+   "frameAfter": 702,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.474,
+   "tEnd": 20.493,
+   "waitedS": 0.0188,
+   "frame": 702,
+   "frameAfter": 704,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.515,
+   "tEnd": 20.537,
+   "waitedS": 0.022,
+   "frame": 704,
+   "frameAfter": 706,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.56,
+   "tEnd": 20.583,
+   "waitedS": 0.023,
+   "frame": 706,
+   "frameAfter": 708,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.606,
+   "tEnd": 20.63,
+   "waitedS": 0.0244,
+   "frame": 708,
+   "frameAfter": 710,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.653,
+   "tEnd": 20.675,
+   "waitedS": 0.0222,
+   "frame": 710,
+   "frameAfter": 712,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.7,
+   "tEnd": 20.723,
+   "waitedS": 0.0228,
+   "frame": 712,
+   "frameAfter": 714,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.746,
+   "tEnd": 20.77,
+   "waitedS": 0.0236,
+   "frame": 714,
+   "frameAfter": 716,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.795,
+   "tEnd": 20.817,
+   "waitedS": 0.0224,
+   "frame": 716,
+   "frameAfter": 718,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.839,
+   "tEnd": 20.862,
+   "waitedS": 0.0223,
+   "frame": 718,
+   "frameAfter": 720,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.885,
+   "tEnd": 20.907,
+   "waitedS": 0.0225,
+   "frame": 720,
+   "frameAfter": 722,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.93,
+   "tEnd": 20.955,
+   "waitedS": 0.0246,
+   "frame": 722,
+   "frameAfter": 724,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 20.98,
+   "tEnd": 21.007,
+   "waitedS": 0.0269,
+   "frame": 724,
+   "frameAfter": 726,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.03,
+   "tEnd": 21.053,
+   "waitedS": 0.023,
+   "frame": 726,
+   "frameAfter": 728,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.078,
+   "tEnd": 21.103,
+   "waitedS": 0.0252,
+   "frame": 728,
+   "frameAfter": 730,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.125,
+   "tEnd": 21.15,
+   "waitedS": 0.0251,
+   "frame": 730,
+   "frameAfter": 732,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.173,
+   "tEnd": 21.196,
+   "waitedS": 0.0235,
+   "frame": 732,
+   "frameAfter": 734,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.22,
+   "tEnd": 21.244,
+   "waitedS": 0.0239,
+   "frame": 734,
+   "frameAfter": 736,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.266,
+   "tEnd": 21.29,
+   "waitedS": 0.0245,
+   "frame": 736,
+   "frameAfter": 738,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.313,
+   "tEnd": 21.333,
+   "waitedS": 0.0206,
+   "frame": 738,
+   "frameAfter": 740,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.356,
+   "tEnd": 21.376,
+   "waitedS": 0.0202,
+   "frame": 740,
+   "frameAfter": 742,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.399,
+   "tEnd": 21.419,
+   "waitedS": 0.0197,
+   "frame": 742,
+   "frameAfter": 744,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 21.842,
+   "tEnd": 22.079,
+   "waitedS": 0.2368,
+   "frame": 744,
+   "frameAfter": 768,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "down"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 21.884,
+   "frame": 748,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "down"
+   ]
+  },
+  {
+   "t": 22.079,
+   "type": "check",
+   "ok": true,
+   "frame": 768,
+   "what": "Depois deste toque o jogo está no mesmo quadro que na primeira execução (264 quadros desde o início da execução; na primeira: 264)",
+   "whatEn": "After this input the game is at the same frame as in the first run (264 frames since the start of the run; first run: 264)",
+   "whatEs": "Después de esta entrada el juego está en el mismo cuadro que en la primera ejecución (264 cuadros desde el inicio de la ejecución; en la primera: 264)"
+  },
+  {
+   "t": 22.481,
+   "tEnd": 22.504,
+   "waitedS": 0.023,
+   "frame": 768,
+   "frameAfter": 770,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.527,
+   "tEnd": 22.55,
+   "waitedS": 0.0233,
+   "frame": 770,
+   "frameAfter": 772,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.573,
+   "tEnd": 22.595,
+   "waitedS": 0.0219,
+   "frame": 772,
+   "frameAfter": 774,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.619,
+   "tEnd": 22.649,
+   "waitedS": 0.0297,
+   "frame": 774,
+   "frameAfter": 776,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.672,
+   "tEnd": 22.696,
+   "waitedS": 0.0244,
+   "frame": 776,
+   "frameAfter": 778,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.719,
+   "tEnd": 22.741,
+   "waitedS": 0.0225,
+   "frame": 778,
+   "frameAfter": 780,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.765,
+   "tEnd": 22.79,
+   "waitedS": 0.0246,
+   "frame": 780,
+   "frameAfter": 782,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.814,
+   "tEnd": 22.837,
+   "waitedS": 0.0234,
+   "frame": 782,
+   "frameAfter": 784,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.86,
+   "tEnd": 22.886,
+   "waitedS": 0.0257,
+   "frame": 784,
+   "frameAfter": 786,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.911,
+   "tEnd": 22.936,
+   "waitedS": 0.0253,
+   "frame": 786,
+   "frameAfter": 788,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 22.96,
+   "tEnd": 22.988,
+   "waitedS": 0.0287,
+   "frame": 788,
+   "frameAfter": 790,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.011,
+   "tEnd": 23.032,
+   "waitedS": 0.0209,
+   "frame": 790,
+   "frameAfter": 792,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.054,
+   "tEnd": 23.079,
+   "waitedS": 0.0251,
+   "frame": 792,
+   "frameAfter": 794,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.103,
+   "tEnd": 23.126,
+   "waitedS": 0.0232,
+   "frame": 794,
+   "frameAfter": 796,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.15,
+   "tEnd": 23.171,
+   "waitedS": 0.0213,
+   "frame": 796,
+   "frameAfter": 798,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 23.597,
+   "tEnd": 23.838,
+   "waitedS": 0.2409,
+   "frame": 798,
+   "frameAfter": 822,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "down"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 23.64,
+   "frame": 802,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "down"
+   ]
+  },
+  {
+   "t": 23.838,
+   "type": "check",
+   "ok": true,
+   "frame": 822,
+   "what": "Depois deste toque o jogo está no mesmo quadro que na primeira execução (318 quadros desde o início da execução; na primeira: 318)",
+   "whatEn": "After this input the game is at the same frame as in the first run (318 frames since the start of the run; first run: 318)",
+   "whatEs": "Después de esta entrada el juego está en el mismo cuadro que en la primera ejecución (318 cuadros desde el inicio de la ejecución; en la primera: 318)"
+  },
+  {
+   "t": 24.241,
+   "tEnd": 24.483,
+   "waitedS": 0.2416,
+   "frame": 822,
+   "frameAfter": 846,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "up"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 24.288,
+   "frame": 826,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "up"
+   ]
+  },
+  {
+   "t": 24.483,
+   "type": "check",
+   "ok": true,
+   "frame": 846,
+   "what": "Depois deste toque o jogo está no mesmo quadro que na primeira execução (342 quadros desde o início da execução; na primeira: 342)",
+   "whatEn": "After this input the game is at the same frame as in the first run (342 frames since the start of the run; first run: 342)",
+   "whatEs": "Después de esta entrada el juego está en el mismo cuadro que en la primera ejecución (342 cuadros desde el inicio de la ejecución; en la primera: 342)"
+  },
+  {
+   "t": 24.885,
+   "tEnd": 25.128,
+   "waitedS": 0.2429,
+   "frame": 846,
+   "frameAfter": 870,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "up"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 24.93,
+   "frame": 850,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "up"
+   ]
+  },
+  {
+   "t": 25.128,
+   "type": "check",
+   "ok": true,
+   "frame": 870,
+   "what": "Depois deste toque o jogo está no mesmo quadro que na primeira execução (366 quadros desde o início da execução; na primeira: 366)",
+   "whatEn": "After this input the game is at the same frame as in the first run (366 frames since the start of the run; first run: 366)",
+   "whatEs": "Después de esta entrada el juego está en el mismo cuadro que en la primera ejecución (366 cuadros desde el inicio de la ejecución; en la primera: 366)"
+  },
+  {
+   "t": 25.531,
+   "tEnd": 25.715,
+   "waitedS": 0.1839,
+   "frame": 870,
+   "frameAfter": 894,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "a"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 25.57,
+   "frame": 874,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "a"
+   ]
+  },
+  {
+   "t": 25.715,
+   "type": "check",
+   "ok": true,
+   "frame": 894,
+   "what": "Depois deste toque o jogo está no mesmo quadro que na primeira execução (390 quadros desde o início da execução; na primeira: 390)",
+   "whatEn": "After this input the game is at the same frame as in the first run (390 frames since the start of the run; first run: 390)",
+   "whatEs": "Después de esta entrada el juego está en el mismo cuadro que en la primera ejecución (390 cuadros desde el inicio de la ejecución; en la primera: 390)"
+  },
+  {
+   "t": 26.117,
+   "tEnd": 26.136,
+   "waitedS": 0.0189,
+   "frame": 894,
+   "frameAfter": 896,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.159,
+   "tEnd": 26.178,
+   "waitedS": 0.019,
+   "frame": 896,
+   "frameAfter": 898,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.202,
+   "tEnd": 26.219,
+   "waitedS": 0.0178,
+   "frame": 898,
+   "frameAfter": 900,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.242,
+   "tEnd": 26.258,
+   "waitedS": 0.0163,
+   "frame": 900,
+   "frameAfter": 902,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.28,
+   "tEnd": 26.297,
+   "waitedS": 0.0164,
+   "frame": 902,
+   "frameAfter": 904,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.319,
+   "tEnd": 26.335,
+   "waitedS": 0.0154,
+   "frame": 904,
+   "frameAfter": 906,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.357,
+   "tEnd": 26.372,
+   "waitedS": 0.0149,
+   "frame": 906,
+   "frameAfter": 908,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.394,
+   "tEnd": 26.41,
+   "waitedS": 0.0153,
+   "frame": 908,
+   "frameAfter": 910,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.432,
+   "tEnd": 26.447,
+   "waitedS": 0.0153,
+   "frame": 910,
+   "frameAfter": 912,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.469,
+   "tEnd": 26.485,
+   "waitedS": 0.0164,
+   "frame": 912,
+   "frameAfter": 914,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.507,
+   "tEnd": 26.522,
+   "waitedS": 0.0151,
+   "frame": 914,
+   "frameAfter": 916,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.544,
+   "tEnd": 26.563,
+   "waitedS": 0.0189,
+   "frame": 916,
+   "frameAfter": 918,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.585,
+   "tEnd": 26.6,
+   "waitedS": 0.0154,
+   "frame": 918,
+   "frameAfter": 920,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.623,
+   "tEnd": 26.639,
+   "waitedS": 0.0165,
+   "frame": 920,
+   "frameAfter": 922,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 26.662,
+   "tEnd": 26.677,
+   "waitedS": 0.0155,
+   "frame": 922,
+   "frameAfter": 924,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 27.1,
+   "tEnd": 27.414,
+   "waitedS": 0.3144,
+   "frame": 924,
+   "frameAfter": 948,
+   "type": "input",
+   "action": "press",
+   "buttons": [
+    "a"
+   ],
+   "frames": 4
+  },
+  {
+   "t": 27.151,
+   "frame": 928,
+   "type": "input",
+   "action": "release",
+   "buttons": [
+    "a"
+   ]
+  },
+  {
+   "t": 27.414,
+   "type": "check",
+   "ok": true,
+   "frame": 948,
+   "what": "Depois deste toque o jogo está no mesmo quadro que na primeira execução (444 quadros desde o início da execução; na primeira: 444)",
+   "whatEn": "After this input the game is at the same frame as in the first run (444 frames since the start of the run; first run: 444)",
+   "whatEs": "Después de esta entrada el juego está en el mismo cuadro que en la primera ejecución (444 cuadros desde el inicio de la ejecución; en la primera: 444)"
+  },
+  {
+   "t": 27.817,
+   "tEnd": 27.85,
+   "waitedS": 0.0331,
+   "frame": 948,
+   "frameAfter": 950,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 27.873,
+   "tEnd": 27.895,
+   "waitedS": 0.0222,
+   "frame": 950,
+   "frameAfter": 952,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 27.92,
+   "tEnd": 27.948,
+   "waitedS": 0.0279,
+   "frame": 952,
+   "frameAfter": 954,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 27.971,
+   "tEnd": 28.007,
+   "waitedS": 0.036,
+   "frame": 954,
+   "frameAfter": 956,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.031,
+   "tEnd": 28.06,
+   "waitedS": 0.0289,
+   "frame": 956,
+   "frameAfter": 958,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.084,
+   "tEnd": 28.091,
+   "waitedS": 0.0071,
+   "frame": 958,
+   "frameAfter": 960,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.114,
+   "tEnd": 28.121,
+   "waitedS": 0.0067,
+   "frame": 960,
+   "frameAfter": 962,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.144,
+   "tEnd": 28.152,
+   "waitedS": 0.0083,
+   "frame": 962,
+   "frameAfter": 964,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.177,
+   "tEnd": 28.184,
+   "waitedS": 0.0076,
+   "frame": 964,
+   "frameAfter": 966,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.208,
+   "tEnd": 28.215,
+   "waitedS": 0.0069,
+   "frame": 966,
+   "frameAfter": 968,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.238,
+   "tEnd": 28.246,
+   "waitedS": 0.0083,
+   "frame": 968,
+   "frameAfter": 970,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.27,
+   "tEnd": 28.279,
+   "waitedS": 0.0088,
+   "frame": 970,
+   "frameAfter": 972,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.303,
+   "tEnd": 28.311,
+   "waitedS": 0.0076,
+   "frame": 972,
+   "frameAfter": 974,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.334,
+   "tEnd": 28.342,
+   "waitedS": 0.0076,
+   "frame": 974,
+   "frameAfter": 976,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.366,
+   "tEnd": 28.373,
+   "waitedS": 0.0069,
+   "frame": 976,
+   "frameAfter": 978,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.398,
+   "tEnd": 28.406,
+   "waitedS": 0.0075,
+   "frame": 978,
+   "frameAfter": 980,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.43,
+   "tEnd": 28.436,
+   "waitedS": 0.0068,
+   "frame": 980,
+   "frameAfter": 982,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.46,
+   "tEnd": 28.467,
+   "waitedS": 0.007,
+   "frame": 982,
+   "frameAfter": 984,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.49,
+   "tEnd": 28.498,
+   "waitedS": 0.0075,
+   "frame": 984,
+   "frameAfter": 986,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.521,
+   "tEnd": 28.525,
+   "waitedS": 0.0045,
+   "frame": 986,
+   "frameAfter": 988,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.547,
+   "tEnd": 28.552,
+   "waitedS": 0.0045,
+   "frame": 988,
+   "frameAfter": 990,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.575,
+   "tEnd": 28.585,
+   "waitedS": 0.0097,
+   "frame": 990,
+   "frameAfter": 992,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.609,
+   "tEnd": 28.617,
+   "waitedS": 0.0075,
+   "frame": 992,
+   "frameAfter": 994,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.64,
+   "tEnd": 28.649,
+   "waitedS": 0.0092,
+   "frame": 994,
+   "frameAfter": 996,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.672,
+   "tEnd": 28.681,
+   "waitedS": 0.009,
+   "frame": 996,
+   "frameAfter": 998,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.706,
+   "tEnd": 28.715,
+   "waitedS": 0.0087,
+   "frame": 998,
+   "frameAfter": 1000,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.738,
+   "tEnd": 28.745,
+   "waitedS": 0.0074,
+   "frame": 1000,
+   "frameAfter": 1002,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.769,
+   "tEnd": 28.779,
+   "waitedS": 0.01,
+   "frame": 1002,
+   "frameAfter": 1004,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.803,
+   "tEnd": 28.809,
+   "waitedS": 0.0064,
+   "frame": 1004,
+   "frameAfter": 1006,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.832,
+   "tEnd": 28.838,
+   "waitedS": 0.0061,
+   "frame": 1006,
+   "frameAfter": 1008,
+   "type": "step",
+   "frames": 2,
+   "buttons": []
+  },
+  {
+   "t": 28.838,
+   "tEnd": 30.263,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 28.838,
+   "type": "check",
+   "ok": true,
+   "what": "Nesta execução, cada um dos 180 avanços pedidos andou exatamente o número de quadros pedido e deixou o jogo congelado (180 de 180)",
+   "whatEn": "In this run, each of the 180 requested advances moved exactly the requested number of frames and left the game frozen (180 of 180)",
+   "whatEs": "En esta ejecución, cada uno de los 180 avances pedidos avanzó exactamente el número de cuadros pedido y dejó el juego congelado (180 de 180)"
+  },
+  {
+   "t": 28.838,
+   "type": "check",
+   "ok": true,
+   "what": "As duas execuções avançaram o mesmo número de quadros (504 e 504)",
+   "whatEn": "Both runs advanced the same number of frames (504 and 504)",
+   "whatEs": "Las dos ejecuciones avanzaron el mismo número de cuadros (504 y 504)"
+  }
+ ]
 }
