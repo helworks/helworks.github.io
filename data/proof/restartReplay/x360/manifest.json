@@ -1,0 +1,377 @@
+{
+ "feature": "restartReplay",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T21:58:11.566Z",
+ "timelineSource": "recording",
+ "timeline": "timeline.json",
+ "clipZero": {
+  "utc": "2026-12-08T21:58:11.566Z",
+  "method": "host-clock capture time of the first recorded frame kept by the trim (ffmpeg x11grab -use_wallclock_as_timestamps 1 -copyts; read back with framemd5 -copyts); all clip times = host time - this instant"
+ },
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 123.687,
+   "state": "record run"
+  },
+  {
+   "t0": 123.687,
+   "t1": 125.247,
+   "state": "restart (emulator closed, new process)"
+  },
+  {
+   "t0": 125.247,
+   "t1": 247.495,
+   "state": "replay run"
+  }
+ ],
+ "script": [
+  [
+   "step",
+   30
+  ],
+  [
+   "step",
+   30
+  ],
+  [
+   "tap",
+   [
+    "down"
+   ],
+   8,
+   12
+  ],
+  [
+   "tap",
+   [
+    "down"
+   ],
+   8,
+   12
+  ],
+  [
+   "tap",
+   [
+    "up"
+   ],
+   8,
+   12
+  ],
+  [
+   "step",
+   12
+  ]
+ ],
+ "runs": [
+  {
+   "tag": "record",
+   "launchId": "launch-01m9btm20cfk4zw859d3ez8ywt",
+   "pid": 16,
+   "launchRequestUtc": "2026-12-08T21:58:10.441Z",
+   "launchAckUtc": "2026-12-08T21:58:11.233Z",
+   "startFrame": 0,
+   "items": [
+    {
+     "t": 84.25,
+     "tSent": 0.994,
+     "item": [
+      "step",
+      30
+     ],
+     "guestFrameBefore": 0,
+     "guestFrameAfter": 30,
+     "requestUtc": "2026-12-08T21:58:12.561Z",
+     "ackUtc": "2026-12-08T21:59:35.817Z"
+    },
+    {
+     "t": 95.28,
+     "tSent": 84.422,
+     "item": [
+      "step",
+      30
+     ],
+     "guestFrameBefore": 30,
+     "guestFrameAfter": 60,
+     "requestUtc": "2026-12-08T21:59:35.989Z",
+     "ackUtc": "2026-12-08T21:59:46.847Z"
+    },
+    {
+     "t": 102.797,
+     "tSent": 95.447,
+     "item": [
+      "tap",
+      [
+       "down"
+      ],
+      8,
+      12
+     ],
+     "guestFrameBefore": 60,
+     "guestFrameAfter": 80,
+     "requestUtc": "2026-12-08T21:59:47.014Z",
+     "ackUtc": "2026-12-08T21:59:54.364Z"
+    },
+    {
+     "t": 110.365,
+     "tSent": 102.967,
+     "item": [
+      "tap",
+      [
+       "down"
+      ],
+      8,
+      12
+     ],
+     "guestFrameBefore": 80,
+     "guestFrameAfter": 100,
+     "requestUtc": "2026-12-08T21:59:54.534Z",
+     "ackUtc": "2026-12-08T22:00:01.932Z"
+    },
+    {
+     "t": 117.833,
+     "tSent": 110.532,
+     "item": [
+      "tap",
+      [
+       "up"
+      ],
+      8,
+      12
+     ],
+     "guestFrameBefore": 100,
+     "guestFrameAfter": 120,
+     "requestUtc": "2026-12-08T22:00:02.099Z",
+     "ackUtc": "2026-12-08T22:00:09.400Z"
+    },
+    {
+     "t": 122.252,
+     "tSent": 118.0,
+     "item": [
+      "step",
+      12
+     ],
+     "guestFrameBefore": 120,
+     "guestFrameAfter": 132,
+     "requestUtc": "2026-12-08T22:00:09.567Z",
+     "ackUtc": "2026-12-08T22:00:13.819Z"
+    }
+   ],
+   "stopRequestUtc": "2026-12-08T22:00:14.988Z",
+   "stopUtc": "2026-12-08T22:00:15.254Z"
+  },
+  {
+   "tag": "replay",
+   "launchId": "launch-01m9btqwkzfrxeqzaj30rz1kkp",
+   "pid": 75,
+   "launchRequestUtc": "2026-12-08T22:00:16.254Z",
+   "launchAckUtc": "2026-12-08T22:00:16.793Z",
+   "startFrame": 0,
+   "items": [
+    {
+     "t": 208.259,
+     "tSent": 125.247,
+     "item": [
+      "step",
+      30
+     ],
+     "guestFrameBefore": 0,
+     "guestFrameAfter": 30,
+     "requestUtc": "2026-12-08T22:00:16.814Z",
+     "ackUtc": "2026-12-08T22:01:39.826Z"
+    },
+    {
+     "t": 219.282,
+     "tSent": 208.425,
+     "item": [
+      "step",
+      30
+     ],
+     "guestFrameBefore": 30,
+     "guestFrameAfter": 60,
+     "requestUtc": "2026-12-08T22:01:39.992Z",
+     "ackUtc": "2026-12-08T22:01:50.849Z"
+    },
+    {
+     "t": 226.662,
+     "tSent": 219.449,
+     "item": [
+      "tap",
+      [
+       "down"
+      ],
+      8,
+      12
+     ],
+     "guestFrameBefore": 60,
+     "guestFrameAfter": 80,
+     "requestUtc": "2026-12-08T22:01:51.016Z",
+     "ackUtc": "2026-12-08T22:01:58.229Z"
+    },
+    {
+     "t": 234.03,
+     "tSent": 226.828,
+     "item": [
+      "tap",
+      [
+       "down"
+      ],
+      8,
+      12
+     ],
+     "guestFrameBefore": 80,
+     "guestFrameAfter": 100,
+     "requestUtc": "2026-12-08T22:01:58.395Z",
+     "ackUtc": "2026-12-08T22:02:05.597Z"
+    },
+    {
+     "t": 241.532,
+     "tSent": 234.197,
+     "item": [
+      "tap",
+      [
+       "up"
+      ],
+      8,
+      12
+     ],
+     "guestFrameBefore": 100,
+     "guestFrameAfter": 120,
+     "requestUtc": "2026-12-08T22:02:05.764Z",
+     "ackUtc": "2026-12-08T22:02:13.099Z"
+    },
+    {
+     "t": 246.049,
+     "tSent": 241.699,
+     "item": [
+      "step",
+      12
+     ],
+     "guestFrameBefore": 120,
+     "guestFrameAfter": 132,
+     "requestUtc": "2026-12-08T22:02:13.266Z",
+     "ackUtc": "2026-12-08T22:02:17.616Z"
+    }
+   ],
+   "stopRequestUtc": "2026-12-08T22:02:18.787Z",
+   "stopUtc": "2026-12-08T22:02:19.062Z"
+  }
+ ],
+ "caption": "Uma gravação contínua da tela: o Xenia parte congelado do início do Demo Disc e uma sequência de entradas roda pelo emucap: dois steps de 30 quadros (o primeiro leva cerca de 83 s porque o Xenia inicia o jogo durante ele, com a janela preta), depois Baixo, Baixo e Cima no menu principal (o destaque vai de Rendering para Physics, Games e volta para Physics) e um último step de 12 quadros. Aos 123,7 s o emulador é fechado; um processo novo do Xenia abre no mesmo lugar e aos 125,2 s repete a mesma sequência. As 6 imagens mostradas com o jogo congelado depois de cada passo são as mesmas, na mesma ordem, nas duas metades, e a imagem final é a mesma. O Xenia em modo determinístico roda bem abaixo da velocidade real nesta máquina; o fundo do menu só se mexe enquanto um passo roda.",
+ "captionEn": "One continuous recording of the display: Xenia starts frozen at the very beginning of the Demo Disc and an input sequence runs through emucap: two steps of 30 frames (the first takes about 83 s because Xenia starts the game during it, with the window black), then Down, Down and Up in the main menu (the highlight goes from Rendering to Physics, Games and back to Physics) and a last step of 12 frames. At 123.7 s the emulator is closed; a new Xenia process opens in the same place and at 125.2 s repeats the same sequence. The 6 pictures shown while frozen after each item are the same, in the same order, in both halves, and the final picture is the same. Xenia in deterministic mode runs far below real-time speed on this host; the menu background only moves while a step runs.",
+ "captionEs": "Una grabación continua de la pantalla: Xenia arranca congelado al inicio del Demo Disc y una secuencia de entradas corre vía emucap: dos steps de 30 cuadros (el primero tarda unos 83 s porque Xenia inicia el juego durante él, con la ventana negra), luego Abajo, Abajo y Arriba en el menú principal (el resaltado va de Rendering a Physics, Games y vuelve a Physics) y un último step de 12 cuadros. A los 123,7 s se cierra el emulador; un proceso nuevo de Xenia se abre en el mismo lugar y a los 125,2 s repite la misma secuencia. Las 6 imágenes mostradas con el juego congelado después de cada paso son las mismas, en el mismo orden, en las dos mitades, y la imagen final es la misma. Xenia en modo determinista corre muy por debajo de la velocidad real en esta máquina; el fondo del menú solo se mueve mientras corre un paso.",
+ "videoReplayCheck": {
+  "frozenPicturesCompared": 6,
+  "distinctImagesSeenRecord": 133,
+  "distinctImagesSeenReplay": 134,
+  "sameImagesSameOrder": true,
+  "sameFinalPicture": true,
+  "sameWindowGeometry": true,
+  "frameCountersAfterEachScriptItemEqual": true,
+  "distinctFrozenPictures": 6,
+  "perItemPictureEqual": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "method": "framemd5 of one continuous lossless x11grab recording of the display region of the emulator window; for every script item the picture held while frozen after its acknowledgement is taken, and the two halves' lists are compared in order (images shown while a multi-frame step renders are sampled by the capture and are not compared)"
+ },
+ "capture": {
+  "method": "one continuous ffmpeg x11grab (60 fps request) of the display region of the emulator window on a private Xvfb display across the restart; lossless intermediate",
+  "window": {
+   "client": "0x400004 \"Xenia-canary (detached@44e17ac on Oct 27 2026)\": (\"xenia_canary\" \"Xenia_canary\")  1280x745+1+22  +320+236",
+   "frame": "0x200175 (has no name): ()  1282x772+319+214  +319+214",
+   "decorated": true,
+   "x": 319,
+   "y": 214,
+   "w": 1282,
+   "h": 772,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 1280,
+    "h": 745
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "x360",
+ "adapter": "xenia (emucap, Xenia Canary deterministic mode, controlled start)",
+ "emulatorSha256": "d778b3bc83367251ddc5f7e8040885aac5c780b94f5ae96cb587afb25f4cc5b3",
+ "discSha256": "e63b390111bd44cbecf702938ffb3cedcfd9611fdb0fc5b824114d7695e302a4",
+ "notes": [
+  "Same binaries, disc and mode as the x360 Replay qualification: xenia_canary d778b3bc..., emucap-xenia-host 7a639181..., emucap-mcp ec5413a7... (proof-binaries), EMUCAP_XENIA_DETERMINISTIC=1, start_frozen, container emucap-new-build:v2; Xenia window with openbox decorations on a private Xvfb display, Vulkan on the container's software rasterizer.",
+  "The input script differs from the qualification's (there: A twice in the menu, Up in the cube scene); this one stays in the main menu (steps 30, 30, then Down, Down, Up each held 8 frames + 12 frames after, then 12 frames) so that each half lasts about 2 minutes and the clip fits the size limit.",
+  "Inside the recorded window only launch, status, step, tap and stop calls were made; no screenshot and no memory read. Restart = stop + a fresh managed launch (new Xenia process).",
+  "Recorded 2026-12-08 for the first time for this column (the qualification shipped without a clip); timeline.json is written from this run's own logs (every request with send and acknowledgement time)."
+ ],
+ "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-replay-20261207\\x360\\receipt.json",
+ "scene": "boot and main menu (highlight moved Down, Down, Up)",
+ "clipSha256": "a7303d9d1d082d4ee3522fa2bcc34567c5675a68f81bab63ed56545c2ec86bb1",
+ "clipH264Sha256": "8a048775aa99fe528467bc0bbd61449fb1e9a3f8b76f0b184e39c581ffc3912f",
+ "bytes": 1934476,
+ "fallbackBytes": 1803797,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "14868"
+    }
+   ],
+   "format": {
+    "duration": "247.800000",
+    "size": "1934476"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "14868"
+    }
+   ],
+   "format": {
+    "duration": "247.800000",
+    "size": "1803797"
+   }
+  },
+  "filter": "trim=start=0.244333:end=248.045333,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     46,
+     2097469
+    ],
+    [
+     48,
+     1934476
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     44,
+     1803797
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,524 @@
+{
+ "feature": "saveLoad",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T22:08:35.250Z",
+ "timelineSource": "recording",
+ "timeline": "timeline.json",
+ "clipZero": {
+  "utc": "2026-12-08T22:08:35.250Z",
+  "method": "host-clock capture time of the first recorded frame kept by the trim (ffmpeg x11grab -use_wallclock_as_timestamps 1 -copyts; read back with framemd5 -copyts); all clip times = host time - this instant"
+ },
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.915,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.915,
+   "t1": 2.792,
+   "state": "saved"
+  },
+  {
+   "t0": 2.792,
+   "t1": 7.084,
+   "state": "running"
+  },
+  {
+   "t0": 7.084,
+   "t1": 103.615,
+   "state": "frozen"
+  },
+  {
+   "t0": 103.615,
+   "t1": 105.098,
+   "state": "loaded"
+  },
+  {
+   "t0": 105.098,
+   "t1": 109.405,
+   "state": "running"
+  },
+  {
+   "t0": 109.405,
+   "t1": 110.514,
+   "state": "frozen"
+  }
+ ],
+ "actions": [
+  {
+   "t": 1.915,
+   "tSent": 1.661,
+   "action": "save_state",
+   "requestUtc": "2026-12-08T22:08:36.911Z",
+   "ackUtc": "2026-12-08T22:08:37.165Z",
+   "guestFrameBefore": 61,
+   "guestFrameAfter": 61,
+   "stateFileSha256": "73252573d6b4bcf7bbd6e224b2400bfe179c1c35b41b216b8251a4a4e52f7789",
+   "stateFileBytes": 54,
+   "reply": {
+    "bytes": 54,
+    "frame": 61,
+    "sha256": "73252573d6b4bcf7bbd6e224b2400bfe179c1c35b41b216b8251a4a4e52f7789",
+    "status": "completed"
+   }
+  },
+  {
+   "t": 2.792,
+   "tSent": 2.765,
+   "action": "resume",
+   "requestUtc": "2026-12-08T22:08:38.015Z",
+   "ackUtc": "2026-12-08T22:08:38.042Z",
+   "guestFrameBefore": 61,
+   "guestFrameAfter": 61,
+   "reply": {
+    "frame": 61,
+    "status": "completed"
+   }
+  },
+  {
+   "t": 7.084,
+   "tSent": 6.983,
+   "action": "pause",
+   "requestUtc": "2026-12-08T22:08:42.233Z",
+   "ackUtc": "2026-12-08T22:08:42.334Z",
+   "guestFrameBefore": 72,
+   "guestFrameAfter": 73,
+   "reply": {
+    "frame": 73,
+    "status": "completed"
+   }
+  },
+  {
+   "t": 103.615,
+   "tSent": 8.188,
+   "action": "load_state",
+   "requestUtc": "2026-12-08T22:08:43.438Z",
+   "ackUtc": "2026-12-08T22:10:18.865Z",
+   "guestFrameBefore": 73,
+   "guestFrameAfter": 61,
+   "stateFileSha256": "73252573d6b4bcf7bbd6e224b2400bfe179c1c35b41b216b8251a4a4e52f7789",
+   "stateFileBytes": 54,
+   "reply": {
+    "frame": 61,
+    "frame_before": 73,
+    "sha256": "73252573d6b4bcf7bbd6e224b2400bfe179c1c35b41b216b8251a4a4e52f7789",
+    "status": "completed"
+   }
+  },
+  {
+   "t": 105.098,
+   "tSent": 105.074,
+   "action": "resume",
+   "requestUtc": "2026-12-08T22:10:20.324Z",
+   "ackUtc": "2026-12-08T22:10:20.348Z",
+   "guestFrameBefore": 61,
+   "guestFrameAfter": 61,
+   "reply": {
+    "frame": 61,
+    "status": "completed"
+   }
+  },
+  {
+   "t": 109.405,
+   "tSent": 109.309,
+   "action": "pause",
+   "requestUtc": "2026-12-08T22:10:24.559Z",
+   "ackUtc": "2026-12-08T22:10:24.655Z",
+   "guestFrameBefore": 72,
+   "guestFrameAfter": 73,
+   "reply": {
+    "frame": 73,
+    "status": "completed"
+   }
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.307,
+   "guestFrame": 61
+  },
+  {
+   "t": 0.579,
+   "guestFrame": 61
+  },
+  {
+   "t": 0.847,
+   "guestFrame": 61
+  },
+  {
+   "t": 1.116,
+   "guestFrame": 61
+  },
+  {
+   "t": 1.385,
+   "guestFrame": 61
+  },
+  {
+   "t": 1.788,
+   "guestFrame": 61
+  },
+  {
+   "t": 1.944,
+   "guestFrame": 61
+  },
+  {
+   "t": 2.216,
+   "guestFrame": 61
+  },
+  {
+   "t": 2.485,
+   "guestFrame": 61
+  },
+  {
+   "t": 2.779,
+   "guestFrame": 61
+  },
+  {
+   "t": 2.817,
+   "guestFrame": 61
+  },
+  {
+   "t": 3.034,
+   "guestFrame": 61
+  },
+  {
+   "t": 3.252,
+   "guestFrame": 62
+  },
+  {
+   "t": 3.474,
+   "guestFrame": 62
+  },
+  {
+   "t": 3.695,
+   "guestFrame": 63
+  },
+  {
+   "t": 3.913,
+   "guestFrame": 64
+  },
+  {
+   "t": 4.133,
+   "guestFrame": 64
+  },
+  {
+   "t": 4.353,
+   "guestFrame": 65
+  },
+  {
+   "t": 4.572,
+   "guestFrame": 65
+  },
+  {
+   "t": 4.793,
+   "guestFrame": 66
+  },
+  {
+   "t": 5.013,
+   "guestFrame": 67
+  },
+  {
+   "t": 5.231,
+   "guestFrame": 67
+  },
+  {
+   "t": 5.448,
+   "guestFrame": 68
+  },
+  {
+   "t": 5.667,
+   "guestFrame": 68
+  },
+  {
+   "t": 5.886,
+   "guestFrame": 69
+  },
+  {
+   "t": 6.104,
+   "guestFrame": 70
+  },
+  {
+   "t": 6.322,
+   "guestFrame": 70
+  },
+  {
+   "t": 6.539,
+   "guestFrame": 71
+  },
+  {
+   "t": 6.757,
+   "guestFrame": 72
+  },
+  {
+   "t": 7.034,
+   "guestFrame": 73
+  },
+  {
+   "t": 7.109,
+   "guestFrame": 73
+  },
+  {
+   "t": 7.376,
+   "guestFrame": 73
+  },
+  {
+   "t": 7.644,
+   "guestFrame": 73
+  },
+  {
+   "t": 7.912,
+   "guestFrame": 73
+  },
+  {
+   "t": 55.901,
+   "guestFrame": 61
+  },
+  {
+   "t": 103.976,
+   "guestFrame": 61
+  },
+  {
+   "t": 104.246,
+   "guestFrame": 61
+  },
+  {
+   "t": 104.518,
+   "guestFrame": 61
+  },
+  {
+   "t": 104.79,
+   "guestFrame": 61
+  },
+  {
+   "t": 105.086,
+   "guestFrame": 61
+  },
+  {
+   "t": 105.124,
+   "guestFrame": 61
+  },
+  {
+   "t": 105.343,
+   "guestFrame": 61
+  },
+  {
+   "t": 105.564,
+   "guestFrame": 62
+  },
+  {
+   "t": 105.789,
+   "guestFrame": 62
+  },
+  {
+   "t": 106.01,
+   "guestFrame": 63
+  },
+  {
+   "t": 106.23,
+   "guestFrame": 64
+  },
+  {
+   "t": 106.451,
+   "guestFrame": 64
+  },
+  {
+   "t": 106.67,
+   "guestFrame": 65
+  },
+  {
+   "t": 106.889,
+   "guestFrame": 66
+  },
+  {
+   "t": 107.109,
+   "guestFrame": 66
+  },
+  {
+   "t": 107.327,
+   "guestFrame": 67
+  },
+  {
+   "t": 107.546,
+   "guestFrame": 67
+  },
+  {
+   "t": 107.764,
+   "guestFrame": 68
+  },
+  {
+   "t": 107.983,
+   "guestFrame": 69
+  },
+  {
+   "t": 108.201,
+   "guestFrame": 69
+  },
+  {
+   "t": 108.419,
+   "guestFrame": 70
+  },
+  {
+   "t": 108.641,
+   "guestFrame": 70
+  },
+  {
+   "t": 108.861,
+   "guestFrame": 71
+  },
+  {
+   "t": 109.081,
+   "guestFrame": 72
+  },
+  {
+   "t": 109.357,
+   "guestFrame": 73
+  },
+  {
+   "t": 109.43,
+   "guestFrame": 73
+  },
+  {
+   "t": 109.7,
+   "guestFrame": 73
+  },
+  {
+   "t": 109.969,
+   "guestFrame": 73
+  },
+  {
+   "t": 110.237,
+   "guestFrame": 73
+  },
+  {
+   "t": 110.505,
+   "guestFrame": 73
+  }
+ ],
+ "framesSource": "guest frame counter read through emucap status during the recording (real samples only)",
+ "caption": "Gravação real e contínua da janela do Xenia rodando o Demo Disc no menu principal, cujo fundo quadriculado se mexe a cada quadro. Aos 1,9 s o emucap salva o estado (save_state) com o jogo congelado no quadro 61; o jogo roda cerca de 4 s (até o quadro 73) e é pausado. O load (load_state) termina aos 103,6 s: no Xbox 360 o load reinicia o Xenia e repete o jogo desde a partida até o quadro salvo, por isso durante cerca de um minuto e meio antes disso a janela fica preta enquanto o Xenia reinicia e depois mostra o jogo rodando de novo até o ponto salvo. Depois do load o jogo está congelado de novo no quadro 61, e uma leitura completa (registradores e o resumo completo do próprio Xenia) é igual à feita no momento do save; ao rodar de novo, o fundo repete o mesmo movimento: das primeiras 11 imagens novas depois do load, 11 também aparecem depois do save, na mesma ordem, a partir do ponto salvo. O Xenia em modo determinístico roda bem abaixo da velocidade real nesta máquina.",
+ "captionEn": "Real continuous recording of the Xenia window running the Demo Disc in the main menu, whose grid background moves every frame. At 1.9 s emucap saves the state (save_state) with the game frozen at frame 61; the game runs for about 4 s (to frame 73) and is paused. The load (load_state) finishes at 103.6 s: on Xbox 360 a load restarts Xenia and replays the game from the very start up to the saved frame, so for about a minute and a half before that the window is black while Xenia restarts and then shows the game running again up to the saved point. After the load the game is frozen at frame 61 again, and a full read (registers and Xenia's own full-state digest) equals the one taken at the save; when it runs again, the background repeats the same motion: of the first 11 new pictures after the load, 11 also appear after the save, in the same order, starting at the saved point. Xenia in deterministic mode runs far below real-time speed on this host.",
+ "captionEs": "Grabación real y continua de la ventana de Xenia ejecutando el Demo Disc en el menú principal, cuyo fondo cuadriculado se mueve en cada cuadro. A los 1,9 s emucap guarda el estado (save_state) con el juego congelado en el cuadro 61; el juego corre unos 4 s (hasta el cuadro 73) y se pausa. La carga (load_state) termina a los 103,6 s: en Xbox 360 la carga reinicia Xenia y repite el juego desde el inicio hasta el cuadro guardado, por eso durante cerca de un minuto y medio antes la ventana queda negra mientras Xenia se reinicia y luego muestra el juego corriendo de nuevo hasta el punto guardado. Después de la carga el juego queda congelado otra vez en el cuadro 61, y una lectura completa (registros y el resumen completo del propio Xenia) es igual a la hecha al guardar; al correr de nuevo, el fondo repite el mismo movimiento: de las primeras 11 imágenes nuevas después de la carga, 11 también aparecen después del guardado, en el mismo orden, desde el punto guardado. Xenia en modo determinista corre muy por debajo de la velocidad real en esta máquina.",
+ "videoSaveLoadCheck": {
+  "imagesComparedAfterSaveAndAfterLoad": 11,
+  "sequenceAfterLoadRepeatsSequenceAfterSave": true,
+  "imagesAfterLoadFoundAfterSave": 11,
+  "foundInSameOrder": true,
+  "firstMatchIndexAfterSave": 1,
+  "identicalPrefixImages": 11,
+  "distinctImagesAfterSave": 11,
+  "distinctImagesAfterLoad": 11,
+  "pictureJumpsBack": true,
+  "frozenIntervalsStable": {
+   "beforeSave": true,
+   "midAfterPause": true,
+   "afterLoadBeforeResume": true,
+   "tail": true
+  },
+  "method": "framemd5 of the lossless x11grab recording, game area crop=1280:744:1:22; consecutive duplicate images collapsed; the picture already on screen at each resume is skipped; of the first N new images after resuming from the loaded state, each is matched to the next occurrence within 6 images in the sequence after the save (the saved-point picture counts as its first image); at least 75% must match in order and the first match must be at the save point (index <= 3); x11grab can miss single images of a free-running display"
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x400004 \"Xenia-canary (detached@44e17ac on Oct 27 2026) | [00000000] <Vulkan - FBO - NOP>\": (\"xenia_canary\" \"Xenia_canary\")  1280x745+1+22  +320+236",
+   "frame": "0x200175 (has no name): ()  1282x772+319+214  +319+214",
+   "decorated": true,
+   "x": 319,
+   "y": 214,
+   "w": 1282,
+   "h": 772,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 1280,
+    "h": 745
+   }
+  },
+  "display": ":3"
+ },
+ "platform": "x360",
+ "adapter": "xenia (emucap, Xenia Canary deterministic mode, controlled start)",
+ "emulatorSha256": "d778b3bc83367251ddc5f7e8040885aac5c780b94f5ae96cb587afb25f4cc5b3",
+ "discSha256": "e63b390111bd44cbecf702938ffb3cedcfd9611fdb0fc5b824114d7695e302a4",
+ "scene": "main menu (animated background)",
+ "notes": [
+  "Same binaries, disc and mode as the x360 Save/load qualification: xenia_canary d778b3bc..., emucap-xenia-host 7a639181..., emucap-mcp ec5413a7... (proof-binaries), EMUCAP_XENIA_DETERMINISTIC=1, start_frozen, container emucap-new-build:v2; Xenia window with openbox decorations on a private Xvfb display, Vulkan on the container's software rasterizer.",
+  "Navigation before the recording (not in the clip): run from the frozen start to frame 60 and pause (frame 61). The clip is in the main menu, not the cube scene: a first recording in the cube scene (save at frame 536) needed a 266 s load replaying ~540 frames of moving pictures and could not be encoded under 2,000,000 bytes even at x265 CRF 46 (2,264,753 bytes), so it was discarded.",
+  "Inside the recorded window only status samples, save_state, resume, pause, load_state and, right after the load, one full read (status, get_state of every CPU target and one witness save_state whose file carries Xenia's EXRPLY2 full-state digest) were made; no screenshot and no memory read. The saved-point read was taken just before the recording started.",
+  "The save file is Xenia's replay log (54 bytes), not a RAM image; the load reply says restored_by: restart.",
+  "Recorded 2026-12-08 for the first time for this column (the qualification shipped without a clip); timeline.json is written from this run's own logs (every request with send and acknowledgement time)."
+ ],
+ "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-saveload-20261207\\x360\\receipt.json",
+ "clipSha256": "b75c7b4ac2d7268b943081d7faf683213635a18c686d5df5a81b738fe12c24a8",
+ "clipH264Sha256": "3ea5052b52613578fff3e79159912ff67a2de6dd4e995d699dabb06ef6dce971",
+ "bytes": 1539768,
+ "fallbackBytes": 1910847,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "6632"
+    }
+   ],
+   "format": {
+    "duration": "110.533333",
+    "size": "1539768"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1196,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "6632"
+    }
+   ],
+   "format": {
+    "duration": "110.533333",
+    "size": "1910847"
+   }
+  },
+  "filter": "trim=start=0.044000:end=110.580667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     28,
+     2112239
+    ],
+    [
+     30,
+     2333287
+    ],
+    [
+     32,
+     2035815
+    ],
+    [
+     34,
+     1539768
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     28,
+     1910847
+    ]
+   ]
+  }
+ }
+}
