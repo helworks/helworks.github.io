@@ -5,270 +5,861 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 59.083,
+    "durationS": 63.283,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T21:13:15.577Z",
+  "recordedUtc": "2026-12-08T19:07:36.847Z",
   "subject": {
     "adapter": "mupen64plus (emucap, angrylion RDP + cxd4 RSP, LLE)",
     "emulatorSha256": "2b7bb59254c31cb9de7c460c2814b0db95e0e6efb71ca59d48b7210eab72fd40",
-    "discSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
-    "scene": "boot and main menu (cursor moved down three times)"
+    "contentName": "helengine_n64.z64",
+    "contentSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
+    "scene": "boot and main menu (cursor moved down three times)",
+    "renderer": "LLE (angrylion RDP + cxd4 RSP)",
+    "emucapServerBuild": "e89eec6-dirty",
+    "emucapMcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae"
   },
   "start": {
-    "frame": null,
-    "state": null
+    "frame": 0,
+    "state": "frozen"
   },
-  "completeness": "partial",
-  "completenessNote": "The launch of the second emulator process has no logged time (only its launchId); it is inside the manifest's \"restart\" segment. Script item times are acknowledgement times (the manifest does not log when each item was sent); the restart is placed at the logged stop time of the first emulator process.",
-  "source": "manifest.json",
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
   "events": [
     {
-      "t": 0,
-      "tEnd": 28.689,
-      "type": "note",
-      "what": "Primeira execução: o roteiro de entradas é tocado",
-      "whatEn": "First run: the input script is played",
-      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+      "t": 0.0,
+      "tEnd": 1.0,
+      "type": "state",
+      "state": "frozen"
     },
     {
-      "t": 3.419,
+      "t": 0.0,
       "frame": null,
+      "type": "note",
+      "what": "Relógio deste registro: o tempo 0 do vídeo é 2026-12-08T19:07:36.847Z (UTC, relógio do computador que gravou; horário de captura do primeiro quadro do vídeo). Todos os tempos abaixo são o horário de envio de cada comando menos esse instante.",
+      "whatEn": "Clock of this log: video time 0 is 2026-12-08T19:07:36.847Z (UTC, clock of the recording computer; capture time of the video's first frame). Every time below is the moment each command was sent minus that instant.",
+      "whatEs": "Reloj de este registro: el tiempo 0 del vídeo es 2026-12-08T19:07:36.847Z (UTC, reloj del ordenador que grabó; hora de captura del primer cuadro del vídeo). Todos los tiempos de abajo son la hora de envío de cada comando menos ese instante."
+    },
+    {
+      "t": 1.0,
+      "tEnd": 4.89,
+      "waitedS": 3.89,
+      "frame": 0,
       "frameAfter": 120,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 7.29,
-      "frame": null,
+      "t": 4.89,
+      "tEnd": 5.046,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 4.89,
+      "tEnd": 4.896,
+      "waitedS": 0.006,
+      "frame": 120,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 120 (esperado 120)",
+      "whatEn": "State read after the step: frozen at frame 120 (expected 120)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 120 (esperado 120)"
+    },
+    {
+      "t": 5.046,
+      "tEnd": 9.02,
+      "waitedS": 3.974,
+      "frame": 120,
       "frameAfter": 240,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 11.245,
-      "frame": null,
+      "t": 9.02,
+      "tEnd": 9.179,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 9.02,
+      "tEnd": 9.029,
+      "waitedS": 0.009,
+      "frame": 240,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 240 (esperado 240)",
+      "whatEn": "State read after the step: frozen at frame 240 (expected 240)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 240 (esperado 240)"
+    },
+    {
+      "t": 9.179,
+      "tEnd": 13.234,
+      "waitedS": 4.055,
+      "frame": 240,
       "frameAfter": 360,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 15.246,
-      "frame": null,
+      "t": 13.234,
+      "tEnd": 13.392,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 13.234,
+      "tEnd": 13.241,
+      "waitedS": 0.007,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 360 (esperado 360)",
+      "whatEn": "State read after the step: frozen at frame 360 (expected 360)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 360 (esperado 360)"
+    },
+    {
+      "t": 13.392,
+      "tEnd": 17.382,
+      "waitedS": 3.99,
+      "frame": 360,
       "frameAfter": 480,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 19.217,
-      "frame": null,
+      "t": 17.382,
+      "tEnd": 17.54,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 17.382,
+      "tEnd": 17.389,
+      "waitedS": 0.007,
+      "frame": 480,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 480 (esperado 480)",
+      "whatEn": "State read after the step: frozen at frame 480 (expected 480)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 480 (esperado 480)"
+    },
+    {
+      "t": 17.54,
+      "tEnd": 21.515,
+      "waitedS": 3.975,
+      "frame": 480,
       "frameAfter": 600,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 23.199,
-      "frame": null,
+      "t": 21.515,
+      "tEnd": 21.673,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 21.515,
+      "tEnd": 21.523,
+      "waitedS": 0.008,
+      "frame": 600,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 600 (esperado 600)",
+      "whatEn": "State read after the step: frozen at frame 600 (expected 600)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 600 (esperado 600)"
+    },
+    {
+      "t": 21.673,
+      "tEnd": 25.628,
+      "waitedS": 3.955,
+      "frame": 600,
       "frameAfter": 720,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 24.262,
-      "frame": null,
+      "t": 25.628,
+      "tEnd": 25.783,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 25.628,
+      "tEnd": 25.632,
+      "waitedS": 0.004,
+      "frame": 720,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 720 (esperado 720)",
+      "whatEn": "State read after the step: frozen at frame 720 (expected 720)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 720 (esperado 720)"
+    },
+    {
+      "t": 25.783,
+      "type": "note",
+      "what": "Cada toque é UM comando tap do emucap: aperta o botão down por 3 quadros, solta e avança mais 20 quadros, tudo dentro do mesmo comando. Por isso aperto e soltura têm o mesmo horário de envio; o quadro de cada um vem da resposta do comando.",
+      "whatEn": "Each press is ONE emucap tap command: it holds the down button for 3 frames, releases it and advances 20 more frames, all inside the same command. So press and release share one send time; the frame of each comes from the command's reply.",
+      "whatEs": "Cada pulsación es UN comando tap de emucap: mantiene el botón down durante 3 cuadros, lo suelta y avanza 20 cuadros más, todo dentro del mismo comando. Por eso pulsación y liberación comparten la hora de envío; el cuadro de cada una viene de la respuesta del comando."
+    },
+    {
+      "t": 25.783,
+      "tEnd": 26.728,
+      "waitedS": 0.945,
+      "frame": 720,
+      "frameAfter": 723,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 25.783,
+      "tEnd": 26.728,
+      "waitedS": 0.945,
+      "frame": 723,
       "frameAfter": 743,
       "type": "input",
-      "action": "hold",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 26.728,
+      "tEnd": 26.885,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 26.728,
+      "tEnd": 26.735,
+      "waitedS": 0.007,
+      "frame": 743,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do toque: congelado no quadro 743 (esperado 743)",
+      "whatEn": "State read after the press: frozen at frame 743 (expected 743)",
+      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 743 (esperado 743)"
+    },
+    {
+      "t": 26.885,
+      "tEnd": 27.835,
+      "waitedS": 0.95,
+      "frame": 743,
+      "frameAfter": 746,
+      "type": "input",
+      "action": "press",
       "buttons": [
         "down"
       ],
       "frames": 3
     },
     {
-      "t": 25.315,
-      "frame": null,
+      "t": 26.885,
+      "tEnd": 27.835,
+      "waitedS": 0.95,
+      "frame": 746,
       "frameAfter": 766,
       "type": "input",
-      "action": "hold",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 27.835,
+      "tEnd": 27.994,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 27.835,
+      "tEnd": 27.844,
+      "waitedS": 0.009,
+      "frame": 766,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do toque: congelado no quadro 766 (esperado 766)",
+      "whatEn": "State read after the press: frozen at frame 766 (expected 766)",
+      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 766 (esperado 766)"
+    },
+    {
+      "t": 27.994,
+      "tEnd": 28.931,
+      "waitedS": 0.937,
+      "frame": 766,
+      "frameAfter": 769,
+      "type": "input",
+      "action": "press",
       "buttons": [
         "down"
       ],
       "frames": 3
     },
     {
-      "t": 26.393,
-      "frame": null,
+      "t": 27.994,
+      "tEnd": 28.931,
+      "waitedS": 0.937,
+      "frame": 769,
       "frameAfter": 789,
       "type": "input",
-      "action": "hold",
+      "action": "release",
       "buttons": [
         "down"
-      ],
-      "frames": 3
+      ]
     },
     {
-      "t": 27.511,
-      "frame": null,
+      "t": 28.931,
+      "tEnd": 29.092,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 28.931,
+      "tEnd": 28.942,
+      "waitedS": 0.011,
+      "frame": 789,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do toque: congelado no quadro 789 (esperado 789)",
+      "whatEn": "State read after the press: frozen at frame 789 (expected 789)",
+      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 789 (esperado 789)"
+    },
+    {
+      "t": 29.092,
+      "tEnd": 30.128,
+      "waitedS": 1.036,
+      "frame": 789,
       "frameAfter": 819,
       "type": "step",
       "frames": 30,
       "buttons": []
     },
     {
-      "t": 28.689,
-      "tEnd": 30.206,
+      "t": 30.128,
+      "tEnd": 31.287,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 30.128,
+      "tEnd": 30.136,
+      "waitedS": 0.008,
+      "frame": 819,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 819 (esperado 819)",
+      "whatEn": "State read after the step: frozen at frame 819 (expected 819)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 819 (esperado 819)"
+    },
+    {
+      "t": 31.287,
+      "tEnd": 32.821,
       "type": "state",
       "state": "restarting"
     },
     {
-      "t": 28.69,
-      "frame": null,
-      "type": "restart"
-    },
-    {
-      "t": 30.206,
-      "tEnd": 58.819,
+      "t": 31.287,
+      "tEnd": 31.31,
+      "waitedS": 0.023,
       "type": "note",
-      "what": "Segunda execução: o mesmo roteiro é repetido",
-      "whatEn": "Second run: the same script is replayed",
-      "whatEs": "Segunda ejecución: se repite el mismo guion"
+      "what": "Comando stop: o emulador é fechado (o processo mupen64plus termina)",
+      "whatEn": "stop command: the emulator is closed (the mupen64plus process ends)",
+      "whatEs": "Comando stop: se cierra el emulador (el proceso de mupen64plus termina)"
     },
     {
-      "t": 30.206,
-      "tEnd": 58.819,
-      "type": "check",
-      "ok": true,
-      "what": "As imagens mostradas com o jogo congelado depois de cada passo são as mesmas, na mesma ordem, nas duas execuções",
-      "whatEn": "The pictures shown with the game frozen after each item are the same, in the same order, in both runs",
-      "whatEs": "Las imágenes mostradas con el juego congelado después de cada paso son las mismas, en el mismo orden, en las dos ejecuciones"
-    },
-    {
-      "t": 30.206,
-      "tEnd": 58.819,
-      "type": "check",
-      "ok": true,
-      "what": "O contador de quadros depois de cada passo do roteiro é o mesmo nas duas execuções",
-      "whatEn": "The frame counter after each script item is the same in both runs",
-      "whatEs": "El contador de cuadros después de cada paso del guion es el mismo en las dos ejecuciones"
-    },
-    {
-      "t": 30.206,
-      "tEnd": 58.819,
-      "type": "check",
-      "ok": true,
-      "what": "A janela do emulador novo ocupa o mesmo lugar da anterior",
-      "whatEn": "The new emulator window has the same place and size as the previous one",
-      "whatEs": "La ventana del emulador nuevo ocupa el mismo lugar que la anterior"
-    },
-    {
-      "t": 33.669,
+      "t": 32.311,
+      "tEnd": 32.821,
+      "waitedS": 0.51,
       "frame": null,
+      "frameAfter": 0,
+      "type": "note",
+      "what": "Comando launch: abre um processo novo do mupen64plus (pid 129), congelado no início do disco",
+      "whatEn": "launch command: opens a new mupen64plus process (pid 129), frozen at the start of the disc",
+      "whatEs": "Comando launch: abre un proceso nuevo de mupen64plus (pid 129), congelado al inicio del disco"
+    },
+    {
+      "t": 32.822,
+      "tEnd": 32.83,
+      "waitedS": 0.008,
+      "frame": 0,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido logo depois: congelado no quadro 0 — o mesmo quadro inicial da primeira execução (0)",
+      "whatEn": "State read right after: frozen at frame 0 — the same starting frame as the first run (0)",
+      "whatEs": "Estado leído justo después: congelado en el cuadro 0 — el mismo cuadro inicial de la primera ejecución (0)"
+    },
+    {
+      "t": 32.83,
+      "tEnd": 32.833,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 32.833,
+      "type": "note",
+      "what": "A janela do processo novo aparece na tela (vista pelo gravador, não é um comando)",
+      "whatEn": "The new process's window appears on the display (seen by the recorder, not a command)",
+      "whatEs": "La ventana del proceso nuevo aparece en la pantalla (vista por el grabador, no es un comando)"
+    },
+    {
+      "t": 32.833,
+      "tEnd": 36.609,
+      "waitedS": 3.776,
+      "frame": 0,
       "frameAfter": 120,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 37.437,
-      "frame": null,
+      "t": 32.833,
+      "type": "check",
+      "ok": true,
+      "what": "A janela nova tem o mesmo lugar e tamanho da anterior",
+      "whatEn": "The new window has the same place and size as the previous one",
+      "whatEs": "La ventana nueva tiene el mismo lugar y tamaño que la anterior"
+    },
+    {
+      "t": 36.609,
+      "tEnd": 36.769,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 36.609,
+      "tEnd": 36.618,
+      "waitedS": 0.009,
+      "frame": 120,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 120 (esperado 120; na primeira execução: 120)",
+      "whatEn": "State read after the step: frozen at frame 120 (expected 120; in the first run: 120)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 120 (esperado 120; en la primera ejecución: 120)"
+    },
+    {
+      "t": 36.609,
+      "tEnd": 36.769,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 1 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 1 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 1 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 36.769,
+      "tEnd": 40.725,
+      "waitedS": 3.956,
+      "frame": 120,
       "frameAfter": 240,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 41.395,
-      "frame": null,
+      "t": 40.725,
+      "tEnd": 40.882,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 40.725,
+      "tEnd": 40.732,
+      "waitedS": 0.007,
+      "frame": 240,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 240 (esperado 240; na primeira execução: 240)",
+      "whatEn": "State read after the step: frozen at frame 240 (expected 240; in the first run: 240)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 240 (esperado 240; en la primera ejecución: 240)"
+    },
+    {
+      "t": 40.725,
+      "tEnd": 40.882,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 2 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 2 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 2 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 40.882,
+      "tEnd": 44.917,
+      "waitedS": 4.035,
+      "frame": 240,
       "frameAfter": 360,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 45.365,
-      "frame": null,
+      "t": 44.917,
+      "tEnd": 45.074,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 44.917,
+      "tEnd": 44.923,
+      "waitedS": 0.006,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 360 (esperado 360; na primeira execução: 360)",
+      "whatEn": "State read after the step: frozen at frame 360 (expected 360; in the first run: 360)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 360 (esperado 360; en la primera ejecución: 360)"
+    },
+    {
+      "t": 44.917,
+      "tEnd": 45.074,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 3 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 3 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 3 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 45.074,
+      "tEnd": 49.141,
+      "waitedS": 4.067,
+      "frame": 360,
       "frameAfter": 480,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 49.316,
-      "frame": null,
+      "t": 49.141,
+      "tEnd": 49.301,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 49.141,
+      "tEnd": 49.15,
+      "waitedS": 0.009,
+      "frame": 480,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 480 (esperado 480; na primeira execução: 480)",
+      "whatEn": "State read after the step: frozen at frame 480 (expected 480; in the first run: 480)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 480 (esperado 480; en la primera ejecución: 480)"
+    },
+    {
+      "t": 49.141,
+      "tEnd": 49.301,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 4 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 4 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 4 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 49.301,
+      "tEnd": 53.29,
+      "waitedS": 3.989,
+      "frame": 480,
       "frameAfter": 600,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 53.267,
-      "frame": null,
+      "t": 53.29,
+      "tEnd": 53.447,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 53.29,
+      "tEnd": 53.296,
+      "waitedS": 0.006,
+      "frame": 600,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 600 (esperado 600; na primeira execução: 600)",
+      "whatEn": "State read after the step: frozen at frame 600 (expected 600; in the first run: 600)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 600 (esperado 600; en la primera ejecución: 600)"
+    },
+    {
+      "t": 53.29,
+      "tEnd": 53.447,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 5 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 5 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 5 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 53.447,
+      "tEnd": 57.52,
+      "waitedS": 4.073,
+      "frame": 600,
       "frameAfter": 720,
       "type": "step",
       "frames": 120,
       "buttons": []
     },
     {
-      "t": 54.344,
-      "frame": null,
+      "t": 57.52,
+      "tEnd": 57.677,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 57.52,
+      "tEnd": 57.527,
+      "waitedS": 0.007,
+      "frame": 720,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 720 (esperado 720; na primeira execução: 720)",
+      "whatEn": "State read after the step: frozen at frame 720 (expected 720; in the first run: 720)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 720 (esperado 720; en la primera ejecución: 720)"
+    },
+    {
+      "t": 57.52,
+      "tEnd": 57.677,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 6 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 6 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 6 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 57.677,
+      "tEnd": 58.648,
+      "waitedS": 0.971,
+      "frame": 720,
+      "frameAfter": 723,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 57.677,
+      "tEnd": 58.648,
+      "waitedS": 0.971,
+      "frame": 723,
       "frameAfter": 743,
       "type": "input",
-      "action": "hold",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 58.648,
+      "tEnd": 58.806,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 58.648,
+      "tEnd": 58.656,
+      "waitedS": 0.008,
+      "frame": 743,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do toque: congelado no quadro 743 (esperado 743; na primeira execução: 743)",
+      "whatEn": "State read after the press: frozen at frame 743 (expected 743; in the first run: 743)",
+      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 743 (esperado 743; en la primera ejecución: 743)"
+    },
+    {
+      "t": 58.648,
+      "tEnd": 58.806,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 7 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 7 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 7 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 58.806,
+      "tEnd": 59.703,
+      "waitedS": 0.897,
+      "frame": 743,
+      "frameAfter": 746,
+      "type": "input",
+      "action": "press",
       "buttons": [
         "down"
       ],
       "frames": 3
     },
     {
-      "t": 55.392,
-      "frame": null,
+      "t": 58.806,
+      "tEnd": 59.703,
+      "waitedS": 0.897,
+      "frame": 746,
       "frameAfter": 766,
       "type": "input",
-      "action": "hold",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 59.703,
+      "tEnd": 59.858,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 59.703,
+      "tEnd": 59.708,
+      "waitedS": 0.005,
+      "frame": 766,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do toque: congelado no quadro 766 (esperado 766; na primeira execução: 766)",
+      "whatEn": "State read after the press: frozen at frame 766 (expected 766; in the first run: 766)",
+      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 766 (esperado 766; en la primera ejecución: 766)"
+    },
+    {
+      "t": 59.703,
+      "tEnd": 59.858,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 8 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 8 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 8 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 59.858,
+      "tEnd": 60.861,
+      "waitedS": 1.003,
+      "frame": 766,
+      "frameAfter": 769,
+      "type": "input",
+      "action": "press",
       "buttons": [
         "down"
       ],
       "frames": 3
     },
     {
-      "t": 56.468,
-      "frame": null,
+      "t": 59.858,
+      "tEnd": 60.861,
+      "waitedS": 1.003,
+      "frame": 769,
       "frameAfter": 789,
       "type": "input",
-      "action": "hold",
+      "action": "release",
       "buttons": [
         "down"
-      ],
-      "frames": 3
+      ]
     },
     {
-      "t": 57.636,
-      "frame": null,
+      "t": 60.861,
+      "tEnd": 61.018,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 60.861,
+      "tEnd": 60.868,
+      "waitedS": 0.007,
+      "frame": 789,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do toque: congelado no quadro 789 (esperado 789; na primeira execução: 789)",
+      "whatEn": "State read after the press: frozen at frame 789 (expected 789; in the first run: 789)",
+      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 789 (esperado 789; en la primera ejecución: 789)"
+    },
+    {
+      "t": 60.861,
+      "tEnd": 61.018,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 9 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 9 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 9 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 61.018,
+      "tEnd": 62.063,
+      "waitedS": 1.045,
+      "frame": 789,
       "frameAfter": 819,
       "type": "step",
       "frames": 30,
       "buttons": []
     },
     {
-      "t": 58.819,
-      "type": "check",
-      "ok": true,
-      "what": "A imagem final é a mesma nas duas execuções",
-      "whatEn": "The final picture is the same in both runs",
-      "whatEs": "La imagen final es la misma en las dos ejecuciones"
+      "t": 62.063,
+      "tEnd": 63.221,
+      "type": "state",
+      "state": "frozen"
     },
     {
-      "t": 58.82,
+      "t": 62.063,
+      "tEnd": 62.071,
+      "waitedS": 0.008,
+      "frame": 819,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do passo: congelado no quadro 819 (esperado 819; na primeira execução: 819)",
+      "whatEn": "State read after the step: frozen at frame 819 (expected 819; in the first run: 819)",
+      "whatEs": "Estado leído después del paso: congelado en el cuadro 819 (esperado 819; en la primera ejecución: 819)"
+    },
+    {
+      "t": 62.063,
+      "tEnd": 63.221,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois deste item 10 é igual à imagem parada depois do mesmo item na primeira execução",
+      "whatEn": "Video: the still picture after this item 10 is the same as the still picture after the same item in the first run",
+      "whatEs": "Vídeo: la imagen fija después de este paso 10 es igual a la imagen fija después del mismo paso en la primera ejecución"
+    },
+    {
+      "t": 62.063,
+      "tEnd": 63.221,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: as 10 imagens paradas depois de cada item são as mesmas, na mesma ordem, nas duas execuções (10 imagens diferentes entre si)",
+      "whatEn": "Video: the 10 still pictures after each item are the same, in the same order, in both runs (10 different pictures among them)",
+      "whatEs": "Vídeo: las 10 imágenes fijas después de cada paso son las mismas, en el mismo orden, en las dos ejecuciones (10 imágenes distintas entre sí)"
+    },
+    {
+      "t": 62.063,
+      "tEnd": 63.221,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem final é a mesma nas duas execuções",
+      "whatEn": "Video: the final picture is the same in both runs",
+      "whatEs": "Vídeo: la imagen final es la misma en las dos ejecuciones"
+    },
+    {
+      "t": 62.071,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros lido depois de cada item é o mesmo nas duas execuções",
+      "whatEn": "The frame counter read after each item is the same in both runs",
+      "whatEs": "El contador de cuadros leído después de cada paso es el mismo en las dos ejecuciones"
+    },
+    {
+      "t": 63.221,
+      "tEnd": 63.242,
+      "waitedS": 0.021,
       "type": "note",
-      "what": "O emulador é fechado",
-      "whatEn": "The emulator is closed",
-      "whatEs": "Se cierra el emulador"
+      "what": "Comando stop: o emulador é fechado (o processo mupen64plus termina)",
+      "whatEn": "stop command: the emulator is closed (the mupen64plus process ends)",
+      "whatEs": "Comando stop: se cierra el emulador (el proceso de mupen64plus termina)"
     }
   ]
 }

@@ -2,21 +2,27 @@
  "feature": "restartReplay",
  "video": "clip.mp4",
  "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T21:16:40.166Z",
+ "recordedUtc": "2026-12-08T19:06:02.200Z",
+ "timelineSource": "recording",
+ "timeline": "timeline.json",
+ "clipZero": {
+  "utc": "2026-12-08T19:06:02.200Z",
+  "method": "host-clock capture time of the first recorded frame kept by the trim (ffmpeg x11grab -use_wallclock_as_timestamps 1 -copyts; read back with framemd5 -copyts); all clip times = host time - this instant"
+ },
  "segments": [
   {
    "t0": 0.0,
-   "t1": 10.709,
+   "t1": 11.832,
    "state": "record run"
   },
   {
-   "t0": 10.709,
-   "t1": 12.92,
+   "t0": 11.832,
+   "t1": 13.908,
    "state": "restart (emulator closed, new process)"
   },
   {
-   "t0": 12.92,
-   "t1": 23.774,
+   "t0": 13.908,
+   "t1": 24.414,
    "state": "replay run"
   }
  ],
@@ -77,65 +83,87 @@
  "runs": [
   {
    "tag": "record",
-   "launchId": "launch-01m995v9j0cqfstzn1fsex3ht7",
-   "pid": 15,
+   "launchId": "launch-01m9bgrt6k83afm72dg3va3dxs",
+   "pid": 14,
+   "launchRequestUtc": "2026-12-08T19:06:00.536Z",
+   "launchAckUtc": "2026-12-08T19:06:01.825Z",
+   "startFrame": 1,
    "items": [
     {
-     "t": 0.777,
+     "t": 1.823,
+     "tSent": 0.998,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 1,
      "guestFrameAfter": 51,
-     "ackUtc": "2026-12-07T21:16:40.944Z"
+     "requestUtc": "2026-12-08T19:06:03.198Z",
+     "ackUtc": "2026-12-08T19:06:04.023Z"
     },
     {
-     "t": 1.815,
+     "t": 2.95,
+     "tSent": 1.986,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 51,
      "guestFrameAfter": 101,
-     "ackUtc": "2026-12-07T21:16:41.982Z"
+     "requestUtc": "2026-12-08T19:06:04.186Z",
+     "ackUtc": "2026-12-08T19:06:05.150Z"
     },
     {
-     "t": 2.855,
+     "t": 3.976,
+     "tSent": 3.113,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 101,
      "guestFrameAfter": 151,
-     "ackUtc": "2026-12-07T21:16:43.022Z"
+     "requestUtc": "2026-12-08T19:06:05.313Z",
+     "ackUtc": "2026-12-08T19:06:06.176Z"
     },
     {
-     "t": 3.973,
+     "t": 5.163,
+     "tSent": 4.14,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 151,
      "guestFrameAfter": 201,
-     "ackUtc": "2026-12-07T21:16:44.140Z"
+     "requestUtc": "2026-12-08T19:06:06.340Z",
+     "ackUtc": "2026-12-08T19:06:07.363Z"
     },
     {
-     "t": 5.211,
+     "t": 6.404,
+     "tSent": 5.326,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 201,
      "guestFrameAfter": 251,
-     "ackUtc": "2026-12-07T21:16:45.378Z"
+     "requestUtc": "2026-12-08T19:06:07.526Z",
+     "ackUtc": "2026-12-08T19:06:08.604Z"
     },
     {
-     "t": 6.451,
+     "t": 7.657,
+     "tSent": 6.567,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 251,
      "guestFrameAfter": 301,
-     "ackUtc": "2026-12-07T21:16:46.618Z"
+     "requestUtc": "2026-12-08T19:06:08.767Z",
+     "ackUtc": "2026-12-08T19:06:09.857Z"
     },
     {
-     "t": 7.18,
+     "t": 8.363,
+     "tSent": 7.821,
      "item": [
       "tap",
       [
@@ -144,11 +172,14 @@
       3,
       20
      ],
+     "guestFrameBefore": 301,
      "guestFrameAfter": 324,
-     "ackUtc": "2026-12-07T21:16:47.347Z"
+     "requestUtc": "2026-12-08T19:06:10.021Z",
+     "ackUtc": "2026-12-08T19:06:10.563Z"
     },
     {
-     "t": 7.904,
+     "t": 9.074,
+     "tSent": 8.526,
      "item": [
       "tap",
       [
@@ -157,11 +188,14 @@
       3,
       20
      ],
+     "guestFrameBefore": 324,
      "guestFrameAfter": 347,
-     "ackUtc": "2026-12-07T21:16:48.071Z"
+     "requestUtc": "2026-12-08T19:06:10.726Z",
+     "ackUtc": "2026-12-08T19:06:11.274Z"
     },
     {
-     "t": 8.61,
+     "t": 9.773,
+     "tSent": 9.237,
      "item": [
       "tap",
       [
@@ -170,82 +204,110 @@
       3,
       20
      ],
+     "guestFrameBefore": 347,
      "guestFrameAfter": 370,
-     "ackUtc": "2026-12-07T21:16:48.777Z"
+     "requestUtc": "2026-12-08T19:06:11.437Z",
+     "ackUtc": "2026-12-08T19:06:11.973Z"
     },
     {
-     "t": 9.427,
+     "t": 10.573,
+     "tSent": 9.936,
      "item": [
       "step",
       30
      ],
+     "guestFrameBefore": 370,
      "guestFrameAfter": 400,
-     "ackUtc": "2026-12-07T21:16:49.594Z"
+     "requestUtc": "2026-12-08T19:06:12.136Z",
+     "ackUtc": "2026-12-08T19:06:12.773Z"
     }
    ],
-   "stopUtc": "2026-12-07T21:16:50.876Z"
+   "stopRequestUtc": "2026-12-08T19:06:13.937Z",
+   "stopUtc": "2026-12-08T19:06:14.032Z"
   },
   {
    "tag": "replay",
-   "launchId": "launch-01m995vp96nv0a3hknjdzqp3b5",
+   "launchId": "launch-01m9bgs83vhjnsaztvdn53c12n",
    "pid": 201,
+   "launchRequestUtc": "2026-12-08T19:06:15.033Z",
+   "launchAckUtc": "2026-12-08T19:06:16.091Z",
+   "startFrame": 1,
    "items": [
     {
-     "t": 13.788,
+     "t": 14.714,
+     "tSent": 13.908,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 1,
      "guestFrameAfter": 51,
-     "ackUtc": "2026-12-07T21:16:53.955Z"
+     "requestUtc": "2026-12-08T19:06:16.108Z",
+     "ackUtc": "2026-12-08T19:06:16.914Z"
     },
     {
-     "t": 14.827,
+     "t": 15.742,
+     "tSent": 14.877,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 51,
      "guestFrameAfter": 101,
-     "ackUtc": "2026-12-07T21:16:54.994Z"
+     "requestUtc": "2026-12-08T19:06:17.077Z",
+     "ackUtc": "2026-12-08T19:06:17.942Z"
     },
     {
-     "t": 15.871,
+     "t": 16.77,
+     "tSent": 15.905,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 101,
      "guestFrameAfter": 151,
-     "ackUtc": "2026-12-07T21:16:56.038Z"
+     "requestUtc": "2026-12-08T19:06:18.105Z",
+     "ackUtc": "2026-12-08T19:06:18.970Z"
     },
     {
-     "t": 16.981,
+     "t": 17.863,
+     "tSent": 16.933,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 151,
      "guestFrameAfter": 201,
-     "ackUtc": "2026-12-07T21:16:57.148Z"
+     "requestUtc": "2026-12-08T19:06:19.133Z",
+     "ackUtc": "2026-12-08T19:06:20.063Z"
     },
     {
-     "t": 18.221,
+     "t": 19.096,
+     "tSent": 18.026,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 201,
      "guestFrameAfter": 251,
-     "ackUtc": "2026-12-07T21:16:58.388Z"
+     "requestUtc": "2026-12-08T19:06:20.226Z",
+     "ackUtc": "2026-12-08T19:06:21.296Z"
     },
     {
-     "t": 19.466,
+     "t": 20.285,
+     "tSent": 19.259,
      "item": [
       "step",
       50
      ],
+     "guestFrameBefore": 251,
      "guestFrameAfter": 301,
-     "ackUtc": "2026-12-07T21:16:59.633Z"
+     "requestUtc": "2026-12-08T19:06:21.459Z",
+     "ackUtc": "2026-12-08T19:06:22.485Z"
     },
     {
-     "t": 20.19,
+     "t": 20.973,
+     "tSent": 20.448,
      "item": [
       "tap",
       [
@@ -254,11 +316,14 @@
       3,
       20
      ],
+     "guestFrameBefore": 301,
      "guestFrameAfter": 324,
-     "ackUtc": "2026-12-07T21:17:00.357Z"
+     "requestUtc": "2026-12-08T19:06:22.648Z",
+     "ackUtc": "2026-12-08T19:06:23.173Z"
     },
     {
-     "t": 20.911,
+     "t": 21.662,
+     "tSent": 21.135,
      "item": [
       "tap",
       [
@@ -267,11 +332,14 @@
       3,
       20
      ],
+     "guestFrameBefore": 324,
      "guestFrameAfter": 347,
-     "ackUtc": "2026-12-07T21:17:01.078Z"
+     "requestUtc": "2026-12-08T19:06:23.335Z",
+     "ackUtc": "2026-12-08T19:06:23.862Z"
     },
     {
-     "t": 21.664,
+     "t": 22.363,
+     "tSent": 21.825,
      "item": [
       "tap",
       [
@@ -280,34 +348,52 @@
       3,
       20
      ],
+     "guestFrameBefore": 347,
      "guestFrameAfter": 370,
-     "ackUtc": "2026-12-07T21:17:01.831Z"
+     "requestUtc": "2026-12-08T19:06:24.025Z",
+     "ackUtc": "2026-12-08T19:06:24.563Z"
     },
     {
-     "t": 22.494,
+     "t": 23.174,
+     "tSent": 22.525,
      "item": [
       "step",
       30
      ],
+     "guestFrameBefore": 370,
      "guestFrameAfter": 400,
-     "ackUtc": "2026-12-07T21:17:02.661Z"
+     "requestUtc": "2026-12-08T19:06:24.725Z",
+     "ackUtc": "2026-12-08T19:06:25.374Z"
     }
    ],
-   "stopUtc": "2026-12-07T21:17:03.941Z"
+   "stopRequestUtc": "2026-12-08T19:06:26.537Z",
+   "stopUtc": "2026-12-08T19:06:26.614Z"
   }
  ],
- "caption": "Uma gravação contínua da tela: o Dolphin parte congelado do início do Demo Disc e uma sequência de entradas roda em steps (boot até o menu, depois três toques para baixo no menu). Aos 10,7 s o emulador é fechado; um processo novo abre na mesma tela e aos 12,9 s repete a mesma sequência. As 10 imagens mostradas com o jogo congelado depois de cada passo são as mesmas, na mesma ordem, nas duas metades, e a imagem final é a mesma. O jogo avança em saltos porque cada passo é um step do emucap.",
- "captionEn": "One continuous recording of the display: Dolphin starts frozen at the beginning of the Demo Disc and an input sequence runs in steps (boot to the menu, then three Down presses in the menu). At 10.7 s the emulator is closed; a new process opens on the same display and at 12.9 s repeats the same sequence. The 10 pictures shown while frozen after each item are the same, in the same order, in both halves, and the final picture is the same. The game moves in jumps because each item is an emucap step.",
- "captionEs": "Una grabación continua de la pantalla: Dolphin arranca congelado al inicio del Demo Disc y una secuencia de entradas corre en steps (arranque hasta el menú, luego tres pulsaciones hacia abajo en el menú). A los 10,7 s se cierra el emulador; un proceso nuevo se abre en la misma pantalla y a los 12,9 s repite la misma secuencia. Las 10 imágenes mostradas con el juego congelado después de cada paso son las mismas, en el mismo orden, en las dos mitades, y la imagen final es la misma. El juego avanza a saltos porque cada paso es un step de emucap.",
+ "caption": "Uma gravação contínua da tela: o Dolphin parte congelado do início do Demo Disc e uma sequência de entradas roda em steps (boot até o menu, depois três toques para baixo no menu). Aos 11,8 s o emulador é fechado; um processo novo abre na mesma tela e aos 13,9 s repete a mesma sequência. As 10 imagens mostradas com o jogo congelado depois de cada passo são as mesmas, na mesma ordem, nas duas metades, e a imagem final é a mesma. O jogo avança em saltos porque cada passo é um step do emucap.",
+ "captionEn": "One continuous recording of the display: Dolphin starts frozen at the beginning of the Demo Disc and an input sequence runs in steps (boot to the menu, then three Down presses in the menu). At 11.8 s the emulator is closed; a new process opens on the same display and at 13.9 s repeats the same sequence. The 10 pictures shown while frozen after each item are the same, in the same order, in both halves, and the final picture is the same. The game moves in jumps because each item is an emucap step.",
+ "captionEs": "Una grabación continua de la pantalla: Dolphin arranca congelado al inicio del Demo Disc y una secuencia de entradas corre en steps (arranque hasta el menú, luego tres pulsaciones hacia abajo en el menú). A los 11,8 s se cierra el emulador; un proceso nuevo se abre en la misma pantalla y a los 13,9 s repite la misma secuencia. Las 10 imágenes mostradas con el juego congelado después de cada paso son las mismas, en el mismo orden, en las dos mitades, y la imagen final es la misma. El juego avanza a saltos porque cada paso es un step de emucap.",
  "videoReplayCheck": {
   "frozenPicturesCompared": 10,
-  "distinctImagesSeenRecord": 184,
-  "distinctImagesSeenReplay": 187,
+  "distinctImagesSeenRecord": 149,
+  "distinctImagesSeenReplay": 148,
   "sameImagesSameOrder": true,
   "sameFinalPicture": true,
   "sameWindowGeometry": true,
   "frameCountersAfterEachScriptItemEqual": true,
   "distinctFrozenPictures": 10,
+  "perItemPictureEqual": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
   "method": "framemd5 of one continuous lossless x11grab recording of the display region of the emulator window; for every script item the picture held while frozen after its acknowledgement is taken, and the two halves' lists are compared in order (images shown while a multi-frame step renders are sampled by the capture and are not compared)"
  },
  "capture": {
@@ -335,14 +421,15 @@
  "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
  "notes": [
   "No screenshot is taken in the recorded window.",
-  "Dolphin's on-screen messages switched off in the clip wrapper (no guest effect)."
+  "Dolphin's on-screen messages switched off in the clip wrapper (no guest effect).",
+  "Re-recorded on 2026-12-08 with the same binaries, disc and script as the 2026-12-07 clip, so that timeline.json is written by the recording run itself (every request with send and acknowledgement time). Changes to the run: one status read right after each launch, and the first command now waits until the recorder has its first frame plus a 1.2 s frozen lead (in the 2026-12-07 clip the first step was sent before the recording's first frame)."
  ],
  "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-replay-20261207\\wii\receipt.json",
  "scene": "boot and main menu (cursor moved down three times)",
- "clipSha256": "779d7c4a4a9bd7d15fa7b35d4e6d753ac95546b44eaef870dedbd87e619b4745",
- "clipH264Sha256": "3229cdd4565baf3a509c6a47b535da079a84f832e17da0d0b9ae4dfa4f9ec5e2",
- "bytes": 902765,
- "fallbackBytes": 1030185,
+ "clipSha256": "a3c54dd22d4430f1fb04835262e5cf4e913f46262f39d265f94afaca29f3cf2d",
+ "clipH264Sha256": "dd21738b23b2fdab9c160cd10e9b2dce7d8202de3667e1ea159e638b8940163b",
+ "bytes": 878626,
+ "fallbackBytes": 991871,
  "encode": {
   "clip.mp4": {
    "programs": [],
@@ -355,12 +442,12 @@
      "height": 720,
      "pix_fmt": "yuv420p",
      "r_frame_rate": "60/1",
-     "nb_frames": "1444"
+     "nb_frames": "1483"
     }
    ],
    "format": {
-    "duration": "24.066667",
-    "size": "902765"
+    "duration": "24.716667",
+    "size": "878626"
    }
   },
   "clip-h264.mp4": {
@@ -374,26 +461,26 @@
      "height": 720,
      "pix_fmt": "yuv420p",
      "r_frame_rate": "60/1",
-     "nb_frames": "1444"
+     "nb_frames": "1483"
     }
    ],
    "format": {
-    "duration": "24.066667",
-    "size": "1030185"
+    "duration": "24.716667",
+    "size": "991871"
    }
   },
-  "filter": "trim=start=0.000000:end=24.074333,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "filter": "trim=start=0.298000:end=25.014000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
   "crf_tries": {
    "clip.mp4": [
     [
      24,
-     902765
+     878626
     ]
    ],
    "clip-h264.mp4": [
     [
      22,
-     1030185
+     991871
     ]
    ]
   }
