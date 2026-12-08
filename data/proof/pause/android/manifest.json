@@ -1,0 +1,418 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T16:46:49.219Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "state": "running"
+  },
+  {
+   "t0": 3.0,
+   "t1": 7.228,
+   "state": "paused"
+  },
+  {
+   "t0": 7.228,
+   "t1": 10.333,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.129,
+   "guestFrame": 517
+  },
+  {
+   "t": 0.242,
+   "guestFrame": 529
+  },
+  {
+   "t": 0.329,
+   "guestFrame": 540
+  },
+  {
+   "t": 0.441,
+   "guestFrame": 553
+  },
+  {
+   "t": 0.555,
+   "guestFrame": 566
+  },
+  {
+   "t": 0.641,
+   "guestFrame": 578
+  },
+  {
+   "t": 0.725,
+   "guestFrame": 588
+  },
+  {
+   "t": 0.814,
+   "guestFrame": 599
+  },
+  {
+   "t": 0.901,
+   "guestFrame": 609
+  },
+  {
+   "t": 0.987,
+   "guestFrame": 619
+  },
+  {
+   "t": 1.066,
+   "guestFrame": 629
+  },
+  {
+   "t": 1.151,
+   "guestFrame": 639
+  },
+  {
+   "t": 1.238,
+   "guestFrame": 650
+  },
+  {
+   "t": 1.355,
+   "guestFrame": 663
+  },
+  {
+   "t": 1.445,
+   "guestFrame": 675
+  },
+  {
+   "t": 1.52,
+   "guestFrame": 684
+  },
+  {
+   "t": 1.621,
+   "guestFrame": 696
+  },
+  {
+   "t": 1.721,
+   "guestFrame": 708
+  },
+  {
+   "t": 1.825,
+   "guestFrame": 721
+  },
+  {
+   "t": 1.938,
+   "guestFrame": 733
+  },
+  {
+   "t": 2.021,
+   "guestFrame": 743
+  },
+  {
+   "t": 2.099,
+   "guestFrame": 753
+  },
+  {
+   "t": 2.193,
+   "guestFrame": 764
+  },
+  {
+   "t": 2.308,
+   "guestFrame": 777
+  },
+  {
+   "t": 2.417,
+   "guestFrame": 791
+  },
+  {
+   "t": 2.511,
+   "guestFrame": 803
+  },
+  {
+   "t": 2.593,
+   "guestFrame": 813
+  },
+  {
+   "t": 2.71,
+   "guestFrame": 826
+  },
+  {
+   "t": 2.812,
+   "guestFrame": 839
+  },
+  {
+   "t": 2.911,
+   "guestFrame": 851
+  },
+  {
+   "t": 3.0,
+   "guestFrame": 862
+  },
+  {
+   "t": 3.031,
+   "guestFrame": 865
+  },
+  {
+   "t": 3.655,
+   "guestFrame": 865
+  },
+  {
+   "t": 4.267,
+   "guestFrame": 865
+  },
+  {
+   "t": 4.886,
+   "guestFrame": 865
+  },
+  {
+   "t": 5.499,
+   "guestFrame": 865
+  },
+  {
+   "t": 6.111,
+   "guestFrame": 865
+  },
+  {
+   "t": 6.727,
+   "guestFrame": 865
+  },
+  {
+   "t": 7.429,
+   "guestFrame": 874
+  },
+  {
+   "t": 7.511,
+   "guestFrame": 884
+  },
+  {
+   "t": 7.592,
+   "guestFrame": 893
+  },
+  {
+   "t": 7.687,
+   "guestFrame": 905
+  },
+  {
+   "t": 7.796,
+   "guestFrame": 918
+  },
+  {
+   "t": 7.913,
+   "guestFrame": 932
+  },
+  {
+   "t": 8.02,
+   "guestFrame": 945
+  },
+  {
+   "t": 8.106,
+   "guestFrame": 955
+  },
+  {
+   "t": 8.185,
+   "guestFrame": 965
+  },
+  {
+   "t": 8.295,
+   "guestFrame": 978
+  },
+  {
+   "t": 8.395,
+   "guestFrame": 989
+  },
+  {
+   "t": 8.492,
+   "guestFrame": 1001
+  },
+  {
+   "t": 8.576,
+   "guestFrame": 1012
+  },
+  {
+   "t": 8.675,
+   "guestFrame": 1023
+  },
+  {
+   "t": 8.759,
+   "guestFrame": 1033
+  },
+  {
+   "t": 8.858,
+   "guestFrame": 1045
+  },
+  {
+   "t": 8.944,
+   "guestFrame": 1056
+  },
+  {
+   "t": 9.029,
+   "guestFrame": 1066
+  },
+  {
+   "t": 9.114,
+   "guestFrame": 1076
+  },
+  {
+   "t": 9.216,
+   "guestFrame": 1088
+  },
+  {
+   "t": 9.303,
+   "guestFrame": 1099
+  },
+  {
+   "t": 9.412,
+   "guestFrame": 1112
+  },
+  {
+   "t": 9.503,
+   "guestFrame": 1123
+  },
+  {
+   "t": 9.588,
+   "guestFrame": 1133
+  },
+  {
+   "t": 9.68,
+   "guestFrame": 1144
+  },
+  {
+   "t": 9.761,
+   "guestFrame": 1154
+  },
+  {
+   "t": 9.839,
+   "guestFrame": 1163
+  },
+  {
+   "t": 9.93,
+   "guestFrame": 1174
+  },
+  {
+   "t": 10.028,
+   "guestFrame": 1186
+  },
+  {
+   "t": 10.136,
+   "guestFrame": 1199
+  },
+  {
+   "t": 10.244,
+   "guestFrame": 1212
+  }
+ ],
+ "framesSource": "Demo Disc engine frame counter (AndroidGameHost::Frames) read from game memory during the recording: live from /proc/<pid>/mem while running, over the debugger (RSP 'm') while paused (real samples only, not one per video frame)",
+ "caption": "Gravação real do próprio celular (Samsung Galaxy Z Flip7, adb screenrecord) com o Demo Disc para Android na cena cube_test. Roda por 3,0 s, pausa aos 3,0 s por 4.2 s (pause real: o lldb-server congela todas as threads do processo) e retoma por mais 3,1 s. A barra de status e a barra de gestos do celular foram cortadas.",
+ "captionEn": "Real recording made by the phone itself (Samsung Galaxy Z Flip7, adb screenrecord) of the Android Demo Disc in the cube_test scene. Runs for 3.0 s, pauses at 3.0 s for 4.2 s (a real pause: lldb-server freezes every thread of the process) and resumes for 3.1 more seconds. The phone's status bar and gesture bar were cropped out.",
+ "captionEs": "Grabación real hecha por el propio teléfono (Samsung Galaxy Z Flip7, adb screenrecord) del Demo Disc para Android en la escena cube_test. Corre 3,0 s, se pausa a los 3,0 s durante 4.2 s (pausa real: lldb-server congela todos los hilos del proceso) y se reanuda 3,1 s más. Se recortaron la barra de estado y la barra de gestos del teléfono.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-08T16:46:53.258Z",
+  "ackUtc": "2026-12-08T16:46:53.285Z",
+  "ackFrame": 865,
+  "resumeRequestUtc": "2026-12-08T16:46:57.487Z",
+  "resumeAckUtc": "2026-12-08T16:46:57.487Z"
+ },
+ "freezeCheck": {
+  "observations": 7,
+  "frameCounterEqual": true,
+  "frozenFrame": 865,
+  "observationUtc": [
+   "2026-12-08T16:46:53.289Z",
+   "2026-12-08T16:46:53.914Z",
+   "2026-12-08T16:46:54.526Z",
+   "2026-12-08T16:46:55.145Z",
+   "2026-12-08T16:46:55.757Z",
+   "2026-12-08T16:46:56.369Z",
+   "2026-12-08T16:46:56.986Z"
+  ],
+  "registersAndMemory": "not taken inside the recorded pause (by design; registers of every thread and full writable-memory digests are in the qualification receipt: 40/40)"
+ },
+ "videoFreezeCheck": {
+  "rawRecordingNoNewFrameSeconds": 4.333,
+  "rawRecordingLastFrameBeforePause": 3.35,
+  "rawRecordingFirstFrameAfterResume": 7.683,
+  "clipFirstChangedFrameAfterResume": 7.333,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 105.0,
+  "pausedFramesPsnrDb": 53.0,
+  "runningVsPausedPsnrDb": 38.1,
+  "method": "screenrecord only emits a frame when the screen changes: framemd5 of the cropped raw recording shows one 4.333 s gap and 1036 distinct frames elsewhere; in the lossy clip the held picture differs only by encoder refinement (PSNR)"
+ },
+ "capture": {
+  "method": "adb shell screenrecord on the phone (2520x1080, variable frame rate) while the Demo Disc was the foreground app",
+  "crop": "crop=2520:960:0:78 (status bar and gesture bar removed; this also removes the engine's DEBUG badge and Update FPS line)",
+  "trim": "raw 0.350-10.683 s, fps=60, scale to 720 lines",
+  "timeline": "clip t = host time - pause request + 3.0 s (the pause request coincides with the last frame before the freeze, raw 3.350 s)"
+ },
+ "captureMethod": "adb shell screenrecord (the phone's own encoder) of the Demo Disc in the foreground",
+ "windowDecorations": "none (fullscreen landscape app; status and gesture bars cropped)",
+ "platform": "android",
+ "adapter": "native-android lldb-server (gdbserver mode, ptrace) driver over adb (emucap adapters/native-android, Windows copy in docs/cpu-tracing-pause-20261207/android/driver)",
+ "apkSha256": "a24d11664e43a1dff7296caa03d0ac898eafef15b6300db18e067fa2946c2ff8",
+ "scene": "cube_test (launched with --es helengine.startup_scene cube_test)",
+ "notes": [
+  "Debug APK of the Demo Disc (14-scene subset) on a Samsung SM-F766B, Android 17, over wireless adb.",
+  "Only the game process is frozen; SurfaceFlinger keeps showing the last frame, the audio HAL keeps running (the audio underruns), and the kernel, GPU and clocks keep going."
+ ],
+ "clipSha256": "d0a90e30445fa019d665e8a8d6bb2d6f1f329a0f18244de5f172f8f36f8542b6",
+ "clipH264Sha256": "afe4001031ffa0564fdccabad4a29c3e5d6a169b391a4641ee37a95bb821ecf1",
+ "bytes": 218866,
+ "fallbackBytes": 195915,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1890,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "620"
+    }
+   ],
+   "format": {
+    "duration": "10.333333",
+    "size": "218866"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1890,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "620"
+    }
+   ],
+   "format": {
+    "duration": "10.333333",
+    "size": "195915"
+   }
+  },
+  "filter": "trim=start=0.35:end=10.683,setpts=PTS-STARTPTS,crop=2520:960:0:78,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     24,
+     179673
+    ],
+    [
+     20,
+     218866
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     23,
+     158679
+    ],
+    [
+     20,
+     195915
+    ]
+   ]
+  }
+ }
+}

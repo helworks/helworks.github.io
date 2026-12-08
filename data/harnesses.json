@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:53:32.066Z",
+  "updatedAt": "2026-12-08T16:50:56.701Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -348,11 +348,18 @@
       "environmentEn": "Android: harness capabilities were not established by this audit.",
       "capabilities": {
         "pause": {
-          "status": "unverified",
-          "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
-          "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
-          "source": "emucap/COMPATIBILITY.md:24-48",
-          "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones."
+          "status": "verified",
+          "scope": "Executado em 2026-12-08 no Demo Disc, num celular real (Samsung Galaxy Z Flip7, Android 17): 40/40 verificações. Pausa por depurador externo (lldb-server via adb), confirmada só quando todas as threads do processo estão paradas. Estado congelado no boot, no menu principal e numa cena (cube_test, duas pausas): registradores de todas as threads, a memória gravável do processo e o contador de frames do motor idênticos em 5 observações por pausa; ao retomar, o jogo volta a avançar. Ressalvas: só o APK de depuração (debug) foi testado, e com 14 cenas (sem as de física e tilt); os buffers da GPU (cerca de 55 MB de memória compartilhada com o driver de vídeo) não podem ser lidos e ficam fora do resumo da memória. Não congelados: o kernel, a GPU, o relógio, o compositor de tela (continua mostrando a última imagem) e o áudio do sistema (o som falha durante a pausa). O Android continua vigiando o app: uma pausa que segura a janela antes de ela receber o primeiro foco faz o sistema declarar que o app travou e encerrá-lo depois de retomar (aconteceu na primeira tentativa); por isso a pausa do boot é feita logo depois do primeiro foco, ainda no frame 0.",
+          "scopeEn": "Run on 2026-12-08 on the Demo Disc on a real phone (Samsung Galaxy Z Flip7, Android 17): 40/40 checks. Pause through an external debugger (lldb-server over adb), acknowledged only when every thread of the process is stopped. State frozen at boot, in the main menu and in a scene (cube_test, two pauses): registers of every thread, the process's writable memory and the engine's frame counter identical across 5 observations per pause; on resume the game moves forward again. Caveats: only the debug APK was tested, with 14 scenes (no physics or tilt scenes); the GPU buffers (about 55 MB of memory shared with the video driver) cannot be read and are left out of the memory digest. Not frozen: the kernel, the GPU, the clock, the screen compositor (it keeps showing the last picture) and the system audio (the sound drops out during the pause). Android keeps watching the app: a pause that holds the window before it gets its first focus makes the system declare the app unresponsive and kill it after resume (this happened on the first attempt), so the boot pause is taken right after the first focus, still at frame 0.",
+          "source": "data/proof/pause/android/receipt.json",
+          "scopeEs": "Ejecutado el 2026-12-08 en el Demo Disc, en un teléfono real (Samsung Galaxy Z Flip7, Android 17): 40/40 comprobaciones. Pausa mediante un depurador externo (lldb-server por adb), confirmada solo cuando todos los hilos del proceso están detenidos. Estado congelado en el arranque, en el menú principal y en una escena (cube_test, dos pausas): registros de todos los hilos, la memoria escribible del proceso y el contador de fotogramas del motor idénticos en 5 observaciones por pausa; al reanudar, el juego vuelve a avanzar. Salvedades: solo se probó el APK de depuración (debug), con 14 escenas (sin las de física y tilt); los búferes de la GPU (unos 55 MB de memoria compartida con el controlador de vídeo) no se pueden leer y quedan fuera del resumen de la memoria. No congelados: el kernel, la GPU, el reloj, el compositor de pantalla (sigue mostrando la última imagen) y el audio del sistema (el sonido se corta durante la pausa). Android sigue vigilando la app: una pausa que retiene la ventana antes de que reciba su primer foco hace que el sistema declare que la app no responde y la cierre tras reanudar (ocurrió en el primer intento); por eso la pausa del arranque se toma justo después del primer foco, todavía en el fotograma 0.",
+          "before": {
+            "status": "unverified",
+            "scope": "A evidência disponível não estabelece este recurso no harness nativo desta plataforma. Não inferir suporte ou ausência de suporte a partir de outros ports.",
+            "scopeEn": "Available evidence does not establish this feature in this platform native harness. Do not infer support or lack of support from other ports.",
+            "scopeEs": "La evidencia disponible no establece esta función en el harness nativo de esta plataforma. No se debe inferir compatibilidad ni falta de ella a partir de otras adaptaciones.",
+            "source": "emucap/COMPATIBILITY.md:24-48"
+          }
         },
         "frameStep": {
           "status": "unverified",
