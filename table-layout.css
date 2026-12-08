@@ -142,3 +142,27 @@ html body.tracker-page .proof-play:hover{background:var(--soft)}
 html body.tracker-page .proof-seek{flex:1 1 auto;min-width:0;margin:0 10px;accent-color:var(--accent)}
 html body.tracker-page .proof-time{flex:none;display:flex;align-items:center;padding:0 10px;border-left:1px solid var(--line);font:12px var(--mono);color:var(--muted)}
 html body.tracker-page .proof-caption{margin:0;padding:6px 16px 8px;border-top:1px solid var(--line)}
+
+/* Proof timeline (timeline.json): marks under the seek bar, the current event, and the list of commands. */
+html body.tracker-page .proof-track{flex:none;position:relative;height:10px;border-top:1px solid var(--line);background:var(--panel);overflow:hidden}
+html body.tracker-page .proof-track i{position:absolute;top:0;bottom:0;display:block}
+html body.tracker-page .proof-track .pt-band{background:var(--soft)}
+html body.tracker-page .proof-track .pt-frozen{background:#bfdbfe}
+html body.tracker-page .proof-track .pt-loading,html body.tracker-page .proof-track .pt-restarting{background:#fde68a}
+html body.tracker-page .proof-track .pt-tick{width:2px;margin-left:-1px;background:var(--muted);opacity:.7}
+html body.tracker-page .proof-track .pt-input{background:#7c3aed;opacity:1}
+html body.tracker-page .proof-track .pt-check{background:#15803d;opacity:1}
+html body.tracker-page .proof-track .pt-save,html body.tracker-page .proof-track .pt-load,html body.tracker-page .proof-track .pt-restart,html body.tracker-page .proof-track .pt-seek{background:#b45309;opacity:1}
+html body.tracker-page .proof-track .pt-bad{background:#b91c1c;opacity:1}
+html body.tracker-page .proof-now{flex:none;margin:0;padding:5px 16px;border-top:1px solid var(--line);font:12px var(--mono);color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:26px}
+html body.tracker-page .proof-info{flex:0 1 auto;max-height:34%;overflow:auto;border-top:1px solid var(--line)}
+html body.tracker-page .proof-info .proof-caption{border-top:0}
+html body.tracker-page .proof-events{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+html body.tracker-page .proof-events .pe{display:flex;gap:10px;align-items:baseline;width:100%;padding:3px 16px;border:0;border-radius:0;background:transparent;color:var(--text);font-size:12px;text-align:left;cursor:pointer}
+html body.tracker-page .proof-events .pe:hover{background:var(--soft)}
+html body.tracker-page .proof-events .pe.is-now{background:var(--soft);font-weight:600}
+html body.tracker-page .proof-events .pe-t{flex:none;width:52px;font-family:var(--mono);color:var(--muted)}
+html body.tracker-page .proof-events .pe-l{flex:1 1 auto;min-width:0}
+html body.tracker-page .proof-events .pe-m{flex:none;color:var(--muted);font-family:var(--mono);font-size:11px}
+html body.tracker-page .proof-events .pe-bad .pe-l{color:#b91c1c}
+html body.tracker-page .proof-events .pe-note{padding:5px 16px;color:var(--muted);font-size:12px}
