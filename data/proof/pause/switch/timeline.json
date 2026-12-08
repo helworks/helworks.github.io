@@ -5,35 +5,57 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.983,
+    "durationS": 11.983,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T18:18:32.150Z",
+  "recordedUtc": "2026-12-08T19:03:28.793Z",
   "subject": {
     "adapter": "patched Eden GDB stub (fork of v0.2.0-rc2 f0a4ac7359 + docs/cpu-tracing-pause-20261207/switch/run2/fork/eden-stub-all-halted.patch), driver docs/cpu-tracing-pause-20261207/switch/run2/driver",
     "emulatorSha256": "a6faf607ee9a53dadd248d8f37d04cca39c1c3db571c6a4e0d94eca3c5166a85",
-    "elfSha256": "bb77707ff4c2075062cf56dd131f15c1493599203439d791b6b1429f12c36e50",
+    "elfSha256": "97285b6cf6a99cdbac50dbe4ff009bb43088e48a4ef159fcecd06defeade5f37",
     "contentName": "helengine_switch.nro",
-    "contentSha256": "b961aef9316b363f56c839be7eabcac8982f66eb434e4fd7a22025408f68e46e",
+    "contentSha256": "3424c236cfa70a94954dee6fc16d3681b013a7f3cc182c360b10bf8d269d24fe",
     "scene": "HelenOfCodeSplash (startup splash fading in); no input injection exists in eden-cli, so no later scene is reachable"
   },
   "start": {
-    "frame": null,
-    "state": "running"
+    "frame": 2,
+    "state": "frozen"
   },
-  "completeness": "partial",
-  "completenessNote": "The resume that starts the clip and the pause whose ACK ends it are described in the manifest notes but were not logged with times, so they are not listed. Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
-  "source": "manifest.json",
+  "completeness": "full",
+  "completenessNote": "Written by the recording run (switch_rec.py), which logged every GDB packet it sent to the Eden stub (22 inside the clip) and every NavigatorService call (none inside the clip). Pause = '^C' (acknowledged by the stub's stop reply), resume = 'c' (GDB ACK mode: acknowledged by the stub's '+' on receipt); the thread-list, register, frame-counter and 'monitor halted' reads are grouped into the three reading notes. Clip t = host time minus the instant of the clip's first frame = recorder origin + 2.683333 s; recorder origin = stop-recording return - RecordingDurationSeconds, which can be at most 84 ms late (hard bounds from StartedAtUtc and the stop request), so every t may be up to that much too small. Host clock steps about 0.5 ms.",
+  "source": "recording",
   "events": [
     {
-      "t": 0,
-      "tEnd": 3.5,
+      "t": 0.0,
+      "tEnd": 0.502,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0.0,
+      "tEnd": 0.502,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada antes da primeira retomada",
+      "whatEn": "In the recording, the picture stays still before the first resume",
+      "whatEs": "En la grabación, la imagen queda quieta antes de la primera reanudación"
+    },
+    {
+      "t": 0.502,
+      "tEnd": 4.005,
       "type": "state",
       "state": "running"
     },
     {
-      "t": 0,
-      "tEnd": 10.983,
+      "t": 0.502,
+      "tEnd": 0.502,
+      "waitedS": 0.0,
+      "frame": 2,
+      "type": "resume"
+    },
+    {
+      "t": 0.502,
+      "tEnd": 11.482,
       "type": "check",
       "ok": true,
       "what": "Na gravação, a imagem se move antes e depois da pausa",
@@ -41,22 +63,32 @@
       "whatEs": "En la grabación, la imagen se mueve antes y después de la pausa"
     },
     {
-      "t": 3.499,
-      "tEnd": 3.5,
-      "waitedS": 0.001,
+      "t": 4.003,
+      "tEnd": 4.005,
+      "waitedS": 0.002,
       "frame": null,
-      "frameAfter": 5,
-      "type": "pause"
+      "type": "pause",
+      "frameAfter": 5
     },
     {
-      "t": 3.5,
-      "tEnd": 7.486,
+      "t": 4.005,
+      "tEnd": 7.993,
       "type": "state",
       "state": "frozen"
     },
     {
-      "t": 3.5,
-      "tEnd": 7.486,
+      "t": 4.005,
+      "tEnd": 4.006,
+      "waitedS": 0.0005,
+      "frame": 5,
+      "type": "note",
+      "what": "Leitura do jogo pausado: registradores da CPU de cada thread, contador de quadros (quadro 5) e estado de parada de cada thread",
+      "whatEn": "Reading the paused game: CPU registers of every thread, the frame counter (frame 5) and the halted state of every thread",
+      "whatEs": "Lectura del juego pausado: registros de la CPU de cada hilo, contador de cuadros (cuadro 5) y estado de parada de cada hilo"
+    },
+    {
+      "t": 4.005,
+      "tEnd": 7.993,
       "type": "check",
       "ok": true,
       "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
@@ -64,18 +96,18 @@
       "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
     },
     {
-      "t": 3.5,
-      "tEnd": 7.486,
+      "t": 4.005,
+      "tEnd": 7.993,
       "type": "check",
       "ok": true,
       "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
       "whatEn": "The CPU registers are identical at the start and at the end of the pause",
       "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
-      "sha256": "4999933d85ad8356b9220a4df0cde8c306df5fae2a7e348d828e4e6f8b89a810"
+      "sha256": "09c46d077712576c6550d9aa2541bacea45b58adc9cbdf3a6d0b58b0a8b0e2be"
     },
     {
-      "t": 3.5,
-      "tEnd": 7.486,
+      "t": 4.005,
+      "tEnd": 7.993,
       "type": "check",
       "ok": true,
       "what": "Todas as threads do jogo estão paradas no início e no fim da pausa",
@@ -83,8 +115,17 @@
       "whatEs": "Todos los hilos del juego están detenidos al inicio y al final de la pausa"
     },
     {
-      "t": 3.5,
-      "tEnd": 7.486,
+      "t": 4.005,
+      "tEnd": 7.993,
+      "type": "check",
+      "ok": true,
+      "what": "As threads do jogo são as mesmas no início e no fim da pausa",
+      "whatEn": "The game threads are the same at the start and at the end of the pause",
+      "whatEs": "Los hilos del juego son los mismos al inicio y al final de la pausa"
+    },
+    {
+      "t": 4.005,
+      "tEnd": 7.993,
       "type": "check",
       "ok": true,
       "what": "Na gravação (vídeo com perdas), a imagem fica parada durante toda a pausa",
@@ -92,25 +133,87 @@
       "whatEs": "En la grabación (vídeo con pérdidas), la imagen queda quieta durante toda la pausa"
     },
     {
-      "t": 7.486,
-      "tEnd": 10.983,
+      "t": 7.992,
+      "tEnd": 7.993,
+      "waitedS": 0.0005,
+      "frame": 5,
+      "type": "note",
+      "what": "Nova leitura do jogo pausado, no fim da pausa: registradores, contador de quadros (quadro 5) e estado de parada",
+      "whatEn": "Second reading of the paused game, at the end of the pause: registers, frame counter (frame 5) and halted state",
+      "whatEs": "Segunda lectura del juego pausado, al final de la pausa: registros, contador de cuadros (cuadro 5) y estado de parada"
+    },
+    {
+      "t": 7.993,
+      "tEnd": 11.482,
       "type": "state",
       "state": "running"
     },
     {
-      "t": 7.486,
-      "tEnd": 7.486,
-      "waitedS": 0,
+      "t": 7.993,
+      "tEnd": 7.993,
+      "waitedS": 0.0,
       "frame": 5,
       "type": "resume"
     },
     {
-      "t": 10.983,
+      "t": 11.48,
+      "tEnd": 11.482,
+      "waitedS": 0.0015,
+      "frame": null,
+      "type": "pause",
+      "frameAfter": 8
+    },
+    {
+      "t": 11.482,
+      "tEnd": 11.983,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 11.482,
+      "tEnd": 11.482,
+      "waitedS": 0.0005,
+      "frame": 8,
+      "type": "note",
+      "what": "Leitura do jogo pausado no fim do clipe: registradores, contador de quadros (quadro 8) e estado de parada",
+      "whatEn": "Reading the paused game at the end of the clip: registers, frame counter (frame 8) and halted state",
+      "whatEs": "Lectura del juego pausado al final del clip: registros, contador de cuadros (cuadro 8) y estado de parada"
+    },
+    {
+      "t": 11.482,
+      "tEnd": 11.482,
       "type": "check",
       "ok": true,
-      "what": "No fim do clipe o contador de quadros avançou depois da retomada",
-      "whatEn": "At the end of the clip the frame counter has moved on after the resume",
-      "whatEs": "Al final del clip el contador de cuadros avanzó después de la reanudación"
+      "what": "Depois da retomada o contador de quadros avançou (de 5 para 8)",
+      "whatEn": "After the resume the frame counter moved on (from 5 to 8)",
+      "whatEs": "Después de la reanudación el contador de cuadros avanzó (de 5 a 8)"
+    },
+    {
+      "t": 11.482,
+      "tEnd": 11.482,
+      "type": "check",
+      "ok": true,
+      "what": "Depois da retomada os registradores da CPU mudaram",
+      "whatEn": "After the resume the CPU registers changed",
+      "whatEs": "Después de la reanudación los registros de la CPU cambiaron"
+    },
+    {
+      "t": 11.482,
+      "tEnd": 11.482,
+      "type": "check",
+      "ok": true,
+      "what": "Todas as threads do jogo estão paradas depois da última pausa",
+      "whatEn": "Every game thread is halted after the last pause",
+      "whatEs": "Todos los hilos del juego están detenidos después de la última pausa"
+    },
+    {
+      "t": 11.482,
+      "tEnd": 11.983,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois da última pausa",
+      "whatEn": "In the recording, the picture stays still after the last pause",
+      "whatEs": "En la grabación, la imagen queda quieta después de la última pausa"
     }
   ]
 }
