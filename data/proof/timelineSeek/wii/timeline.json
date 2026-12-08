@@ -1,0 +1,1051 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "wii",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 227.15,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-08T22:07:23.931Z",
+  "subject": {
+    "adapter": "dolphin",
+    "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
+    "contentName": "game.iso",
+    "contentSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
+    "scene": "Cube Test (Demo Disc), reached with exact steps before the video",
+    "renderer": "Dolphin X11 render window, software OpenGL (llvmpipe) on a private Xvfb display",
+    "emucapServerBuild": "e1f3104-dirty",
+    "emucapMcpSha256": "fe27cd0e6aa17b21038da0d59ca6b74c780304c8339221d89d2ac1181a11e5f6"
+  },
+  "start": {
+    "frame": 1067,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "t": 0.0,
+      "tEnd": 2.425,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0.0,
+      "frame": null,
+      "type": "note",
+      "what": "Relógio deste registro: o tempo 0 do vídeo é 2026-12-08T22:07:23.931Z (UTC, relógio do computador que gravou; horário de captura do primeiro quadro do vídeo). Todos os tempos abaixo são o horário de envio de cada comando menos esse instante.",
+      "whatEn": "Clock of this log: video time 0 is 2026-12-08T22:07:23.931Z (UTC, clock of the recording computer; capture time of the video's first frame). Every time below is the moment each command was sent minus that instant.",
+      "whatEs": "Reloj de este registro: el tiempo 0 del vídeo es 2026-12-08T22:07:23.931Z (UTC, reloj del ordenador que grabó; hora de captura del primer cuadro del vídeo). Todos los tiempos de abajo son la hora de envío de cada comando menos ese instante."
+    },
+    {
+      "t": 0.0,
+      "frame": 1067,
+      "type": "note",
+      "what": "A Timeline foi iniciada antes do vídeo, com o jogo congelado no quadro 1067 do emulador, numa cena do Demo Disc (Cube Test (Demo Disc), alcançado com passos exatos antes do vídeo). A Timeline conta os próprios quadros: o quadro 0 da Timeline é o quadro 1067 do emulador. Os campos \"frame\" abaixo são o contador de quadros do emulador lido pelo emucap; \"target\" e \"checkpoint\" de cada salto são quadros da Timeline. Um ponto de retorno é guardado a cada 30 quadros.",
+      "whatEn": "The Timeline was started before the video, with the game frozen at emulator frame 1067, in a Demo Disc scene (Cube Test (Demo Disc), reached with exact steps before the video). The Timeline counts its own frames: Timeline frame 0 is emulator frame 1067. The \"frame\" fields below are the emulator frame counter read through emucap; each seek's \"target\" and \"checkpoint\" are Timeline frames. A checkpoint is kept every 30 frames.",
+      "whatEs": "La Timeline se inició antes del vídeo, con el juego congelado en el cuadro 1067 del emulador, en una escena del Demo Disc (Cube Test (Demo Disc), alcanzado con pasos exactos antes del vídeo). La Timeline cuenta sus propios cuadros: el cuadro 0 de la Timeline es el cuadro 1067 del emulador. Los campos \"frame\" de abajo son el contador de cuadros del emulador leído por emucap; \"target\" y \"checkpoint\" de cada salto son cuadros de la Timeline. Se guarda un punto de retorno cada 30 cuadros."
+    },
+    {
+      "t": 0.0,
+      "tEnd": 2.425,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem fica parada antes da gravação começar",
+      "whatEn": "Video: the picture stays still before recording starts",
+      "whatEs": "Vídeo: la imagen queda quieta antes de que empiece la grabación"
+    },
+    {
+      "t": 0.293,
+      "tEnd": 0.306,
+      "waitedS": 0.013,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido no início do vídeo: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read at the start of the video: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído al inicio del vídeo: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 0.306,
+      "tEnd": 0.319,
+      "waitedS": 0.013,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 0.569,
+      "tEnd": 0.581,
+      "waitedS": 0.012,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 0.832,
+      "tEnd": 0.844,
+      "waitedS": 0.012,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 1.095,
+      "tEnd": 1.108,
+      "waitedS": 0.013,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 1.358,
+      "tEnd": 1.371,
+      "waitedS": 0.013,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 1.621,
+      "tEnd": 1.634,
+      "waitedS": 0.013,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 1.885,
+      "tEnd": 1.897,
+      "waitedS": 0.012,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 2.147,
+      "tEnd": 2.161,
+      "waitedS": 0.014,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 2.411,
+      "tEnd": 2.425,
+      "waitedS": 0.014,
+      "frame": 1067,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 1067 do emulador (esperado 1067, parado)",
+      "whatEn": "State read before the command: frozen at emulator frame 1067 (expected 1067, not moving)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 1067 del emulador (esperado 1067, quieto)"
+    },
+    {
+      "t": 2.425,
+      "tEnd": 37.594,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 2.425,
+      "tEnd": 37.594,
+      "waitedS": 35.169,
+      "frame": 1067,
+      "frameAfter": 1082,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 2.425,
+      "tEnd": 150.041,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem muda durante cada avanço da gravação",
+      "whatEn": "Video: the picture changes during every recording advance",
+      "whatEs": "Vídeo: la imagen cambia durante cada avance de la grabación"
+    },
+    {
+      "t": 37.594,
+      "tEnd": 38.673,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 37.594,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "sha256": "f1a34ff7b5322f4b00811bf0015dbeb6a7b983a050bb2e4524405564c4c24f77",
+      "what": "Gravação da Timeline avançou 15 quadros: resposta \"completed\", jogo congelado no quadro 15 da Timeline (quadro 1082 do emulador); resumo do estado (registradores e toda a memória) guardado para comparar depois",
+      "whatEn": "Timeline recording advanced 15 frames: reply \"completed\", game frozen at Timeline frame 15 (emulator frame 1082); state digest (registers and all memory) kept for later comparison",
+      "whatEs": "La grabación de la Timeline avanzó 15 cuadros: respuesta \"completed\", juego congelado en el cuadro 15 de la Timeline (cuadro 1082 del emulador); resumen del estado (registros y toda la memoria) guardado para comparar después"
+    },
+    {
+      "t": 37.594,
+      "tEnd": 37.607,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read after the command: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 37.594,
+      "tEnd": 227.15,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: depois de cada comando a imagem fica parada (assenta em até 300 ms)",
+      "whatEn": "Video: after every command the picture stays still (settles within 300 ms)",
+      "whatEs": "Vídeo: después de cada comando la imagen queda quieta (se asienta en hasta 300 ms)"
+    },
+    {
+      "t": 37.608,
+      "tEnd": 37.621,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 37.871,
+      "tEnd": 37.884,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 38.134,
+      "tEnd": 38.146,
+      "waitedS": 0.012,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 38.396,
+      "tEnd": 38.409,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 38.659,
+      "tEnd": 38.673,
+      "waitedS": 0.014,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read before the command: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 38.673,
+      "tEnd": 73.978,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 38.673,
+      "tEnd": 73.978,
+      "waitedS": 35.305,
+      "frame": 1082,
+      "frameAfter": 1097,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 73.978,
+      "tEnd": 75.06,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 73.978,
+      "frame": 1097,
+      "type": "check",
+      "ok": true,
+      "sha256": "f614cb99a2daf8bdee20c7f1ba9553448d9305dec26e7e8832a123aa094c8768",
+      "what": "Gravação da Timeline avançou 15 quadros: resposta \"completed\", jogo congelado no quadro 30 da Timeline (quadro 1097 do emulador); resumo do estado (registradores e toda a memória) guardado para comparar depois",
+      "whatEn": "Timeline recording advanced 15 frames: reply \"completed\", game frozen at Timeline frame 30 (emulator frame 1097); state digest (registers and all memory) kept for later comparison",
+      "whatEs": "La grabación de la Timeline avanzó 15 cuadros: respuesta \"completed\", juego congelado en el cuadro 30 de la Timeline (cuadro 1097 del emulador); resumen del estado (registros y toda la memoria) guardado para comparar después"
+    },
+    {
+      "t": 73.978,
+      "tEnd": 73.99,
+      "waitedS": 0.012,
+      "frame": 1097,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 1097 do emulador (esperado 1097, parado)",
+      "whatEn": "State read after the command: frozen at emulator frame 1097 (expected 1097, not moving)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 1097 del emulador (esperado 1097, quieto)"
+    },
+    {
+      "t": 73.99,
+      "tEnd": 74.003,
+      "waitedS": 0.013,
+      "frame": 1097,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1097 do emulador (esperado 1097, parado)",
+      "whatEn": "State read: frozen at emulator frame 1097 (expected 1097, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1097 del emulador (esperado 1097, quieto)"
+    },
+    {
+      "t": 74.254,
+      "tEnd": 74.267,
+      "waitedS": 0.013,
+      "frame": 1097,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1097 do emulador (esperado 1097, parado)",
+      "whatEn": "State read: frozen at emulator frame 1097 (expected 1097, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1097 del emulador (esperado 1097, quieto)"
+    },
+    {
+      "t": 74.518,
+      "tEnd": 74.531,
+      "waitedS": 0.013,
+      "frame": 1097,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1097 do emulador (esperado 1097, parado)",
+      "whatEn": "State read: frozen at emulator frame 1097 (expected 1097, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1097 del emulador (esperado 1097, quieto)"
+    },
+    {
+      "t": 74.781,
+      "tEnd": 74.796,
+      "waitedS": 0.015,
+      "frame": 1097,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1097 do emulador (esperado 1097, parado)",
+      "whatEn": "State read: frozen at emulator frame 1097 (expected 1097, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1097 del emulador (esperado 1097, quieto)"
+    },
+    {
+      "t": 75.046,
+      "tEnd": 75.06,
+      "waitedS": 0.014,
+      "frame": 1097,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 1097 do emulador (esperado 1097, parado)",
+      "whatEn": "State read before the command: frozen at emulator frame 1097 (expected 1097, not moving)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 1097 del emulador (esperado 1097, quieto)"
+    },
+    {
+      "t": 75.06,
+      "tEnd": 110.32,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 75.06,
+      "tEnd": 110.32,
+      "waitedS": 35.26,
+      "frame": 1097,
+      "frameAfter": 1112,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 110.32,
+      "tEnd": 111.401,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 110.32,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "sha256": "5d269a16b3a6181d04585e4c96947492cb3c6ae24efa163de9a2068fabfde854",
+      "what": "Gravação da Timeline avançou 15 quadros: resposta \"completed\", jogo congelado no quadro 45 da Timeline (quadro 1112 do emulador); resumo do estado (registradores e toda a memória) guardado para comparar depois",
+      "whatEn": "Timeline recording advanced 15 frames: reply \"completed\", game frozen at Timeline frame 45 (emulator frame 1112); state digest (registers and all memory) kept for later comparison",
+      "whatEs": "La grabación de la Timeline avanzó 15 cuadros: respuesta \"completed\", juego congelado en el cuadro 45 de la Timeline (cuadro 1112 del emulador); resumen del estado (registros y toda la memoria) guardado para comparar después"
+    },
+    {
+      "t": 110.32,
+      "tEnd": 110.333,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read after the command: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 110.333,
+      "tEnd": 110.346,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 110.596,
+      "tEnd": 110.609,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 110.859,
+      "tEnd": 110.872,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 111.122,
+      "tEnd": 111.136,
+      "waitedS": 0.014,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 111.386,
+      "tEnd": 111.401,
+      "waitedS": 0.015,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read before the command: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 111.401,
+      "tEnd": 146.86,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 111.401,
+      "tEnd": 146.86,
+      "waitedS": 35.459,
+      "frame": 1112,
+      "frameAfter": 1127,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 146.86,
+      "tEnd": 150.054,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 146.86,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "sha256": "e78438efd952d2b2106693d1e38747d9d15b671fbaaefd65906a695f0611a097",
+      "what": "Gravação da Timeline avançou 15 quadros: resposta \"completed\", jogo congelado no quadro 60 da Timeline (quadro 1127 do emulador); resumo do estado (registradores e toda a memória) guardado para comparar depois",
+      "whatEn": "Timeline recording advanced 15 frames: reply \"completed\", game frozen at Timeline frame 60 (emulator frame 1127); state digest (registers and all memory) kept for later comparison",
+      "whatEs": "La grabación de la Timeline avanzó 15 cuadros: respuesta \"completed\", juego congelado en el cuadro 60 de la Timeline (cuadro 1127 del emulador); resumen del estado (registros y toda la memoria) guardado para comparar después"
+    },
+    {
+      "t": 146.86,
+      "tEnd": 146.873,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read after the command: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 146.873,
+      "tEnd": 146.886,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 147.136,
+      "tEnd": 147.149,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 147.399,
+      "tEnd": 147.412,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 147.663,
+      "tEnd": 147.676,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 147.926,
+      "tEnd": 147.939,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 148.189,
+      "tEnd": 148.203,
+      "waitedS": 0.014,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 148.453,
+      "tEnd": 148.467,
+      "waitedS": 0.014,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 148.718,
+      "tEnd": 148.731,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 148.982,
+      "tEnd": 148.994,
+      "waitedS": 0.012,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 149.245,
+      "tEnd": 149.258,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 149.509,
+      "tEnd": 149.528,
+      "waitedS": 0.019,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 149.778,
+      "tEnd": 149.791,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 150.041,
+      "tEnd": 150.054,
+      "waitedS": 0.013,
+      "frame": 1127,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 1127 do emulador (esperado 1127, parado)",
+      "whatEn": "State read before the command: frozen at emulator frame 1127 (expected 1127, not moving)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 1127 del emulador (esperado 1127, quieto)"
+    },
+    {
+      "t": 150.054,
+      "tEnd": 185.849,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 150.054,
+      "tEnd": 185.849,
+      "waitedS": 35.795,
+      "frame": 1127,
+      "frameAfter": 1082,
+      "type": "seek",
+      "target": 15,
+      "checkpoint": 0,
+      "framesRerun": 15
+    },
+    {
+      "t": 185.849,
+      "tEnd": 189.035,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 185.849,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "sha256": "f1a34ff7b5322f4b00811bf0015dbeb6a7b983a050bb2e4524405564c4c24f77",
+      "what": "Salto para o quadro 15 da Timeline: carregou o ponto de retorno do quadro 0, refez 15 quadros gravados e conferiu; o resumo do estado (registradores e toda a memória) é igual ao gravado quando a gravação passou pelo quadro 15",
+      "whatEn": "Seek to Timeline frame 15: loaded the checkpoint at frame 0, re-ran 15 recorded frames and verified; the state digest (registers and all memory) equals the one recorded when the recording passed frame 15",
+      "whatEs": "Salto al cuadro 15 de la Timeline: cargó el punto de retorno del cuadro 0, rehízo 15 cuadros grabados y verificó; el resumen del estado (registros y toda la memoria) es igual al grabado cuando la grabación pasó por el cuadro 15"
+    },
+    {
+      "t": 185.849,
+      "tEnd": 189.022,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: depois do salto para trás a imagem é exatamente a que apareceu quando a gravação estava no quadro 15 da Timeline, e diferente da imagem do fim da gravação",
+      "whatEn": "Video: after the backward seek the picture is exactly the one shown when the recording was at Timeline frame 15, and different from the picture at the end of the recording",
+      "whatEs": "Vídeo: después del salto hacia atrás la imagen es exactamente la que apareció cuando la grabación estaba en el cuadro 15 de la Timeline, y distinta de la imagen del final de la grabación"
+    },
+    {
+      "t": 185.85,
+      "tEnd": 185.862,
+      "waitedS": 0.012,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read after the command: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 185.863,
+      "tEnd": 185.876,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 186.126,
+      "tEnd": 186.139,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 186.389,
+      "tEnd": 186.402,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 186.652,
+      "tEnd": 186.666,
+      "waitedS": 0.014,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 186.917,
+      "tEnd": 186.93,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 187.18,
+      "tEnd": 187.193,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 187.443,
+      "tEnd": 187.456,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 187.707,
+      "tEnd": 187.72,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 187.97,
+      "tEnd": 187.983,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 188.233,
+      "tEnd": 188.246,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 188.496,
+      "tEnd": 188.509,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 188.759,
+      "tEnd": 188.772,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 189.022,
+      "tEnd": 189.035,
+      "waitedS": 0.013,
+      "frame": 1082,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 1082 do emulador (esperado 1082, parado)",
+      "whatEn": "State read before the command: frozen at emulator frame 1082 (expected 1082, not moving)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 1082 del emulador (esperado 1082, quieto)"
+    },
+    {
+      "t": 189.035,
+      "tEnd": 224.207,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 189.035,
+      "tEnd": 224.207,
+      "waitedS": 35.172,
+      "frame": 1082,
+      "frameAfter": 1112,
+      "type": "seek",
+      "target": 45,
+      "checkpoint": 30,
+      "framesRerun": 15
+    },
+    {
+      "t": 224.207,
+      "tEnd": 227.15,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 224.207,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "sha256": "5d269a16b3a6181d04585e4c96947492cb3c6ae24efa163de9a2068fabfde854",
+      "what": "Salto para o quadro 45 da Timeline: carregou o ponto de retorno do quadro 30, refez 15 quadros gravados e conferiu; o resumo do estado (registradores e toda a memória) é igual ao gravado quando a gravação passou pelo quadro 45",
+      "whatEn": "Seek to Timeline frame 45: loaded the checkpoint at frame 30, re-ran 15 recorded frames and verified; the state digest (registers and all memory) equals the one recorded when the recording passed frame 45",
+      "whatEs": "Salto al cuadro 45 de la Timeline: cargó el punto de retorno del cuadro 30, rehízo 15 cuadros grabados y verificó; el resumen del estado (registros y toda la memoria) es igual al grabado cuando la grabación pasó por el cuadro 45"
+    },
+    {
+      "t": 224.207,
+      "tEnd": 224.22,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read after the command: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 224.207,
+      "tEnd": 227.15,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: depois do salto para frente a imagem é exatamente a que apareceu quando a gravação estava no quadro 45 da Timeline",
+      "whatEn": "Video: after the forward seek the picture is exactly the one shown when the recording was at Timeline frame 45",
+      "whatEs": "Vídeo: después del salto hacia adelante la imagen es exactamente la que apareció cuando la grabación estaba en el cuadro 45 de la Timeline"
+    },
+    {
+      "t": 224.22,
+      "tEnd": 224.233,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 224.483,
+      "tEnd": 224.496,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 224.746,
+      "tEnd": 224.759,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 225.01,
+      "tEnd": 225.022,
+      "waitedS": 0.012,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 225.272,
+      "tEnd": 225.285,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 225.535,
+      "tEnd": 225.548,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 225.798,
+      "tEnd": 225.811,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 226.061,
+      "tEnd": 226.074,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 226.324,
+      "tEnd": 226.336,
+      "waitedS": 0.012,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 226.587,
+      "tEnd": 226.599,
+      "waitedS": 0.012,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 226.85,
+      "tEnd": 226.863,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    },
+    {
+      "t": 227.113,
+      "tEnd": 227.126,
+      "waitedS": 0.013,
+      "frame": 1112,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 1112 do emulador (esperado 1112, parado)",
+      "whatEn": "State read: frozen at emulator frame 1112 (expected 1112, not moving)",
+      "whatEs": "Estado leído: congelado en el cuadro 1112 del emulador (esperado 1112, quieto)"
+    }
+  ]
+}

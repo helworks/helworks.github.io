@@ -1,0 +1,444 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "feature": "timelineSeek",
+ "recordedUtc": "2026-12-08T22:07:23.931Z",
+ "timelineSource": "recording",
+ "timeline": "timeline.json",
+ "clipZero": {
+  "utc": "2026-12-08T22:07:23.931Z",
+  "method": "host-clock capture time of the first recorded frame kept by the trim (ffmpeg x11grab -use_wallclock_as_timestamps 1 -copyts; read back with framemd5 -copyts); all clip times = host time - this instant"
+ },
+ "timelineStart": {
+  "frame": 0,
+  "checkpoint_interval": 30,
+  "checkpoint": {
+   "bytes": 2115353,
+   "frame": 0
+  },
+  "emulator_frame": 1067,
+  "digest": {
+   "memory_bytes": 92274688,
+   "memory_sha256": "ca168d95e71d5c0298ccc4b08e35bbfb88a0ead983c07540525b009fe0e3ddd4",
+   "registers_sha256": "fa3a19b2c8d45f19f84c8cd75b239937ea000d2473a8f975b2fcc10ddb8b2cc3",
+   "sha256": "130ab63a53f1a4881c2d847da38977a404312b7c44269f84326689080fcd269c"
+  }
+ },
+ "sceneEmulatorFrame": 1067,
+ "navigationBeforeRecording": [
+  [
+   "step",
+   300
+  ],
+  [
+   "tap",
+   "a",
+   3,
+   30
+  ],
+  [
+   "step",
+   400
+  ],
+  [
+   "tap",
+   "a",
+   3,
+   30
+  ],
+  [
+   "step",
+   300
+  ]
+ ],
+ "events": [
+  {
+   "t": 2.425,
+   "tAck": 37.594,
+   "op": "timeline_advance",
+   "tag": "advance-1",
+   "args": {
+    "frames": 15
+   },
+   "requestUtc": "2026-12-08T22:07:26.357Z",
+   "ackUtc": "2026-12-08T22:08:01.526Z",
+   "timelineFrame": 15,
+   "emulatorFrameBefore": 1067,
+   "emulatorFrameAfter": 1082,
+   "stateAfter": "frozen",
+   "checkpointUsed": null,
+   "framesRerun": null,
+   "digest": "f1a34ff7b5322f4b00811bf0015dbeb6a7b983a050bb2e4524405564c4c24f77",
+   "cost": null,
+   "load": null
+  },
+  {
+   "t": 38.673,
+   "tAck": 73.978,
+   "op": "timeline_advance",
+   "tag": "advance-2",
+   "args": {
+    "frames": 15
+   },
+   "requestUtc": "2026-12-08T22:08:02.605Z",
+   "ackUtc": "2026-12-08T22:08:37.910Z",
+   "timelineFrame": 30,
+   "emulatorFrameBefore": 1082,
+   "emulatorFrameAfter": 1097,
+   "stateAfter": "frozen",
+   "checkpointUsed": null,
+   "framesRerun": null,
+   "digest": "f614cb99a2daf8bdee20c7f1ba9553448d9305dec26e7e8832a123aa094c8768",
+   "cost": null,
+   "load": null
+  },
+  {
+   "t": 75.06,
+   "tAck": 110.32,
+   "op": "timeline_advance",
+   "tag": "advance-3",
+   "args": {
+    "frames": 15
+   },
+   "requestUtc": "2026-12-08T22:08:38.992Z",
+   "ackUtc": "2026-12-08T22:09:14.252Z",
+   "timelineFrame": 45,
+   "emulatorFrameBefore": 1097,
+   "emulatorFrameAfter": 1112,
+   "stateAfter": "frozen",
+   "checkpointUsed": null,
+   "framesRerun": null,
+   "digest": "5d269a16b3a6181d04585e4c96947492cb3c6ae24efa163de9a2068fabfde854",
+   "cost": null,
+   "load": null
+  },
+  {
+   "t": 111.401,
+   "tAck": 146.86,
+   "op": "timeline_advance",
+   "tag": "advance-4",
+   "args": {
+    "frames": 15
+   },
+   "requestUtc": "2026-12-08T22:09:15.333Z",
+   "ackUtc": "2026-12-08T22:09:50.792Z",
+   "timelineFrame": 60,
+   "emulatorFrameBefore": 1112,
+   "emulatorFrameAfter": 1127,
+   "stateAfter": "frozen",
+   "checkpointUsed": null,
+   "framesRerun": null,
+   "digest": "e78438efd952d2b2106693d1e38747d9d15b671fbaaefd65906a695f0611a097",
+   "cost": null,
+   "load": null
+  },
+  {
+   "t": 150.054,
+   "tAck": 185.849,
+   "op": "timeline_seek",
+   "tag": "seek-back",
+   "args": {
+    "frame": 15
+   },
+   "requestUtc": "2026-12-08T22:09:53.986Z",
+   "ackUtc": "2026-12-08T22:10:29.781Z",
+   "timelineFrame": 15,
+   "emulatorFrameBefore": 1127,
+   "emulatorFrameAfter": 1082,
+   "stateAfter": "frozen",
+   "checkpointUsed": 0,
+   "framesRerun": 15,
+   "digest": "f1a34ff7b5322f4b00811bf0015dbeb6a7b983a050bb2e4524405564c4c24f77",
+   "cost": {
+    "frames_stepped": 15,
+    "full_digests": 2,
+    "host_ms_informational": 35770,
+    "loads": 1
+   },
+   "load": {
+    "generation": "launch-01m9bv3eqyk1j6knsp7jpyfqyd",
+    "path": "/home/helena/dev/helworks-emu/scratch/timeline-wii/clip/emu-home/sessions/49933/generations/launch-01m9bv3eqyk1j6knsp7jpyfqyd/timeline/checkpoint-000000000.state",
+    "presentation_history": "restored",
+    "state": "frozen",
+    "status": "loaded"
+   }
+  },
+  {
+   "t": 189.035,
+   "tAck": 224.207,
+   "op": "timeline_seek",
+   "tag": "seek-forward",
+   "args": {
+    "frame": 45
+   },
+   "requestUtc": "2026-12-08T22:10:32.967Z",
+   "ackUtc": "2026-12-08T22:11:08.139Z",
+   "timelineFrame": 45,
+   "emulatorFrameBefore": 1082,
+   "emulatorFrameAfter": 1112,
+   "stateAfter": "frozen",
+   "checkpointUsed": 30,
+   "framesRerun": 15,
+   "digest": "5d269a16b3a6181d04585e4c96947492cb3c6ae24efa163de9a2068fabfde854",
+   "cost": {
+    "frames_stepped": 15,
+    "full_digests": 2,
+    "host_ms_informational": 35148,
+    "loads": 1
+   },
+   "load": {
+    "generation": "launch-01m9bv3eqyk1j6knsp7jpyfqyd",
+    "path": "/home/helena/dev/helworks-emu/scratch/timeline-wii/clip/emu-home/sessions/49933/generations/launch-01m9bv3eqyk1j6knsp7jpyfqyd/timeline/checkpoint-000000030.state",
+    "presentation_history": "restored",
+    "state": "frozen",
+    "status": "loaded"
+   }
+  }
+ ],
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 2.425,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.425,
+   "t1": 37.594,
+   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 15)"
+  },
+  {
+   "t0": 37.594,
+   "t1": 38.673,
+   "state": "frozen at timeline frame 15"
+  },
+  {
+   "t0": 38.673,
+   "t1": 73.978,
+   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 30)"
+  },
+  {
+   "t0": 73.978,
+   "t1": 75.06,
+   "state": "frozen at timeline frame 30"
+  },
+  {
+   "t0": 75.06,
+   "t1": 110.32,
+   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 45)"
+  },
+  {
+   "t0": 110.32,
+   "t1": 111.401,
+   "state": "frozen at timeline frame 45"
+  },
+  {
+   "t0": 111.401,
+   "t1": 146.86,
+   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 60)"
+  },
+  {
+   "t0": 146.86,
+   "t1": 150.054,
+   "state": "frozen at timeline frame 60"
+  },
+  {
+   "t0": 150.054,
+   "t1": 185.849,
+   "state": "seeking to timeline frame 15 (load checkpoint 0, re-run 15 recorded frames, verify)"
+  },
+  {
+   "t0": 185.849,
+   "t1": 189.035,
+   "state": "frozen at timeline frame 15"
+  },
+  {
+   "t0": 189.035,
+   "t1": 224.207,
+   "state": "seeking to timeline frame 45 (load checkpoint 30, re-run 15 recorded frames, verify)"
+  },
+  {
+   "t0": 224.207,
+   "t1": 227.126,
+   "state": "frozen at timeline frame 45"
+  }
+ ],
+ "videoSeekCheck": {
+  "frozenLeadIdentical": true,
+  "heldAfterEachCall": [
+   {
+    "tag": "advance-1",
+    "timeline_frame": 15,
+    "settle_ms": 0,
+    "identical_after_settle": true,
+    "md5": "15357a98363637d848d2611eefcaa4ba",
+    "frozen_frames": 64
+   },
+   {
+    "tag": "advance-2",
+    "timeline_frame": 30,
+    "settle_ms": 0,
+    "identical_after_settle": true,
+    "md5": "ff85977fda2654eb070786060040493b",
+    "frozen_frames": 64
+   },
+   {
+    "tag": "advance-3",
+    "timeline_frame": 45,
+    "settle_ms": 0,
+    "identical_after_settle": true,
+    "md5": "c0d72adc33f21737e940c8b0ecbb0856",
+    "frozen_frames": 64
+   },
+   {
+    "tag": "advance-4",
+    "timeline_frame": 60,
+    "settle_ms": 0,
+    "identical_after_settle": true,
+    "md5": "af277d216c473cff526b1fad8ecfc3d7",
+    "frozen_frames": 191
+   },
+   {
+    "tag": "seek-back",
+    "timeline_frame": 15,
+    "settle_ms": 0,
+    "identical_after_settle": true,
+    "md5": "15357a98363637d848d2611eefcaa4ba",
+    "frozen_frames": 191
+   },
+   {
+    "tag": "seek-forward",
+    "timeline_frame": 45,
+    "settle_ms": 0,
+    "identical_after_settle": true,
+    "md5": "c0d72adc33f21737e940c8b0ecbb0856",
+    "frozen_frames": 175
+   }
+  ],
+  "distinctImagesWhileRunning": {
+   "advance-1": 16,
+   "advance-2": 16,
+   "advance-3": 16,
+   "advance-4": 16,
+   "seek-back": 16,
+   "seek-forward": 17
+  },
+  "recordingForwardShowsMotion": true,
+  "allHoldsIdenticalAfterSettle": true,
+  "maxSettleMs": 0,
+  "settleToleranceMs": 300.0,
+  "afterSeekBackEqualsPictureRecordedAtThatFrame": true,
+  "afterSeekForwardEqualsPictureRecordedAtThatFrame": true,
+  "seekBackPictureDiffersFromEndOfRecording": true,
+  "seekForwardPictureDiffersFromSeekBackPicture": true,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0"
+ },
+ "guestStateCheck": {
+  "seekBackDigestEqualsRecorded": true,
+  "seekForwardDigestEqualsRecorded": true,
+  "frozenAfterEverySeek": true,
+  "when": "each seek reply digest (all CPU registers + every byte of every advertised memory window) compared with the digest returned when the recording reached that frame"
+ },
+ "timelineEnd": {
+  "bytes_removed": 6342947,
+  "checkpoints_removed": 3,
+  "ended": true,
+  "error": null,
+  "recorded_frames": 60,
+  "removed": true,
+  "session_dir": "/home/helena/dev/helworks-emu/scratch/timeline-wii/clip/emu-home/sessions/49933/generations/launch-01m9bv3eqyk1j6knsp7jpyfqyd/timeline",
+  "status": "completed"
+ },
+ "caption": "Wii (Dolphin) no Cube Test do Demo Disc. O jogo começa congelado. A Timeline grava 60 quadros em quatro trechos de 15; cada trecho demora cerca de 35 s porque o emucap tira um resumo completo do estado (registradores e toda a memória) nos pontos de retorno e no fim, por isso a imagem anda devagar. Depois, um salto para trás até o quadro 15 da Timeline: a imagem volta exatamente à que apareceu nesse quadro. Depois, um salto para frente até o quadro 45: a imagem pula para a desse quadro. O jogo fica congelado depois de cada comando. Cada salto carrega o ponto de retorno mais próximo e refaz os quadros gravados, conferindo registradores a cada quadro e toda a memória nos pontos de retorno e no destino.",
+ "captionEn": "Wii (Dolphin) in the Demo Disc's Cube Test. The game starts frozen. The Timeline records 60 frames in four chunks of 15; each chunk takes about 35 s because emucap takes a full state digest (registers and all memory) at checkpoints and at the end, so the picture moves slowly. Then a seek back to Timeline frame 15: the picture returns exactly to the one shown at that frame. Then a seek forward to frame 45: the picture jumps to that frame's. The game stays frozen after every command. Each seek loads the nearest checkpoint and re-runs the recorded frames, checking registers on every frame and all memory at checkpoints and at the target.",
+ "captionEs": "Wii (Dolphin) en el Cube Test del Demo Disc. El juego empieza congelado. La Timeline graba 60 cuadros en cuatro tramos de 15; cada tramo tarda unos 35 s porque emucap toma un resumen completo del estado (registros y toda la memoria) en los puntos de retorno y al final, por eso la imagen avanza despacio. Luego, un salto hacia atrás al cuadro 15 de la Timeline: la imagen vuelve exactamente a la que apareció en ese cuadro. Luego, un salto hacia adelante al cuadro 45: la imagen salta a la de ese cuadro. El juego queda congelado después de cada comando. Cada salto carga el punto de retorno más cercano y rehace los cuadros grabados, comprobando los registros en cada cuadro y toda la memoria en los puntos de retorno y en el destino.",
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps; no screenshot calls during the recording",
+  "window": {
+   "client": "0x200175 (has no name): ()  642x507+639+346  +639+346",
+   "frame": "0x200175 (has no name): ()  642x507+639+346  +639+346",
+   "decorated": true,
+   "x": 639,
+   "y": 346,
+   "w": 642,
+   "h": 506,
+   "client_rel": {
+    "x": 0,
+    "y": 0,
+    "w": 642,
+    "h": 507
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "wii",
+ "adapter": "dolphin",
+ "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
+ "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
+ "scene": "Cube Test (Demo Disc), alcançado com passos exatos antes do vídeo",
+ "notes": [
+  "Same Dolphin binary (0f499f04...) and disc as the Replay qualification; recorded through emucap-mcp fe27cd0e... (e1f3104).",
+  "The proof run uses checkpoint interval 30 (the qualification used 60); seek back to 15 loads checkpoint 0 and re-runs 15 frames, seek forward to 45 loads checkpoint 30 and re-runs 15 frames.",
+  "Dolphin draws in its own X11 window (headless platform swapped for x11 by a pass-through wrapper, on-screen messages off); nothing is drawn into the video."
+ ],
+ "qualification": "docs/cpu-tracing-timeline-20261207/wii/receipt.json (69/69)",
+ "clipSha256": "9695490e8b02ca22552ded8249f0ab14582fd3d2ac78893409157e981c5869ea",
+ "clipH264Sha256": "5f8d173c3dde01b76cdeccd65270e3f34da539032ad6addc533cafea3eb4dae3",
+ "bytes": 1670487,
+ "fallbackBytes": 1337388,
+ "durationS": 227.15,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "13629"
+    }
+   ],
+   "format": {
+    "duration": "227.150000",
+    "size": "1670487"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 914,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "13629"
+    }
+   ],
+   "format": {
+    "duration": "227.150000",
+    "size": "1337388"
+   }
+  },
+  "filter": "trim=start=0.093412:end=227.243079,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     1670487
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     1337388
+    ]
+   ]
+  }
+ }
+}
