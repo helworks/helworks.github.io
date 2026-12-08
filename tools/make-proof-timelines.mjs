@@ -824,7 +824,21 @@ for (const column of fs.readdirSync(PROOF).sort()) {
     if (!fs.existsSync(manifestFile)) continue;
     const where = `${column}/${platform}`;
     let made;
-    try { made = convert(column, platform, readJson(manifestFile)); } catch (e) { console.log(`FAIL     ${where}: ${e.message}`); failures++; continue; }
+    // A timeline written by the recording run itself is never regenerated; it is only validated.
+    let manifest;
+    try { manifest = readJson(manifestFile); } catch (e) { console.log(`FAIL     ${where}: manifest.json is not valid JSON`); failures++; continue; }
+    if (manifest.timelineSource === 'recording') {
+      let own;
+      try { own = readJson(outFile); } catch { console.log(`FAIL     ${where}: recorded timeline.json is missing or not valid JSON`); failures++; continue; }
+      const errs = validate(own, column, platform);
+      if (own.source !== 'recording') errs.push('source is not "recording"');
+      if (errs.length) { console.log(`FAIL     ${where}: ${errs.join('; ')}`); failures++; continue; }
+      const counts = {};
+      for (const e of own.events) counts[e.type] = (counts[e.type] || 0) + 1;
+      summary.push(`${own.completeness.padEnd(8)} ${where.padEnd(24)} ${Object.entries(counts).map(([k, n]) => `${k}:${n}`).join(' ')} (recorded)`);
+      continue;
+    }
+    try { made = convert(column, platform, manifest); } catch (e) { console.log(`FAIL     ${where}: ${e.message}`); failures++; continue; }
     const text = serialize(made);
     if (checkOnly) {
       if (!fs.existsSync(outFile)) { console.log(`FAIL     ${where}: no timeline.json`); failures++; continue; }
