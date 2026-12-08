@@ -1,0 +1,427 @@
+{
+ "feature": "saveLoad",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T15:49:56.355Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.504,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.504,
+   "t1": 2.515,
+   "state": "frozen-saved"
+  },
+  {
+   "t0": 2.515,
+   "t1": 5.559,
+   "state": "running"
+  },
+  {
+   "t0": 5.559,
+   "t1": 6.568,
+   "state": "paused"
+  },
+  {
+   "t0": 6.568,
+   "t1": 19.846,
+   "state": "loading"
+  },
+  {
+   "t0": 19.846,
+   "t1": 22.559,
+   "state": "frozen-loaded"
+  }
+ ],
+ "events": {
+  "save": {
+   "requestUtc": "2026-12-08T15:49:57.354Z",
+   "ackUtc": "2026-12-08T15:49:57.860Z",
+   "t": 1.504,
+   "ack": {
+    "bytes": 123,
+    "format": "vita3k-emucap-v1",
+    "frame": 521,
+    "path": "/tmp/helworks-vita-footage-20261208/sl1/proof.mss",
+    "sha256": "db2d2a9f8693c9fcdd003778863fcc50023ad76c747235c2ef038adcb46376ce",
+    "state": "frozen",
+    "status": "completed"
+   }
+  },
+  "resume": {
+   "requestUtc": "2026-12-08T15:49:58.869Z",
+   "ackUtc": "2026-12-08T15:49:58.871Z",
+   "t": 2.515,
+   "ack": {
+    "frame": 521,
+    "state": "running",
+    "status": "completed"
+   }
+  },
+  "pause": {
+   "requestUtc": "2026-12-08T15:50:01.912Z",
+   "ackUtc": "2026-12-08T15:50:01.915Z",
+   "t": 5.559,
+   "ack": {
+    "boundary": "frame_boundary",
+    "frame": 734,
+    "state": "frozen",
+    "status": "completed"
+   }
+  },
+  "load": {
+   "requestUtc": "2026-12-08T15:50:02.924Z",
+   "ackUtc": "2026-12-08T15:50:16.202Z",
+   "t": 19.846,
+   "ack": {
+    "frame": 521,
+    "frame_before": 734,
+    "path": "/tmp/helworks-vita-footage-20261208/sl1/proof.mss",
+    "restored_by": "restart",
+    "sha256": "db2d2a9f8693c9fcdd003778863fcc50023ad76c747235c2ef038adcb46376ce",
+    "state": "frozen",
+    "status": "completed"
+   }
+  }
+ },
+ "frames": [
+  {
+   "t": 0.242,
+   "guestFrame": 521
+  },
+  {
+   "t": 0.495,
+   "guestFrame": 521
+  },
+  {
+   "t": 0.747,
+   "guestFrame": 521
+  },
+  {
+   "t": 1.505,
+   "guestFrame": 521
+  },
+  {
+   "t": 1.757,
+   "guestFrame": 521
+  },
+  {
+   "t": 2.009,
+   "guestFrame": 521
+  },
+  {
+   "t": 2.262,
+   "guestFrame": 521
+  },
+  {
+   "t": 2.516,
+   "guestFrame": 521
+  },
+  {
+   "t": 2.718,
+   "guestFrame": 536
+  },
+  {
+   "t": 2.92,
+   "guestFrame": 550
+  },
+  {
+   "t": 3.122,
+   "guestFrame": 564
+  },
+  {
+   "t": 3.325,
+   "guestFrame": 578
+  },
+  {
+   "t": 3.528,
+   "guestFrame": 592
+  },
+  {
+   "t": 3.732,
+   "guestFrame": 606
+  },
+  {
+   "t": 3.935,
+   "guestFrame": 620
+  },
+  {
+   "t": 4.138,
+   "guestFrame": 635
+  },
+  {
+   "t": 4.341,
+   "guestFrame": 648
+  },
+  {
+   "t": 4.544,
+   "guestFrame": 661
+  },
+  {
+   "t": 4.746,
+   "guestFrame": 676
+  },
+  {
+   "t": 4.948,
+   "guestFrame": 690
+  },
+  {
+   "t": 5.151,
+   "guestFrame": 705
+  },
+  {
+   "t": 5.355,
+   "guestFrame": 719
+  },
+  {
+   "t": 5.56,
+   "guestFrame": 734
+  },
+  {
+   "t": 5.812,
+   "guestFrame": 734
+  },
+  {
+   "t": 6.064,
+   "guestFrame": 734
+  },
+  {
+   "t": 6.317,
+   "guestFrame": 734
+  },
+  {
+   "t": 19.849,
+   "guestFrame": 521
+  },
+  {
+   "t": 20.1,
+   "guestFrame": 521
+  },
+  {
+   "t": 20.353,
+   "guestFrame": 521
+  },
+  {
+   "t": 20.605,
+   "guestFrame": 521
+  },
+  {
+   "t": 20.857,
+   "guestFrame": 521
+  },
+  {
+   "t": 21.109,
+   "guestFrame": 521
+  },
+  {
+   "t": 21.361,
+   "guestFrame": 521
+  },
+  {
+   "t": 21.613,
+   "guestFrame": 521
+  },
+  {
+   "t": 21.865,
+   "guestFrame": 521
+  },
+  {
+   "t": 22.118,
+   "guestFrame": 521
+  }
+ ],
+ "framesSource": "guest frame counter from emucap status samples during the recording (real samples only)",
+ "caption": "Gravação real e contínua de 22,6 s. Aos 1,5 s o jogo congelado é salvo (save_state no quadro 521); aos 2,5 s ele volta a rodar e aos 5,6 s pausa no quadro 734; aos 6,6 s o estado salvo é carregado (load_state) e aos 19,8 s a imagem volta exatamente à do momento do save. No Vita3K o load_state reinicia o emulador com um perfil novo e refaz a partida até o quadro salvo, verificando RAM, CPU e imagem; por isso durante o carregamento a janela fecha, reabre e o jogo corre até o ponto salvo; só então a imagem para no quadro do save. Mesmo binário do Vita3K com emucap e mesmo pacote da qualificação, mas esta gravação usa o renderizador Vulkan do Vita3K (por software, lavapipe) em vez do OpenGL usado nas verificações: com OpenGL por software a janela fica preta em dois de cada três quadros nesta máquina. O pacote é current-rendering.vpk, uma build do Demo Disc com as cenas de Rendering (o helengine_psvita.vpk qualificado só tem o menu). O \"Update/Render FPS\" na tela é medido no tempo do console emulado.",
+ "captionEn": "Real continuous recording, 22.6 s. At 1.5 s the frozen game is saved (save_state at frame 521); at 2.5 s it runs again and at 5.6 s it pauses at frame 734; at 6.6 s the saved state is loaded (load_state) and at 19.8 s the picture is back to exactly the one at the save. On Vita3K, load_state restarts the emulator with a fresh profile and replays the run up to the saved frame, checking RAM, CPU and image; so during the load the window closes, reopens and the game runs up to the saved point; only then does the picture stop at the saved frame. Same emucap Vita3K binary and package as the qualification, but this recording uses Vita3K's Vulkan renderer (software, lavapipe) instead of the OpenGL renderer used for the checks: with software OpenGL the window is black on two of every three frames on this host. The package is current-rendering.vpk, a Demo Disc build with the Rendering scenes (the qualified helengine_psvita.vpk contains only the menu). The on-screen \"Update/Render FPS\" is measured in emulated console time.",
+ "captionEs": "Grabación real y continua de 22,6 s. A los 1,5 s el juego congelado se guarda (save_state en el cuadro 521); a los 2,5 s vuelve a correr y a los 5,6 s se pausa en el cuadro 734; a los 6,6 s se carga el estado guardado (load_state) y a los 19,8 s la imagen vuelve exactamente a la del momento del guardado. En Vita3K, load_state reinicia el emulador con un perfil nuevo y rehace la partida hasta el cuadro guardado, verificando RAM, CPU e imagen; por eso durante la carga la ventana se cierra, se reabre y el juego corre hasta el punto guardado; recién entonces la imagen se detiene en el cuadro del guardado. Mismo binario de Vita3K con emucap y mismo paquete que la calificación, pero esta grabación usa el renderizador Vulkan de Vita3K (por software, lavapipe) en lugar del OpenGL usado en las comprobaciones: con OpenGL por software la ventana queda negra en dos de cada tres cuadros en esta máquina. El paquete es current-rendering.vpk, una build del Demo Disc con las escenas de Rendering (el helengine_psvita.vpk calificado solo tiene el menú). El \"Update/Render FPS\" en pantalla se mide en tiempo de la consola emulada.",
+ "loadCheck": {
+  "identical_to_saved_point": true,
+  "compared_keys": [
+   "frame",
+   "registers_sha256",
+   "ram",
+   "state"
+  ],
+  "frame_saved": 521,
+  "frame_loaded": 521,
+  "frames_run_between": 734,
+  "state_after_load": "frozen"
+ },
+ "videoLoadCheck": {
+  "savedPointStill": true,
+  "runningChanges": 171,
+  "pausedStillAfterSettle": true,
+  "pausedSettleMs": 0.0,
+  "pausedDiffersFromSaved": true,
+  "afterLoadStillAfterSettle": true,
+  "afterLoadSettleMs": 0.0,
+  "afterLoadChangesBeforeSettle": 0,
+  "pictureJumpsBack": true,
+  "loadSeconds": 13.28,
+  "recordedFramesDuringLoad": 796,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=960:544:1:22 of the first window"
+ },
+ "observations": {
+  "savedPoint": {
+   "label": "saved-point",
+   "host_ms": 1796744995831,
+   "state": "frozen",
+   "frame": 521,
+   "registers_sha256": "e91d679f8d467c7af52b2458be9df1613fe9bd3d43c44fd081c04b1d93bb0631",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 521,
+     "witness_fnv": "0ed7ae40b601712d",
+     "sha256": "1bea5e496a82d1d0a33cf8d83db4a516c5bc94d7a9e0931a15ec15b4c2fc7225",
+     "bytes": 198926336,
+     "allocations": 58,
+     "after_ram_fnv": "a4263476c5250b78",
+     "after_cpu_fnv": "887b34a319ddc9da",
+     "cpu_contexts_sha256": "0b95150ee550a76bfb42cb631ced5cd4eb95c97ede7684d8fda5023eb8ec65f4",
+     "cpu_contexts": 3,
+     "clock_us": 8683333,
+     "image_sha256": "48183d5baf7d6bda1d731fa7efac694357707b0bc7c9fe5ddb1f97e798abf731"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "db2d2a9f8693c9fcdd003778863fcc50023ad76c747235c2ef038adcb46376ce",
+    "witness_point": "save-0"
+   },
+   "state_after": "frozen",
+   "frame_after": 521
+  },
+  "loaded": {
+   "label": "loaded",
+   "host_ms": 1796745019829,
+   "state": "frozen",
+   "frame": 521,
+   "registers_sha256": "e91d679f8d467c7af52b2458be9df1613fe9bd3d43c44fd081c04b1d93bb0631",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 521,
+     "witness_fnv": "0ed7ae40b601712d",
+     "sha256": "1bea5e496a82d1d0a33cf8d83db4a516c5bc94d7a9e0931a15ec15b4c2fc7225",
+     "bytes": 198926336,
+     "allocations": 58,
+     "after_ram_fnv": "a4263476c5250b78",
+     "after_cpu_fnv": "887b34a319ddc9da",
+     "cpu_contexts_sha256": "0b95150ee550a76bfb42cb631ced5cd4eb95c97ede7684d8fda5023eb8ec65f4",
+     "cpu_contexts": 3,
+     "clock_us": 8683333,
+     "image_sha256": "48183d5baf7d6bda1d731fa7efac694357707b0bc7c9fe5ddb1f97e798abf731"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "db2d2a9f8693c9fcdd003778863fcc50023ad76c747235c2ef038adcb46376ce",
+    "witness_point": "save-1"
+   },
+   "state_after": "frozen",
+   "frame_after": 521
+  }
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window region on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x40002f \"Vita3K\": (\"Vita3K\" \"Vita3K\")  960x544+1+22  +480+336",
+   "frame": "0x200175 (has no name): ()  962x571+479+314  +479+314",
+   "decorated": true,
+   "x": 479,
+   "y": 314,
+   "w": 962,
+   "h": 570,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 960,
+    "h": 544
+   }
+  },
+  "windowAfterLoad": {
+   "client": "0x40002f \"Vita3K\": (\"Vita3K\" \"Vita3K\")  960x544+1+22  +480+336",
+   "frame": "0x2001f7 (has no name): ()  962x571+479+314  +479+314"
+  },
+  "display": ":2",
+  "emulatorPidFirst": 16,
+  "emulatorPidAfterLoad": 16
+ },
+ "platform": "psvita",
+ "adapter": "vita3k (emucap host, managed deterministic mode)",
+ "emulatorSha256": "66918d65c184a40eda9039a2a96bcda7883eb62946336495edae905862211da0",
+ "discSha256": "f5d90ef520f477e1afa3d601d451852c72e573461ff253e8f82ea493858517e4",
+ "contentName": "current-rendering.vpk",
+ "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two Cross presses",
+ "notes": [
+  "Binaries/launcher as in the Vita save/load qualification: Vita3K 66918d65... via the managed emucap-vita3k-host wrapper (cooperative scheduler, controlled start, replay), build/target-det-a/release/emucap-mcp, EMUCAP_VITA3K_PREF=firmware/psvita/pref, start_frozen; container emucap-new-build:v2. The only difference: a copy of the wrapper whose generated config.yml says backend-renderer: Vulkan instead of OpenGL (EMUCAP_VITA3K_BIN pointed at that copy).",
+  "Why: with the OpenGL renderer on software llvmpipe, the window shows black for two of every three guest frames (the game cycles three framebuffers) and the Vita3K log repeatedly reports 'Failed to initialise color surface texture!'; enabling surface sync did not change that. The Vulkan renderer presents every frame.",
+  "Inside the recorded window only status samples and save_state / resume / pause / load_state calls were made; no screenshot and no memory read."
+ ],
+ "ramDigestDescription": "Saved point and loaded state compared outside the recording: frame, get_state registers and the Vita save_state witness (SHA-256 of every allocated guest RAM page, all thread contexts, virtual clock, image).",
+ "displayMode": "Vita3K SDL window (Vulkan renderer, software lavapipe) on a private Xvfb display with openbox decorations; the qualification used the OpenGL renderer (llvmpipe)",
+ "clipSha256": "7f35aeafca81ed5929e3fa11e07389d1398d8549d46fba12bf197f000990f9da",
+ "clipH264Sha256": "ab0c89d25f5ae1f269ec37e50edb3aa88bf24c19aaecd36f900e7cf6b613a603",
+ "bytes": 775719,
+ "fallbackBytes": 975369,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1216,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "1355"
+    }
+   ],
+   "format": {
+    "duration": "22.583333",
+    "size": "775719"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1216,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "1355"
+    }
+   ],
+   "format": {
+    "duration": "22.583333",
+    "size": "975369"
+   }
+  },
+  "filter": "trim=start=0.457627:end=23.033616,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     24,
+     775719
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     22,
+     975369
+    ]
+   ]
+  }
+ },
+ "renderer": "Vulkan (software, lavapipe) for this recording; the qualification checks ran with Vita3K's OpenGL renderer (software, llvmpipe)",
+ "wrapperOverride": "EMUCAP_VITA3K_BIN pointed at a copy of adapters/vita3k/host/emucap-vita3k-host whose only change is 'backend-renderer: Vulkan' instead of 'backend-renderer: OpenGL' in the generated config.yml"
+}

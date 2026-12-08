@@ -1,0 +1,1494 @@
+{
+ "feature": "restartReplay",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T15:51:08.453Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.0,
+   "state": "frozen-base"
+  },
+  {
+   "t0": 1.0,
+   "t1": 5.911,
+   "state": "record-movie"
+  },
+  {
+   "t0": 5.911,
+   "t1": 8.194,
+   "state": "frozen-recorded"
+  },
+  {
+   "t0": 8.194,
+   "t1": 18.467,
+   "state": "restart"
+  },
+  {
+   "t0": 18.467,
+   "t1": 20.798,
+   "state": "frozen-restarted"
+  },
+  {
+   "t0": 20.798,
+   "t1": 25.696,
+   "state": "replay-movie"
+  },
+  {
+   "t0": 25.696,
+   "t1": 28.564,
+   "state": "frozen-replayed"
+  }
+ ],
+ "movie": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [
+   "down"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "steps": [
+  {
+   "t": 1.041,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 332,
+   "guestFrameAfter": 333,
+   "ackUtc": "2026-12-08T15:51:09.494Z"
+  },
+  {
+   "t": 1.122,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 333,
+   "guestFrameAfter": 334,
+   "ackUtc": "2026-12-08T15:51:09.575Z"
+  },
+  {
+   "t": 1.203,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 334,
+   "guestFrameAfter": 335,
+   "ackUtc": "2026-12-08T15:51:09.656Z"
+  },
+  {
+   "t": 1.283,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 335,
+   "guestFrameAfter": 336,
+   "ackUtc": "2026-12-08T15:51:09.736Z"
+  },
+  {
+   "t": 1.364,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 336,
+   "guestFrameAfter": 337,
+   "ackUtc": "2026-12-08T15:51:09.817Z"
+  },
+  {
+   "t": 1.448,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 337,
+   "guestFrameAfter": 338,
+   "ackUtc": "2026-12-08T15:51:09.901Z"
+  },
+  {
+   "t": 1.527,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 338,
+   "guestFrameAfter": 339,
+   "ackUtc": "2026-12-08T15:51:09.980Z"
+  },
+  {
+   "t": 1.607,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 339,
+   "guestFrameAfter": 340,
+   "ackUtc": "2026-12-08T15:51:10.060Z"
+  },
+  {
+   "t": 1.687,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 340,
+   "guestFrameAfter": 341,
+   "ackUtc": "2026-12-08T15:51:10.140Z"
+  },
+  {
+   "t": 1.775,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 341,
+   "guestFrameAfter": 342,
+   "ackUtc": "2026-12-08T15:51:10.228Z"
+  },
+  {
+   "t": 1.857,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 342,
+   "guestFrameAfter": 343,
+   "ackUtc": "2026-12-08T15:51:10.310Z"
+  },
+  {
+   "t": 1.942,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 343,
+   "guestFrameAfter": 344,
+   "ackUtc": "2026-12-08T15:51:10.395Z"
+  },
+  {
+   "t": 2.023,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 344,
+   "guestFrameAfter": 345,
+   "ackUtc": "2026-12-08T15:51:10.476Z"
+  },
+  {
+   "t": 2.109,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 345,
+   "guestFrameAfter": 346,
+   "ackUtc": "2026-12-08T15:51:10.562Z"
+  },
+  {
+   "t": 2.191,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 346,
+   "guestFrameAfter": 347,
+   "ackUtc": "2026-12-08T15:51:10.644Z"
+  },
+  {
+   "t": 2.271,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 347,
+   "guestFrameAfter": 348,
+   "ackUtc": "2026-12-08T15:51:10.724Z"
+  },
+  {
+   "t": 2.352,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 348,
+   "guestFrameAfter": 349,
+   "ackUtc": "2026-12-08T15:51:10.805Z"
+  },
+  {
+   "t": 2.43,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 349,
+   "guestFrameAfter": 350,
+   "ackUtc": "2026-12-08T15:51:10.883Z"
+  },
+  {
+   "t": 2.509,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 350,
+   "guestFrameAfter": 351,
+   "ackUtc": "2026-12-08T15:51:10.962Z"
+  },
+  {
+   "t": 2.587,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 351,
+   "guestFrameAfter": 352,
+   "ackUtc": "2026-12-08T15:51:11.040Z"
+  },
+  {
+   "t": 2.669,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 352,
+   "guestFrameAfter": 353,
+   "ackUtc": "2026-12-08T15:51:11.122Z"
+  },
+  {
+   "t": 2.757,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 353,
+   "guestFrameAfter": 354,
+   "ackUtc": "2026-12-08T15:51:11.210Z"
+  },
+  {
+   "t": 2.843,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 354,
+   "guestFrameAfter": 355,
+   "ackUtc": "2026-12-08T15:51:11.296Z"
+  },
+  {
+   "t": 2.926,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 355,
+   "guestFrameAfter": 356,
+   "ackUtc": "2026-12-08T15:51:11.379Z"
+  },
+  {
+   "t": 3.007,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 356,
+   "guestFrameAfter": 357,
+   "ackUtc": "2026-12-08T15:51:11.460Z"
+  },
+  {
+   "t": 3.086,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 357,
+   "guestFrameAfter": 358,
+   "ackUtc": "2026-12-08T15:51:11.539Z"
+  },
+  {
+   "t": 3.167,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 358,
+   "guestFrameAfter": 359,
+   "ackUtc": "2026-12-08T15:51:11.620Z"
+  },
+  {
+   "t": 3.252,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 359,
+   "guestFrameAfter": 360,
+   "ackUtc": "2026-12-08T15:51:11.705Z"
+  },
+  {
+   "t": 3.334,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 360,
+   "guestFrameAfter": 361,
+   "ackUtc": "2026-12-08T15:51:11.787Z"
+  },
+  {
+   "t": 3.42,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 361,
+   "guestFrameAfter": 362,
+   "ackUtc": "2026-12-08T15:51:11.873Z"
+  },
+  {
+   "t": 3.506,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 362,
+   "guestFrameAfter": 363,
+   "ackUtc": "2026-12-08T15:51:11.959Z"
+  },
+  {
+   "t": 3.587,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 363,
+   "guestFrameAfter": 364,
+   "ackUtc": "2026-12-08T15:51:12.040Z"
+  },
+  {
+   "t": 3.666,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 364,
+   "guestFrameAfter": 365,
+   "ackUtc": "2026-12-08T15:51:12.119Z"
+  },
+  {
+   "t": 3.748,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 365,
+   "guestFrameAfter": 366,
+   "ackUtc": "2026-12-08T15:51:12.201Z"
+  },
+  {
+   "t": 3.834,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 366,
+   "guestFrameAfter": 367,
+   "ackUtc": "2026-12-08T15:51:12.287Z"
+  },
+  {
+   "t": 3.914,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 367,
+   "guestFrameAfter": 368,
+   "ackUtc": "2026-12-08T15:51:12.367Z"
+  },
+  {
+   "t": 3.995,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 368,
+   "guestFrameAfter": 369,
+   "ackUtc": "2026-12-08T15:51:12.448Z"
+  },
+  {
+   "t": 4.076,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 369,
+   "guestFrameAfter": 370,
+   "ackUtc": "2026-12-08T15:51:12.529Z"
+  },
+  {
+   "t": 4.157,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 370,
+   "guestFrameAfter": 371,
+   "ackUtc": "2026-12-08T15:51:12.610Z"
+  },
+  {
+   "t": 4.242,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 371,
+   "guestFrameAfter": 372,
+   "ackUtc": "2026-12-08T15:51:12.695Z"
+  },
+  {
+   "t": 4.327,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 372,
+   "guestFrameAfter": 373,
+   "ackUtc": "2026-12-08T15:51:12.780Z"
+  },
+  {
+   "t": 4.406,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 373,
+   "guestFrameAfter": 374,
+   "ackUtc": "2026-12-08T15:51:12.859Z"
+  },
+  {
+   "t": 4.485,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 374,
+   "guestFrameAfter": 375,
+   "ackUtc": "2026-12-08T15:51:12.938Z"
+  },
+  {
+   "t": 4.566,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 375,
+   "guestFrameAfter": 376,
+   "ackUtc": "2026-12-08T15:51:13.019Z"
+  },
+  {
+   "t": 4.649,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 376,
+   "guestFrameAfter": 377,
+   "ackUtc": "2026-12-08T15:51:13.102Z"
+  },
+  {
+   "t": 4.732,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 377,
+   "guestFrameAfter": 378,
+   "ackUtc": "2026-12-08T15:51:13.185Z"
+  },
+  {
+   "t": 4.813,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 378,
+   "guestFrameAfter": 379,
+   "ackUtc": "2026-12-08T15:51:13.266Z"
+  },
+  {
+   "t": 4.894,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 379,
+   "guestFrameAfter": 380,
+   "ackUtc": "2026-12-08T15:51:13.347Z"
+  },
+  {
+   "t": 4.975,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 380,
+   "guestFrameAfter": 381,
+   "ackUtc": "2026-12-08T15:51:13.428Z"
+  },
+  {
+   "t": 5.057,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 381,
+   "guestFrameAfter": 382,
+   "ackUtc": "2026-12-08T15:51:13.510Z"
+  },
+  {
+   "t": 5.139,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 382,
+   "guestFrameAfter": 383,
+   "ackUtc": "2026-12-08T15:51:13.592Z"
+  },
+  {
+   "t": 5.217,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 383,
+   "guestFrameAfter": 384,
+   "ackUtc": "2026-12-08T15:51:13.670Z"
+  },
+  {
+   "t": 5.299,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 384,
+   "guestFrameAfter": 385,
+   "ackUtc": "2026-12-08T15:51:13.752Z"
+  },
+  {
+   "t": 5.379,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 385,
+   "guestFrameAfter": 386,
+   "ackUtc": "2026-12-08T15:51:13.832Z"
+  },
+  {
+   "t": 5.46,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 386,
+   "guestFrameAfter": 387,
+   "ackUtc": "2026-12-08T15:51:13.913Z"
+  },
+  {
+   "t": 5.544,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 387,
+   "guestFrameAfter": 388,
+   "ackUtc": "2026-12-08T15:51:13.997Z"
+  },
+  {
+   "t": 5.624,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 388,
+   "guestFrameAfter": 389,
+   "ackUtc": "2026-12-08T15:51:14.077Z"
+  },
+  {
+   "t": 5.702,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 389,
+   "guestFrameAfter": 390,
+   "ackUtc": "2026-12-08T15:51:14.155Z"
+  },
+  {
+   "t": 5.78,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 390,
+   "guestFrameAfter": 391,
+   "ackUtc": "2026-12-08T15:51:14.233Z"
+  },
+  {
+   "t": 5.861,
+   "phase": "record",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 391,
+   "guestFrameAfter": 392,
+   "ackUtc": "2026-12-08T15:51:14.314Z"
+  },
+  {
+   "t": 20.833,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 332,
+   "guestFrameAfter": 333,
+   "ackUtc": "2026-12-08T15:51:29.286Z"
+  },
+  {
+   "t": 20.913,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 333,
+   "guestFrameAfter": 334,
+   "ackUtc": "2026-12-08T15:51:29.366Z"
+  },
+  {
+   "t": 20.994,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 334,
+   "guestFrameAfter": 335,
+   "ackUtc": "2026-12-08T15:51:29.447Z"
+  },
+  {
+   "t": 21.075,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 335,
+   "guestFrameAfter": 336,
+   "ackUtc": "2026-12-08T15:51:29.528Z"
+  },
+  {
+   "t": 21.156,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 336,
+   "guestFrameAfter": 337,
+   "ackUtc": "2026-12-08T15:51:29.609Z"
+  },
+  {
+   "t": 21.241,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 337,
+   "guestFrameAfter": 338,
+   "ackUtc": "2026-12-08T15:51:29.694Z"
+  },
+  {
+   "t": 21.324,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 338,
+   "guestFrameAfter": 339,
+   "ackUtc": "2026-12-08T15:51:29.777Z"
+  },
+  {
+   "t": 21.403,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 339,
+   "guestFrameAfter": 340,
+   "ackUtc": "2026-12-08T15:51:29.856Z"
+  },
+  {
+   "t": 21.483,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 340,
+   "guestFrameAfter": 341,
+   "ackUtc": "2026-12-08T15:51:29.936Z"
+  },
+  {
+   "t": 21.567,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 341,
+   "guestFrameAfter": 342,
+   "ackUtc": "2026-12-08T15:51:30.020Z"
+  },
+  {
+   "t": 21.651,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 342,
+   "guestFrameAfter": 343,
+   "ackUtc": "2026-12-08T15:51:30.104Z"
+  },
+  {
+   "t": 21.737,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 343,
+   "guestFrameAfter": 344,
+   "ackUtc": "2026-12-08T15:51:30.190Z"
+  },
+  {
+   "t": 21.82,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 344,
+   "guestFrameAfter": 345,
+   "ackUtc": "2026-12-08T15:51:30.273Z"
+  },
+  {
+   "t": 21.901,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 345,
+   "guestFrameAfter": 346,
+   "ackUtc": "2026-12-08T15:51:30.354Z"
+  },
+  {
+   "t": 21.983,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 346,
+   "guestFrameAfter": 347,
+   "ackUtc": "2026-12-08T15:51:30.436Z"
+  },
+  {
+   "t": 22.065,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 347,
+   "guestFrameAfter": 348,
+   "ackUtc": "2026-12-08T15:51:30.518Z"
+  },
+  {
+   "t": 22.146,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 348,
+   "guestFrameAfter": 349,
+   "ackUtc": "2026-12-08T15:51:30.599Z"
+  },
+  {
+   "t": 22.223,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 349,
+   "guestFrameAfter": 350,
+   "ackUtc": "2026-12-08T15:51:30.676Z"
+  },
+  {
+   "t": 22.305,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 350,
+   "guestFrameAfter": 351,
+   "ackUtc": "2026-12-08T15:51:30.758Z"
+  },
+  {
+   "t": 22.385,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 351,
+   "guestFrameAfter": 352,
+   "ackUtc": "2026-12-08T15:51:30.838Z"
+  },
+  {
+   "t": 22.466,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 352,
+   "guestFrameAfter": 353,
+   "ackUtc": "2026-12-08T15:51:30.919Z"
+  },
+  {
+   "t": 22.547,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 353,
+   "guestFrameAfter": 354,
+   "ackUtc": "2026-12-08T15:51:31.000Z"
+  },
+  {
+   "t": 22.626,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 354,
+   "guestFrameAfter": 355,
+   "ackUtc": "2026-12-08T15:51:31.079Z"
+  },
+  {
+   "t": 22.705,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 355,
+   "guestFrameAfter": 356,
+   "ackUtc": "2026-12-08T15:51:31.158Z"
+  },
+  {
+   "t": 22.784,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 356,
+   "guestFrameAfter": 357,
+   "ackUtc": "2026-12-08T15:51:31.237Z"
+  },
+  {
+   "t": 22.867,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 357,
+   "guestFrameAfter": 358,
+   "ackUtc": "2026-12-08T15:51:31.320Z"
+  },
+  {
+   "t": 22.953,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 358,
+   "guestFrameAfter": 359,
+   "ackUtc": "2026-12-08T15:51:31.406Z"
+  },
+  {
+   "t": 23.031,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 359,
+   "guestFrameAfter": 360,
+   "ackUtc": "2026-12-08T15:51:31.484Z"
+  },
+  {
+   "t": 23.11,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 360,
+   "guestFrameAfter": 361,
+   "ackUtc": "2026-12-08T15:51:31.563Z"
+  },
+  {
+   "t": 23.188,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 361,
+   "guestFrameAfter": 362,
+   "ackUtc": "2026-12-08T15:51:31.641Z"
+  },
+  {
+   "t": 23.273,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 362,
+   "guestFrameAfter": 363,
+   "ackUtc": "2026-12-08T15:51:31.726Z"
+  },
+  {
+   "t": 23.352,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 363,
+   "guestFrameAfter": 364,
+   "ackUtc": "2026-12-08T15:51:31.805Z"
+  },
+  {
+   "t": 23.43,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 364,
+   "guestFrameAfter": 365,
+   "ackUtc": "2026-12-08T15:51:31.883Z"
+  },
+  {
+   "t": 23.511,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [
+    "down"
+   ],
+   "guestFrameBefore": 365,
+   "guestFrameAfter": 366,
+   "ackUtc": "2026-12-08T15:51:31.964Z"
+  },
+  {
+   "t": 23.596,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 366,
+   "guestFrameAfter": 367,
+   "ackUtc": "2026-12-08T15:51:32.049Z"
+  },
+  {
+   "t": 23.676,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 367,
+   "guestFrameAfter": 368,
+   "ackUtc": "2026-12-08T15:51:32.129Z"
+  },
+  {
+   "t": 23.756,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 368,
+   "guestFrameAfter": 369,
+   "ackUtc": "2026-12-08T15:51:32.209Z"
+  },
+  {
+   "t": 23.835,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 369,
+   "guestFrameAfter": 370,
+   "ackUtc": "2026-12-08T15:51:32.288Z"
+  },
+  {
+   "t": 23.918,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 370,
+   "guestFrameAfter": 371,
+   "ackUtc": "2026-12-08T15:51:32.371Z"
+  },
+  {
+   "t": 23.999,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 371,
+   "guestFrameAfter": 372,
+   "ackUtc": "2026-12-08T15:51:32.452Z"
+  },
+  {
+   "t": 24.078,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 372,
+   "guestFrameAfter": 373,
+   "ackUtc": "2026-12-08T15:51:32.531Z"
+  },
+  {
+   "t": 24.158,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 373,
+   "guestFrameAfter": 374,
+   "ackUtc": "2026-12-08T15:51:32.611Z"
+  },
+  {
+   "t": 24.242,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 374,
+   "guestFrameAfter": 375,
+   "ackUtc": "2026-12-08T15:51:32.695Z"
+  },
+  {
+   "t": 24.323,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 375,
+   "guestFrameAfter": 376,
+   "ackUtc": "2026-12-08T15:51:32.776Z"
+  },
+  {
+   "t": 24.405,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 376,
+   "guestFrameAfter": 377,
+   "ackUtc": "2026-12-08T15:51:32.858Z"
+  },
+  {
+   "t": 24.486,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 377,
+   "guestFrameAfter": 378,
+   "ackUtc": "2026-12-08T15:51:32.939Z"
+  },
+  {
+   "t": 24.568,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 378,
+   "guestFrameAfter": 379,
+   "ackUtc": "2026-12-08T15:51:33.021Z"
+  },
+  {
+   "t": 24.649,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 379,
+   "guestFrameAfter": 380,
+   "ackUtc": "2026-12-08T15:51:33.102Z"
+  },
+  {
+   "t": 24.73,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 380,
+   "guestFrameAfter": 381,
+   "ackUtc": "2026-12-08T15:51:33.183Z"
+  },
+  {
+   "t": 24.811,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 381,
+   "guestFrameAfter": 382,
+   "ackUtc": "2026-12-08T15:51:33.264Z"
+  },
+  {
+   "t": 24.896,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 382,
+   "guestFrameAfter": 383,
+   "ackUtc": "2026-12-08T15:51:33.349Z"
+  },
+  {
+   "t": 24.98,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 383,
+   "guestFrameAfter": 384,
+   "ackUtc": "2026-12-08T15:51:33.433Z"
+  },
+  {
+   "t": 25.062,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 384,
+   "guestFrameAfter": 385,
+   "ackUtc": "2026-12-08T15:51:33.515Z"
+  },
+  {
+   "t": 25.144,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 385,
+   "guestFrameAfter": 386,
+   "ackUtc": "2026-12-08T15:51:33.597Z"
+  },
+  {
+   "t": 25.229,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 386,
+   "guestFrameAfter": 387,
+   "ackUtc": "2026-12-08T15:51:33.682Z"
+  },
+  {
+   "t": 25.312,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 387,
+   "guestFrameAfter": 388,
+   "ackUtc": "2026-12-08T15:51:33.765Z"
+  },
+  {
+   "t": 25.394,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 388,
+   "guestFrameAfter": 389,
+   "ackUtc": "2026-12-08T15:51:33.847Z"
+  },
+  {
+   "t": 25.475,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 389,
+   "guestFrameAfter": 390,
+   "ackUtc": "2026-12-08T15:51:33.928Z"
+  },
+  {
+   "t": 25.561,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 390,
+   "guestFrameAfter": 391,
+   "ackUtc": "2026-12-08T15:51:34.014Z"
+  },
+  {
+   "t": 25.646,
+   "phase": "replay",
+   "frames": 1,
+   "buttons": [],
+   "guestFrameBefore": 391,
+   "guestFrameAfter": 392,
+   "ackUtc": "2026-12-08T15:51:34.099Z"
+  }
+ ],
+ "restart": {
+  "requestUtc": "2026-12-08T15:51:16.647Z",
+  "ackUtc": "2026-12-08T15:51:26.920Z",
+  "ack": {
+   "frame": 332,
+   "frame_before": 392,
+   "path": "/tmp/helworks-vita-footage-20261208/rp1/base.mss",
+   "restored_by": "restart",
+   "sha256": "6d7b95c065259595c0b76d18005b0d93655433b9baebbe3a5ad2a2de15f2a546",
+   "state": "frozen",
+   "status": "completed"
+  }
+ },
+ "caption": "Gravação real e contínua de 28,6 s. De 1,0 s a 5,9 s uma sequência de entradas de 60 quadros é gravada (quadro 332 a 392, um quadro por vez via emucap). Aos 8,2 s o emulador é reiniciado e volta ao quadro 332; de 20,8 s a 25,7 s a mesma sequência é reproduzida e termina exatamente na mesma imagem e no mesmo estado. A sequência aperta Baixo duas vezes no menu principal. No Vita3K o reinício fecha e reabre a janela e refaz a partida até o ponto de partida, por isso o jogo corre durante o reinício. Mesmo binário do Vita3K com emucap e mesmo pacote da qualificação, mas esta gravação usa o renderizador Vulkan do Vita3K (por software, lavapipe) em vez do OpenGL usado nas verificações: com OpenGL por software a janela fica preta em dois de cada três quadros nesta máquina. O pacote é current-rendering.vpk, uma build do Demo Disc com as cenas de Rendering (o helengine_psvita.vpk qualificado só tem o menu).",
+ "captionEn": "Real continuous recording, 28.6 s. From 1.0 s to 5.9 s a 60-frame input sequence is recorded (frame 332 to 392, one frame at a time via emucap). At 8.2 s the emulator is restarted and is back at frame 332; from 20.8 s to 25.7 s the same sequence is replayed and ends on exactly the same picture and state. The sequence presses Down twice on the main menu. On Vita3K the restart closes and reopens the window and replays the run up to the starting point, so the game runs during the restart. Same emucap Vita3K binary and package as the qualification, but this recording uses Vita3K's Vulkan renderer (software, lavapipe) instead of the OpenGL renderer used for the checks: with software OpenGL the window is black on two of every three frames on this host. The package is current-rendering.vpk, a Demo Disc build with the Rendering scenes (the qualified helengine_psvita.vpk contains only the menu).",
+ "captionEs": "Grabación real y continua de 28,6 s. De 1,0 s a 5,9 s se graba una secuencia de entradas de 60 cuadros (cuadro 332 a 392, un cuadro por vez vía emucap). A los 8,2 s el emulador se reinicia y vuelve al cuadro 332; de 20,8 s a 25,7 s la misma secuencia se reproduce y termina exactamente en la misma imagen y el mismo estado. La secuencia pulsa Abajo dos veces en el menú principal. En Vita3K el reinicio cierra y reabre la ventana y rehace la partida hasta el punto de partida, por eso el juego corre durante el reinicio. Mismo binario de Vita3K con emucap y mismo paquete que la calificación, pero esta grabación usa el renderizador Vulkan de Vita3K (por software, lavapipe) en lugar del OpenGL usado en las comprobaciones: con OpenGL por software la ventana queda negra en dos de cada tres cuadros en esta máquina. El paquete es current-rendering.vpk, una build del Demo Disc con las escenas de Rendering (el helengine_psvita.vpk calificado solo tiene el menú).",
+ "replayCheck": {
+  "restart_equals_base": true,
+  "replay_equals_record": true,
+  "record_changed_state": true,
+  "frames": {
+   "base": 332,
+   "recorded": 392,
+   "restarted": 332,
+   "replayed": 392
+  },
+  "compared_keys": [
+   "frame",
+   "registers_sha256",
+   "ram",
+   "state"
+  ]
+ },
+ "videoReplayCheck": {
+  "basePictureEqualsRestarted": true,
+  "recordedPictureEqualsReplayed": true,
+  "recordChangesPicture": true,
+  "changesDuringRecord": 60,
+  "changesDuringReplay": 60,
+  "stillAfterRecord": true,
+  "stillAfterReplay": true,
+  "restartSeconds": 10.27,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=960:544:1:22 of the first window"
+ },
+ "observations": {
+  "observation_base": {
+   "label": "base",
+   "host_ms": 1796745067932,
+   "state": "frozen",
+   "frame": 332,
+   "registers_sha256": "dcf403f36cc3f6e8fea3ac56d55728453dcbbc7d2680e6f44151090df29b6407",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 332,
+     "witness_fnv": "44962ec4f5ee8575",
+     "sha256": "c2c58c12ad944fa3cad8f0c13e1b7a9fb71bd6b916a5551f86f7a2a7f14d76fd",
+     "bytes": 195256320,
+     "allocations": 52,
+     "after_ram_fnv": "3b9fed8ba792d722",
+     "after_cpu_fnv": "8f73dc7a7b09aa2f",
+     "cpu_contexts_sha256": "1eb677e00e2e33e130726af6e7a3d5218f6510f7dad2e9d8c391d56955049598",
+     "cpu_contexts": 3,
+     "clock_us": 5533333,
+     "image_sha256": "32186cd7b5744fdd84132491a7e4f44a09eb057068c5440e8e1b47c5ce64a232"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "6d7b95c065259595c0b76d18005b0d93655433b9baebbe3a5ad2a2de15f2a546",
+    "witness_point": "save-0"
+   },
+   "state_after": "frozen",
+   "frame_after": 332
+  },
+  "observation_recorded": {
+   "label": "recorded-end",
+   "host_ms": 1796745075131,
+   "state": "frozen",
+   "frame": 392,
+   "registers_sha256": "c21a46a3408db6f032ae0cb5a5c185f044e07cfd11bd05a876c26d3c806f99c4",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 392,
+     "witness_fnv": "2a1cba1e49442310",
+     "sha256": "d46afc580fd8c1ede1b35007a425809f94e82de5599ca9dc4843d943527fe799",
+     "bytes": 195256320,
+     "allocations": 52,
+     "after_ram_fnv": "fb20d5ef0d489891",
+     "after_cpu_fnv": "54399b144c77715e",
+     "cpu_contexts_sha256": "3e2bd8877621d0db30f16dac5c8bbe8a086fadaeabf772603b6a72c2affd51aa",
+     "cpu_contexts": 3,
+     "clock_us": 6533333,
+     "image_sha256": "cffe3099ff57d8dc96daff584f7a7285859404ef416cee07f34e0253d43ab351"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "8c21ce68a1b42e248455bd20cf1a6376973c7d0c33048a9b8bc1fc917b1c8590",
+    "witness_point": "save-0"
+   },
+   "state_after": "frozen",
+   "frame_after": 392
+  },
+  "observation_restarted": {
+   "label": "restarted",
+   "host_ms": 1796745087736,
+   "state": "frozen",
+   "frame": 332,
+   "registers_sha256": "dcf403f36cc3f6e8fea3ac56d55728453dcbbc7d2680e6f44151090df29b6407",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 332,
+     "witness_fnv": "44962ec4f5ee8575",
+     "sha256": "c2c58c12ad944fa3cad8f0c13e1b7a9fb71bd6b916a5551f86f7a2a7f14d76fd",
+     "bytes": 195256320,
+     "allocations": 52,
+     "after_ram_fnv": "3b9fed8ba792d722",
+     "after_cpu_fnv": "8f73dc7a7b09aa2f",
+     "cpu_contexts_sha256": "1eb677e00e2e33e130726af6e7a3d5218f6510f7dad2e9d8c391d56955049598",
+     "cpu_contexts": 3,
+     "clock_us": 5533333,
+     "image_sha256": "32186cd7b5744fdd84132491a7e4f44a09eb057068c5440e8e1b47c5ce64a232"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "6d7b95c065259595c0b76d18005b0d93655433b9baebbe3a5ad2a2de15f2a546",
+    "witness_point": "save-1"
+   },
+   "state_after": "frozen",
+   "frame_after": 332
+  },
+  "observation_replayed": {
+   "label": "replayed-end",
+   "host_ms": 1796745094915,
+   "state": "frozen",
+   "frame": 392,
+   "registers_sha256": "c21a46a3408db6f032ae0cb5a5c185f044e07cfd11bd05a876c26d3c806f99c4",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 392,
+     "witness_fnv": "2a1cba1e49442310",
+     "sha256": "d46afc580fd8c1ede1b35007a425809f94e82de5599ca9dc4843d943527fe799",
+     "bytes": 195256320,
+     "allocations": 52,
+     "after_ram_fnv": "fb20d5ef0d489891",
+     "after_cpu_fnv": "54399b144c77715e",
+     "cpu_contexts_sha256": "3e2bd8877621d0db30f16dac5c8bbe8a086fadaeabf772603b6a72c2affd51aa",
+     "cpu_contexts": 3,
+     "clock_us": 6533333,
+     "image_sha256": "cffe3099ff57d8dc96daff584f7a7285859404ef416cee07f34e0253d43ab351"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "8c21ce68a1b42e248455bd20cf1a6376973c7d0c33048a9b8bc1fc917b1c8590",
+    "witness_point": "save-1"
+   },
+   "state_after": "frozen",
+   "frame_after": 392
+  }
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window region on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x40002f \"Vita3K\": (\"Vita3K\" \"Vita3K\")  960x544+1+22  +480+336",
+   "frame": "0x200175 (has no name): ()  962x571+479+314  +479+314",
+   "decorated": true,
+   "x": 479,
+   "y": 314,
+   "w": 962,
+   "h": 570,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 960,
+    "h": 544
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "psvita",
+ "adapter": "vita3k (emucap host, managed deterministic mode)",
+ "emulatorSha256": "66918d65c184a40eda9039a2a96bcda7883eb62946336495edae905862211da0",
+ "discSha256": "f5d90ef520f477e1afa3d601d451852c72e573461ff253e8f82ea493858517e4",
+ "contentName": "current-rendering.vpk",
+ "scene": "Demo Disc main menu; the input sequence presses Down twice (frames 5-8 and 30-33), moving the highlight from Rendering to Games",
+ "notes": [
+  "Binaries/launcher as in the Vita restart/replay qualification: Vita3K 66918d65... via the managed emucap-vita3k-host wrapper (cooperative scheduler, controlled start, replay), build/target-det-a/release/emucap-mcp, EMUCAP_VITA3K_PREF=firmware/psvita/pref, start_frozen; container emucap-new-build:v2. The only difference: a copy of the wrapper whose generated config.yml says backend-renderer: Vulkan instead of OpenGL (EMUCAP_VITA3K_BIN pointed at that copy).",
+  "Why: with the OpenGL renderer on software llvmpipe, the window shows black for two of every three guest frames (the game cycles three framebuffers) and the Vita3K log repeatedly reports 'Failed to initialise color surface texture!'; enabling surface sync did not change that. The Vulkan renderer presents every frame.",
+  "Inside the recorded window only status samples, debug set_input, step, save_state-witness observations and load_state calls were made; no screenshot."
+ ],
+ "ramDigestDescription": "Observations at base, end of record, after restart and end of replay: frame, get_state registers and the Vita save_state witness (SHA-256 of every allocated guest RAM page, all thread contexts, virtual clock, image).",
+ "displayMode": "Vita3K SDL window (Vulkan renderer, software lavapipe) on a private Xvfb display with openbox decorations; the qualification used the OpenGL renderer (llvmpipe)",
+ "clipSha256": "49b2f73df4287d6a650422c935048925d02a0f1dcd7cb57b842273aacba63e3e",
+ "clipH264Sha256": "3ac103ba9fd2b9bd319ad1820c801da3a9c94dc092dc79f2dd0229fb653a7cf3",
+ "bytes": 1190352,
+ "fallbackBytes": 1647539,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1216,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "1714"
+    }
+   ],
+   "format": {
+    "duration": "28.566667",
+    "size": "1190352"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1216,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "1714"
+    }
+   ],
+   "format": {
+    "duration": "28.566667",
+    "size": "1647539"
+   }
+  },
+  "filter": "trim=start=0.469667:end=29.050001,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     24,
+     1190352
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     22,
+     1647539
+    ]
+   ]
+  }
+ },
+ "renderer": "Vulkan (software, lavapipe) for this recording; the qualification checks ran with Vita3K's OpenGL renderer (software, llvmpipe)",
+ "wrapperOverride": "EMUCAP_VITA3K_BIN pointed at a copy of adapters/vita3k/host/emucap-vita3k-host whose only change is 'backend-renderer: Vulkan' instead of 'backend-renderer: OpenGL' in the generated config.yml"
+}

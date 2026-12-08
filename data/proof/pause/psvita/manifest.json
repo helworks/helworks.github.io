@@ -1,0 +1,333 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T15:48:41.293Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 3.002,
+   "state": "running"
+  },
+  {
+   "t0": 3.002,
+   "t1": 7.051,
+   "state": "paused"
+  },
+  {
+   "t0": 7.051,
+   "t1": 10.034,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.149,
+   "guestFrame": 593
+  },
+  {
+   "t": 0.352,
+   "guestFrame": 607
+  },
+  {
+   "t": 0.555,
+   "guestFrame": 622
+  },
+  {
+   "t": 0.757,
+   "guestFrame": 636
+  },
+  {
+   "t": 0.96,
+   "guestFrame": 650
+  },
+  {
+   "t": 1.162,
+   "guestFrame": 664
+  },
+  {
+   "t": 1.366,
+   "guestFrame": 678
+  },
+  {
+   "t": 1.568,
+   "guestFrame": 693
+  },
+  {
+   "t": 1.772,
+   "guestFrame": 708
+  },
+  {
+   "t": 1.974,
+   "guestFrame": 722
+  },
+  {
+   "t": 2.177,
+   "guestFrame": 737
+  },
+  {
+   "t": 2.38,
+   "guestFrame": 751
+  },
+  {
+   "t": 2.582,
+   "guestFrame": 766
+  },
+  {
+   "t": 2.785,
+   "guestFrame": 781
+  },
+  {
+   "t": 2.988,
+   "guestFrame": 796
+  },
+  {
+   "t": 3.003,
+   "guestFrame": 797
+  },
+  {
+   "t": 3.756,
+   "guestFrame": 797
+  },
+  {
+   "t": 4.258,
+   "guestFrame": 797
+  },
+  {
+   "t": 4.76,
+   "guestFrame": 797
+  },
+  {
+   "t": 5.262,
+   "guestFrame": 797
+  },
+  {
+   "t": 5.765,
+   "guestFrame": 797
+  },
+  {
+   "t": 7.049,
+   "guestFrame": 797
+  },
+  {
+   "t": 7.052,
+   "guestFrame": 797
+  },
+  {
+   "t": 7.254,
+   "guestFrame": 811
+  },
+  {
+   "t": 7.456,
+   "guestFrame": 826
+  },
+  {
+   "t": 7.658,
+   "guestFrame": 839
+  },
+  {
+   "t": 7.861,
+   "guestFrame": 854
+  },
+  {
+   "t": 8.065,
+   "guestFrame": 868
+  },
+  {
+   "t": 8.269,
+   "guestFrame": 881
+  },
+  {
+   "t": 8.471,
+   "guestFrame": 895
+  },
+  {
+   "t": 8.674,
+   "guestFrame": 909
+  },
+  {
+   "t": 8.877,
+   "guestFrame": 924
+  },
+  {
+   "t": 9.08,
+   "guestFrame": 938
+  },
+  {
+   "t": 9.283,
+   "guestFrame": 952
+  },
+  {
+   "t": 9.485,
+   "guestFrame": 967
+  },
+  {
+   "t": 9.688,
+   "guestFrame": 981
+  },
+  {
+   "t": 9.89,
+   "guestFrame": 994
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
+ "caption": "Gravação real e contínua da janela do Vita3K rodando o Demo Disc (Cube Test). Roda por 3,0 s, pausa aos 3,0 s por 4,0 s (pause real via emucap) e retoma por mais 3,0 s. Mesmo binário do Vita3K com emucap e mesmo pacote da qualificação, mas esta gravação usa o renderizador Vulkan do Vita3K (por software, lavapipe) em vez do OpenGL usado nas verificações: com OpenGL por software a janela fica preta em dois de cada três quadros nesta máquina. O pacote é current-rendering.vpk, uma build do Demo Disc com as cenas de Rendering (o helengine_psvita.vpk qualificado só tem o menu). Neste modo o relógio virtual do console não é limitado ao tempo real: aqui o jogo rodou a ~72 quadros por segundo (~1.2x um Vita real), por isso o cubo gira um pouco mais rápido. O \"Update/Render FPS\" na tela é medido no tempo do console emulado.",
+ "captionEn": "Real continuous recording of the Vita3K window running the Demo Disc (Cube Test). Runs for 3.0 s, pauses at 3.0 s for 4.0 s (a real emucap pause) and resumes for 3.0 more seconds. Same emucap Vita3K binary and package as the qualification, but this recording uses Vita3K's Vulkan renderer (software, lavapipe) instead of the OpenGL renderer used for the checks: with software OpenGL the window is black on two of every three frames on this host. The package is current-rendering.vpk, a Demo Disc build with the Rendering scenes (the qualified helengine_psvita.vpk contains only the menu). In this mode the console's virtual clock is not throttled to real time: here the game ran at ~72 frames per second (~1.2x a real Vita), so the cube turns a little faster. The on-screen \"Update/Render FPS\" is measured in emulated console time.",
+ "captionEs": "Grabación real y continua de la ventana de Vita3K ejecutando el Demo Disc (Cube Test). Corre 3,0 s, se pausa a los 3,0 s durante 4,0 s (pausa real vía emucap) y se reanuda 3,0 s más. Mismo binario de Vita3K con emucap y mismo paquete que la calificación, pero esta grabación usa el renderizador Vulkan de Vita3K (por software, lavapipe) en lugar del OpenGL usado en las comprobaciones: con OpenGL por software la ventana queda negra en dos de cada tres cuadros en esta máquina. El paquete es current-rendering.vpk, una build del Demo Disc con las escenas de Rendering (el helengine_psvita.vpk calificado solo tiene el menú). En este modo el reloj virtual de la consola no se limita al tiempo real: aquí el juego corrió a ~72 cuadros por segundo (~1.2x una Vita real), por eso el cubo gira un poco más rápido. El \"Update/Render FPS\" en pantalla se mide en tiempo de la consola emulada.",
+ "pausedFrames": "recorded",
+ "pause": {
+  "requestUtc": "2026-12-08T15:48:44.282Z",
+  "ackUtc": "2026-12-08T15:48:44.295Z",
+  "ackFrame": 797,
+  "resumeRequestUtc": "2026-12-08T15:48:48.343Z",
+  "resumeAckUtc": "2026-12-08T15:48:48.344Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 198926336,
+  "observationUtc": [
+   "2026-12-08T15:48:45.046Z",
+   "2026-12-08T15:48:48.339Z"
+  ],
+  "frozenFrame": 797,
+  "registersSha256": "1b40b5a61f3f506d245563f6811f78bd6c9c0079aa7747050f081b182717ebe4",
+  "ram": {
+   "vita_witness": {
+    "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+    "frame": 797,
+    "witness_fnv": "b711b43db5d55e45",
+    "sha256": "812baeafe4111b5048fc631b156238ee5e4f8f76deafbbc81e0f3cb3b62ee007",
+    "bytes": 198926336,
+    "allocations": 58,
+    "after_ram_fnv": "35e9ea2ffc0d6ddf",
+    "after_cpu_fnv": "482926d7327fd583",
+    "cpu_contexts_sha256": "074bccdef95d473d8d7bcad3bfefcea65b39d80cdccd0a150ee13840cd460a74",
+    "cpu_contexts": 3,
+    "clock_us": 13283333,
+    "image_sha256": "bf150b0da559b58b61543d30c89df8ce9fb76f5804c1d19cc119ec4145c1994f"
+   }
+  },
+  "observationSeconds": 0.751
+ },
+ "videoFreezeCheck": {
+  "pausedIntervalFramesIdentical": true,
+  "pausedIntervalRecordedFrames": 242,
+  "strictFromPauseAckIdentical": true,
+  "displaySettledMsAfterPauseAck": 15.3,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 242,
+  "distinctFramesBefore": 172,
+  "distinctFramesAfter": 175,
+  "recordedFramesBefore": 180,
+  "recordedFramesAfter": 180,
+  "lastImageChangeBeforeResumeMsAfterPauseAck": 15.3,
+  "firstImageChangeAfterResumeMsAfterResumeAck": 35.3,
+  "method": "framemd5 of the lossless x11grab recording, game area crop=960:544:1:22 of the recorded window",
+  "wholeWindowIdenticalAfterSettle": true,
+  "wholeWindowChangesWhilePaused": 0
+ },
+ "captureRateFps": {
+  "before": 60.35,
+  "after": 60.35
+ },
+ "presentedFps": {
+  "before": 57.66,
+  "after": 58.67
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x40002f \"Vita3K\": (\"Vita3K\" \"Vita3K\")  960x544+1+22  +480+336",
+   "frame": "0x200175 (has no name): ()  962x571+479+314  +479+314",
+   "decorated": true,
+   "x": 479,
+   "y": 314,
+   "w": 962,
+   "h": 570,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 960,
+    "h": 544
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "psvita",
+ "adapter": "vita3k (emucap host, managed deterministic mode)",
+ "emulatorSha256": "66918d65c184a40eda9039a2a96bcda7883eb62946336495edae905862211da0",
+ "discSha256": "f5d90ef520f477e1afa3d601d451852c72e573461ff253e8f82ea493858517e4",
+ "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two Cross presses",
+ "notes": [
+  "Binaries/launcher as in the Vita pause qualification (scene run): Vita3K 66918d65... via the managed emucap-vita3k-host wrapper (cooperative scheduler, controlled start, replay), build/target-det-a/release/emucap-mcp, EMUCAP_VITA3K_PREF=firmware/psvita/pref, start_frozen; container emucap-new-build:v2. The only difference: a copy of the wrapper whose generated config.yml says backend-renderer: Vulkan instead of OpenGL (EMUCAP_VITA3K_BIN pointed at that copy).",
+  "Why: with the OpenGL renderer on software llvmpipe, the window shows black for two of every three guest frames (the game cycles three framebuffers) and the Vita3K log repeatedly reports 'Failed to initialise color surface texture!'; enabling surface sync did not change that. The Vulkan renderer presents every frame.",
+  "Inside the recorded window only status samples and the emucap pause / resume calls plus the freeze observations (status, get_state, save_state witness) were made; no screenshot."
+ ],
+ "ramDigestExclusions": "Unallocated guest pages are not part of the witness (the adapter's user region is limited to allocated pages), as in the qualification.",
+ "ramDigestDescription": "Each freeze observation: status, get_state (all thread contexts + scheduler virtual clock) and the Vita adapter's save_state witness = SHA-256 of every allocated guest RAM page, all thread ARM/VFP/TLS contexts, the virtual clock and image, as in the Vita pause qualification.",
+ "contentName": "current-rendering.vpk",
+ "displayMode": "Vita3K SDL window (Vulkan renderer, software lavapipe) on a private Xvfb display with openbox decorations; the qualification used the OpenGL renderer (llvmpipe)",
+ "guestFrameRatePerSecond": 71.5,
+ "clipSha256": "29e2b4b1d84d329ba4223d915fce109d7b558d61dd982436a8b521396e6aec44",
+ "clipH264Sha256": "bc7b192d3e81746d3129007f70036c4864379952db42e61af77bca24e7f64dda",
+ "bytes": 163776,
+ "fallbackBytes": 135820,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1216,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "603"
+    }
+   ],
+   "format": {
+    "duration": "10.050000",
+    "size": "163776"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1216,
+     "height": 720,
+     "r_frame_rate": "60/1",
+     "nb_frames": "603"
+    }
+   ],
+   "format": {
+    "duration": "10.050000",
+    "size": "135820"
+   }
+  },
+  "filter": "trim=start=0.810345:end=10.861494,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     163776
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     135820
+    ]
+   ]
+  }
+ },
+ "feature": "pause",
+ "renderer": "Vulkan (software, lavapipe) for this recording; the qualification checks ran with Vita3K's OpenGL renderer (software, llvmpipe)",
+ "wrapperOverride": "EMUCAP_VITA3K_BIN pointed at a copy of adapters/vita3k/host/emucap-vita3k-host whose only change is 'backend-renderer: Vulkan' instead of 'backend-renderer: OpenGL' in the generated config.yml"
+}

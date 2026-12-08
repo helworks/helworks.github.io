@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:29:48.936Z",
+  "updatedAt": "2026-12-08T15:53:32.066Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -916,14 +916,14 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações. Pausa confirmada e estado congelado (todas as páginas de RAM alocadas, contexto de todas as threads, relógio virtual e imagem idênticos em 5 observações por pausa) em boot, menu e submenu; resume volta a avançar. O pacote qualificado só tem o menu, então a pausa dentro de cena foi feita no pacote de rendering, também 28/28. Vale para os binários e perfis testados.",
           "scopeEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks. Pause acknowledged and state frozen (every allocated RAM page, all thread contexts, the virtual clock and the image identical across 5 observations per pause) at boot, menu and submenu; resume makes progress again. The qualified package only contains the menu, so the in-scene pause was run on the rendering package, also 28/28. Holds for the tested binaries and profiles.",
           "source": "helworks/docs/cpu-tracing-pause-20261207/psvita/receipt.json [sha256:30149f0f9bd2b8b14c305bd10e6eff6648d0f57718ed85698fc8fdc157111238]; emucap/adapters/_common/emucap_producer.cpp:878-935",
           "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones. Pausa confirmada y estado congelado (todas las páginas de RAM asignadas, contexto de todos los hilos, reloj virtual e imagen idénticos en 5 observaciones por pausa) en el arranque, el menú y el submenú; al reanudar vuelve a avanzar. El paquete calificado solo contiene el menú, así que la pausa dentro de una escena se hizo en el paquete de rendering, también 28/28. Vale para los binarios y perfiles probados."
         },
         "frameStep": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Avanço de quadros (step) qualificado no Demo Disc real de Vita (pacote current-rendering.vpk, Vita3K) via emucap: no boot, no menu e dentro do Cube Test, step de 1, 2, 10 e 60 quadros avançou exatamente esse número e deixou o jogo congelado (contador, registradores de todas as threads e SHA-256 de toda a RAM alocada idênticos em observações espaçadas). Dez steps de 1 equivalem a um step de 10, inclusive no estado, a partir do mesmo ponto salvo e recarregado. Contagens inválidas são rejeitadas; step de 600 é exato; step com o jogo rodando para no quadro certo. Ressalvas: o pacote qualificado de manhã (helengine_psvita.vpk) só tem o menu, por isso foi usado o current-rendering.vpk; a captura de tela do emulador sai preta em 2 de cada 3 quadros neste ambiente, então a prova de que o jogo andou vem da RAM e dos registradores, não da imagem; sem vídeo; teste de entrada por quadro não feito.",
           "scopeEn": "Frame stepping qualified on the real Vita Demo Disc (package current-rendering.vpk, Vita3K) through emucap: at boot, in the menu and inside Cube Test, steps of 1, 2, 10 and 60 frames advanced exactly that many frames and left the game frozen (counter, registers of every thread and SHA-256 of all allocated RAM identical across spaced observations). Ten 1-frame steps equal one 10-frame step, including the state, from the same saved and reloaded point. Invalid counts are rejected; a 600-frame step is exact; a step issued while running stops on the right frame. Caveats: the package qualified this morning (helengine_psvita.vpk) only has the menu, so current-rendering.vpk was used; the emulator's screenshot comes out black on 2 of every 3 frames in this environment, so the proof that the game advanced comes from RAM and registers, not from the picture; no video; per-frame input check not done.",
           "source": "data/proof/frameStep/psvita/receipt.json",
@@ -958,7 +958,7 @@
           "scopeEs": "Solo páginas user asignadas; se rechaza el acceso a la página de protección de la dirección nula. Escrituras solo en los espacios escribibles anunciados por la sesión; no es hot reload de código."
         },
         "saveLoad": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Salvar/carregar estado qualificado no Demo Disc real de Vita (pacote current-rendering.vpk, Vita3K) via emucap: no boot, no menu e dentro do Cube Test, depois de rodar 30 quadros, carregar devolve exatamente o estado salvo (número do quadro, registradores de todas as threads, relógio virtual e SHA-256 de toda a RAM alocada), o jogo fica congelado depois do load e rodar de novo a partir dele dá sempre o mesmo resultado. Um save carrega também numa execução nova do mesmo emulador e pacote. Arquivos ausentes, corrompidos, truncados, de outro emulador ou de quadro errado são rejeitados sem mexer no jogo. Ressalvas: foi usado o pacote current-rendering.vpk porque o pacote da manhã só tem o menu; o save é um diário reaplicado desde o boot (o load reinicia o Vita3K, até ~26 s aqui); sem vídeo porque a janela do emulador fica preta neste ambiente.",
           "scopeEn": "Save/load qualified on the real Vita Demo Disc (package current-rendering.vpk, Vita3K) through emucap: at boot, in the menu and inside Cube Test, after running 30 more frames, loading brings back exactly the saved state (frame number, every thread's registers, virtual clock and SHA-256 of all allocated RAM), the game stays frozen after the load, and running on from it always gives the same result. A save also loads in a fresh launch of the same emulator and package. Missing, corrupted, truncated, foreign-emulator or wrong-frame files are rejected without touching the game. Caveats: current-rendering.vpk was used because this morning's package only has the menu; the save is a journal replayed from boot (load restarts Vita3K, up to ~26 s here); no video because the emulator window stays black in this environment.",
           "source": "data/proof/saveLoad/psvita/receipt.json",
@@ -972,7 +972,7 @@
           }
         },
         "restartReplay": {
-          "status": "footage",
+          "status": "verified",
           "scope": "Gravar e reproduzir (reinício + replay) qualificado no Demo Disc real de Vita (pacote current-rendering.vpk, Vita3K) via emucap: no boot, no menu e dentro do Cube Test, uma sequência de 60 quadros de entradas é gravada, o emulador é reiniciado e a mesma sequência reproduzida dá exatamente o mesmo quadro, os mesmos registradores de todas as threads, o mesmo relógio virtual e o mesmo SHA-256 de toda a RAM alocada nos 3 pontos de verificação; também numa execução nova. As entradas chegam ao jogo e a ferramenta pública verify_determinism confirma 3 reproduções idênticas. Um ponto de partida adulterado é recusado como divergência. Ressalvas: pacote current-rendering.vpk; na divergência a resposta diz só 'emulador não conectado' e o motivo fica no log; sem vídeo porque a janela fica preta neste ambiente.",
           "scopeEn": "Record and replay (restart + replay) qualified on the real Vita Demo Disc (package current-rendering.vpk, Vita3K) through emucap: at boot, in the menu and inside Cube Test, a 60-frame input sequence is recorded, the emulator is restarted, and replaying the same sequence gives exactly the same frame, the same registers of every thread, the same virtual clock and the same SHA-256 of all allocated RAM at the 3 checkpoints; also in a fresh launch. The inputs reach the game and the public verify_determinism tool confirms 3 identical replays. A tampered starting point is refused as a divergence. Caveats: package current-rendering.vpk; on divergence the reply only says 'emulator not connected' and the reason is in the log; no video because the window stays black in this environment.",
           "source": "data/proof/restartReplay/psvita/receipt.json",

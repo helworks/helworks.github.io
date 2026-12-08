@@ -1,0 +1,710 @@
+{
+ "feature": "frameStep",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-08T15:47:27.166Z",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.199,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.199,
+   "t1": 1.214,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.214,
+   "t1": 1.702,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.702,
+   "t1": 1.716,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 1.716,
+   "t1": 2.204,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.204,
+   "t1": 2.218,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.218,
+   "t1": 2.706,
+   "state": "frozen"
+  },
+  {
+   "t0": 2.706,
+   "t1": 2.72,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 2.72,
+   "t1": 3.208,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.208,
+   "t1": 3.227,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.227,
+   "t1": 3.705,
+   "state": "frozen"
+  },
+  {
+   "t0": 3.705,
+   "t1": 3.72,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 3.72,
+   "t1": 4.2,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.2,
+   "t1": 4.216,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.216,
+   "t1": 4.705,
+   "state": "frozen"
+  },
+  {
+   "t0": 4.705,
+   "t1": 4.72,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 4.72,
+   "t1": 5.208,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.208,
+   "t1": 5.224,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.224,
+   "t1": 5.702,
+   "state": "frozen"
+  },
+  {
+   "t0": 5.702,
+   "t1": 5.716,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 5.716,
+   "t1": 6.205,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.205,
+   "t1": 6.218,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.218,
+   "t1": 6.707,
+   "state": "frozen"
+  },
+  {
+   "t0": 6.707,
+   "t1": 6.725,
+   "state": "stepping",
+   "frames": 1
+  },
+  {
+   "t0": 6.725,
+   "t1": 7.707,
+   "state": "frozen"
+  },
+  {
+   "t0": 7.707,
+   "t1": 8.161,
+   "state": "stepping",
+   "frames": 30
+  },
+  {
+   "t0": 8.161,
+   "t1": 9.35,
+   "state": "frozen"
+  }
+ ],
+ "steps": [
+  {
+   "t": 1.214,
+   "frames": 1,
+   "guestFrameBefore": 525,
+   "guestFrameAfter": 526,
+   "requestUtc": "2026-12-08T15:47:28.366Z",
+   "ackUtc": "2026-12-08T15:47:28.381Z"
+  },
+  {
+   "t": 1.716,
+   "frames": 1,
+   "guestFrameBefore": 526,
+   "guestFrameAfter": 527,
+   "requestUtc": "2026-12-08T15:47:28.869Z",
+   "ackUtc": "2026-12-08T15:47:28.883Z"
+  },
+  {
+   "t": 2.218,
+   "frames": 1,
+   "guestFrameBefore": 527,
+   "guestFrameAfter": 528,
+   "requestUtc": "2026-12-08T15:47:29.371Z",
+   "ackUtc": "2026-12-08T15:47:29.385Z"
+  },
+  {
+   "t": 2.72,
+   "frames": 1,
+   "guestFrameBefore": 528,
+   "guestFrameAfter": 529,
+   "requestUtc": "2026-12-08T15:47:29.873Z",
+   "ackUtc": "2026-12-08T15:47:29.887Z"
+  },
+  {
+   "t": 3.227,
+   "frames": 1,
+   "guestFrameBefore": 529,
+   "guestFrameAfter": 530,
+   "requestUtc": "2026-12-08T15:47:30.375Z",
+   "ackUtc": "2026-12-08T15:47:30.394Z"
+  },
+  {
+   "t": 3.72,
+   "frames": 1,
+   "guestFrameBefore": 530,
+   "guestFrameAfter": 531,
+   "requestUtc": "2026-12-08T15:47:30.872Z",
+   "ackUtc": "2026-12-08T15:47:30.887Z"
+  },
+  {
+   "t": 4.216,
+   "frames": 1,
+   "guestFrameBefore": 531,
+   "guestFrameAfter": 532,
+   "requestUtc": "2026-12-08T15:47:31.367Z",
+   "ackUtc": "2026-12-08T15:47:31.383Z"
+  },
+  {
+   "t": 4.72,
+   "frames": 1,
+   "guestFrameBefore": 532,
+   "guestFrameAfter": 533,
+   "requestUtc": "2026-12-08T15:47:31.872Z",
+   "ackUtc": "2026-12-08T15:47:31.887Z"
+  },
+  {
+   "t": 5.224,
+   "frames": 1,
+   "guestFrameBefore": 533,
+   "guestFrameAfter": 534,
+   "requestUtc": "2026-12-08T15:47:32.375Z",
+   "ackUtc": "2026-12-08T15:47:32.391Z"
+  },
+  {
+   "t": 5.716,
+   "frames": 1,
+   "guestFrameBefore": 534,
+   "guestFrameAfter": 535,
+   "requestUtc": "2026-12-08T15:47:32.869Z",
+   "ackUtc": "2026-12-08T15:47:32.883Z"
+  },
+  {
+   "t": 6.218,
+   "frames": 1,
+   "guestFrameBefore": 535,
+   "guestFrameAfter": 536,
+   "requestUtc": "2026-12-08T15:47:33.372Z",
+   "ackUtc": "2026-12-08T15:47:33.385Z"
+  },
+  {
+   "t": 6.725,
+   "frames": 1,
+   "guestFrameBefore": 536,
+   "guestFrameAfter": 537,
+   "requestUtc": "2026-12-08T15:47:33.874Z",
+   "ackUtc": "2026-12-08T15:47:33.892Z"
+  },
+  {
+   "t": 8.161,
+   "frames": 30,
+   "guestFrameBefore": 537,
+   "guestFrameAfter": 567,
+   "requestUtc": "2026-12-08T15:47:34.874Z",
+   "ackUtc": "2026-12-08T15:47:35.328Z"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.189,
+   "guestFrame": 525
+  },
+  {
+   "t": 0.441,
+   "guestFrame": 525
+  },
+  {
+   "t": 0.694,
+   "guestFrame": 525
+  },
+  {
+   "t": 0.946,
+   "guestFrame": 525
+  },
+  {
+   "t": 1.215,
+   "guestFrame": 526
+  },
+  {
+   "t": 1.217,
+   "guestFrame": 526
+  },
+  {
+   "t": 1.418,
+   "guestFrame": 526
+  },
+  {
+   "t": 1.717,
+   "guestFrame": 527
+  },
+  {
+   "t": 1.718,
+   "guestFrame": 527
+  },
+  {
+   "t": 1.92,
+   "guestFrame": 527
+  },
+  {
+   "t": 2.219,
+   "guestFrame": 528
+  },
+  {
+   "t": 2.221,
+   "guestFrame": 528
+  },
+  {
+   "t": 2.423,
+   "guestFrame": 528
+  },
+  {
+   "t": 2.721,
+   "guestFrame": 529
+  },
+  {
+   "t": 2.723,
+   "guestFrame": 529
+  },
+  {
+   "t": 2.924,
+   "guestFrame": 529
+  },
+  {
+   "t": 3.228,
+   "guestFrame": 530
+  },
+  {
+   "t": 3.23,
+   "guestFrame": 530
+  },
+  {
+   "t": 3.432,
+   "guestFrame": 530
+  },
+  {
+   "t": 3.722,
+   "guestFrame": 531
+  },
+  {
+   "t": 3.724,
+   "guestFrame": 531
+  },
+  {
+   "t": 3.926,
+   "guestFrame": 531
+  },
+  {
+   "t": 4.217,
+   "guestFrame": 532
+  },
+  {
+   "t": 4.219,
+   "guestFrame": 532
+  },
+  {
+   "t": 4.421,
+   "guestFrame": 532
+  },
+  {
+   "t": 4.721,
+   "guestFrame": 533
+  },
+  {
+   "t": 4.723,
+   "guestFrame": 533
+  },
+  {
+   "t": 4.925,
+   "guestFrame": 533
+  },
+  {
+   "t": 5.225,
+   "guestFrame": 534
+  },
+  {
+   "t": 5.227,
+   "guestFrame": 534
+  },
+  {
+   "t": 5.429,
+   "guestFrame": 534
+  },
+  {
+   "t": 5.717,
+   "guestFrame": 535
+  },
+  {
+   "t": 5.719,
+   "guestFrame": 535
+  },
+  {
+   "t": 5.921,
+   "guestFrame": 535
+  },
+  {
+   "t": 6.219,
+   "guestFrame": 536
+  },
+  {
+   "t": 6.221,
+   "guestFrame": 536
+  },
+  {
+   "t": 6.423,
+   "guestFrame": 536
+  },
+  {
+   "t": 6.726,
+   "guestFrame": 537
+  },
+  {
+   "t": 6.728,
+   "guestFrame": 537
+  },
+  {
+   "t": 6.93,
+   "guestFrame": 537
+  },
+  {
+   "t": 8.162,
+   "guestFrame": 567
+  },
+  {
+   "t": 8.164,
+   "guestFrame": 567
+  },
+  {
+   "t": 8.416,
+   "guestFrame": 567
+  },
+  {
+   "t": 8.668,
+   "guestFrame": 567
+  },
+  {
+   "t": 8.92,
+   "guestFrame": 567
+  },
+  {
+   "t": 9.173,
+   "guestFrame": 567
+  }
+ ],
+ "framesSource": "guest frame counter from emucap step acknowledgements and status samples during the recording (real samples only)",
+ "caption": "Gravação real e contínua de 9,3 s. O jogo começa congelado (quadro 525); depois avança 12 vezes exatamente 1 quadro (step real via emucap, cerca de 2 por segundo) e por fim 30 quadros de uma vez, terminando no quadro 567. Entre um step e outro a imagem fica parada; 12 dos 12 steps de 1 quadro mudaram a imagem. Mesmo binário do Vita3K com emucap e mesmo pacote da qualificação, mas esta gravação usa o renderizador Vulkan do Vita3K (por software, lavapipe) em vez do OpenGL usado nas verificações: com OpenGL por software a janela fica preta em dois de cada três quadros nesta máquina. O pacote é current-rendering.vpk, uma build do Demo Disc com as cenas de Rendering (o helengine_psvita.vpk qualificado só tem o menu). O \"Update/Render FPS\" na tela é medido no tempo do console emulado.",
+ "captionEn": "Real continuous recording, 9.3 s. The game starts frozen (frame 525); then it advances exactly 1 frame 12 times (real emucap step, about 2 per second) and finally 30 frames at once, ending at frame 567. Between steps the picture stays still; 12 of the 12 single-frame steps changed the picture. Same emucap Vita3K binary and package as the qualification, but this recording uses Vita3K's Vulkan renderer (software, lavapipe) instead of the OpenGL renderer used for the checks: with software OpenGL the window is black on two of every three frames on this host. The package is current-rendering.vpk, a Demo Disc build with the Rendering scenes (the qualified helengine_psvita.vpk contains only the menu). The on-screen \"Update/Render FPS\" is measured in emulated console time.",
+ "captionEs": "Grabación real y continua de 9,3 s. El juego empieza congelado (cuadro 525); luego avanza exactamente 1 cuadro 12 veces (step real vía emucap, unas 2 por segundo) y al final 30 cuadros de una vez, terminando en el cuadro 567. Entre un step y otro la imagen queda quieta; 12 de los 12 steps de 1 cuadro cambiaron la imagen. Mismo binario de Vita3K con emucap y mismo paquete que la calificación, pero esta grabación usa el renderizador Vulkan de Vita3K (por software, lavapipe) en lugar del OpenGL usado en las comprobaciones: con OpenGL por software la ventana queda negra en dos de cada tres cuadros en esta máquina. El paquete es current-rendering.vpk, una build del Demo Disc con las escenas de Rendering (el helengine_psvita.vpk calificado solo tiene el menú). El \"Update/Render FPS\" en pantalla se mide en tiempo de la consola emulada.",
+ "stepCheck": {
+  "all_exact": true,
+  "frames_total": 42,
+  "frame_before": 525,
+  "frame_after": 567,
+  "frame_delta_equals_total": true,
+  "ram_changed": true,
+  "registers_changed": true,
+  "between_samples_stable": true,
+  "no_hidden_progress": true
+ },
+ "videoStepCheck": {
+  "stepsIssued": 13,
+  "singleSteps": 12,
+  "imageChangesCounted": 13,
+  "singleStepsWithImageChange": 12,
+  "identicalBetweenSteps": true,
+  "maxSettleMsAfterAck": 0.0,
+  "settleToleranceMs": 250.0,
+  "perStep": [
+   {
+    "i": 0,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 1,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 2,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 3,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 4,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 5,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 6,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 7,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 8,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 9,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 10,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 11,
+    "frames": 1,
+    "imageChanged": true,
+    "settleMs": 0.0
+   },
+   {
+    "i": 12,
+    "frames": 30,
+    "imageChanged": true,
+    "settleMs": 0.0
+   }
+  ],
+  "method": "framemd5 of the lossless x11grab recording, game area crop=960:544:1:22"
+ },
+ "observations": {
+  "before": {
+   "label": "before-recording",
+   "host_ms": 1796744846841,
+   "state": "frozen",
+   "frame": 525,
+   "registers_sha256": "70cae0ce12d5cd4de3646af7998419b3c9863ca8c3bef3b03a59a9f36b8ef028",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 525,
+     "witness_fnv": "bab580918a8aef1c",
+     "sha256": "9c701164ef58bb5287ed5003224a27cea20445c9e10b4694d09ebfef7212400b",
+     "bytes": 198926336,
+     "allocations": 58,
+     "after_ram_fnv": "ee2314abc4b5bfc3",
+     "after_cpu_fnv": "bb8d8ef3c41d844e",
+     "cpu_contexts_sha256": "3212177701b07d0463ca4c71ff2ca7ca2395901de39b6c6ca1ef314d3bbf7c82",
+     "cpu_contexts": 3,
+     "clock_us": 8750000,
+     "image_sha256": "922f4d60b2dc1eea09fc2a54050af5f13f174dc7a5797eb127b607ff905982b2"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "eb17200ab63f590fb0f0db59d96a8ec30ea6304b17de78fc559e4de20dfb55cb",
+    "witness_point": "save-0"
+   },
+   "state_after": "frozen",
+   "frame_after": 525
+  },
+  "after": {
+   "label": "after-recording",
+   "host_ms": 1796744857788,
+   "state": "frozen",
+   "frame": 567,
+   "registers_sha256": "5c908fd7b2e8cc817425b49c63a68cf09fa069e64924b87a17a6d3600d74815b",
+   "ram": {
+    "vita_witness": {
+     "source": "save_state VITARPL1 live witness (every allocated guest RAM page, every thread ARM/VFP/TLS context, virtual clock, buttons, image) + SHA-256 of the full dumped guest RAM",
+     "frame": 567,
+     "witness_fnv": "1940d5e94ef517cc",
+     "sha256": "79e860c871be9383582bb79c078b341d4ca9cfefef34d753d8245d96f94be29b",
+     "bytes": 198926336,
+     "allocations": 58,
+     "after_ram_fnv": "902d20149fb8db1d",
+     "after_cpu_fnv": "90e877d2ee0593e5",
+     "cpu_contexts_sha256": "678d946aea36677c7bd84dfb6272d846911c9264980984dfe88c8a809f36a4d6",
+     "cpu_contexts": 3,
+     "clock_us": 9450000,
+     "image_sha256": "111b37cc4594b3d481a2167d4f82003dae8b5c116694a85d2810fad5bf3e5a35"
+    }
+   },
+   "status_fields": {},
+   "witness_informational": {
+    "mss_sha256_informational": "d61bf1d54665ee90800ba5d4dc16ee08fd714d09f4ecf5213e6b71e735b9361b",
+    "witness_point": "save-0"
+   },
+   "state_after": "frozen",
+   "frame_after": 567
+  }
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x40002f \"Vita3K\": (\"Vita3K\" \"Vita3K\")  960x544+1+22  +480+336",
+   "frame": "0x200175 (has no name): ()  962x571+479+314  +479+314",
+   "decorated": true,
+   "x": 479,
+   "y": 314,
+   "w": 962,
+   "h": 570,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 960,
+    "h": 544
+   }
+  },
+  "display": ":2"
+ },
+ "processExeSha256": null,
+ "platform": "psvita",
+ "adapter": "vita3k (emucap host, managed deterministic mode)",
+ "emulatorSha256": "66918d65c184a40eda9039a2a96bcda7883eb62946336495edae905862211da0",
+ "discSha256": "f5d90ef520f477e1afa3d601d451852c72e573461ff253e8f82ea493858517e4",
+ "contentName": "current-rendering.vpk",
+ "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two Cross presses",
+ "notes": [
+  "Binaries/launcher as in the Vita frame-step qualification: Vita3K 66918d65... via the managed emucap-vita3k-host wrapper (cooperative scheduler, controlled start, replay), build/target-det-a/release/emucap-mcp, EMUCAP_VITA3K_PREF=firmware/psvita/pref, start_frozen; container emucap-new-build:v2. The only difference: a copy of the wrapper whose generated config.yml says backend-renderer: Vulkan instead of OpenGL (EMUCAP_VITA3K_BIN pointed at that copy).",
+  "Why: with the OpenGL renderer on software llvmpipe, the window shows black for two of every three guest frames (the game cycles three framebuffers) and the Vita3K log repeatedly reports 'Failed to initialise color surface texture!'; enabling surface sync did not change that. The Vulkan renderer presents every frame.",
+  "Inside the recorded window only emucap step and status calls were made; no screenshot and no memory read."
+ ],
+ "ramDigestDescription": "Before and after the recording: save_state witness of the Vita adapter = SHA-256 of every allocated guest RAM page, all thread ARM/VFP/TLS contexts, the virtual clock and image, as in the Vita frame-step qualification.",
+ "displayMode": "Vita3K SDL window (Vulkan renderer, software lavapipe) on a private Xvfb display with openbox decorations; the qualification used the OpenGL renderer (llvmpipe)",
+ "clipSha256": "086cd6029e26ce391845b0f3e0fc17072a36dbf8802a5e834a9a7fce29bc936e",
+ "clipH264Sha256": "99a79e9b64eb4f96ffcb4e78863f19fa7d4467c648b134db4733d9d4e0e7d811",
+ "bytes": 87023,
+ "fallbackBytes": 60720,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 1216,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "562"
+    }
+   ],
+   "format": {
+    "duration": "9.366667",
+    "size": "87023"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 1216,
+     "height": 720,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "60/1",
+     "nb_frames": "562"
+    }
+   ],
+   "format": {
+    "duration": "9.366667",
+    "size": "60720"
+   }
+  },
+  "filter": "trim=start=0.266667:end=9.633334,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     87023
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     20,
+     60720
+    ]
+   ]
+  }
+ },
+ "processExeSha256Note": "process exe could not be read from the host (/proc permission); the binary at the launched path was hashed after the run and equals emulatorSha256",
+ "renderer": "Vulkan (software, lavapipe) for this recording; the qualification checks ran with Vita3K's OpenGL renderer (software, llvmpipe)",
+ "wrapperOverride": "EMUCAP_VITA3K_BIN pointed at a copy of adapters/vita3k/host/emucap-vita3k-host whose only change is 'backend-renderer: Vulkan' instead of 'backend-renderer: OpenGL' in the generated config.yml"
+}
