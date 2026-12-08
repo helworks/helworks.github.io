@@ -1,0 +1,456 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "feature": "timelineSeek",
+ "recordedUtc": "2026-12-08T20:27:21.462Z",
+ "timelineSource": "recording",
+ "advances": [
+  {
+   "t": 4.89,
+   "tAck": 8.797,
+   "frames": 30,
+   "timelineFrameAfter": 30,
+   "guestFrameAfter": 1714,
+   "checkpointsCreated": [],
+   "ackUtc": "2026-12-08T20:27:30.259Z"
+  },
+  {
+   "t": 10.35,
+   "tAck": 14.378,
+   "frames": 30,
+   "timelineFrameAfter": 60,
+   "guestFrameAfter": 1744,
+   "checkpointsCreated": [
+    60
+   ],
+   "ackUtc": "2026-12-08T20:27:35.840Z"
+  },
+  {
+   "t": 15.96,
+   "tAck": 19.796,
+   "frames": 30,
+   "timelineFrameAfter": 90,
+   "guestFrameAfter": 1774,
+   "checkpointsCreated": [],
+   "ackUtc": "2026-12-08T20:27:41.258Z"
+  },
+  {
+   "t": 21.354,
+   "tAck": 25.401,
+   "frames": 30,
+   "timelineFrameAfter": 120,
+   "guestFrameAfter": 1804,
+   "checkpointsCreated": [
+    120
+   ],
+   "ackUtc": "2026-12-08T20:27:46.863Z"
+  }
+ ],
+ "seeks": [
+  {
+   "t": 26.969,
+   "tAck": 30.903,
+   "waitedS": 3.934,
+   "target": 30,
+   "checkpointUsed": 0,
+   "framesRerun": 30,
+   "verified": {
+    "full_digest_frames": [
+     0,
+     30
+    ],
+    "register_witness_frames": 29,
+    "target_has_recorded_full_digest": true
+   },
+   "guestFrameBefore": 1804,
+   "guestFrameAfter": 1714,
+   "stateAfter": "frozen",
+   "digest": "56652846f6a140bc7b6f1b1465177bef0bcf3a7477678ee8b7c3ea863689d745",
+   "cost": {
+    "frames_stepped": 30,
+    "full_digests": 2,
+    "host_ms_informational": 3914,
+    "loads": 1
+   },
+   "load": {
+    "loaded": "/home/helena/dev/helworks-emu/scratch/timeline-ps2/runs/clip1/emu-home/sessions/36991/generations/launch-01m9bncrsy14w7vk24t9899061/timeline/checkpoint-000000000.state",
+    "state": "frozen",
+    "status": "completed"
+   },
+   "ackUtc": "2026-12-08T20:27:52.365Z",
+   "pictureEqualsRecordedAtTarget": true,
+   "pictureJumped": true
+  },
+  {
+   "t": 33.466,
+   "tAck": 37.436,
+   "waitedS": 3.97,
+   "target": 90,
+   "checkpointUsed": 60,
+   "framesRerun": 30,
+   "verified": {
+    "full_digest_frames": [
+     60,
+     90
+    ],
+    "register_witness_frames": 29,
+    "target_has_recorded_full_digest": true
+   },
+   "guestFrameBefore": 1714,
+   "guestFrameAfter": 1774,
+   "stateAfter": "frozen",
+   "digest": "e63bf4a5c9d52ca36789fb0d7f85a24d2e88ec316871a71bba25cdbe7076f4ec",
+   "cost": {
+    "frames_stepped": 30,
+    "full_digests": 2,
+    "host_ms_informational": 3951,
+    "loads": 1
+   },
+   "load": {
+    "loaded": "/home/helena/dev/helworks-emu/scratch/timeline-ps2/runs/clip1/emu-home/sessions/36991/generations/launch-01m9bncrsy14w7vk24t9899061/timeline/checkpoint-000000060.state",
+    "state": "frozen",
+    "status": "completed"
+   },
+   "ackUtc": "2026-12-08T20:27:58.898Z",
+   "pictureEqualsRecordedAtTarget": true,
+   "pictureJumped": true
+  }
+ ],
+ "runChecks": [
+  {
+   "label": "hold-frozen:before-timeline",
+   "ok": true,
+   "t": 1.51
+  },
+  {
+   "label": "hold-frozen:recorded-0",
+   "ok": true,
+   "t": 4.861
+  },
+  {
+   "label": "hold-frozen:recorded-30",
+   "ok": true,
+   "t": 10.333
+  },
+  {
+   "label": "hold-frozen:recorded-60",
+   "ok": true,
+   "t": 15.931
+  },
+  {
+   "label": "hold-frozen:recorded-90",
+   "ok": true,
+   "t": 21.333
+  },
+  {
+   "label": "hold-frozen:recorded-120",
+   "ok": true,
+   "t": 26.944
+  },
+  {
+   "label": "seek-reply:30",
+   "ok": true,
+   "t": 30.903
+  },
+  {
+   "label": "seek-digest:30",
+   "ok": true,
+   "t": 30.903
+  },
+  {
+   "label": "hold-frozen:seek-30",
+   "ok": true,
+   "t": 33.448
+  },
+  {
+   "label": "seek-reply:90",
+   "ok": true,
+   "t": 37.436
+  },
+  {
+   "label": "seek-digest:90",
+   "ok": true,
+   "t": 37.436
+  },
+  {
+   "label": "hold-frozen:seek-90",
+   "ok": true,
+   "t": 39.984
+  },
+  {
+   "label": "timeline-end-removed",
+   "ok": true,
+   "t": 40.01
+  }
+ ],
+ "videoSeekCheck": {
+  "method": "framemd5 of the game area (crop) of the lossless 60 fps cut of the x11grab recording",
+  "crop": "824:618:228:97",
+  "recordedFrames": 2453,
+  "holds": {
+   "before-timeline": {
+    "t0": 0.0,
+    "t1": 1.5,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "7cdc5d6ad44bb68bace0bec3d3986a98",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1684,
+    "guestFrameAfter": 1684
+   },
+   "recorded-0": {
+    "t0": 3.349,
+    "t1": 4.849,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "7cdc5d6ad44bb68bace0bec3d3986a98",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1684,
+    "guestFrameAfter": 1684
+   },
+   "recorded-30": {
+    "t0": 8.821,
+    "t1": 10.321,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "4a3be0bdde82684e2d067781b5aab5d7",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1714,
+    "guestFrameAfter": 1714
+   },
+   "recorded-60": {
+    "t0": 14.419,
+    "t1": 15.919,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "220f96715cddd2eb3fe9c9def2bb0bce",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1744,
+    "guestFrameAfter": 1744
+   },
+   "recorded-90": {
+    "t0": 19.821,
+    "t1": 21.321,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "98faf3dc3ef1c79e3781033986e677f7",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1774,
+    "guestFrameAfter": 1774
+   },
+   "recorded-120": {
+    "t0": 25.433,
+    "t1": 26.933,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "c565f3d45cb9f03db2b27e33b9d9d86e",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1804,
+    "guestFrameAfter": 1804
+   },
+   "seek-30": {
+    "t0": 30.937,
+    "t1": 33.437,
+    "frames": 131,
+    "distinct": 1,
+    "md5": "4a3be0bdde82684e2d067781b5aab5d7",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1714,
+    "guestFrameAfter": 1714
+   },
+   "seek-90": {
+    "t0": 37.473,
+    "t1": 39.973,
+    "frames": 131,
+    "distinct": 1,
+    "md5": "98faf3dc3ef1c79e3781033986e677f7",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1774,
+    "guestFrameAfter": 1774
+   }
+  },
+  "seeks": [
+   {
+    "target": 30,
+    "checkpointUsed": 0,
+    "framesRerun": 30,
+    "heldBefore": "recorded-120",
+    "heldAfter": "seek-30",
+    "recordedHold": "recorded-30",
+    "pictureEqualsRecordedAtTarget": true,
+    "pictureJumped": true,
+    "tRecorded": 8.821,
+    "tAfter": 30.937
+   },
+   {
+    "target": 90,
+    "checkpointUsed": 60,
+    "framesRerun": 30,
+    "heldBefore": "seek-30",
+    "heldAfter": "seek-90",
+    "recordedHold": "recorded-90",
+    "pictureEqualsRecordedAtTarget": true,
+    "pictureJumped": true,
+    "tRecorded": 19.821,
+    "tAfter": 37.473
+   }
+  ],
+  "allHoldsStable": true,
+  "distinctPicturesWhileRecording": 5,
+  "allSeeksMatchRecordedPicture": true,
+  "allSeeksJumped": true
+ },
+ "caption": "Gravação real e contínua da tela com o PCSX2 rodando o Demo Disc de PS2, dentro de uma cena. O emucap grava uma linha do tempo: o jogo avança em trechos (4 avanços até o quadro 120 da linha do tempo, parando ~1,5 s depois de cada um, aos 8,8 s, 14,4 s, 19,8 s, 25,4 s). Aos 27,0 s pede-se um pulo para trás, para o quadro 30: o emucap carrega o ponto de retorno do quadro 0, refaz 30 quadros e confere o estado (levou 3,9 s); a imagem volta para a do quadro 30 e fica parada. Aos 33,5 s, pulo para a frente, para o quadro 90 (ponto de retorno 60, 30 quadros refeitos, 4,0 s): a imagem salta adiante e fica parada. Depois de cada pulo a imagem é idêntica, pixel a pixel, à de quando a gravação passou por aquele quadro. Os números de quadro da linha do tempo contam a partir do início da gravação (aqui, o quadro 1684 do emulador). Cada pulo leva cerca de 4 s de verdade (carregar o ponto de retorno, refazer os quadros e conferir o estado); cada avanço de 30 quadros também leva cerca de 4 s, porque o emucap avança quadro a quadro e anota os registradores da CPU em cada quadro (velocidade de execução ilimitada). O relógio do console está fixado pelo início controlado, como na qualificação de Replay. O texto 'Paused' no canto e a barra de baixo são do PCSX2; 'Update FPS' é do próprio jogo. Cada comando, quadro e verificação está no timeline.json.",
+ "captionEn": "Real continuous recording of the screen with PCSX2 running the PS2 Demo Disc, inside a scene. emucap records a timeline: the game advances in chunks (4 advances up to timeline frame 120, holding ~1.5 s after each, at 8.8 s, 14.4 s, 19.8 s, 25.4 s). At 27.0 s a seek back to frame 30 is requested: emucap loads the return point of frame 0, re-runs 30 frames and checks the state (took 3.9 s); the picture goes back to frame 30 and holds still. At 33.5 s, a seek forward to frame 90 (return point 60, 30 frames re-run, 4.0 s): the picture jumps ahead and holds still. After each seek the picture is pixel-identical to the one shown when the recording passed that frame. Timeline frame numbers count from the start of the recording (here, emulator frame 1684). Each seek takes about 4 s of real time (loading the return point, re-running the frames and checking the state); each 30-frame advance also takes about 4 s, because emucap advances frame by frame and notes the CPU registers at every frame (execution speed set to unlimited). The console clock is pinned by the controlled start, as in the Replay qualification. The 'Paused' text in the corner and the bottom bar belong to PCSX2; 'Update FPS' is drawn by the game itself. Every command, frame and check is in timeline.json.",
+ "captionEs": "Grabación real y continua de la pantalla con PCSX2 ejecutando el Demo Disc de PS2, dentro de una escena. emucap graba una línea de tiempo: el juego avanza por tramos (4 avances hasta el cuadro 120 de la línea de tiempo, deteniéndose ~1,5 s tras cada uno, a los 8,8 s, 14,4 s, 19,8 s, 25,4 s). A los 27,0 s se pide un salto hacia atrás, al cuadro 30: emucap carga el punto de retorno del cuadro 0, rehace 30 cuadros y comprueba el estado (tardó 3,9 s); la imagen vuelve a la del cuadro 30 y queda quieta. A los 33,5 s, salto hacia adelante, al cuadro 90 (punto de retorno 60, 30 cuadros rehechos, 4,0 s): la imagen salta adelante y queda quieta. Tras cada salto la imagen es idéntica, píxel a píxel, a la de cuando la grabación pasó por ese cuadro. Los números de cuadro de la línea de tiempo cuentan desde el inicio de la grabación (aquí, el cuadro 1684 del emulador). Cada salto tarda unos 4 s reales (cargar el punto de retorno, rehacer los cuadros y comprobar el estado); cada avance de 30 cuadros también tarda unos 4 s, porque emucap avanza cuadro a cuadro y anota los registros de la CPU en cada cuadro (velocidad de ejecución ilimitada). El reloj de la consola está fijado por el inicio controlado, como en la calificación de Replay. El texto 'Paused' en la esquina y la barra inferior son de PCSX2; 'Update FPS' lo dibuja el propio juego. Cada comando, cuadro y comprobación está en timeline.json.",
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the whole private Xvfb display with the decorated emulator window; lossless intermediate; per-frame host wall-clock timestamps; trimmed to the timeline part",
+  "display": ":2",
+  "window": [
+   {
+    "depth": 5,
+    "id": "0x600009",
+    "name": "pcsx2-qt",
+    "w": 1,
+    "h": 1,
+    "x": 0,
+    "y": 0,
+    "line": "0x600009 \"pcsx2-qt\": ()  1x1+0+0  +0+0"
+   },
+   {
+    "depth": 5,
+    "id": "0x600005",
+    "name": "Qt Selection Owner for pcsx2-qt",
+    "w": 3,
+    "h": 3,
+    "x": 0,
+    "y": 0,
+    "line": "0x600005 \"Qt Selection Owner for pcsx2-qt\": ()  3x3+0+0  +0+0"
+   },
+   {
+    "depth": 8,
+    "id": "0x600007",
+    "name": "cdrom0:\\HELENGIN.ELF [?]",
+    "w": 1050,
+    "h": 666,
+    "x": 115,
+    "y": 75,
+    "line": "0x600007 \"cdrom0:\\HELENGIN.ELF [?]\": (\"pcsx2-qt\" \"pcsx2-qt\")  1050x666+1+22  +115+75"
+   },
+   {
+    "depth": 11,
+    "id": "0x600011",
+    "name": "pcsx2-qt",
+    "w": 1050,
+    "h": 619,
+    "x": 115,
+    "y": 97,
+    "line": "0x600011 \"pcsx2-qt\": (\"pcsx2-qt\" \"pcsx2-qt\")  1050x619+0+22  +115+97"
+   }
+  ],
+  "dialogs": [
+   {
+    "kind": "host",
+    "label": "dialog-click",
+    "at_ms": 1796761614646,
+    "click_from_ms": 1796761614038,
+    "click_to_ms": 1796761614242,
+    "dialog": "0x600016 \"Error\": (\"pcsx2-qt\" \"pcsx2-qt\")  500x110+1+22  +389+331",
+    "clicked": [
+     837,
+     418
+    ],
+    "gone": true
+   }
+  ]
+ },
+ "platform": "ps2",
+ "adapter": "pcsx2 (emucap PINE bridge)",
+ "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
+ "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
+ "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses",
+ "notes": [
+  "Recorded with the same pcsx2-qt (sha256 db201fd2...), BIOS, disc and pinned controlled start (start_frozen, guest clock 2020-03-04T00:00:00) as the Replay qualification; window shown (display:true) only for the clip, the qualification ran headless (display:false).",
+  "Server: emucap-mcp built from e1f3104 (sha256 fe27cd0e...); Timeline is implemented once in the server from step + save/load + replayed inputs.",
+  "Navigation to the scene (step 1499, Cross 3 frames + 90, Cross 3 frames + 90) happened before the clip starts; the clip begins with the frozen hold just before timeline_start.",
+  "Known limit: between two full checks the seek compares CPU registers on every frame, and all memory only at checkpoints and at the target."
+ ],
+ "contentName": "current-rendering.iso",
+ "clipSha256": "a6430a756f703b551bb1d0c8efc0fdfd059528036db15bef8ce9cee6c369c2d5",
+ "clipH264Sha256": "39ac4b5f2eebbfcabd8ae492a22f707b6e9124eb6f3ccf9659a5ef91f2a4db02",
+ "bytes": 362198,
+ "fallbackBytes": 227296,
+ "encode": {
+  "filter": "fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     28,
+     362198
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     26,
+     227296
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 1152,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "2453"
+     }
+    ],
+    "format": {
+     "duration": "40.883333",
+     "size": "362198"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 1152,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "2453"
+     }
+    ],
+    "format": {
+     "duration": "40.883333",
+     "size": "227296"
+    }
+   }
+  }
+ }
+}
