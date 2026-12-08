@@ -7,6 +7,7 @@
 // A cell is proven when all of these hold ("verified" with a clip, "footage" while the clip is missing):
 //   1. receipt.json exists, names the same platform and column, and has passed === total > 0;
 //   2. if a clip manifest exists, every video it names exists and is at most 2,000,000 bytes;
+//      the clip counts only with a valid timeline.json beside it (see tools/proof-timeline.md);
 //   3. the same platform is already unlocked in the previous column (sprint order).
 // A cell that is "verified" without meeting them goes back to the status and text it had before.
 import fs from 'node:fs';
@@ -51,6 +52,13 @@ function inspect(column, platform) {
         else if (fs.statSync(file).size > MAX_CLIP_BYTES) reasons.push(`${name} is over ${MAX_CLIP_BYTES} bytes`);
       }
     } catch (e) { reasons.push('manifest.json is not valid JSON'); }
+  }
+  // A clip counts as footage only with its timeline.json (tools/proof-timeline.md) beside it.
+  if (footage) {
+    try {
+      const timeline = readJson(path.join(dir, 'timeline.json'));
+      if (timeline.format !== 'helworks-proof-timeline/1' || timeline.platform !== platform || timeline.feature !== column || !Array.isArray(timeline.events)) footage = false;
+    } catch (e) { footage = false; }
   }
   return { ok: reasons.length === 0, reasons, receipt, footage: footage && reasons.length === 0 };
 }
