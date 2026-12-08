@@ -1,3 +1,0 @@
-.youtube-live { margin: 1rem auto; padding: .9rem 1.1rem; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px }
-.youtube-live summary { cursor: pointer; font-weight: 650 }
-.youtube-live iframe { display: block; width: 100%; max-width: 960px; aspect-ratio: 16 / 9; border: 0; margin: 1rem auto 0 }
