@@ -1,0 +1,446 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "dc",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 53.333,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-08T20:58:44.302Z",
+  "subject": {
+    "adapter": "flycast (native emucap adapter)",
+    "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
+    "contentName": "current-rendering.runtime.elf",
+    "contentSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+    "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
+    "emucapMcpSha256": "fe27cd0e6aa17b21038da0d59ca6b74c780304c8339221d89d2ac1181a11e5f6",
+    "launch": "start_frozen controlled start (pre_first_instruction), Flycast flycast-sl2 (the Save/load + Replay binary, not the installed October build), container emucap-consoles:v1"
+  },
+  "start": {
+    "frame": 1204,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "Written from the recording driver's own log (timeline-log.jsonl, one line per command, written and flushed as it ran). Clock: t = host wall-clock time minus the clip start; the driver stamps each command with the same host clock that ffmpeg x11grab stamps each recorded frame with (-use_wallclock_as_timestamps 1 -copyts). The clip starts at 2026-12-08T20:58:44.302Z, 0.0 s before the frozen hold that precedes timeline_start, and ends 1.0 s after timeline_end. Every command sent to emucap inside the clip is listed. Commands before the clip (launch and navigation to the scene: launch, describe, speed-unlimited, nav-step-0, nav-tap-1, nav-after-tap-1, nav-tap-2, nav-after-tap-2) are outside it. Frame-counter reads (status) are not separate events: each command was bracketed by one read before and one after (frame / frameAfter), and each hold by reads at its start and end; 32 reads in the clip, all of them \"frozen\" = True. frame/frameAfter are the emulator's own frame counter; seek targets are timeline frames (timeline frame 0 = the frame where timeline_start was called). In this clip timeline_start was called inside the scene at Flycast frame 1204, so timeline frame N was Flycast frame 1204 + N while recording. Flycast's frame counter is a session vblank count that load_state does not rewind (the load reply says frame_counter_continuous:false), so after each seek frameAfter keeps counting forward (e.g. 1324 -> 1354 for the seek back to timeline frame 30) while registers and memory go back to the recorded state. From Flycast's controlled start the first step is a full frame (step 1: counter 0 -> 1; step 60 equals 60 x step 1 in registers, RAM and counter), so in the qualification timeline frame N = Flycast frame N during the recording.",
+  "source": "recording",
+  "events": [
+    {
+      "t": 0.0,
+      "tEnd": 5.829,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0.0,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1204) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1204) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1204) no se mueve del inicio al fin de esta parada",
+      "tEnd": 1.5,
+      "frame": 1204
+    },
+    {
+      "t": 0.0,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 1.5
+    },
+    {
+      "t": 1.515,
+      "tEnd": 4.301,
+      "waitedS": 2.786,
+      "type": "note",
+      "frame": 1204,
+      "what": "Começa a gravação da linha do tempo: este quadro é o quadro 0 da linha do tempo; o emucap guarda um ponto de retorno (estado completo) a cada 60 quadros e o resumo do estado em cada quadro gravado",
+      "whatEn": "Timeline recording starts: this frame is timeline frame 0; emucap keeps a return point (full saved state) every 60 frames and a state digest at every recorded frame",
+      "whatEs": "Empieza la grabación de la línea de tiempo: este cuadro es el cuadro 0 de la línea de tiempo; emucap guarda un punto de retorno (estado completo) cada 60 cuadros y el resumen del estado en cada cuadro grabado"
+    },
+    {
+      "t": 4.312,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1204) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1204) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1204) no se mueve del inicio al fin de esta parada",
+      "tEnd": 5.812,
+      "frame": 1204
+    },
+    {
+      "t": 4.312,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 5.812
+    },
+    {
+      "t": 5.829,
+      "tEnd": 11.764,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 5.829,
+      "tEnd": 11.764,
+      "waitedS": 5.935,
+      "type": "step",
+      "frame": 1204,
+      "frameAfter": 1234,
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 11.764,
+      "tEnd": 13.291,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 11.764,
+      "type": "note",
+      "what": "A gravação chegou ao quadro 30 da linha do tempo (avançou 30 quadros, sem botões)",
+      "whatEn": "The recording reached timeline frame 30 (advanced 30 frames, no buttons)",
+      "whatEs": "La grabación llegó al cuadro 30 de la línea de tiempo (avanzó 30 cuadros, sin botones)"
+    },
+    {
+      "t": 11.775,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1234) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1234) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1234) no se mueve del inicio al fin de esta parada",
+      "tEnd": 13.275,
+      "frame": 1234
+    },
+    {
+      "t": 11.775,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 13.275
+    },
+    {
+      "t": 13.291,
+      "tEnd": 19.336,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 13.291,
+      "tEnd": 19.336,
+      "waitedS": 6.045,
+      "type": "step",
+      "frame": 1234,
+      "frameAfter": 1264,
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 19.336,
+      "tEnd": 20.868,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 19.336,
+      "type": "note",
+      "what": "A gravação chegou ao quadro 60 da linha do tempo (avançou 30 quadros, sem botões)",
+      "whatEn": "The recording reached timeline frame 60 (advanced 30 frames, no buttons)",
+      "whatEs": "La grabación llegó al cuadro 60 de la línea de tiempo (avanzó 30 cuadros, sin botones)"
+    },
+    {
+      "t": 19.348,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1264) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1264) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1264) no se mueve del inicio al fin de esta parada",
+      "tEnd": 20.848,
+      "frame": 1264
+    },
+    {
+      "t": 19.348,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 20.848
+    },
+    {
+      "t": 20.868,
+      "tEnd": 26.715,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 20.868,
+      "tEnd": 26.715,
+      "waitedS": 5.847,
+      "type": "step",
+      "frame": 1264,
+      "frameAfter": 1294,
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 26.715,
+      "tEnd": 28.238,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 26.715,
+      "type": "note",
+      "what": "A gravação chegou ao quadro 90 da linha do tempo (avançou 30 quadros, sem botões)",
+      "whatEn": "The recording reached timeline frame 90 (advanced 30 frames, no buttons)",
+      "whatEs": "La grabación llegó al cuadro 90 de la línea de tiempo (avanzó 30 cuadros, sin botones)"
+    },
+    {
+      "t": 26.725,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1294) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1294) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1294) no se mueve del inicio al fin de esta parada",
+      "tEnd": 28.225,
+      "frame": 1294
+    },
+    {
+      "t": 26.725,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 28.225
+    },
+    {
+      "t": 28.238,
+      "tEnd": 34.229,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 28.238,
+      "tEnd": 34.229,
+      "waitedS": 5.991,
+      "type": "step",
+      "frame": 1294,
+      "frameAfter": 1324,
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 34.229,
+      "tEnd": 35.759,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 34.229,
+      "type": "note",
+      "what": "A gravação chegou ao quadro 120 da linha do tempo (avançou 30 quadros, sem botões)",
+      "whatEn": "The recording reached timeline frame 120 (advanced 30 frames, no buttons)",
+      "whatEs": "La grabación llegó al cuadro 120 de la línea de tiempo (avanzó 30 cuadros, sin botones)"
+    },
+    {
+      "t": 34.244,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1324) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1324) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1324) no se mueve del inicio al fin de esta parada",
+      "tEnd": 35.744,
+      "frame": 1324
+    },
+    {
+      "t": 34.244,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 35.744
+    },
+    {
+      "t": 35.759,
+      "tEnd": 41.726,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 35.759,
+      "tEnd": 41.726,
+      "waitedS": 5.967,
+      "type": "seek",
+      "frame": 1324,
+      "frameAfter": 1354,
+      "target": 30,
+      "checkpoint": 0,
+      "framesRerun": 30
+    },
+    {
+      "t": 41.726,
+      "tEnd": 44.26,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 41.726,
+      "type": "check",
+      "ok": true,
+      "what": "O pulo para o quadro 30 terminou com sucesso, no quadro 30, e o jogo ficou congelado (resposta do emucap)",
+      "whatEn": "The seek to frame 30 completed at frame 30 and left the game frozen (emucap reply)",
+      "whatEs": "El salto al cuadro 30 terminó con éxito, en el cuadro 30, y el juego quedó congelado (respuesta de emucap)"
+    },
+    {
+      "t": 41.726,
+      "type": "check",
+      "ok": true,
+      "what": "O resumo do estado completo depois do pulo é igual ao registrado quando a gravação passou pelo quadro 30",
+      "whatEn": "The full-state digest after the seek equals the one recorded when the recording passed frame 30",
+      "whatEs": "El resumen del estado completo tras el salto es igual al registrado cuando la grabación pasó por el cuadro 30",
+      "sha256": "3e7858aded9044fc404823543c9c956c2e44e8e10474e01e7f31cba2c6e81110"
+    },
+    {
+      "t": 41.741,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1354) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1354) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1354) no se mueve del inicio al fin de esta parada",
+      "tEnd": 44.241,
+      "frame": 1354
+    },
+    {
+      "t": 41.741,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois do pulo é idêntica, pixel a pixel, à imagem de quando a gravação estava no quadro 30 (aos 11,8 s)",
+      "whatEn": "Video: the still picture after the seek is pixel-identical to the picture when the recording was at frame 30 (at 11.8 s)",
+      "whatEs": "Vídeo: la imagen quieta tras el salto es idéntica, píxel a píxel, a la de cuando la grabación estaba en el cuadro 30 (a los 11,8 s)",
+      "tEnd": 44.241
+    },
+    {
+      "t": 41.741,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem mudou com o pulo (é diferente da imagem parada logo antes)",
+      "whatEn": "Video: the picture changed with the seek (it differs from the still picture just before)",
+      "whatEs": "Vídeo: la imagen cambió con el salto (es distinta de la imagen quieta justo antes)"
+    },
+    {
+      "t": 41.741,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 44.241
+    },
+    {
+      "t": 44.26,
+      "tEnd": 50.141,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 44.26,
+      "tEnd": 50.141,
+      "waitedS": 5.881,
+      "type": "seek",
+      "frame": 1354,
+      "frameAfter": 1384,
+      "target": 90,
+      "checkpoint": 60,
+      "framesRerun": 30
+    },
+    {
+      "t": 50.141,
+      "tEnd": 53.333,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 50.141,
+      "type": "check",
+      "ok": true,
+      "what": "O pulo para o quadro 90 terminou com sucesso, no quadro 90, e o jogo ficou congelado (resposta do emucap)",
+      "whatEn": "The seek to frame 90 completed at frame 90 and left the game frozen (emucap reply)",
+      "whatEs": "El salto al cuadro 90 terminó con éxito, en el cuadro 90, y el juego quedó congelado (respuesta de emucap)"
+    },
+    {
+      "t": 50.141,
+      "type": "check",
+      "ok": true,
+      "what": "O resumo do estado completo depois do pulo é igual ao registrado quando a gravação passou pelo quadro 90",
+      "whatEn": "The full-state digest after the seek equals the one recorded when the recording passed frame 90",
+      "whatEs": "El resumen del estado completo tras el salto es igual al registrado cuando la grabación pasó por el cuadro 90",
+      "sha256": "01dccb7806086b87722a47edf65944e861a979358d3a6c8834c764b6f5aa78da"
+    },
+    {
+      "t": 50.159,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo fica congelado: o contador de quadros (1384) não muda do início ao fim desta parada",
+      "whatEn": "The game stays frozen: the frame counter (1384) does not move from the start to the end of this hold",
+      "whatEs": "El juego queda congelado: el contador de cuadros (1384) no se mueve del inicio al fin de esta parada",
+      "tEnd": 52.659,
+      "frame": 1384
+    },
+    {
+      "t": 50.159,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois do pulo é idêntica, pixel a pixel, à imagem de quando a gravação estava no quadro 90 (aos 26,7 s)",
+      "whatEn": "Video: the still picture after the seek is pixel-identical to the picture when the recording was at frame 90 (at 26.7 s)",
+      "whatEs": "Vídeo: la imagen quieta tras el salto es idéntica, píxel a píxel, a la de cuando la grabación estaba en el cuadro 90 (a los 26,7 s)",
+      "tEnd": 52.659
+    },
+    {
+      "t": 50.159,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem mudou com o pulo (é diferente da imagem parada logo antes)",
+      "whatEn": "Video: the picture changed with the seek (it differs from the still picture just before)",
+      "whatEs": "Vídeo: la imagen cambió con el salto (es distinta de la imagen quieta justo antes)"
+    },
+    {
+      "t": 50.159,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem do jogo fica parada durante esta parada",
+      "whatEn": "Video: the game picture holds still during this hold",
+      "whatEs": "Vídeo: la imagen del juego queda quieta durante esta parada",
+      "tEnd": 52.659
+    },
+    {
+      "t": 52.675,
+      "tEnd": 52.683,
+      "waitedS": 0.008,
+      "type": "note",
+      "frame": 1384,
+      "what": "Fim da linha do tempo: o emucap apaga os pontos de retorno e as entradas gravadas",
+      "whatEn": "Timeline ends: emucap deletes the return points and the recorded inputs",
+      "whatEs": "Fin de la línea de tiempo: emucap borra los puntos de retorno y las entradas grabadas"
+    },
+    {
+      "t": 52.683,
+      "type": "check",
+      "ok": true,
+      "what": "Os pontos de retorno foram apagados (a pasta da sessão não existe mais)",
+      "whatEn": "The return points were deleted (the session folder no longer exists)",
+      "whatEs": "Los puntos de retorno fueron borrados (la carpeta de la sesión ya no existe)"
+    }
+  ]
+}

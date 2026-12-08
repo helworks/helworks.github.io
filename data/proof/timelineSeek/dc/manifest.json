@@ -1,0 +1,416 @@
+{
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "feature": "timelineSeek",
+ "recordedUtc": "2026-12-08T20:58:44.302Z",
+ "timelineSource": "recording",
+ "advances": [
+  {
+   "t": 5.829,
+   "tAck": 11.764,
+   "frames": 30,
+   "timelineFrameAfter": 30,
+   "guestFrameAfter": 1234,
+   "checkpointsCreated": [],
+   "ackUtc": "2026-12-08T20:58:56.066Z"
+  },
+  {
+   "t": 13.291,
+   "tAck": 19.336,
+   "frames": 30,
+   "timelineFrameAfter": 60,
+   "guestFrameAfter": 1264,
+   "checkpointsCreated": [
+    60
+   ],
+   "ackUtc": "2026-12-08T20:59:03.638Z"
+  },
+  {
+   "t": 20.868,
+   "tAck": 26.715,
+   "frames": 30,
+   "timelineFrameAfter": 90,
+   "guestFrameAfter": 1294,
+   "checkpointsCreated": [],
+   "ackUtc": "2026-12-08T20:59:11.017Z"
+  },
+  {
+   "t": 28.238,
+   "tAck": 34.229,
+   "frames": 30,
+   "timelineFrameAfter": 120,
+   "guestFrameAfter": 1324,
+   "checkpointsCreated": [
+    120
+   ],
+   "ackUtc": "2026-12-08T20:59:18.531Z"
+  }
+ ],
+ "seeks": [
+  {
+   "t": 35.759,
+   "tAck": 41.726,
+   "waitedS": 5.967,
+   "target": 30,
+   "checkpointUsed": 0,
+   "framesRerun": 30,
+   "verified": {
+    "full_digest_frames": [
+     0,
+     30
+    ],
+    "register_witness_frames": 29,
+    "target_has_recorded_full_digest": true
+   },
+   "guestFrameBefore": 1324,
+   "guestFrameAfter": 1354,
+   "stateAfter": "frozen",
+   "digest": "3e7858aded9044fc404823543c9c956c2e44e8e10474e01e7f31cba2c6e81110",
+   "cost": {
+    "frames_stepped": 30,
+    "full_digests": 2,
+    "host_ms_informational": 5961,
+    "loads": 1
+   },
+   "load": {
+    "frame": 1324,
+    "frame_counter": "session vblank count; not restored by load_state",
+    "frame_counter_continuous": false,
+    "state": "frozen",
+    "status": "completed"
+   },
+   "ackUtc": "2026-12-08T20:59:26.028Z",
+   "pictureEqualsRecordedAtTarget": true,
+   "pictureJumped": true
+  },
+  {
+   "t": 44.26,
+   "tAck": 50.141,
+   "waitedS": 5.881,
+   "target": 90,
+   "checkpointUsed": 60,
+   "framesRerun": 30,
+   "verified": {
+    "full_digest_frames": [
+     60,
+     90
+    ],
+    "register_witness_frames": 29,
+    "target_has_recorded_full_digest": true
+   },
+   "guestFrameBefore": 1354,
+   "guestFrameAfter": 1384,
+   "stateAfter": "frozen",
+   "digest": "01dccb7806086b87722a47edf65944e861a979358d3a6c8834c764b6f5aa78da",
+   "cost": {
+    "frames_stepped": 30,
+    "full_digests": 2,
+    "host_ms_informational": 5877,
+    "loads": 1
+   },
+   "load": {
+    "frame": 1354,
+    "frame_counter": "session vblank count; not restored by load_state",
+    "frame_counter_continuous": false,
+    "state": "frozen",
+    "status": "completed"
+   },
+   "ackUtc": "2026-12-08T20:59:34.443Z",
+   "pictureEqualsRecordedAtTarget": true,
+   "pictureJumped": true
+  }
+ ],
+ "runChecks": [
+  {
+   "label": "hold-frozen:before-timeline",
+   "ok": true,
+   "t": 1.505
+  },
+  {
+   "label": "hold-frozen:recorded-0",
+   "ok": true,
+   "t": 5.816
+  },
+  {
+   "label": "hold-frozen:recorded-30",
+   "ok": true,
+   "t": 13.278
+  },
+  {
+   "label": "hold-frozen:recorded-60",
+   "ok": true,
+   "t": 20.851
+  },
+  {
+   "label": "hold-frozen:recorded-90",
+   "ok": true,
+   "t": 28.228
+  },
+  {
+   "label": "hold-frozen:recorded-120",
+   "ok": true,
+   "t": 35.748
+  },
+  {
+   "label": "seek-reply:30",
+   "ok": true,
+   "t": 41.726
+  },
+  {
+   "label": "seek-digest:30",
+   "ok": true,
+   "t": 41.726
+  },
+  {
+   "label": "hold-frozen:seek-30",
+   "ok": true,
+   "t": 44.243
+  },
+  {
+   "label": "seek-reply:90",
+   "ok": true,
+   "t": 50.141
+  },
+  {
+   "label": "seek-digest:90",
+   "ok": true,
+   "t": 50.141
+  },
+  {
+   "label": "hold-frozen:seek-90",
+   "ok": true,
+   "t": 52.663
+  },
+  {
+   "label": "timeline-end-removed",
+   "ok": true,
+   "t": 52.683
+  }
+ ],
+ "videoSeekCheck": {
+  "method": "framemd5 of the game area (crop) of the lossless 60 fps cut of the x11grab recording",
+  "crop": "640:480:320:160",
+  "recordedFrames": 3200,
+  "holds": {
+   "before-timeline": {
+    "t0": 0.0,
+    "t1": 1.5,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "73522bbeb943d92c80575dc558488f74",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1204,
+    "guestFrameAfter": 1204
+   },
+   "recorded-0": {
+    "t0": 4.312,
+    "t1": 5.812,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "73522bbeb943d92c80575dc558488f74",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1204,
+    "guestFrameAfter": 1204
+   },
+   "recorded-30": {
+    "t0": 11.775,
+    "t1": 13.275,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "e675da1e5e4a7832d8052bcb906b2977",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1234,
+    "guestFrameAfter": 1234
+   },
+   "recorded-60": {
+    "t0": 19.348,
+    "t1": 20.848,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "b17f2816372af7245c2e531c8e5bee8a",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1264,
+    "guestFrameAfter": 1264
+   },
+   "recorded-90": {
+    "t0": 26.725,
+    "t1": 28.225,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "59c014c1a0ab9ef83f50f1c64d187a5c",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1294,
+    "guestFrameAfter": 1294
+   },
+   "recorded-120": {
+    "t0": 34.244,
+    "t1": 35.744,
+    "frames": 71,
+    "distinct": 1,
+    "md5": "f511b393839efc275cb483825fe1fcf3",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1324,
+    "guestFrameAfter": 1324
+   },
+   "seek-30": {
+    "t0": 41.741,
+    "t1": 44.241,
+    "frames": 131,
+    "distinct": 1,
+    "md5": "e675da1e5e4a7832d8052bcb906b2977",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1354,
+    "guestFrameAfter": 1354
+   },
+   "seek-90": {
+    "t0": 50.159,
+    "t1": 52.659,
+    "frames": 131,
+    "distinct": 1,
+    "md5": "59c014c1a0ab9ef83f50f1c64d187a5c",
+    "stable": true,
+    "state": "frozen",
+    "stateAfter": "frozen",
+    "guestFrame": 1384,
+    "guestFrameAfter": 1384
+   }
+  },
+  "seeks": [
+   {
+    "target": 30,
+    "checkpointUsed": 0,
+    "framesRerun": 30,
+    "heldBefore": "recorded-120",
+    "heldAfter": "seek-30",
+    "recordedHold": "recorded-30",
+    "pictureEqualsRecordedAtTarget": true,
+    "pictureJumped": true,
+    "tRecorded": 11.775,
+    "tAfter": 41.741
+   },
+   {
+    "target": 90,
+    "checkpointUsed": 60,
+    "framesRerun": 30,
+    "heldBefore": "seek-30",
+    "heldAfter": "seek-90",
+    "recordedHold": "recorded-90",
+    "pictureEqualsRecordedAtTarget": true,
+    "pictureJumped": true,
+    "tRecorded": 26.725,
+    "tAfter": 50.159
+   }
+  ],
+  "allHoldsStable": true,
+  "distinctPicturesWhileRecording": 5,
+  "allSeeksMatchRecordedPicture": true,
+  "allSeeksJumped": true
+ },
+ "caption": "Gravação real e contínua da tela com o Flycast rodando o Demo Disc de Dreamcast, dentro de uma cena. O emucap grava uma linha do tempo: o jogo avança em trechos (4 avanços até o quadro 120 da linha do tempo, parando ~1,5 s depois de cada um, aos 11,8 s, 19,3 s, 26,7 s, 34,2 s). Aos 35,8 s pede-se um pulo para trás, para o quadro 30: o emucap carrega o ponto de retorno do quadro 0, refaz 30 quadros e confere o estado (levou 6,0 s); a imagem volta para a do quadro 30 e fica parada. Aos 44,3 s, pulo para a frente, para o quadro 90 (ponto de retorno 60, 30 quadros refeitos, 5,9 s): a imagem salta adiante e fica parada. Depois de cada pulo a imagem é idêntica, pixel a pixel, à de quando a gravação passou por aquele quadro. Os números de quadro da linha do tempo contam a partir do início da gravação (aqui, o quadro 1204 do Flycast). O contador de quadros do próprio Flycast não volta depois de um pulo (segue contando para a frente), mas registradores e memória voltam ao estado gravado. Cada pulo e cada avanço de 30 quadros leva cerca de 6 s de verdade (o emucap avança quadro a quadro, anota os registradores da CPU em cada quadro e confere o estado); o tempo do jogo é sempre o número exato de quadros. O Demo Disc desenha cerca de 20 imagens por segundo no Dreamcast. Cada comando, quadro e verificação está no timeline.json.",
+ "captionEn": "Real continuous recording of the screen with Flycast running the Dreamcast Demo Disc, inside a scene. emucap records a timeline: the game advances in chunks (4 advances up to timeline frame 120, holding ~1.5 s after each, at 11.8 s, 19.3 s, 26.7 s, 34.2 s). At 35.8 s a seek back to frame 30 is requested: emucap loads the return point of frame 0, re-runs 30 frames and checks the state (took 6.0 s); the picture goes back to frame 30 and holds still. At 44.3 s, a seek forward to frame 90 (return point 60, 30 frames re-run, 5.9 s): the picture jumps ahead and holds still. After each seek the picture is pixel-identical to the one shown when the recording passed that frame. Timeline frame numbers count from the start of the recording (here, Flycast frame 1204). Flycast's own frame counter does not go back after a seek (it keeps counting forward), but registers and memory go back to the recorded state. Each seek and each 30-frame advance takes about 6 s of real time (emucap advances frame by frame, notes the CPU registers at every frame and checks the state); game time is always the exact frame count. The Demo Disc draws about 20 pictures per second on Dreamcast. Every command, frame and check is in timeline.json.",
+ "captionEs": "Grabación real y continua de la pantalla con Flycast ejecutando el Demo Disc de Dreamcast, dentro de una escena. emucap graba una línea de tiempo: el juego avanza por tramos (4 avances hasta el cuadro 120 de la línea de tiempo, deteniéndose ~1,5 s tras cada uno, a los 11,8 s, 19,3 s, 26,7 s, 34,2 s). A los 35,8 s se pide un salto hacia atrás, al cuadro 30: emucap carga el punto de retorno del cuadro 0, rehace 30 cuadros y comprueba el estado (tardó 6,0 s); la imagen vuelve a la del cuadro 30 y queda quieta. A los 44,3 s, salto hacia adelante, al cuadro 90 (punto de retorno 60, 30 cuadros rehechos, 5,9 s): la imagen salta adelante y queda quieta. Tras cada salto la imagen es idéntica, píxel a píxel, a la de cuando la grabación pasó por ese cuadro. Los números de cuadro de la línea de tiempo cuentan desde el inicio de la grabación (aquí, el cuadro 1204 de Flycast). El contador de cuadros del propio Flycast no vuelve atrás tras un salto (sigue contando hacia adelante), pero los registros y la memoria vuelven al estado grabado. Cada salto y cada avance de 30 cuadros tarda unos 6 s reales (emucap avanza cuadro a cuadro, anota los registros de la CPU en cada cuadro y comprueba el estado); el tiempo del juego es siempre el número exacto de cuadros. El Demo Disc dibuja unas 20 imágenes por segundo en Dreamcast. Cada comando, cuadro y comprobación está en timeline.json.",
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the whole private Xvfb display with the decorated emulator window; lossless intermediate; per-frame host wall-clock timestamps; trimmed to the timeline part",
+  "display": ":2",
+  "window": [
+   {
+    "depth": 8,
+    "id": "0x600007",
+    "name": "Flycast - current-rendering.runtime",
+    "w": 640,
+    "h": 480,
+    "x": 320,
+    "y": 160,
+    "line": "0x600007 \"Flycast - current-rendering.runtime\": (\"flycast-sl2\" \"flycast-sl2\")  640x480+1+22  +320+160"
+   }
+  ],
+  "dialogs": []
+ },
+ "platform": "dc",
+ "adapter": "flycast (native emucap adapter)",
+ "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
+ "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+ "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
+ "notes": [
+  "Recorded with the same Flycast binary as the Save/load and Replay qualifications (evidence/sprint-20261207/dreamcast/bin/flycast-sl2, sha256 f251976c...), not the installed October build; emucap-mcp and Flycast run in a private emucap-consoles:v1 container drawing on a private host Xvfb display recorded with ffmpeg x11grab.",
+  "Server: emucap-mcp built from e1f3104 (sha256 fe27cd0e...); Timeline is implemented once in the server from step + save/load + replayed inputs.",
+  "Navigation to the scene (step 760, A 12 frames + 120, A 12 frames + 300) happened before the clip starts; the clip begins with the frozen hold just before timeline_start.",
+  "Known limit: between two full checks the seek compares CPU registers on every frame, and all memory only at checkpoints and at the target."
+ ],
+ "contentName": "current-rendering.runtime.elf",
+ "clipSha256": "7496d5d5892261eb01213cfe01704f49afaf63d96055a1f71743f58b4b595bec",
+ "clipH264Sha256": "5fe1ba43590f84aaa3b4f64b9a77ded619dbfe0b978793989e58b6978cd7fdd7",
+ "bytes": 355623,
+ "fallbackBytes": 256485,
+ "encode": {
+  "filter": "fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     28,
+     355623
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     26,
+     256485
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 1152,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "3200"
+     }
+    ],
+    "format": {
+     "duration": "53.333333",
+     "size": "355623"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 1152,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "3200"
+     }
+    ],
+    "format": {
+     "duration": "53.333333",
+     "size": "256485"
+    }
+   }
+  }
+ }
+}
