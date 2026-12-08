@@ -2,59 +2,60 @@
  "video": "clip.mp4",
  "videoFallback": "clip-h264.mp4",
  "feature": "restartReplay",
- "recordedUtc": "2026-12-07T20:48:15.883Z",
+ "recordedUtc": "2026-12-08T19:02:28.350Z",
+ "timelineSource": "recording",
  "segments": [
   {
-   "t0": 1.452,
-   "t1": 44.059,
+   "t0": 1.202,
+   "t1": 43.987,
    "state": "run A (first run)"
   },
   {
-   "t0": 45.313,
-   "t1": 87.729,
+   "t0": 44.988,
+   "t1": 86.311,
    "state": "run B (fresh process, replay)"
   }
  ],
  "checkpoints": [
   {
    "cp": "boot",
-   "tA": 6.723,
-   "tB": 50.596,
+   "tA": 6.833,
+   "tB": 50.34,
    "guestFrame": 59,
    "pictureIdentical": true
   },
   {
    "cp": "menu",
-   "tA": 32.623,
-   "tB": 76.211,
+   "tA": 32.85,
+   "tB": 74.357,
    "guestFrame": 1498,
    "pictureIdentical": true
   },
   {
    "cp": "scene",
-   "tA": 36.702,
-   "tB": 80.332,
+   "tA": 36.833,
+   "tB": 78.438,
    "guestFrame": 1684,
    "pictureIdentical": true
   },
   {
    "cp": "scene-later",
-   "tA": 38.931,
-   "tB": 82.563,
+   "tA": 38.943,
+   "tB": 80.676,
    "guestFrame": 1744,
    "pictureIdentical": true
   },
   {
    "cp": "after-input",
-   "tA": 41.248,
-   "tB": 84.901,
+   "tA": 41.213,
+   "tB": 83.309,
    "guestFrame": 1804,
    "pictureIdentical": true
   },
   {
    "cp": "end",
-   "tA": 42.886,
-   "tB": 86.55,
+   "tA": 42.818,
+   "tB": 85.093,
    "guestFrame": 1834,
    "pictureIdentical": true
   }
@@ -67,12 +68,16 @@
     "frameB": 59,
     "md5A": "bb8c8bf3ab3df9c2f7e440310ae2db3c",
     "stableA": true,
-    "tA": 6.723,
+    "tA": 6.833,
+    "tEndA": 7.833,
     "cropA": "crop=1050:618:115:97",
+    "frozenA": true,
     "md5B": "bb8c8bf3ab3df9c2f7e440310ae2db3c",
     "stableB": true,
-    "tB": 50.596,
+    "tB": 50.34,
+    "tEndB": 51.34,
     "cropB": "crop=1050:618:115:97",
+    "frozenB": true,
     "identical": true
    },
    {
@@ -81,12 +86,16 @@
     "frameB": 1498,
     "md5A": "be897cd5baf46a84dfecbcb8e2841ad2",
     "stableA": true,
-    "tA": 32.623,
+    "tA": 32.85,
+    "tEndA": 33.85,
     "cropA": "crop=1050:618:115:97",
+    "frozenA": true,
     "md5B": "be897cd5baf46a84dfecbcb8e2841ad2",
     "stableB": true,
-    "tB": 76.211,
+    "tB": 74.357,
+    "tEndB": 75.357,
     "cropB": "crop=1050:618:115:97",
+    "frozenB": true,
     "identical": true
    },
    {
@@ -95,12 +104,16 @@
     "frameB": 1684,
     "md5A": "7846587ade085f38f10e32bf2103c33c",
     "stableA": true,
-    "tA": 36.702,
+    "tA": 36.833,
+    "tEndA": 37.833,
     "cropA": "crop=1050:618:115:97",
+    "frozenA": true,
     "md5B": "7846587ade085f38f10e32bf2103c33c",
     "stableB": true,
-    "tB": 80.332,
+    "tB": 78.438,
+    "tEndB": 79.438,
     "cropB": "crop=1050:618:115:97",
+    "frozenB": true,
     "identical": true
    },
    {
@@ -109,12 +122,16 @@
     "frameB": 1744,
     "md5A": "be6a860e2ed3f056d71468ec5261384b",
     "stableA": true,
-    "tA": 38.931,
+    "tA": 38.943,
+    "tEndA": 39.943,
     "cropA": "crop=1050:618:115:97",
+    "frozenA": true,
     "md5B": "be6a860e2ed3f056d71468ec5261384b",
     "stableB": true,
-    "tB": 82.563,
+    "tB": 80.676,
+    "tEndB": 81.677,
     "cropB": "crop=1050:618:115:97",
+    "frozenB": true,
     "identical": true
    },
    {
@@ -123,12 +140,16 @@
     "frameB": 1804,
     "md5A": "953dd6cb1d2af93037e9f618c8294795",
     "stableA": true,
-    "tA": 41.248,
+    "tA": 41.213,
+    "tEndA": 42.214,
     "cropA": "crop=1050:618:115:97",
+    "frozenA": true,
     "md5B": "953dd6cb1d2af93037e9f618c8294795",
     "stableB": true,
-    "tB": 84.901,
+    "tB": 83.309,
+    "tEndB": 84.31,
     "cropB": "crop=1050:618:115:97",
+    "frozenB": true,
     "identical": true
    },
    {
@@ -137,12 +158,16 @@
     "frameB": 1834,
     "md5A": "a50522e3e1ed6b9f93a4da789420c964",
     "stableA": true,
-    "tA": 42.886,
+    "tA": 42.818,
+    "tEndA": 43.818,
     "cropA": "crop=1050:618:115:97",
+    "frozenA": true,
     "md5B": "a50522e3e1ed6b9f93a4da789420c964",
     "stableB": true,
-    "tB": 86.55,
+    "tB": 85.093,
+    "tEndB": 86.093,
     "cropB": "crop=1050:618:115:97",
+    "frozenB": true,
     "identical": true
    }
   ],
@@ -169,8 +194,11 @@
      "cross"
     ],
     "press_frames": 3,
-    "after_frames": 90
+    "after_frames": 0
    }
+  },
+  {
+   "step": 90
   },
   {
    "tap": {
@@ -178,8 +206,11 @@
      "cross"
     ],
     "press_frames": 3,
-    "after_frames": 90
+    "after_frames": 0
    }
+  },
+  {
+   "step": 90
   },
   {
    "checkpoint": "scene"
@@ -196,8 +227,11 @@
      "up"
     ],
     "press_frames": 30,
-    "after_frames": 30
+    "after_frames": 0
    }
+  },
+  {
+   "step": 30
   },
   {
    "checkpoint": "after-input"
@@ -211,9 +245,9 @@
  ],
  "restart": {
   "A": {
-   "launchUtc": "2026-12-07T20:48:17.335Z",
-   "stopUtc": "2026-12-07T20:48:59.942Z",
-   "launchId": "launch-01m9947c5jx3fmnx53my3h3z8d",
+   "launchUtc": "2026-12-08T19:02:29.552Z",
+   "stopUtc": "2026-12-08T19:03:12.337Z",
+   "launchId": "launch-01m9bgjc5a2ek3j6yfy3pvvhh5",
    "realTimeClock": {
     "mode": "fixed",
     "reason": "controlled launches pin the guest clock so cold starts are repeatable; ordinary launches use host time",
@@ -222,9 +256,9 @@
    }
   },
   "B": {
-   "launchUtc": "2026-12-07T20:49:01.196Z",
-   "stopUtc": "2026-12-07T20:49:43.612Z",
-   "launchId": "launch-01m9948q07zyfb9hj8vg1j5fp6",
+   "launchUtc": "2026-12-08T19:03:13.338Z",
+   "stopUtc": "2026-12-08T19:03:54.661Z",
+   "launchId": "launch-01m9bgkpxnwvk7s8dnd2r1p4s5",
    "realTimeClock": {
     "mode": "fixed",
     "reason": "controlled launches pin the guest clock so cold starts are repeatable; ordinary launches use host time",
@@ -233,28 +267,30 @@
    }
   }
  },
- "caption": "Gravação real e contínua da tela com o PCSX2 rodando o Demo Disc de PS2 duas vezes. Primeira execução (1,5–44 s): início controlado do emucap, o roteiro avança quadros exatos e aperta X duas vezes no menu e o direcional para cima na cena, parando ~1 s em 6 pontos de controle (6,7 s boot, 32,6 s menu, 36,7 s cena, 38,9 s, 41,2 s depois da entrada, 42,9 s fim). Aos 44 s o emulador é fechado; aos 45 s um PCSX2 novo começa do zero e repete o mesmo roteiro: nos mesmos 6 pontos (50,6 s, 76,2 s, 80,3 s, 82,6 s, 84,9 s, 86,6 s) a imagem do jogo é idêntica pixel a pixel à da primeira execução. Os passos longos rodam em velocidade ilimitada do computador; o tempo do jogo é sempre o número exato de quadros.",
- "captionEn": "Real continuous recording of the screen with PCSX2 running the PS2 Demo Disc twice. First run (1.5–44 s): emucap's controlled start, the script advances exact frames and presses Cross twice in the menu and D-pad up in the scene, pausing ~1 s at 6 checkpoints (6.7 s boot, 32.6 s menu, 36.7 s scene, 38.9 s, 41.2 s after the input, 42.9 s end). At 44 s the emulator is closed; at 45 s a fresh PCSX2 starts from scratch and replays the same script: at the same 6 checkpoints (50.6 s, 76.2 s, 80.3 s, 82.6 s, 84.9 s, 86.6 s) the game picture is pixel-identical to the first run. Long steps run at unlimited host speed; game time is always the exact frame count.",
- "captionEs": "Grabación real y continua de la pantalla con PCSX2 ejecutando el Demo Disc de PS2 dos veces. Primera ejecución (1,5–44 s): inicio controlado de emucap, el guion avanza cuadros exactos y pulsa X dos veces en el menú y la cruceta arriba en la escena, deteniéndose ~1 s en 6 puntos de control (6,7 s arranque, 32,6 s menú, 36,7 s escena, 38,9 s, 41,2 s tras la entrada, 42,9 s final). A los 44 s se cierra el emulador; a los 45 s un PCSX2 nuevo empieza desde cero y repite el mismo guion: en los mismos 6 puntos (50,6 s, 76,2 s, 80,3 s, 82,6 s, 84,9 s, 86,6 s) la imagen del juego es idéntica píxel a píxel a la de la primera ejecución. Los pasos largos van a velocidad ilimitada del ordenador; el tiempo del juego es siempre el número exacto de cuadros.",
+ "caption": "Gravação real e contínua da tela com o PCSX2 rodando o Demo Disc de PS2 duas vezes. Primeira execução (1,2–44,0 s): início controlado do emucap (relógio do console fixado, jogo congelado), o roteiro avança quadros exatos, aperta X duas vezes no menu (3 quadros cada, depois 90 quadros) e segura o direcional para cima por 30 quadros na cena (depois 30 quadros), parando ~1 s em 6 pontos de controle (6,8 s, 32,9 s, 36,8 s, 38,9 s, 41,2 s, 42,8 s). Aos 43,8 s o emulador é fechado; aos 45,0 s um PCSX2 novo começa do zero e repete o mesmo roteiro: nos mesmos 6 pontos (50,3 s, 74,4 s, 78,4 s, 80,7 s, 83,3 s, 85,1 s) o jogo está no mesmo quadro e a imagem é idêntica pixel a pixel à da primeira execução. Os passos longos rodam em velocidade ilimitada do computador; o tempo do jogo é sempre o número exato de quadros. Cada comando, botão apertado e solto, quadro e verificação está no timeline.json.",
+ "captionEn": "Real continuous recording of the screen with PCSX2 running the PS2 Demo Disc twice. First run (1.2–44.0 s): emucap's controlled start (console clock pinned, game frozen), the script advances exact frames, presses Cross twice in the menu (3 frames each, then 90 frames) and holds D-pad up for 30 frames in the scene (then 30 frames), pausing ~1 s at 6 checkpoints (6.8 s, 32.9 s, 36.8 s, 38.9 s, 41.2 s, 42.8 s). At 43.8 s the emulator is closed; at 45.0 s a fresh PCSX2 starts from scratch and replays the same script: at the same 6 checkpoints (50.3 s, 74.4 s, 78.4 s, 80.7 s, 83.3 s, 85.1 s) the game is at the same frame and the picture is pixel-identical to the first run. Long steps run at unlimited host speed; game time is always the exact frame count. Every command, button press and release, frame and check is in timeline.json.",
+ "captionEs": "Grabación real y continua de la pantalla con PCSX2 ejecutando el Demo Disc de PS2 dos veces. Primera ejecución (1,2–44,0 s): inicio controlado de emucap (reloj de la consola fijado, juego congelado), el guion avanza cuadros exactos, pulsa X dos veces en el menú (3 cuadros cada una, luego 90 cuadros) y mantiene la cruceta arriba 30 cuadros en la escena (luego 30 cuadros), deteniéndose ~1 s en 6 puntos de control (6,8 s, 32,9 s, 36,8 s, 38,9 s, 41,2 s, 42,8 s). A los 43,8 s se cierra el emulador; a los 45,0 s un PCSX2 nuevo empieza desde cero y repite el mismo guion: en los mismos 6 puntos (50,3 s, 74,4 s, 78,4 s, 80,7 s, 83,3 s, 85,1 s) el juego está en el mismo cuadro y la imagen es idéntica píxel a píxel a la de la primera ejecución. Los pasos largos van a velocidad ilimitada del ordenador; el tiempo del juego es siempre el número exacto de cuadros. Cada comando, botón pulsado y soltado, cuadro y verificación está en timeline.json.",
  "capture": {
   "method": "ffmpeg x11grab of the whole private Xvfb display (both runs and the restart in one continuous recording); lossless intermediate; per-frame host wall-clock timestamps",
-  "display": ":2",
+  "display": ":3",
   "dialogs": [
    {
-    "t_ms": 1796676502592,
+    "t": 6.193,
     "dialog": "0x600016 \"Error\": (\"pcsx2-qt\" \"pcsx2-qt\")  500x110+1+22  +389+331",
     "clicked": [
      837,
      418
-    ]
+    ],
+    "gone": true
    },
    {
-    "t_ms": 1796676546463,
+    "t": 49.721,
     "dialog": "0x600016 \"Error\": (\"pcsx2-qt\" \"pcsx2-qt\")  500x110+1+22  +389+331",
     "clicked": [
      837,
      418
-    ]
+    ],
+    "gone": true
    }
   ]
  },
@@ -265,16 +301,18 @@
  "scene": "boot, main menu, Rendering scene (two Cross presses), D-pad Up in the scene",
  "notes": [
   "One continuous x11grab recording of a private Xvfb display: run A, the emulator closes, run B in a fresh PCSX2 process. Nothing is cut or drawn.",
-  "Both runs use emucap's controlled start (start_frozen), which now pins the console clock to 2020-03-04 00:00 (today's uncommitted launcher change); status.launch_start.real_time_clock reports it.",
+  "Both runs use emucap's controlled start (start_frozen), which pins the console clock to 2020-03-04 00:00; status.launch_start.real_time_clock reports it (checked in each run, see timeline.json).",
   "Host pacing was set to unlimited (debug.execution_speed) so the long boot steps play fast; this changes only host speed, not guest time: every step is an exact frame count.",
-  "A PCSX2 host dialog about the missing audio device appears in each run and is dismissed with one click.",
-  "Video check: at each of the 6 checkpoints the frozen game area of run B is pixel-identical to run A (window title, menu and status bar excluded, they show host FPS/speed)."
+  "A PCSX2 host dialog about the missing audio device appears in each run and is dismissed with one click (logged with its time in timeline.json).",
+  "Video check: at each of the 6 checkpoints the frozen game area of run B is pixel-identical to run A (window title, menu and status bar excluded, they show host FPS/speed).",
+  "Re-recorded on 2026-12-08 with the same PCSX2, emucap-mcp, PINE bridge, BIOS, disc, launch mode and script as the 2026-12-07 clip, only to log a complete timeline. For that, each tap of P frames followed by M frames is sent as tap(press P, after 0) and then step M: the guest receives the same input on the same frames, and the release instant is an acknowledged command.",
+  "timeline.json was written from the recording driver's own command log (timeline-log.jsonl); clip time 0 is the host wall-clock time of the first recorded frame (x11grab wall-clock timestamps), the same clock the driver stamps every command with."
  ],
  "contentName": "current-rendering.iso",
- "clipSha256": "b98299729dd890b474db3649457287c6fb7ddfd6c829c9dbb54662d23989e3b5",
- "clipH264Sha256": "86f7c98dca82f8022b861eca3c7498222f8dea70ad4a8ab634514b24f5fd9c72",
- "bytes": 1938035,
- "fallbackBytes": 1820364,
+ "clipSha256": "5886cd765acaea6f8430674fe015e0ac2cbc5d21b87c4cfa2148ee57e80fe6fc",
+ "clipH264Sha256": "dace5f01d43033861697b3476f3f6b5165ee33ae0c130f828c894cee2930a7f6",
+ "bytes": 1895524,
+ "fallbackBytes": 1744702,
  "encode": {
   "clip.mp4": {
    "programs": [],
@@ -287,12 +325,12 @@
      "height": 720,
      "pix_fmt": "yuv420p",
      "r_frame_rate": "60/1",
-     "nb_frames": "5343"
+     "nb_frames": "5254"
     }
    ],
    "format": {
-    "duration": "89.050000",
-    "size": "1938035"
+    "duration": "87.566667",
+    "size": "1895524"
    }
   },
   "clip-h264.mp4": {
@@ -306,26 +344,34 @@
      "height": 720,
      "pix_fmt": "yuv420p",
      "r_frame_rate": "60/1",
-     "nb_frames": "5343"
+     "nb_frames": "5254"
     }
    ],
    "format": {
-    "duration": "89.050000",
-    "size": "1820364"
+    "duration": "87.566667",
+    "size": "1744702"
    }
   },
   "filter": "fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
   "crf_tries": {
    "clip.mp4": [
     [
+     30,
+     2413610
+    ],
+    [
      32,
-     1938035
+     1895524
     ]
    ],
    "clip-h264.mp4": [
     [
+     30,
+     2229071
+    ],
+    [
      32,
-     1820364
+     1744702
     ]
    ]
   }

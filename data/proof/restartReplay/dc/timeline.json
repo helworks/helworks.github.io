@@ -5,48 +5,136 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 23.868,
+    "durationS": 17.35,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T20:16:58.640Z",
+  "recordedUtc": "2026-12-08T19:05:37.266Z",
   "subject": {
     "adapter": "flycast (native emucap adapter)",
     "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
-    "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
     "contentName": "current-rendering.runtime.elf",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses at exact frames"
+    "contentSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+    "scene": "Rendering (rotating cube) reached from the main menu with two A presses at exact frames",
+    "emucapMcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+    "launch": "start_frozen controlled start, Flycast window on a private Xvfb, software rendering"
   },
   "start": {
-    "frame": null,
+    "frame": 1204,
     "state": "frozen"
   },
-  "completeness": "partial",
-  "completenessNote": "The buttons and press length of the 2 \"segment-input\" commands were not logged (shown as notes); the tap commands do not log their press length. All times are acknowledgement times (the manifest does not log when each command was sent). \"frame\" is the frame the guest was frozen at after the previous command of the same process.",
-  "source": "manifest.json",
+  "completeness": "full",
+  "completenessNote": "Written from the recording driver's own log (timeline-log.jsonl, one line per command written as it ran). Clock: t = host wall-clock time minus the wall-clock time of the clip's first frame; the driver stamps each command with the same host clock that ffmpeg x11grab stamps each recorded frame with (-use_wallclock_as_timestamps 1 -copyts, read back with framemd5). The clip starts 0.2 s into the recording (same trim as before), at the frame recorded at 2026-12-08T19:05:37.266Z. Every command sent to emucap during the clip is listed. Before the clip, launch A was opened and brought to the scene point (frame 1204) with the same commands that run B repeats inside the clip. Frame-counter reads (status) are not separate events: each command was bracketed by one read before and one after (its frame and frameAfter), and the holds by reads every 0.5 s (the hold checks); 58 reads in all. A tap of P frames followed by M frames was sent as tap(press P, after 0) followed by a step of M: the press is at the tap's send time, the release at its acknowledgement. After the last command launch B stays open, frozen, until the recording stops; it is closed after the clip.",
+  "source": "recording",
   "events": [
     {
-      "t": 0,
-      "tEnd": 0.724,
+      "t": 0.0,
+      "tEnd": 0.762,
       "type": "state",
       "state": "frozen"
     },
     {
-      "t": 0.724,
-      "tEnd": 2.566,
-      "type": "note",
-      "what": "Primeira execução: o roteiro de entradas é tocado",
-      "whatEn": "First run: the input script is played",
-      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+      "t": 0.0,
+      "tEnd": 0.758,
+      "frame": 1204,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa: o jogo fica congelado no quadro 1204 (3 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold: the game stays frozen at frame 1204 (3 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa: el juego queda congelado en el cuadro 1204 (3 lecturas del contador en 1.0 s, todas iguales)"
     },
     {
-      "t": 1.914,
-      "type": "note",
-      "what": "Comando de entrada do roteiro (os botões não foram registrados)",
-      "whatEn": "Script input command (the buttons were not logged)",
-      "whatEs": "Comando de entrada del guion (los botones no se registraron)"
+      "t": 0.0,
+      "tEnd": 0.762,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: no começo, parado na cena, a imagem do jogo não muda (primeira execução)",
+      "whatEn": "Video: at the start, held in the scene, the game picture does not change (first run)",
+      "whatEs": "Video: al principio, detenido en la escena, la imagen del juego no cambia (primera ejecución)"
     },
     {
-      "t": 2.559,
+      "t": 0.762,
+      "tEnd": 1.277,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 0.762,
+      "tEnd": 1.277,
+      "waitedS": 0.515,
+      "frame": 1204,
+      "frameAfter": 1234,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "up"
+      ],
+      "frames": 30
+    },
+    {
+      "t": 1.277,
+      "tEnd": 1.281,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1.277,
+      "frame": 1234,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 1.277,
+      "frame": 1234,
+      "type": "check",
+      "ok": true,
+      "what": "O botão up ficou apertado por exatamente 30 quadros (1204 → 1234), foi solto e o jogo ficou congelado",
+      "whatEn": "The up button was held for exactly 30 frames (1204 → 1234), released, and the game was frozen",
+      "whatEs": "El botón up estuvo pulsado exactamente 30 cuadros (1204 → 1234), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 1.281,
+      "tEnd": 1.791,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 1.281,
+      "tEnd": 1.791,
+      "waitedS": 0.51,
+      "frame": 1234,
+      "frameAfter": 1264,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 1.791,
+      "tEnd": 1.795,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1.791,
+      "frame": 1264,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 30 quadros (1234 → 1264) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1234 → 1264) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1234 → 1264) y el juego quedó congelado después"
+    },
+    {
+      "t": 1.795,
+      "tEnd": 2.304,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 1.795,
+      "tEnd": 2.304,
+      "waitedS": 0.509,
       "frame": 1264,
       "frameAfter": 1294,
       "type": "step",
@@ -54,32 +142,92 @@
       "buttons": []
     },
     {
-      "t": 3.584,
-      "tEnd": 19.924,
+      "t": 2.304,
+      "tEnd": 3.318,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.304,
+      "frame": 1294,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 30 quadros (1264 → 1294) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1264 → 1294) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1264 → 1294) y el juego quedó congelado después"
+    },
+    {
+      "t": 2.307,
+      "tEnd": 3.314,
+      "frame": 1294,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa: o jogo fica congelado no quadro 1294 (3 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold: the game stays frozen at frame 1294 (3 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa: el juego queda congelado en el cuadro 1294 (3 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 3.318,
+      "tEnd": 4.126,
       "type": "state",
       "state": "restarting"
     },
     {
-      "t": 3.628,
-      "frame": null,
-      "type": "restart"
-    },
-    {
-      "t": 4.852,
+      "t": 3.318,
+      "tEnd": 3.344,
+      "waitedS": 0.026,
+      "frame": 1294,
       "type": "note",
-      "what": "O emulador é aberto (início controlado, jogo congelado)",
-      "whatEn": "The emulator is launched (controlled start, game frozen)",
-      "whatEs": "Se abre el emulador (inicio controlado, juego congelado)"
+      "what": "O emucap fecha o emulador (o processo termina)",
+      "whatEn": "emucap shuts the emulator down (the process exits)",
+      "whatEs": "emucap cierra el emulador (el proceso termina)"
     },
     {
-      "t": 4.881,
+      "t": 3.345,
+      "tEnd": 4.126,
+      "waitedS": 0.781,
+      "frameAfter": 0,
       "type": "note",
-      "what": "Velocidade do emulador sem limite (só a do computador; o tempo do jogo não muda)",
-      "whatEn": "Emulator speed unlimited (host speed only; game time does not change)",
-      "whatEs": "Velocidad del emulador sin límite (solo la del ordenador; el tiempo del juego no cambia)"
+      "what": "O emucap abre o emulador num processo novo (início controlado: o jogo fica congelado antes da primeira instrução)",
+      "whatEn": "emucap opens the emulator in a new process (controlled start: the game is frozen before its first instruction)",
+      "whatEs": "emucap abre el emulador en un proceso nuevo (inicio controlado: el juego queda congelado antes de su primera instrucción)"
     },
     {
-      "t": 15.977,
+      "t": 4.126,
+      "tEnd": 4.166,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 4.139,
+      "tEnd": 4.14,
+      "waitedS": 0.001,
+      "frame": 0,
+      "type": "note",
+      "what": "O emucap lê a lista de operações do emulador (só leitura, o jogo não muda)",
+      "whatEn": "emucap reads the emulator's list of operations (read only, the game does not change)",
+      "whatEs": "emucap lee la lista de operaciones del emulador (solo lectura, el juego no cambia)"
+    },
+    {
+      "t": 4.147,
+      "tEnd": 4.152,
+      "waitedS": 0.005,
+      "frame": 0,
+      "type": "note",
+      "what": "Velocidade do emulador sem limite (só a do computador; o tempo do jogo continua sendo o número exato de quadros)",
+      "whatEn": "Emulator speed set to unlimited (host speed only; game time is still the exact frame count)",
+      "whatEs": "Velocidad del emulador sin límite (solo la del ordenador; el tiempo del juego sigue siendo el número exacto de cuadros)"
+    },
+    {
+      "t": 4.166,
+      "tEnd": 10.091,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 4.166,
+      "tEnd": 10.091,
+      "waitedS": 5.925,
       "frame": 0,
       "frameAfter": 760,
       "type": "step",
@@ -87,66 +235,309 @@
       "buttons": []
     },
     {
-      "t": 17.302,
+      "t": 10.091,
+      "tEnd": 10.1,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 10.091,
       "frame": 760,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 760 quadros (0 → 760) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 760 frames (0 → 760) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 760 cuadros (0 → 760) y el juego quedó congelado después"
+    },
+    {
+      "t": 10.1,
+      "tEnd": 10.225,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 10.1,
+      "tEnd": 10.225,
+      "waitedS": 0.125,
+      "frame": 760,
+      "frameAfter": 772,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "a"
+      ],
+      "frames": 12
+    },
+    {
+      "t": 10.225,
+      "tEnd": 10.232,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 10.225,
+      "frame": 772,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 10.225,
+      "frame": 772,
+      "type": "check",
+      "ok": true,
+      "what": "O botão a ficou apertado por exatamente 12 quadros (760 → 772), foi solto e o jogo ficou congelado",
+      "whatEn": "The a button was held for exactly 12 frames (760 → 772), released, and the game was frozen",
+      "whatEs": "El botón a estuvo pulsado exactamente 12 cuadros (760 → 772), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 10.232,
+      "tEnd": 11.137,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 10.232,
+      "tEnd": 11.137,
+      "waitedS": 0.905,
+      "frame": 772,
       "frameAfter": 892,
-      "type": "input",
-      "action": "hold",
-      "buttons": [
-        "a"
-      ]
+      "type": "step",
+      "frames": 120,
+      "buttons": []
     },
     {
-      "t": 19.903,
+      "t": 11.137,
+      "tEnd": 11.146,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 11.137,
       "frame": 892,
-      "frameAfter": 1204,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 120 quadros (772 → 892) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 120 frames (772 → 892) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 120 cuadros (772 → 892) y el juego quedó congelado después"
+    },
+    {
+      "t": 11.146,
+      "tEnd": 11.248,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 11.146,
+      "tEnd": 11.248,
+      "waitedS": 0.102,
+      "frame": 892,
+      "frameAfter": 904,
       "type": "input",
-      "action": "hold",
+      "action": "press",
+      "buttons": [
+        "a"
+      ],
+      "frames": 12
+    },
+    {
+      "t": 11.248,
+      "tEnd": 11.256,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 11.248,
+      "frame": 904,
+      "type": "input",
+      "action": "release",
       "buttons": [
         "a"
       ]
     },
     {
-      "t": 19.922,
-      "type": "note",
-      "what": "Velocidade do emulador volta ao normal",
-      "whatEn": "Emulator speed back to normal",
-      "whatEs": "La velocidad del emulador vuelve a la normal"
-    },
-    {
-      "t": 20.932,
-      "tEnd": 22.478,
-      "type": "note",
-      "what": "Segunda execução: o mesmo roteiro é repetido",
-      "whatEn": "Second run: the same script is replayed",
-      "whatEs": "Segunda ejecución: se repite el mismo guion"
-    },
-    {
-      "t": 20.932,
+      "t": 11.248,
+      "frame": 904,
       "type": "check",
       "ok": true,
-      "what": "A imagem parada no ponto de partida é a mesma nas duas execuções",
-      "whatEn": "The still picture at the starting point is the same in both runs",
-      "whatEs": "La imagen quieta en el punto de partida es la misma en las dos ejecuciones"
+      "what": "O botão a ficou apertado por exatamente 12 quadros (892 → 904), foi solto e o jogo ficou congelado",
+      "whatEn": "The a button was held for exactly 12 frames (892 → 904), released, and the game was frozen",
+      "whatEs": "El botón a estuvo pulsado exactamente 12 cuadros (892 → 904), se soltó y el juego quedó congelado"
     },
     {
-      "t": 20.932,
-      "tEnd": 22.478,
+      "t": 11.256,
+      "tEnd": 13.577,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 11.256,
+      "tEnd": 13.577,
+      "waitedS": 2.321,
+      "frame": 904,
+      "frameAfter": 1204,
+      "type": "step",
+      "frames": 300,
+      "buttons": []
+    },
+    {
+      "t": 13.577,
+      "tEnd": 14.607,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 13.577,
+      "frame": 1204,
       "type": "check",
       "ok": true,
-      "what": "As imagens do trecho com entrada da segunda execução aparecem na primeira, na mesma ordem",
-      "whatEn": "The pictures of the second run input stretch appear in the first run, in the same order",
-      "whatEs": "Las imágenes del tramo con entrada de la segunda ejecución aparecen en la primera, en el mismo orden"
+      "what": "O passo avançou exatamente 300 quadros (904 → 1204) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 300 frames (904 → 1204) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 300 cuadros (904 → 1204) y el juego quedó congelado después"
     },
     {
-      "t": 21.962,
+      "t": 13.581,
+      "tEnd": 13.582,
+      "waitedS": 0.001,
+      "frame": 1204,
       "type": "note",
-      "what": "Comando de entrada do roteiro (os botões não foram registrados)",
-      "whatEn": "Script input command (the buttons were not logged)",
-      "whatEs": "Comando de entrada del guion (los botones no se registraron)"
+      "what": "O emucap lê a lista de operações do emulador (só leitura, o jogo não muda)",
+      "whatEn": "emucap reads the emulator's list of operations (read only, the game does not change)",
+      "whatEs": "emucap lee la lista de operaciones del emulador (solo lectura, el juego no cambia)"
     },
     {
-      "t": 22.476,
+      "t": 13.59,
+      "tEnd": 13.595,
+      "waitedS": 0.005,
+      "frame": 1204,
+      "type": "note",
+      "what": "Velocidade do emulador volta a 100% (normal)",
+      "whatEn": "Emulator speed back to 100% (normal)",
+      "whatEs": "La velocidad del emulador vuelve al 100% (normal)"
+    },
+    {
+      "t": 13.598,
+      "tEnd": 14.603,
+      "frame": 1204,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa: o jogo fica congelado no quadro 1204 (3 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold: the game stays frozen at frame 1204 (3 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa: el juego queda congelado en el cuadro 1204 (3 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 13.598,
+      "frame": 1204,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do reinício e da repetição do registro de entradas, o jogo está no mesmo quadro (1204) em que a primeira execução começou o trecho",
+      "whatEn": "After the restart and the replay of the input log, the game is at the same frame (1204) where the first run started the segment",
+      "whatEs": "Tras el reinicio y la repetición del registro de entradas, el juego está en el mismo cuadro (1204) en que la primera ejecución empezó el tramo"
+    },
+    {
+      "t": 13.798,
+      "tEnd": 14.607,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: parada no mesmo ponto, a imagem da segunda execução não muda e é idêntica, pixel a pixel, à da primeira",
+      "whatEn": "Video: held at the same point, the second run's picture does not change and is pixel-identical to the first run's",
+      "whatEs": "Video: detenida en el mismo punto, la imagen de la segunda ejecución no cambia y es idéntica, píxel a píxel, a la de la primera"
+    },
+    {
+      "t": 14.607,
+      "tEnd": 15.122,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 14.607,
+      "tEnd": 15.122,
+      "waitedS": 0.515,
+      "frame": 1204,
+      "frameAfter": 1234,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "up"
+      ],
+      "frames": 30
+    },
+    {
+      "t": 14.607,
+      "tEnd": 16.154,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: as 31 imagens diferentes do trecho com entrada da segunda execução aparecem na primeira, na mesma ordem (31 de 31 encontradas)",
+      "whatEn": "Video: the 31 distinct pictures of the second run's input segment appear in the first run, in the same order (31 of 31 found)",
+      "whatEs": "Video: las 31 imágenes distintas del tramo con entrada de la segunda ejecución aparecen en la primera, en el mismo orden (31 de 31 encontradas)"
+    },
+    {
+      "t": 15.122,
+      "tEnd": 15.129,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 15.122,
+      "frame": 1234,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 15.122,
+      "frame": 1234,
+      "type": "check",
+      "ok": true,
+      "what": "O botão up ficou apertado por exatamente 30 quadros (1204 → 1234), foi solto e o jogo ficou congelado",
+      "whatEn": "The up button was held for exactly 30 frames (1204 → 1234), released, and the game was frozen",
+      "whatEs": "El botón up estuvo pulsado exactamente 30 cuadros (1204 → 1234), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 15.129,
+      "tEnd": 15.637,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 15.129,
+      "tEnd": 15.637,
+      "waitedS": 0.508,
+      "frame": 1234,
+      "frameAfter": 1264,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 15.637,
+      "tEnd": 15.642,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 15.637,
+      "frame": 1264,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 30 quadros (1234 → 1264) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1234 → 1264) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1234 → 1264) y el juego quedó congelado después"
+    },
+    {
+      "t": 15.642,
+      "tEnd": 16.151,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 15.642,
+      "tEnd": 16.151,
+      "waitedS": 0.509,
       "frame": 1264,
       "frameAfter": 1294,
       "type": "step",
@@ -154,19 +545,47 @@
       "buttons": []
     },
     {
-      "t": 22.478,
-      "tEnd": 23.868,
+      "t": 16.151,
+      "tEnd": 17.35,
       "type": "state",
       "state": "frozen"
     },
     {
-      "t": 22.478,
-      "tEnd": 23.868,
+      "t": 16.151,
+      "frame": 1294,
       "type": "check",
       "ok": true,
-      "what": "A imagem final é a mesma nas duas execuções",
-      "whatEn": "The final picture is the same in both runs",
-      "whatEs": "La imagen final es la misma en las dos ejecuciones"
+      "what": "O passo avançou exatamente 30 quadros (1264 → 1294) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1264 → 1294) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1264 → 1294) y el juego quedó congelado después"
+    },
+    {
+      "t": 16.154,
+      "tEnd": 17.161,
+      "frame": 1294,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa: o jogo fica congelado no quadro 1294 (3 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold: the game stays frozen at frame 1294 (3 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa: el juego queda congelado en el cuadro 1294 (3 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 16.154,
+      "frame": 1294,
+      "type": "check",
+      "ok": true,
+      "what": "Depois de cada comando do trecho, a segunda execução está no mesmo quadro que a primeira (1234, 1264, 1294)",
+      "whatEn": "After each command of the segment the second run is at the same frame as the first (1234, 1264, 1294)",
+      "whatEs": "Tras cada comando del tramo la segunda ejecución está en el mismo cuadro que la primera (1234, 1264, 1294)"
+    },
+    {
+      "t": 16.354,
+      "tEnd": 17.35,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem final é idêntica, pixel a pixel, nas duas execuções",
+      "whatEn": "Video: the final picture is pixel-identical in both runs",
+      "whatEs": "Video: la imagen final es idéntica, píxel a píxel, en las dos ejecuciones"
     }
   ]
 }

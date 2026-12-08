@@ -5,193 +5,1090 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 89.05,
+    "durationS": 87.567,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T20:48:15.883Z",
+  "recordedUtc": "2026-12-08T19:02:28.350Z",
   "subject": {
     "adapter": "pcsx2 (emucap PINE bridge)",
     "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
-    "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
     "contentName": "current-rendering.iso",
-    "scene": "boot, main menu, Rendering scene (two Cross presses), D-pad Up in the scene"
+    "contentSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
+    "scene": "boot, main menu, Rendering scene (two Cross presses), D-pad Up in the scene",
+    "emucapMcpSha256": "8c242048b569b96b8a6b1c43cf374214ac2a22612719497967cfe9dcec86d7c0",
+    "emucapBridgeSha256": "3e7a0d5f8de425b0cdfd313943e34e59924cb38102749e21197fd8147808a602",
+    "biosSha256": "6d23d001daf2a0fa8b381a5d49f51753c36e3622d0f04be46af1a0c548be4744",
+    "launch": "start_frozen controlled start, display:true, guest clock pinned to 2020-03-04T00:00:00"
   },
   "start": {
     "frame": null,
     "state": null
   },
-  "completeness": "partial",
-  "completenessNote": "The 7 step and tap items of the script were sent in both runs but have no logged times, so they are not listed (only the checkpoints between them are). The restart runs from the logged stop of the first PCSX2 process to the logged launch of the second. Checkpoint times are the manifest's own clip times of each checkpoint hold.",
-  "source": "manifest.json",
+  "completeness": "full",
+  "completenessNote": "Written from the recording driver's own log (timeline-log.jsonl, one line per command written as it ran). Clock: t = host wall-clock time minus the wall-clock time of the clip's first frame; the driver stamps each command with the same host clock that ffmpeg x11grab stamps each recorded frame with (-use_wallclock_as_timestamps 1 -copyts, read back with framemd5); the first frame is 2026-12-08T19:02:28.350Z and the clip is not trimmed. Every command sent to emucap during the clip is listed. Frame-counter reads (status) are not separate events: each command was bracketed by one read before and one after (its frame and frameAfter), and the checkpoint holds by reads at their start and end (the hold checks); 78 reads in all. bootstrap and launch_plan were called once before the recording started; run B reuses the same launch arguments. A tap of P frames was sent as tap(press P, after 0) followed by a step: the press is at the tap's send time, the release at its acknowledgement. No emulator is open from 0 s to the first launch and after the last stop (no state stretch there).",
+  "source": "recording",
   "events": [
     {
-      "t": 1.452,
-      "tEnd": 44.059,
+      "t": 1.202,
+      "tEnd": 4.672,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 1.202,
+      "tEnd": 4.672,
+      "waitedS": 3.47,
+      "frameAfter": 0,
       "type": "note",
-      "what": "Primeira execução: o roteiro de entradas é tocado",
-      "whatEn": "First run: the input script is played",
-      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+      "what": "O emucap abre o emulador num processo novo (início controlado: o jogo fica congelado antes da primeira instrução)",
+      "whatEn": "emucap opens the emulator in a new process (controlled start: the game is frozen before its first instruction)",
+      "whatEs": "emucap abre el emulador en un proceso nuevo (inicio controlado: el juego queda congelado antes de su primera instrucción)"
     },
     {
-      "t": 1.452,
-      "type": "note",
-      "what": "O emulador é aberto (início controlado, jogo congelado)",
-      "whatEn": "The emulator is launched (controlled start, game frozen)",
-      "whatEs": "Se abre el emulador (inicio controlado, juego congelado)"
+      "t": 4.672,
+      "tEnd": 4.753,
+      "type": "state",
+      "state": "frozen"
     },
     {
-      "t": 6.723,
-      "type": "note",
-      "what": "Ponto de controle \"boot\" (quadro 59): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"boot\" (frame 59): the game holds still for comparison",
-      "whatEs": "Punto de control \"boot\" (cuadro 59): el juego queda quieto para comparar"
-    },
-    {
-      "t": 32.623,
-      "type": "note",
-      "what": "Ponto de controle \"menu\" (quadro 1498): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"menu\" (frame 1498): the game holds still for comparison",
-      "whatEs": "Punto de control \"menu\" (cuadro 1498): el juego queda quieto para comparar"
-    },
-    {
-      "t": 36.702,
-      "type": "note",
-      "what": "Ponto de controle \"scene\" (quadro 1684): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"scene\" (frame 1684): the game holds still for comparison",
-      "whatEs": "Punto de control \"scene\" (cuadro 1684): el juego queda quieto para comparar"
-    },
-    {
-      "t": 38.931,
-      "type": "note",
-      "what": "Ponto de controle \"scene-later\" (quadro 1744): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"scene-later\" (frame 1744): the game holds still for comparison",
-      "whatEs": "Punto de control \"scene-later\" (cuadro 1744): el juego queda quieto para comparar"
-    },
-    {
-      "t": 41.248,
-      "type": "note",
-      "what": "Ponto de controle \"after-input\" (quadro 1804): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"after-input\" (frame 1804): the game holds still for comparison",
-      "whatEs": "Punto de control \"after-input\" (cuadro 1804): el juego queda quieto para comparar"
-    },
-    {
-      "t": 42.886,
-      "type": "note",
-      "what": "Ponto de controle \"end\" (quadro 1834): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"end\" (frame 1834): the game holds still for comparison",
-      "whatEs": "Punto de control \"end\" (cuadro 1834): el juego queda quieto para comparar"
-    },
-    {
-      "t": 44.059,
-      "tEnd": 45.313,
-      "waitedS": 1.254,
-      "frame": null,
-      "type": "restart"
-    },
-    {
-      "t": 45.313,
-      "tEnd": 87.729,
-      "type": "note",
-      "what": "Segunda execução: o mesmo roteiro é repetido",
-      "whatEn": "Second run: the same script is replayed",
-      "whatEs": "Segunda ejecución: se repite el mismo guion"
-    },
-    {
-      "t": 50.596,
-      "type": "note",
-      "what": "Ponto de controle \"boot\" (quadro 59): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"boot\" (frame 59): the game holds still for comparison",
-      "whatEs": "Punto de control \"boot\" (cuadro 59): el juego queda quieto para comparar"
-    },
-    {
-      "t": 50.596,
+      "t": 4.684,
       "type": "check",
       "ok": true,
-      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
-      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
-      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+      "what": "O relógio do console está fixado em 2020-03-04 00:00 (lido do emucap logo após a abertura), para que a partida a frio se repita igual",
+      "whatEn": "The console clock is pinned to 2020-03-04 00:00 (read from emucap right after the launch), so the cold start repeats exactly",
+      "whatEs": "El reloj de la consola está fijado en 2020-03-04 00:00 (leído de emucap justo tras el arranque), para que el arranque en frío se repita igual"
     },
     {
-      "t": 76.211,
+      "t": 4.695,
+      "tEnd": 4.696,
+      "waitedS": 0.001,
+      "frame": 0,
       "type": "note",
-      "what": "Ponto de controle \"menu\" (quadro 1498): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"menu\" (frame 1498): the game holds still for comparison",
-      "whatEs": "Punto de control \"menu\" (cuadro 1498): el juego queda quieto para comparar"
+      "what": "O emucap lê a lista de operações do emulador (só leitura, o jogo não muda)",
+      "whatEn": "emucap reads the emulator's list of operations (read only, the game does not change)",
+      "whatEs": "emucap lee la lista de operaciones del emulador (solo lectura, el juego no cambia)"
     },
     {
-      "t": 76.211,
+      "t": 4.717,
+      "tEnd": 4.73,
+      "waitedS": 0.013,
+      "frame": 0,
+      "type": "note",
+      "what": "Velocidade do emulador sem limite (só a do computador; o tempo do jogo continua sendo o número exato de quadros)",
+      "whatEn": "Emulator speed set to unlimited (host speed only; game time is still the exact frame count)",
+      "whatEs": "Velocidad del emulador sin límite (solo la del ordenador; el tiempo del juego sigue siendo el número exacto de cuadros)"
+    },
+    {
+      "t": 4.753,
+      "tEnd": 6.182,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 4.753,
+      "tEnd": 6.182,
+      "waitedS": 1.429,
+      "frame": 0,
+      "frameAfter": 59,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 6.182,
+      "tEnd": 7.852,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 6.182,
+      "frame": 59,
+      "type": "check",
+      "ok": false,
+      "what": "O passo pediu 60 quadros, mas o contador de quadros foi de 0 a 59 (+59, não +60); o jogo ficou congelado depois. Este é o primeiro passo a partir do início controlado (contador 0, antes da primeira instrução).",
+      "whatEn": "The step asked for 60 frames, but the frame counter went from 0 to 59 (+59, not +60); the game was frozen afterwards. This is the first step from the controlled start (counter 0, before the first instruction).",
+      "whatEs": "El paso pidió 60 cuadros, pero el contador de cuadros pasó de 0 a 59 (+59, no +60); el juego quedó congelado después. Es el primer paso desde el inicio controlado (contador 0, antes de la primera instrucción)."
+    },
+    {
+      "t": 6.193,
+      "tEnd": 6.408,
+      "type": "note",
+      "what": "Clique no botão de uma janela de aviso do PCSX2 (dispositivo de áudio ausente) para fechá-la; não afeta o jogo",
+      "whatEn": "Click on the button of a PCSX2 warning window (missing audio device) to close it; it does not affect the game",
+      "whatEs": "Clic en el botón de una ventana de aviso de PCSX2 (dispositivo de audio ausente) para cerrarla; no afecta al juego"
+    },
+    {
+      "t": 6.821,
+      "tEnd": 7.844,
+      "frame": 59,
       "type": "check",
       "ok": true,
-      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
-      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
-      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+      "what": "Pausa (boot): o jogo fica congelado no quadro 59 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (boot): the game stays frozen at frame 59 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (boot): el juego queda congelado en el cuadro 59 (2 lecturas del contador en 1.0 s, todas iguales)"
     },
     {
-      "t": 80.332,
-      "type": "note",
-      "what": "Ponto de controle \"scene\" (quadro 1684): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"scene\" (frame 1684): the game holds still for comparison",
-      "whatEs": "Punto de control \"scene\" (cuadro 1684): el juego queda quieto para comparar"
+      "t": 7.852,
+      "tEnd": 32.818,
+      "type": "state",
+      "state": "running"
     },
     {
-      "t": 80.332,
+      "t": 7.852,
+      "tEnd": 32.818,
+      "waitedS": 24.966,
+      "frame": 59,
+      "frameAfter": 1498,
+      "type": "step",
+      "frames": 1439,
+      "buttons": []
+    },
+    {
+      "t": 32.818,
+      "tEnd": 33.872,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 32.818,
+      "frame": 1498,
       "type": "check",
       "ok": true,
-      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
-      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
-      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+      "what": "O passo avançou exatamente 1439 quadros (59 → 1498) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 1439 frames (59 → 1498) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 1439 cuadros (59 → 1498) y el juego quedó congelado después"
     },
     {
-      "t": 82.563,
-      "type": "note",
-      "what": "Ponto de controle \"scene-later\" (quadro 1744): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"scene-later\" (frame 1744): the game holds still for comparison",
-      "whatEs": "Punto de control \"scene-later\" (cuadro 1744): el juego queda quieto para comparar"
-    },
-    {
-      "t": 82.563,
+      "t": 32.836,
+      "tEnd": 33.862,
+      "frame": 1498,
       "type": "check",
       "ok": true,
-      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
-      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
-      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+      "what": "Pausa (menu): o jogo fica congelado no quadro 1498 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (menu): the game stays frozen at frame 1498 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (menu): el juego queda congelado en el cuadro 1498 (2 lecturas del contador en 1.0 s, todas iguales)"
     },
     {
-      "t": 84.901,
-      "type": "note",
-      "what": "Ponto de controle \"after-input\" (quadro 1804): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"after-input\" (frame 1804): the game holds still for comparison",
-      "whatEs": "Punto de control \"after-input\" (cuadro 1804): el juego queda quieto para comparar"
+      "t": 33.872,
+      "tEnd": 34.064,
+      "type": "state",
+      "state": "running"
     },
     {
-      "t": 84.901,
+      "t": 33.872,
+      "tEnd": 34.064,
+      "waitedS": 0.192,
+      "frame": 1498,
+      "frameAfter": 1501,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "cross"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 34.064,
+      "tEnd": 34.085,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 34.064,
+      "frame": 1501,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "cross"
+      ]
+    },
+    {
+      "t": 34.064,
+      "frame": 1501,
       "type": "check",
       "ok": true,
-      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
-      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
-      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+      "what": "O botão cross ficou apertado por exatamente 3 quadros (1498 → 1501), foi solto e o jogo ficou congelado",
+      "whatEn": "The cross button was held for exactly 3 frames (1498 → 1501), released, and the game was frozen",
+      "whatEs": "El botón cross estuvo pulsado exactamente 3 cuadros (1498 → 1501), se soltó y el juego quedó congelado"
     },
     {
-      "t": 86.55,
-      "type": "note",
-      "what": "Ponto de controle \"end\" (quadro 1834): o jogo fica parado para comparação",
-      "whatEn": "Checkpoint \"end\" (frame 1834): the game holds still for comparison",
-      "whatEs": "Punto de control \"end\" (cuadro 1834): el juego queda quieto para comparar"
+      "t": 34.085,
+      "tEnd": 35.562,
+      "type": "state",
+      "state": "running"
     },
     {
-      "t": 86.55,
+      "t": 34.085,
+      "tEnd": 35.562,
+      "waitedS": 1.477,
+      "frame": 1501,
+      "frameAfter": 1591,
+      "type": "step",
+      "frames": 90,
+      "buttons": []
+    },
+    {
+      "t": 35.562,
+      "tEnd": 35.583,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 35.562,
+      "frame": 1591,
       "type": "check",
       "ok": true,
-      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
-      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
-      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+      "what": "O passo avançou exatamente 90 quadros (1501 → 1591) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 90 frames (1501 → 1591) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 90 cuadros (1501 → 1591) y el juego quedó congelado después"
     },
     {
-      "t": 87.729,
+      "t": 35.583,
+      "tEnd": 35.777,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 35.583,
+      "tEnd": 35.777,
+      "waitedS": 0.194,
+      "frame": 1591,
+      "frameAfter": 1594,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "cross"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 35.777,
+      "tEnd": 35.797,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 35.777,
+      "frame": 1594,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "cross"
+      ]
+    },
+    {
+      "t": 35.777,
+      "frame": 1594,
+      "type": "check",
+      "ok": true,
+      "what": "O botão cross ficou apertado por exatamente 3 quadros (1591 → 1594), foi solto e o jogo ficou congelado",
+      "whatEn": "The cross button was held for exactly 3 frames (1591 → 1594), released, and the game was frozen",
+      "whatEs": "El botón cross estuvo pulsado exactamente 3 cuadros (1591 → 1594), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 35.797,
+      "tEnd": 36.805,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 35.797,
+      "tEnd": 36.805,
+      "waitedS": 1.008,
+      "frame": 1594,
+      "frameAfter": 1684,
+      "type": "step",
+      "frames": 90,
+      "buttons": []
+    },
+    {
+      "t": 36.805,
+      "tEnd": 37.854,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 36.805,
+      "frame": 1684,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 90 quadros (1594 → 1684) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 90 frames (1594 → 1684) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 90 cuadros (1594 → 1684) y el juego quedó congelado después"
+    },
+    {
+      "t": 36.823,
+      "tEnd": 37.844,
+      "frame": 1684,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (scene): o jogo fica congelado no quadro 1684 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (scene): the game stays frozen at frame 1684 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (scene): el juego queda congelado en el cuadro 1684 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 37.854,
+      "tEnd": 38.915,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 37.854,
+      "tEnd": 38.915,
+      "waitedS": 1.061,
+      "frame": 1684,
+      "frameAfter": 1744,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 38.915,
+      "tEnd": 39.965,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 38.915,
+      "frame": 1744,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 60 quadros (1684 → 1744) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 60 frames (1684 → 1744) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 60 cuadros (1684 → 1744) y el juego quedó congelado después"
+    },
+    {
+      "t": 38.932,
+      "tEnd": 39.955,
+      "frame": 1744,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (scene-later): o jogo fica congelado no quadro 1744 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (scene-later): the game stays frozen at frame 1744 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (scene-later): el juego queda congelado en el cuadro 1744 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 39.965,
+      "tEnd": 40.608,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 39.965,
+      "tEnd": 40.608,
+      "waitedS": 0.643,
+      "frame": 1744,
+      "frameAfter": 1774,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "up"
+      ],
+      "frames": 30
+    },
+    {
+      "t": 40.608,
+      "tEnd": 40.629,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 40.608,
+      "frame": 1774,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 40.608,
+      "frame": 1774,
+      "type": "check",
+      "ok": true,
+      "what": "O botão up ficou apertado por exatamente 30 quadros (1744 → 1774), foi solto e o jogo ficou congelado",
+      "whatEn": "The up button was held for exactly 30 frames (1744 → 1774), released, and the game was frozen",
+      "whatEs": "El botón up estuvo pulsado exactamente 30 cuadros (1744 → 1774), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 40.629,
+      "tEnd": 41.186,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 40.629,
+      "tEnd": 41.186,
+      "waitedS": 0.557,
+      "frame": 1774,
+      "frameAfter": 1804,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 41.186,
+      "tEnd": 42.235,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 41.186,
+      "frame": 1804,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 30 quadros (1774 → 1804) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1774 → 1804) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1774 → 1804) y el juego quedó congelado después"
+    },
+    {
+      "t": 41.202,
+      "tEnd": 42.224,
+      "frame": 1804,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (after-input): o jogo fica congelado no quadro 1804 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (after-input): the game stays frozen at frame 1804 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (after-input): el juego queda congelado en el cuadro 1804 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 42.235,
+      "tEnd": 42.79,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 42.235,
+      "tEnd": 42.79,
+      "waitedS": 0.555,
+      "frame": 1804,
+      "frameAfter": 1834,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 42.79,
+      "tEnd": 43.839,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 42.79,
+      "frame": 1834,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 30 quadros (1804 → 1834) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1804 → 1834) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1804 → 1834) y el juego quedó congelado después"
+    },
+    {
+      "t": 42.807,
+      "tEnd": 43.828,
+      "frame": 1834,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (end): o jogo fica congelado no quadro 1834 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (end): the game stays frozen at frame 1834 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (end): el juego queda congelado en el cuadro 1834 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 43.839,
+      "tEnd": 48.46,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 43.839,
+      "tEnd": 43.987,
+      "waitedS": 0.148,
+      "frame": 1834,
       "type": "note",
-      "what": "O emulador é fechado",
-      "whatEn": "The emulator is closed",
-      "whatEs": "Se cierra el emulador"
+      "what": "O emucap fecha o emulador (o processo termina)",
+      "whatEn": "emucap shuts the emulator down (the process exits)",
+      "whatEs": "emucap cierra el emulador (el proceso termina)"
+    },
+    {
+      "t": 44.988,
+      "tEnd": 48.46,
+      "waitedS": 3.472,
+      "frameAfter": 0,
+      "type": "note",
+      "what": "O emucap abre o emulador num processo novo (início controlado: o jogo fica congelado antes da primeira instrução)",
+      "whatEn": "emucap opens the emulator in a new process (controlled start: the game is frozen before its first instruction)",
+      "whatEs": "emucap abre el emulador en un proceso nuevo (inicio controlado: el juego queda congelado antes de su primera instrucción)"
+    },
+    {
+      "t": 48.46,
+      "tEnd": 48.538,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 48.47,
+      "type": "check",
+      "ok": true,
+      "what": "O relógio do console está fixado em 2020-03-04 00:00 (lido do emucap logo após a abertura), para que a partida a frio se repita igual",
+      "whatEn": "The console clock is pinned to 2020-03-04 00:00 (read from emucap right after the launch), so the cold start repeats exactly",
+      "whatEs": "El reloj de la consola está fijado en 2020-03-04 00:00 (leído de emucap justo tras el arranque), para que el arranque en frío se repita igual"
+    },
+    {
+      "t": 48.481,
+      "tEnd": 48.481,
+      "waitedS": 0.0,
+      "frame": 0,
+      "type": "note",
+      "what": "O emucap lê a lista de operações do emulador (só leitura, o jogo não muda)",
+      "whatEn": "emucap reads the emulator's list of operations (read only, the game does not change)",
+      "whatEs": "emucap lee la lista de operaciones del emulador (solo lectura, el juego no cambia)"
+    },
+    {
+      "t": 48.505,
+      "tEnd": 48.518,
+      "waitedS": 0.013,
+      "frame": 0,
+      "type": "note",
+      "what": "Velocidade do emulador sem limite (só a do computador; o tempo do jogo continua sendo o número exato de quadros)",
+      "whatEn": "Emulator speed set to unlimited (host speed only; game time is still the exact frame count)",
+      "whatEs": "Velocidad del emulador sin límite (solo la del ordenador; el tiempo del juego sigue siendo el número exacto de cuadros)"
+    },
+    {
+      "t": 48.538,
+      "tEnd": 49.706,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 48.538,
+      "tEnd": 49.706,
+      "waitedS": 1.168,
+      "frame": 0,
+      "frameAfter": 59,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 49.706,
+      "tEnd": 51.362,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 49.706,
+      "frame": 59,
+      "type": "check",
+      "ok": false,
+      "what": "O passo pediu 60 quadros, mas o contador de quadros foi de 0 a 59 (+59, não +60); o jogo ficou congelado depois. Este é o primeiro passo a partir do início controlado (contador 0, antes da primeira instrução).",
+      "whatEn": "The step asked for 60 frames, but the frame counter went from 0 to 59 (+59, not +60); the game was frozen afterwards. This is the first step from the controlled start (counter 0, before the first instruction).",
+      "whatEs": "El paso pidió 60 cuadros, pero el contador de cuadros pasó de 0 a 59 (+59, no +60); el juego quedó congelado después. Es el primer paso desde el inicio controlado (contador 0, antes de la primera instrucción)."
+    },
+    {
+      "t": 49.721,
+      "tEnd": 49.922,
+      "type": "note",
+      "what": "Clique no botão de uma janela de aviso do PCSX2 (dispositivo de áudio ausente) para fechá-la; não afeta o jogo",
+      "whatEn": "Click on the button of a PCSX2 warning window (missing audio device) to close it; it does not affect the game",
+      "whatEs": "Clic en el botón de una ventana de aviso de PCSX2 (dispositivo de audio ausente) para cerrarla; no afecta al juego"
+    },
+    {
+      "t": 50.328,
+      "tEnd": 51.351,
+      "frame": 59,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (boot): o jogo fica congelado no quadro 59 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (boot): the game stays frozen at frame 59 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (boot): el juego queda congelado en el cuadro 59 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 50.34,
+      "frame": 59,
+      "type": "check",
+      "ok": true,
+      "what": "Ponto de controle \"boot\": a segunda execução está no mesmo quadro (59) que a primeira estava neste ponto",
+      "whatEn": "Checkpoint \"boot\": the second run is at the same frame (59) as the first run at this point",
+      "whatEs": "Punto de control \"boot\": la segunda ejecución está en el mismo cuadro (59) que la primera en este punto"
+    },
+    {
+      "t": 50.34,
+      "tEnd": 51.34,
+      "frame": 59,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo, ponto \"boot\": a imagem do jogo fica parada e é idêntica, pixel a pixel, à do mesmo ponto na primeira execução (aos 6,8 s)",
+      "whatEn": "Video, checkpoint \"boot\": the game picture holds still and is pixel-identical to the same point of the first run (at 6.8 s)",
+      "whatEs": "Video, punto \"boot\": la imagen del juego queda quieta y es idéntica, píxel a píxel, a la del mismo punto en la primera ejecución (a los 6,8 s)"
+    },
+    {
+      "t": 51.362,
+      "tEnd": 74.323,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 51.362,
+      "tEnd": 74.323,
+      "waitedS": 22.961,
+      "frame": 59,
+      "frameAfter": 1498,
+      "type": "step",
+      "frames": 1439,
+      "buttons": []
+    },
+    {
+      "t": 74.323,
+      "tEnd": 75.375,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 74.323,
+      "frame": 1498,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 1439 quadros (59 → 1498) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 1439 frames (59 → 1498) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 1439 cuadros (59 → 1498) y el juego quedó congelado después"
+    },
+    {
+      "t": 74.345,
+      "tEnd": 75.368,
+      "frame": 1498,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (menu): o jogo fica congelado no quadro 1498 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (menu): the game stays frozen at frame 1498 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (menu): el juego queda congelado en el cuadro 1498 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 74.357,
+      "frame": 1498,
+      "type": "check",
+      "ok": true,
+      "what": "Ponto de controle \"menu\": a segunda execução está no mesmo quadro (1498) que a primeira estava neste ponto",
+      "whatEn": "Checkpoint \"menu\": the second run is at the same frame (1498) as the first run at this point",
+      "whatEs": "Punto de control \"menu\": la segunda ejecución está en el mismo cuadro (1498) que la primera en este punto"
+    },
+    {
+      "t": 74.357,
+      "tEnd": 75.357,
+      "frame": 1498,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo, ponto \"menu\": a imagem do jogo fica parada e é idêntica, pixel a pixel, à do mesmo ponto na primeira execução (aos 32,9 s)",
+      "whatEn": "Video, checkpoint \"menu\": the game picture holds still and is pixel-identical to the same point of the first run (at 32.9 s)",
+      "whatEs": "Video, punto \"menu\": la imagen del juego queda quieta y es idéntica, píxel a píxel, a la del mismo punto en la primera ejecución (a los 32,9 s)"
+    },
+    {
+      "t": 75.375,
+      "tEnd": 75.573,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 75.375,
+      "tEnd": 75.573,
+      "waitedS": 0.198,
+      "frame": 1498,
+      "frameAfter": 1501,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "cross"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 75.573,
+      "tEnd": 75.593,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 75.573,
+      "frame": 1501,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "cross"
+      ]
+    },
+    {
+      "t": 75.573,
+      "frame": 1501,
+      "type": "check",
+      "ok": true,
+      "what": "O botão cross ficou apertado por exatamente 3 quadros (1498 → 1501), foi solto e o jogo ficou congelado",
+      "whatEn": "The cross button was held for exactly 3 frames (1498 → 1501), released, and the game was frozen",
+      "whatEs": "El botón cross estuvo pulsado exactamente 3 cuadros (1498 → 1501), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 75.593,
+      "tEnd": 77.132,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 75.593,
+      "tEnd": 77.132,
+      "waitedS": 1.539,
+      "frame": 1501,
+      "frameAfter": 1591,
+      "type": "step",
+      "frames": 90,
+      "buttons": []
+    },
+    {
+      "t": 77.132,
+      "tEnd": 77.155,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 77.132,
+      "frame": 1591,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 90 quadros (1501 → 1591) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 90 frames (1501 → 1591) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 90 cuadros (1501 → 1591) y el juego quedó congelado después"
+    },
+    {
+      "t": 77.155,
+      "tEnd": 77.353,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 77.155,
+      "tEnd": 77.353,
+      "waitedS": 0.198,
+      "frame": 1591,
+      "frameAfter": 1594,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "cross"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 77.353,
+      "tEnd": 77.375,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 77.353,
+      "frame": 1594,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "cross"
+      ]
+    },
+    {
+      "t": 77.353,
+      "frame": 1594,
+      "type": "check",
+      "ok": true,
+      "what": "O botão cross ficou apertado por exatamente 3 quadros (1591 → 1594), foi solto e o jogo ficou congelado",
+      "whatEn": "The cross button was held for exactly 3 frames (1591 → 1594), released, and the game was frozen",
+      "whatEs": "El botón cross estuvo pulsado exactamente 3 cuadros (1591 → 1594), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 77.375,
+      "tEnd": 78.407,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 77.375,
+      "tEnd": 78.407,
+      "waitedS": 1.032,
+      "frame": 1594,
+      "frameAfter": 1684,
+      "type": "step",
+      "frames": 90,
+      "buttons": []
+    },
+    {
+      "t": 78.407,
+      "tEnd": 79.464,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 78.407,
+      "frame": 1684,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 90 quadros (1594 → 1684) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 90 frames (1594 → 1684) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 90 cuadros (1594 → 1684) y el juego quedó congelado después"
+    },
+    {
+      "t": 78.426,
+      "tEnd": 79.451,
+      "frame": 1684,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (scene): o jogo fica congelado no quadro 1684 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (scene): the game stays frozen at frame 1684 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (scene): el juego queda congelado en el cuadro 1684 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 78.438,
+      "frame": 1684,
+      "type": "check",
+      "ok": true,
+      "what": "Ponto de controle \"scene\": a segunda execução está no mesmo quadro (1684) que a primeira estava neste ponto",
+      "whatEn": "Checkpoint \"scene\": the second run is at the same frame (1684) as the first run at this point",
+      "whatEs": "Punto de control \"scene\": la segunda ejecución está en el mismo cuadro (1684) que la primera en este punto"
+    },
+    {
+      "t": 78.438,
+      "tEnd": 79.438,
+      "frame": 1684,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo, ponto \"scene\": a imagem do jogo fica parada e é idêntica, pixel a pixel, à do mesmo ponto na primeira execução (aos 36,8 s)",
+      "whatEn": "Video, checkpoint \"scene\": the game picture holds still and is pixel-identical to the same point of the first run (at 36.8 s)",
+      "whatEs": "Video, punto \"scene\": la imagen del juego queda quieta y es idéntica, píxel a píxel, a la del mismo punto en la primera ejecución (a los 36,8 s)"
+    },
+    {
+      "t": 79.464,
+      "tEnd": 80.646,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 79.464,
+      "tEnd": 80.646,
+      "waitedS": 1.182,
+      "frame": 1684,
+      "frameAfter": 1744,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 80.646,
+      "tEnd": 81.698,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 80.646,
+      "frame": 1744,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 60 quadros (1684 → 1744) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 60 frames (1684 → 1744) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 60 cuadros (1684 → 1744) y el juego quedó congelado después"
+    },
+    {
+      "t": 80.665,
+      "tEnd": 81.688,
+      "frame": 1744,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (scene-later): o jogo fica congelado no quadro 1744 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (scene-later): the game stays frozen at frame 1744 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (scene-later): el juego queda congelado en el cuadro 1744 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 80.676,
+      "frame": 1744,
+      "type": "check",
+      "ok": true,
+      "what": "Ponto de controle \"scene-later\": a segunda execução está no mesmo quadro (1744) que a primeira estava neste ponto",
+      "whatEn": "Checkpoint \"scene-later\": the second run is at the same frame (1744) as the first run at this point",
+      "whatEs": "Punto de control \"scene-later\": la segunda ejecución está en el mismo cuadro (1744) que la primera en este punto"
+    },
+    {
+      "t": 80.676,
+      "tEnd": 81.677,
+      "frame": 1744,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo, ponto \"scene-later\": a imagem do jogo fica parada e é idêntica, pixel a pixel, à do mesmo ponto na primeira execução (aos 38,9 s)",
+      "whatEn": "Video, checkpoint \"scene-later\": the game picture holds still and is pixel-identical to the same point of the first run (at 38.9 s)",
+      "whatEs": "Video, punto \"scene-later\": la imagen del juego queda quieta y es idéntica, píxel a píxel, a la del mismo punto en la primera ejecución (a los 38,9 s)"
+    },
+    {
+      "t": 81.698,
+      "tEnd": 82.534,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 81.698,
+      "tEnd": 82.534,
+      "waitedS": 0.836,
+      "frame": 1744,
+      "frameAfter": 1774,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "up"
+      ],
+      "frames": 30
+    },
+    {
+      "t": 82.534,
+      "tEnd": 82.554,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 82.534,
+      "frame": 1774,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 82.534,
+      "frame": 1774,
+      "type": "check",
+      "ok": true,
+      "what": "O botão up ficou apertado por exatamente 30 quadros (1744 → 1774), foi solto e o jogo ficou congelado",
+      "whatEn": "The up button was held for exactly 30 frames (1744 → 1774), released, and the game was frozen",
+      "whatEs": "El botón up estuvo pulsado exactamente 30 cuadros (1744 → 1774), se soltó y el juego quedó congelado"
+    },
+    {
+      "t": 82.554,
+      "tEnd": 83.278,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 82.554,
+      "tEnd": 83.278,
+      "waitedS": 0.724,
+      "frame": 1774,
+      "frameAfter": 1804,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 83.278,
+      "tEnd": 84.332,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 83.278,
+      "frame": 1804,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 30 quadros (1774 → 1804) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1774 → 1804) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1774 → 1804) y el juego quedó congelado después"
+    },
+    {
+      "t": 83.302,
+      "tEnd": 84.325,
+      "frame": 1804,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (after-input): o jogo fica congelado no quadro 1804 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (after-input): the game stays frozen at frame 1804 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (after-input): el juego queda congelado en el cuadro 1804 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 83.309,
+      "frame": 1804,
+      "type": "check",
+      "ok": true,
+      "what": "Ponto de controle \"after-input\": a segunda execução está no mesmo quadro (1804) que a primeira estava neste ponto",
+      "whatEn": "Checkpoint \"after-input\": the second run is at the same frame (1804) as the first run at this point",
+      "whatEs": "Punto de control \"after-input\": la segunda ejecución está en el mismo cuadro (1804) que la primera en este punto"
+    },
+    {
+      "t": 83.309,
+      "tEnd": 84.31,
+      "frame": 1804,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo, ponto \"after-input\": a imagem do jogo fica parada e é idêntica, pixel a pixel, à do mesmo ponto na primeira execução (aos 41,2 s)",
+      "whatEn": "Video, checkpoint \"after-input\": the game picture holds still and is pixel-identical to the same point of the first run (at 41.2 s)",
+      "whatEs": "Video, punto \"after-input\": la imagen del juego queda quieta y es idéntica, píxel a píxel, a la del mismo punto en la primera ejecución (a los 41,2 s)"
+    },
+    {
+      "t": 84.332,
+      "tEnd": 85.054,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 84.332,
+      "tEnd": 85.054,
+      "waitedS": 0.722,
+      "frame": 1804,
+      "frameAfter": 1834,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 85.054,
+      "tEnd": 86.114,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 85.054,
+      "frame": 1834,
+      "type": "check",
+      "ok": true,
+      "what": "O passo avançou exatamente 30 quadros (1804 → 1834) e o jogo ficou congelado depois",
+      "whatEn": "The step advanced exactly 30 frames (1804 → 1834) and the game was frozen afterwards",
+      "whatEs": "El paso avanzó exactamente 30 cuadros (1804 → 1834) y el juego quedó congelado después"
+    },
+    {
+      "t": 85.081,
+      "tEnd": 86.103,
+      "frame": 1834,
+      "type": "check",
+      "ok": true,
+      "what": "Pausa (end): o jogo fica congelado no quadro 1834 (2 leituras do contador em 1.0 s, todas iguais)",
+      "whatEn": "Hold (end): the game stays frozen at frame 1834 (2 frame-counter reads over 1.0 s, all equal)",
+      "whatEs": "Pausa (end): el juego queda congelado en el cuadro 1834 (2 lecturas del contador en 1.0 s, todas iguales)"
+    },
+    {
+      "t": 85.093,
+      "frame": 1834,
+      "type": "check",
+      "ok": true,
+      "what": "Ponto de controle \"end\": a segunda execução está no mesmo quadro (1834) que a primeira estava neste ponto",
+      "whatEn": "Checkpoint \"end\": the second run is at the same frame (1834) as the first run at this point",
+      "whatEs": "Punto de control \"end\": la segunda ejecución está en el mismo cuadro (1834) que la primera en este punto"
+    },
+    {
+      "t": 85.093,
+      "tEnd": 86.093,
+      "frame": 1834,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo, ponto \"end\": a imagem do jogo fica parada e é idêntica, pixel a pixel, à do mesmo ponto na primeira execução (aos 42,8 s)",
+      "whatEn": "Video, checkpoint \"end\": the game picture holds still and is pixel-identical to the same point of the first run (at 42.8 s)",
+      "whatEs": "Video, punto \"end\": la imagen del juego queda quieta y es idéntica, píxel a píxel, a la del mismo punto en la primera ejecución (a los 42,8 s)"
+    },
+    {
+      "t": 86.114,
+      "tEnd": 86.311,
+      "waitedS": 0.197,
+      "frame": 1834,
+      "type": "note",
+      "what": "O emucap fecha o emulador (o processo termina)",
+      "whatEn": "emucap shuts the emulator down (the process exits)",
+      "whatEs": "emucap cierra el emulador (el proceso termina)"
     }
   ]
 }

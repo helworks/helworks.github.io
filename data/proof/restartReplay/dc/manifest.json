@@ -2,124 +2,327 @@
  "feature": "restartReplay",
  "video": "clip.mp4",
  "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T20:16:58.640Z",
+ "recordedUtc": "2026-12-08T19:05:37.266Z",
+ "timelineSource": "recording",
  "segments": [
   {
    "t0": 0.0,
-   "t1": 0.724,
+   "t1": 0.762,
    "state": "launch A frozen at the scene point"
   },
   {
-   "t0": 0.724,
-   "t1": 2.566,
+   "t0": 0.762,
+   "t1": 2.307,
    "state": "launch A plays the input"
   },
   {
-   "t0": 3.584,
-   "t1": 19.924,
+   "t0": 3.318,
+   "t1": 13.598,
    "state": "restart: launch B replays the input log (fast-forward)"
   },
   {
-   "t0": 20.932,
-   "t1": 22.478,
+   "t0": 14.607,
+   "t1": 16.154,
    "state": "launch B plays the same input"
   },
   {
-   "t0": 22.478,
-   "t1": 23.868,
+   "t0": 16.154,
+   "t1": 17.35,
    "state": "launch B frozen"
   }
  ],
  "events": [
   {
-   "event": "A-segment-input",
-   "t": 1.913,
-   "ackUtc": "2026-12-07T20:17:00.554Z",
+   "event": "A-segment-tap-up",
+   "t": 0.762,
+   "tAck": 1.277,
+   "requestUtc": "2026-12-08T19:05:38.029Z",
+   "ackUtc": "2026-12-08T19:05:38.544Z",
+   "tool": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 30,
+    "after_frames": 0
+   },
+   "guestFrameBefore": 1204,
+   "guestFrameAfter": 1234,
+   "stateAfter": "frozen"
+  },
+  {
+   "event": "A-segment-after-step-30",
+   "t": 1.281,
+   "tAck": 1.791,
+   "requestUtc": "2026-12-08T19:05:38.548Z",
+   "ackUtc": "2026-12-08T19:05:39.058Z",
+   "tool": "step",
+   "args": {
+    "count": 30
+   },
+   "guestFrameBefore": 1234,
    "guestFrameAfter": 1264,
    "stateAfter": "frozen"
   },
   {
    "event": "A-segment-run",
-   "t": 2.558,
-   "ackUtc": "2026-12-07T20:17:01.199Z",
+   "t": 1.795,
+   "tAck": 2.304,
+   "requestUtc": "2026-12-08T19:05:39.062Z",
+   "ackUtc": "2026-12-08T19:05:39.571Z",
+   "tool": "step",
+   "args": {
+    "count": 30
+   },
+   "guestFrameBefore": 1264,
    "guestFrameAfter": 1294,
    "stateAfter": "frozen"
   },
   {
-   "event": "stop-A",
-   "t": 3.627,
-   "ackUtc": "2026-12-07T20:17:02.268Z",
+   "event": "A-stop",
+   "t": 3.318,
+   "tAck": 3.344,
+   "requestUtc": "2026-12-08T19:05:40.585Z",
+   "ackUtc": "2026-12-08T19:05:40.611Z",
+   "tool": "stop",
+   "args": {
+    "launch_id": "launch-01m9bgqeq94xsmybbx7w7gsq1p"
+   },
+   "guestFrameBefore": 1294,
    "guestFrameAfter": null,
    "stateAfter": null
   },
   {
-   "event": "launch-B",
-   "t": 4.851,
-   "ackUtc": "2026-12-07T20:17:03.492Z",
+   "event": "B-launch",
+   "t": 3.345,
+   "tAck": 4.126,
+   "requestUtc": "2026-12-08T19:05:40.612Z",
+   "ackUtc": "2026-12-08T19:05:41.393Z",
+   "tool": "launch",
+   "args": {
+    "content_path": "/home/helena/dev/helworks-emu/games/dreamcast/current-rendering.runtime.elf",
+    "name": "proof-dc-B",
+    "sound": false,
+    "start_frozen": true,
+    "system": "dc"
+   },
+   "guestFrameBefore": null,
    "guestFrameAfter": 0,
    "stateAfter": "frozen"
   },
   {
-   "event": "speed-unlimited",
-   "t": 4.88,
-   "ackUtc": "2026-12-07T20:17:03.521Z",
+   "event": "B-describe",
+   "t": 4.139,
+   "tAck": 4.14,
+   "requestUtc": "2026-12-08T19:05:41.406Z",
+   "ackUtc": "2026-12-08T19:05:41.407Z",
+   "tool": "debug",
+   "args": {
+    "operation": "describe"
+   },
+   "guestFrameBefore": 0,
+   "guestFrameAfter": 0,
+   "stateAfter": "frozen"
+  },
+  {
+   "event": "B-speed-unlimited",
+   "t": 4.147,
+   "tAck": 4.152,
+   "requestUtc": "2026-12-08T19:05:41.414Z",
+   "ackUtc": "2026-12-08T19:05:41.419Z",
+   "tool": "debug",
+   "args": {
+    "operation": "execution_speed",
+    "arguments": {
+     "mode": "unlimited"
+    }
+   },
+   "guestFrameBefore": 0,
    "guestFrameAfter": 0,
    "stateAfter": "frozen"
   },
   {
    "event": "B-step-to-760",
-   "t": 15.976,
-   "ackUtc": "2026-12-07T20:17:14.617Z",
+   "t": 4.166,
+   "tAck": 10.091,
+   "requestUtc": "2026-12-08T19:05:41.433Z",
+   "ackUtc": "2026-12-08T19:05:47.358Z",
+   "tool": "step",
+   "args": {
+    "count": 760
+   },
+   "guestFrameBefore": 0,
    "guestFrameAfter": 760,
    "stateAfter": "frozen"
   },
   {
-   "event": "B-tap-a",
-   "t": 17.301,
-   "ackUtc": "2026-12-07T20:17:15.942Z",
+   "event": "B-nav760-tap-a",
+   "t": 10.1,
+   "tAck": 10.225,
+   "requestUtc": "2026-12-08T19:05:47.367Z",
+   "ackUtc": "2026-12-08T19:05:47.492Z",
+   "tool": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 12,
+    "after_frames": 0
+   },
+   "guestFrameBefore": 760,
+   "guestFrameAfter": 772,
+   "stateAfter": "frozen"
+  },
+  {
+   "event": "B-nav760-after-step-120",
+   "t": 10.232,
+   "tAck": 11.137,
+   "requestUtc": "2026-12-08T19:05:47.499Z",
+   "ackUtc": "2026-12-08T19:05:48.404Z",
+   "tool": "step",
+   "args": {
+    "count": 120
+   },
+   "guestFrameBefore": 772,
    "guestFrameAfter": 892,
    "stateAfter": "frozen"
   },
   {
-   "event": "B-tap-a",
-   "t": 19.902,
-   "ackUtc": "2026-12-07T20:17:18.543Z",
+   "event": "B-nav892-tap-a",
+   "t": 11.146,
+   "tAck": 11.248,
+   "requestUtc": "2026-12-08T19:05:48.413Z",
+   "ackUtc": "2026-12-08T19:05:48.515Z",
+   "tool": "tap",
+   "args": {
+    "buttons": [
+     "a"
+    ],
+    "press_frames": 12,
+    "after_frames": 0
+   },
+   "guestFrameBefore": 892,
+   "guestFrameAfter": 904,
+   "stateAfter": "frozen"
+  },
+  {
+   "event": "B-nav892-after-step-300",
+   "t": 11.256,
+   "tAck": 13.577,
+   "requestUtc": "2026-12-08T19:05:48.523Z",
+   "ackUtc": "2026-12-08T19:05:50.844Z",
+   "tool": "step",
+   "args": {
+    "count": 300
+   },
+   "guestFrameBefore": 904,
    "guestFrameAfter": 1204,
    "stateAfter": "frozen"
   },
   {
-   "event": "speed-limited",
-   "t": 19.921,
-   "ackUtc": "2026-12-07T20:17:18.562Z",
+   "event": "B-describe",
+   "t": 13.581,
+   "tAck": 13.582,
+   "requestUtc": "2026-12-08T19:05:50.848Z",
+   "ackUtc": "2026-12-08T19:05:50.849Z",
+   "tool": "debug",
+   "args": {
+    "operation": "describe"
+   },
+   "guestFrameBefore": 1204,
    "guestFrameAfter": 1204,
    "stateAfter": "frozen"
   },
   {
-   "event": "B-segment-input",
-   "t": 21.961,
-   "ackUtc": "2026-12-07T20:17:20.602Z",
+   "event": "B-speed-limited",
+   "t": 13.59,
+   "tAck": 13.595,
+   "requestUtc": "2026-12-08T19:05:50.857Z",
+   "ackUtc": "2026-12-08T19:05:50.862Z",
+   "tool": "debug",
+   "args": {
+    "operation": "execution_speed",
+    "arguments": {
+     "mode": "limited",
+     "percent": 100
+    }
+   },
+   "guestFrameBefore": 1204,
+   "guestFrameAfter": 1204,
+   "stateAfter": "frozen"
+  },
+  {
+   "event": "B-segment-tap-up",
+   "t": 14.607,
+   "tAck": 15.122,
+   "requestUtc": "2026-12-08T19:05:51.874Z",
+   "ackUtc": "2026-12-08T19:05:52.389Z",
+   "tool": "tap",
+   "args": {
+    "buttons": [
+     "up"
+    ],
+    "press_frames": 30,
+    "after_frames": 0
+   },
+   "guestFrameBefore": 1204,
+   "guestFrameAfter": 1234,
+   "stateAfter": "frozen"
+  },
+  {
+   "event": "B-segment-after-step-30",
+   "t": 15.129,
+   "tAck": 15.637,
+   "requestUtc": "2026-12-08T19:05:52.396Z",
+   "ackUtc": "2026-12-08T19:05:52.904Z",
+   "tool": "step",
+   "args": {
+    "count": 30
+   },
+   "guestFrameBefore": 1234,
    "guestFrameAfter": 1264,
    "stateAfter": "frozen"
   },
   {
    "event": "B-segment-run",
-   "t": 22.475,
-   "ackUtc": "2026-12-07T20:17:21.116Z",
+   "t": 15.642,
+   "tAck": 16.151,
+   "requestUtc": "2026-12-08T19:05:52.909Z",
+   "ackUtc": "2026-12-08T19:05:53.418Z",
+   "tool": "step",
+   "args": {
+    "count": 30
+   },
+   "guestFrameBefore": 1264,
    "guestFrameAfter": 1294,
    "stateAfter": "frozen"
+  },
+  {
+   "event": "B-stop-after-recording",
+   "t": 17.43,
+   "tAck": 17.454,
+   "requestUtc": "2026-12-08T19:05:54.697Z",
+   "ackUtc": "2026-12-08T19:05:54.721Z",
+   "tool": "stop",
+   "args": {
+    "launch_id": "launch-01m9bgr6qzwtyd8yavdrs42fjf"
+   },
+   "guestFrameBefore": 1294,
+   "guestFrameAfter": null,
+   "stateAfter": null
   }
  ],
- "caption": "Gravação real e contínua da janela do Flycast rodando o Demo Disc. Primeira execução (A): o jogo foi levado da partida congelada até a cena do cubo com toques do botão A em quadros exatos; o vídeo começa ali, parado; o emucap segura o direcional para cima por 30 quadros e roda mais 60, e o cubo se move. Então o emucap encerra o emulador e abre um novo (reinício, a janela é recriada no mesmo lugar) e repete o mesmo registro de entradas: a navegação passa rápido (boot e menu aparecem), o jogo para no mesmo quadro da cena com a mesma imagem e, com a mesma entrada, repete exatamente o mesmo movimento até a mesma imagem final. O emulador roda em velocidade normal durante os trechos com entrada; a navegação da segunda execução usa velocidade sem limite, mas o Flycast em renderização por software nesta máquina não fica muito mais rápido. Binário do Flycast reconstruído hoje com duas correções do emucap, diferente do usado no vídeo de pausa.",
- "captionEn": "Real continuous recording of the Flycast window running the Demo Disc. First run (A): the game was taken from the frozen start to the cube scene with A presses at exact frames; the video starts there, frozen; emucap holds the D-pad up for 30 frames and runs 60 more, and the cube moves. Then emucap shuts the emulator down and starts a new one (a restart; the window is recreated in the same place) and replays the same input log: the navigation goes by quickly (boot and menu appear), the game stops at the same scene frame with the same picture and, with the same input, repeats exactly the same motion to the same final picture. The emulator runs at normal speed during the input segments; the second run's navigation uses unlimited speed, but software-rendered Flycast on this host is not much faster. Flycast binary rebuilt today with two emucap fixes, different from the one in the pause clip.",
- "captionEs": "Grabación real y continua de la ventana de Flycast ejecutando el Demo Disc. Primera ejecución (A): el juego se llevó desde el inicio congelado hasta la escena del cubo con pulsaciones de A en cuadros exactos; el video empieza ahí, detenido; emucap mantiene la cruceta arriba 30 cuadros y corre 60 más, y el cubo se mueve. Luego emucap cierra el emulador y abre uno nuevo (reinicio; la ventana se recrea en el mismo lugar) y repite el mismo registro de entradas: la navegación pasa rápido (se ven el arranque y el menú), el juego se detiene en el mismo cuadro de la escena con la misma imagen y, con la misma entrada, repite exactamente el mismo movimiento hasta la misma imagen final. El emulador corre a velocidad normal durante los tramos con entrada; la navegación de la segunda ejecución usa velocidad sin límite, pero Flycast con renderizado por software en esta máquina no va mucho más rápido. Binario de Flycast reconstruido hoy con dos correcciones de emucap, distinto del del video de pausa.",
+ "caption": "Gravação real e contínua da janela do Flycast rodando o Demo Disc. Primeira execução (A): antes do vídeo, o jogo foi levado da partida congelada até a cena do cubo com toques do botão A em quadros exatos; o vídeo começa ali, parado no quadro 1204. Aos 0,8 s o emucap aperta o direcional para cima por 30 quadros (até o quadro 1234), solta, avança 30 quadros (até 1264) e mais 30 (até 1294); o cubo se move. Aos 3,3 s o emucap fecha o emulador e abre um novo (reinício; a janela é recriada no mesmo lugar, pronto aos 4,1 s) e repete o mesmo registro de entradas: a navegação passa rápido (boot e menu aparecem) até 13,6 s, o jogo para no mesmo quadro 1204 com a mesma imagem e, aos 14,6 s, com a mesma entrada, repete exatamente o mesmo movimento até a mesma imagem final no quadro 1294. O emulador roda em velocidade normal durante os trechos com entrada; a navegação da segunda execução usa velocidade sem limite, mas o Flycast em renderização por software nesta máquina não fica muito mais rápido. Binário do Flycast com duas correções do emucap (o mesmo qualificado no Replay), diferente do usado no vídeo de pausa. Cada comando, botão apertado e solto, quadro e verificação está no timeline.json.",
+ "captionEn": "Real continuous recording of the Flycast window running the Demo Disc. First run (A): before the video, the game was taken from the frozen start to the cube scene with A presses at exact frames; the video starts there, frozen at frame 1204. At 0.8 s emucap holds D-pad up for 30 frames (to frame 1234), releases it, advances 30 frames (to 1264) and 30 more (to 1294); the cube moves. At 3.3 s emucap shuts the emulator down and starts a new one (a restart; the window is recreated in the same place, ready at 4.1 s) and replays the same input log: the navigation goes by quickly (boot and menu appear) until 13.6 s, the game stops at the same frame 1204 with the same picture and, at 14.6 s, with the same input, repeats exactly the same motion to the same final picture at frame 1294. The emulator runs at normal speed during the input segments; the second run's navigation uses unlimited speed, but software-rendered Flycast on this host is not much faster. Flycast binary with two emucap fixes (the one qualified for Replay), different from the one in the pause clip. Every command, button press and release, frame and check is in timeline.json.",
+ "captionEs": "Grabación real y continua de la ventana de Flycast ejecutando el Demo Disc. Primera ejecución (A): antes del video, el juego se llevó desde el inicio congelado hasta la escena del cubo con pulsaciones de A en cuadros exactos; el video empieza ahí, detenido en el cuadro 1204. A los 0,8 s emucap mantiene la cruceta arriba 30 cuadros (hasta el cuadro 1234), la suelta, avanza 30 cuadros (hasta 1264) y 30 más (hasta 1294); el cubo se mueve. A los 3,3 s emucap cierra el emulador y abre uno nuevo (reinicio; la ventana se recrea en el mismo lugar, lista a los 4,1 s) y repite el mismo registro de entradas: la navegación pasa rápido (se ven el arranque y el menú) hasta los 13,6 s, el juego se detiene en el mismo cuadro 1204 con la misma imagen y, a los 14,6 s, con la misma entrada, repite exactamente el mismo movimiento hasta la misma imagen final en el cuadro 1294. El emulador corre a velocidad normal durante los tramos con entrada; la navegación de la segunda ejecución usa velocidad sin límite, pero Flycast con renderizado por software en esta máquina no va mucho más rápido. Binario de Flycast con dos correcciones de emucap (el calificado en Replay), distinto del del video de pausa. Cada comando, botón pulsado y soltado, cuadro y verificación está en timeline.json.",
  "videoReplayCheck": {
-  "holdPictureA": "f02e5cba2f80ead90eca491aa6dfe92d",
-  "holdPictureB": "f02e5cba2f80ead90eca491aa6dfe92d",
+  "holdPictureA": "36bd4fae9a149a395627f0ba90662253",
+  "holdPictureB": "36bd4fae9a149a395627f0ba90662253",
   "holdIdenticalWithinA": true,
   "holdIdenticalWithinB": true,
-  "finalPictureA": "57590219d0df1cde9ae70006240853b5",
-  "finalPictureB": "57590219d0df1cde9ae70006240853b5",
-  "distinctPicturesSegmentA": 35,
+  "finalPictureA": "59ffb656c0498a335849ce8934137882",
+  "finalPictureB": "59ffb656c0498a335849ce8934137882",
+  "distinctPicturesSegmentA": 31,
   "distinctPicturesSegmentB": 31,
   "segmentBPicturesSeenInA": 31,
   "segmentPicturesInSameOrder": true,
@@ -161,13 +364,16 @@
  "notes": [
   "The input log (frame, buttons, press frames, after frames) is kept by the client and replayed through the real emucap launch/step/tap calls; the restart is a real stop + fresh managed launch with start_frozen (controlled start).",
   "Video check: same frozen picture at the scene frame in both runs, same final picture, and every picture of run B's input segment appears in run A's segment in the same order (x11grab at 60 fps may miss single pictures of a ~20 fps title).",
-  "Full-state replay checks (registers, full RAM, picture at six checkpoints from boot to scene, input effect, divergence report) are in the qualification receipt."
+  "Full-state replay checks (registers, full RAM, picture at six checkpoints from boot to scene, input effect, divergence report) are in the qualification receipt.",
+  "Re-recorded on 2026-12-08 with the same Flycast binary (evidence/sprint-20261207/dreamcast/bin/flycast-sl2, the one qualified for Replay; not the installed October Flycast), the same emucap-mcp, container image, disc, controlled start and input log as the 2026-12-07 clip, only to log a complete timeline. For that, each tap of P frames followed by M frames is sent as tap(press P, after 0) and then step M: the guest receives the same input on the same frames, and the release instant is an acknowledged command.",
+  "The 2026-12-07 caption said the D-pad was held 30 frames and then 60 more frames were run; the log shows (then and now): up held 30 frames, released, 30 frames, then 30 more frames. The new caption says that.",
+  "timeline.json was written from the recording driver's own command log (timeline-log.jsonl); clip time 0 is the host wall-clock time of the first frame kept by the 0.2 s trim (x11grab wall-clock timestamps), the same clock the driver stamps every command with."
  ],
- "durationS": 23.868,
- "clipSha256": "378f3f86098af28f9300d171dcd170fbfcf105218185fad750c032384d08ba28",
- "clipH264Sha256": "3faf805613ee8ba718cbfae97cf61c4316409c539741ccca3adf575ddc76bd6a",
- "bytes": 888702,
- "fallbackBytes": 979103,
+ "durationS": 17.35,
+ "clipSha256": "dec5eb1cff50c4b673f8592a95cf896a99018373b98879392057ddca8f495048",
+ "clipH264Sha256": "78056b39b31ef3d447f12e876a59aeeb0047898ccb6994f329ef38c3ef7276cd",
+ "bytes": 721753,
+ "fallbackBytes": 762051,
  "encode": {
   "clip.mp4": {
    "programs": [],
@@ -180,12 +386,12 @@
      "height": 720,
      "pix_fmt": "yuv420p",
      "r_frame_rate": "60/1",
-     "nb_frames": "1433"
+     "nb_frames": "1041"
     }
    ],
    "format": {
-    "duration": "23.883333",
-    "size": "888702"
+    "duration": "17.350000",
+    "size": "721753"
    }
   },
   "clip-h264.mp4": {
@@ -199,26 +405,26 @@
      "height": 720,
      "pix_fmt": "yuv420p",
      "r_frame_rate": "60/1",
-     "nb_frames": "1433"
+     "nb_frames": "1041"
     }
    ],
    "format": {
-    "duration": "23.883333",
-    "size": "979103"
+    "duration": "17.350000",
+    "size": "762051"
    }
   },
-  "filter": "trim=start=0.200000:end=24.067797,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
+  "filter": "trim=start=0.200000:end=17.550000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
   "crf_tries": {
    "clip.mp4": [
     [
      24,
-     888702
+     721753
     ]
    ],
    "clip-h264.mp4": [
     [
      22,
-     979103
+     762051
     ]
    ]
   }
