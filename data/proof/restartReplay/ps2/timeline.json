@@ -1,0 +1,197 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "ps2",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 89.05,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T20:48:15.883Z",
+  "subject": {
+    "adapter": "pcsx2 (emucap PINE bridge)",
+    "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
+    "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
+    "contentName": "current-rendering.iso",
+    "scene": "boot, main menu, Rendering scene (two Cross presses), D-pad Up in the scene"
+  },
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "partial",
+  "completenessNote": "The 7 step and tap items of the script were sent in both runs but have no logged times, so they are not listed (only the checkpoints between them are). The restart runs from the logged stop of the first PCSX2 process to the logged launch of the second. Checkpoint times are the manifest's own clip times of each checkpoint hold.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 1.452,
+      "tEnd": 44.059,
+      "type": "note",
+      "what": "Primeira execução: o roteiro de entradas é tocado",
+      "whatEn": "First run: the input script is played",
+      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+    },
+    {
+      "t": 1.452,
+      "type": "note",
+      "what": "O emulador é aberto (início controlado, jogo congelado)",
+      "whatEn": "The emulator is launched (controlled start, game frozen)",
+      "whatEs": "Se abre el emulador (inicio controlado, juego congelado)"
+    },
+    {
+      "t": 6.723,
+      "type": "note",
+      "what": "Ponto de controle \"boot\" (quadro 59): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"boot\" (frame 59): the game holds still for comparison",
+      "whatEs": "Punto de control \"boot\" (cuadro 59): el juego queda quieto para comparar"
+    },
+    {
+      "t": 32.623,
+      "type": "note",
+      "what": "Ponto de controle \"menu\" (quadro 1498): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"menu\" (frame 1498): the game holds still for comparison",
+      "whatEs": "Punto de control \"menu\" (cuadro 1498): el juego queda quieto para comparar"
+    },
+    {
+      "t": 36.702,
+      "type": "note",
+      "what": "Ponto de controle \"scene\" (quadro 1684): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"scene\" (frame 1684): the game holds still for comparison",
+      "whatEs": "Punto de control \"scene\" (cuadro 1684): el juego queda quieto para comparar"
+    },
+    {
+      "t": 38.931,
+      "type": "note",
+      "what": "Ponto de controle \"scene-later\" (quadro 1744): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"scene-later\" (frame 1744): the game holds still for comparison",
+      "whatEs": "Punto de control \"scene-later\" (cuadro 1744): el juego queda quieto para comparar"
+    },
+    {
+      "t": 41.248,
+      "type": "note",
+      "what": "Ponto de controle \"after-input\" (quadro 1804): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"after-input\" (frame 1804): the game holds still for comparison",
+      "whatEs": "Punto de control \"after-input\" (cuadro 1804): el juego queda quieto para comparar"
+    },
+    {
+      "t": 42.886,
+      "type": "note",
+      "what": "Ponto de controle \"end\" (quadro 1834): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"end\" (frame 1834): the game holds still for comparison",
+      "whatEs": "Punto de control \"end\" (cuadro 1834): el juego queda quieto para comparar"
+    },
+    {
+      "t": 44.059,
+      "tEnd": 45.313,
+      "waitedS": 1.254,
+      "frame": null,
+      "type": "restart"
+    },
+    {
+      "t": 45.313,
+      "tEnd": 87.729,
+      "type": "note",
+      "what": "Segunda execução: o mesmo roteiro é repetido",
+      "whatEn": "Second run: the same script is replayed",
+      "whatEs": "Segunda ejecución: se repite el mismo guion"
+    },
+    {
+      "t": 50.596,
+      "type": "note",
+      "what": "Ponto de controle \"boot\" (quadro 59): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"boot\" (frame 59): the game holds still for comparison",
+      "whatEs": "Punto de control \"boot\" (cuadro 59): el juego queda quieto para comparar"
+    },
+    {
+      "t": 50.596,
+      "type": "check",
+      "ok": true,
+      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
+      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
+      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+    },
+    {
+      "t": 76.211,
+      "type": "note",
+      "what": "Ponto de controle \"menu\" (quadro 1498): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"menu\" (frame 1498): the game holds still for comparison",
+      "whatEs": "Punto de control \"menu\" (cuadro 1498): el juego queda quieto para comparar"
+    },
+    {
+      "t": 76.211,
+      "type": "check",
+      "ok": true,
+      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
+      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
+      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+    },
+    {
+      "t": 80.332,
+      "type": "note",
+      "what": "Ponto de controle \"scene\" (quadro 1684): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"scene\" (frame 1684): the game holds still for comparison",
+      "whatEs": "Punto de control \"scene\" (cuadro 1684): el juego queda quieto para comparar"
+    },
+    {
+      "t": 80.332,
+      "type": "check",
+      "ok": true,
+      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
+      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
+      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+    },
+    {
+      "t": 82.563,
+      "type": "note",
+      "what": "Ponto de controle \"scene-later\" (quadro 1744): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"scene-later\" (frame 1744): the game holds still for comparison",
+      "whatEs": "Punto de control \"scene-later\" (cuadro 1744): el juego queda quieto para comparar"
+    },
+    {
+      "t": 82.563,
+      "type": "check",
+      "ok": true,
+      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
+      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
+      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+    },
+    {
+      "t": 84.901,
+      "type": "note",
+      "what": "Ponto de controle \"after-input\" (quadro 1804): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"after-input\" (frame 1804): the game holds still for comparison",
+      "whatEs": "Punto de control \"after-input\" (cuadro 1804): el juego queda quieto para comparar"
+    },
+    {
+      "t": 84.901,
+      "type": "check",
+      "ok": true,
+      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
+      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
+      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+    },
+    {
+      "t": 86.55,
+      "type": "note",
+      "what": "Ponto de controle \"end\" (quadro 1834): o jogo fica parado para comparação",
+      "whatEn": "Checkpoint \"end\" (frame 1834): the game holds still for comparison",
+      "whatEs": "Punto de control \"end\" (cuadro 1834): el juego queda quieto para comparar"
+    },
+    {
+      "t": 86.55,
+      "type": "check",
+      "ok": true,
+      "what": "Neste ponto de controle a imagem do jogo é idêntica, pixel a pixel, à da primeira execução",
+      "whatEn": "At this checkpoint the game picture is pixel-identical to the first run",
+      "whatEs": "En este punto de control la imagen del juego es idéntica, píxel a píxel, a la de la primera ejecución"
+    },
+    {
+      "t": 87.729,
+      "type": "note",
+      "what": "O emulador é fechado",
+      "whatEn": "The emulator is closed",
+      "whatEs": "Se cierra el emulador"
+    }
+  ]
+}

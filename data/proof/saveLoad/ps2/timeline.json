@@ -1,0 +1,175 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "ps2",
+  "feature": "saveLoad",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.033,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T20:22:42.500Z",
+  "subject": {
+    "adapter": "pcsx2 (emucap PINE bridge)",
+    "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
+    "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
+    "contentName": "current-rendering.iso",
+    "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses"
+  },
+  "start": {
+    "frame": 2029,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "The register and memory comparison with the save point (guestStateCheck) was made after the recording and is not listed. The save and load sha256 is the manifest's stateFile digest.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 2.733,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 1.299,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada antes do save",
+      "whatEn": "In the recording, the picture stays still before the save",
+      "whatEs": "En la grabación, la imagen queda quieta antes del save"
+    },
+    {
+      "t": 1.299,
+      "tEnd": 1.627,
+      "waitedS": 0.328,
+      "frame": 2029,
+      "frameAfter": 2029,
+      "type": "save",
+      "sha256": "316e55df24adeb205de20e8d11fcb96b78f4a086c68ee05211a270764afdeca4"
+    },
+    {
+      "t": 1.627,
+      "tEnd": 2.718,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois do save, até o jogo voltar a rodar",
+      "whatEn": "In the recording, the picture stays still after the save until the game runs again",
+      "whatEs": "En la grabación, la imagen queda quieta después del save hasta que el juego vuelve a correr"
+    },
+    {
+      "t": 2.718,
+      "tEnd": 2.733,
+      "waitedS": 0.015,
+      "frame": 2029,
+      "frameAfter": 2032,
+      "type": "resume"
+    },
+    {
+      "t": 2.733,
+      "tEnd": 5.111,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 5.037,
+      "tEnd": 5.111,
+      "waitedS": 0.074,
+      "frame": 2139,
+      "frameAfter": 2140,
+      "type": "pause"
+    },
+    {
+      "t": 5.111,
+      "tEnd": 6.2,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.111,
+      "tEnd": 6.2,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
+      "whatEn": "In the recording, the picture stays still between the pause and the load",
+      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+    },
+    {
+      "t": 6.2,
+      "tEnd": 6.301,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 6.2,
+      "tEnd": 6.301,
+      "waitedS": 0.101,
+      "frame": 2140,
+      "frameAfter": 2029,
+      "type": "load",
+      "sha256": "316e55df24adeb205de20e8d11fcb96b78f4a086c68ee05211a270764afdeca4"
+    },
+    {
+      "t": 6.2,
+      "type": "check",
+      "ok": true,
+      "what": "Antes do load a imagem é diferente da do momento salvo (o jogo andou)",
+      "whatEn": "Before the load the picture differs from the saved moment (the game moved on)",
+      "whatEs": "Antes del load la imagen es distinta de la del momento guardado (el juego avanzó)"
+    },
+    {
+      "t": 6.301,
+      "tEnd": 7.929,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 6.301,
+      "tEnd": 7.919,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
+      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
+      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
+    },
+    {
+      "t": 6.301,
+      "type": "check",
+      "ok": false,
+      "what": "Logo depois do load a imagem é a mesma do momento salvo",
+      "whatEn": "Right after the load the picture is the same as at the saved moment",
+      "whatEs": "Justo después del load la imagen es la misma del momento guardado"
+    },
+    {
+      "t": 7.919,
+      "tEnd": 7.929,
+      "waitedS": 0.01,
+      "frame": 2029,
+      "frameAfter": 2032,
+      "type": "resume"
+    },
+    {
+      "t": 7.919,
+      "tEnd": 10.033,
+      "type": "check",
+      "ok": true,
+      "what": "Ao rodar de novo depois do load, as imagens seguintes são idênticas às da primeira vez",
+      "whatEn": "Running again after the load, the next pictures are identical to the first time",
+      "whatEs": "Al correr de nuevo después del load, las imágenes siguientes son idénticas a las de la primera vez"
+    },
+    {
+      "t": 7.929,
+      "tEnd": 10.017,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 9.774,
+      "tEnd": 9.833,
+      "waitedS": 0.059,
+      "frame": 2115,
+      "frameAfter": 2116,
+      "type": "pause"
+    }
+  ]
+}

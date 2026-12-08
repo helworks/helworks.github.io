@@ -1,0 +1,143 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "psvita",
+  "feature": "saveLoad",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 22.583,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-08T15:49:56.355Z",
+  "subject": {
+    "adapter": "vita3k (emucap host, managed deterministic mode)",
+    "emulatorSha256": "66918d65c184a40eda9039a2a96bcda7883eb62946336495edae905862211da0",
+    "discSha256": "f5d90ef520f477e1afa3d601d451852c72e573461ff253e8f82ea493858517e4",
+    "contentName": "current-rendering.vpk",
+    "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two Cross presses",
+    "renderer": "Vulkan (software, lavapipe) for this recording; the qualification checks ran with Vita3K's OpenGL renderer (software, llvmpipe)",
+    "displayMode": "Vita3K SDL window (Vulkan renderer, software lavapipe) on a private Xvfb display with openbox decorations; the qualification used the OpenGL renderer (llvmpipe)"
+  },
+  "start": {
+    "frame": 521,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "The state comparison with the save point (loadCheck, identical) was read 0.891 s after the clip ends, so it is not listed.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 1.504,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 2.514,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada no momento salvo",
+      "whatEn": "In the recording, the picture stays still at the saved moment",
+      "whatEs": "En la grabación, la imagen queda quieta en el momento guardado"
+    },
+    {
+      "t": 0.999,
+      "tEnd": 1.505,
+      "waitedS": 0.506,
+      "frame": 521,
+      "frameAfter": 521,
+      "type": "save",
+      "sha256": "db2d2a9f8693c9fcdd003778863fcc50023ad76c747235c2ef038adcb46376ce"
+    },
+    {
+      "t": 1.504,
+      "tEnd": 2.515,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.514,
+      "tEnd": 2.516,
+      "waitedS": 0.002,
+      "frame": 521,
+      "type": "resume"
+    },
+    {
+      "t": 2.515,
+      "tEnd": 5.559,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 5.557,
+      "tEnd": 5.56,
+      "waitedS": 0.003,
+      "frame": null,
+      "frameAfter": 734,
+      "type": "pause"
+    },
+    {
+      "t": 5.559,
+      "tEnd": 6.568,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.56,
+      "tEnd": 6.569,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
+      "whatEn": "In the recording, the picture stays still between the pause and the load",
+      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+    },
+    {
+      "t": 6.568,
+      "tEnd": 19.846,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 6.569,
+      "tEnd": 19.847,
+      "waitedS": 13.278,
+      "frame": 734,
+      "frameAfter": 521,
+      "type": "load",
+      "sha256": "db2d2a9f8693c9fcdd003778863fcc50023ad76c747235c2ef038adcb46376ce",
+      "restoredBy": "restart"
+    },
+    {
+      "t": 6.569,
+      "type": "check",
+      "ok": true,
+      "what": "Na pausa a imagem é diferente da do momento salvo (o jogo andou)",
+      "whatEn": "While paused the picture differs from the saved moment (the game moved on)",
+      "whatEs": "En la pausa la imagen es distinta de la del momento guardado (el juego avanzó)"
+    },
+    {
+      "t": 19.846,
+      "tEnd": 22.559,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 19.847,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem volta para a do momento salvo",
+      "whatEn": "In the recording, the picture goes back to the saved moment",
+      "whatEs": "En la grabación, la imagen vuelve a la del momento guardado"
+    },
+    {
+      "t": 19.847,
+      "tEnd": 22.583,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois do load",
+      "whatEn": "In the recording, the picture stays still after the load",
+      "whatEs": "En la grabación, la imagen queda quieta después del load"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "psvita",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.05,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-08T15:48:41.293Z",
+  "subject": {
+    "adapter": "vita3k (emucap host, managed deterministic mode)",
+    "emulatorSha256": "66918d65c184a40eda9039a2a96bcda7883eb62946336495edae905862211da0",
+    "discSha256": "f5d90ef520f477e1afa3d601d451852c72e573461ff253e8f82ea493858517e4",
+    "contentName": "current-rendering.vpk",
+    "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two Cross presses",
+    "renderer": "Vulkan (software, lavapipe) for this recording; the qualification checks ran with Vita3K's OpenGL renderer (software, llvmpipe)",
+    "displayMode": "Vita3K SDL window (Vulkan renderer, software lavapipe) on a private Xvfb display with openbox decorations; the qualification used the OpenGL renderer (llvmpipe)"
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "full",
+  "completenessNote": "Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 3.002,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 2.989,
+      "tEnd": 3.002,
+      "waitedS": 0.013,
+      "frame": null,
+      "frameAfter": 797,
+      "type": "pause"
+    },
+    {
+      "t": 3.002,
+      "tEnd": 7.051,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.002,
+      "tEnd": 7.05,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
+      "whatEn": "In the recording, the picture stays identical for the whole pause",
+      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+    },
+    {
+      "t": 3.002,
+      "tEnd": 7.05,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
+      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
+      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+    },
+    {
+      "t": 3.753,
+      "tEnd": 7.046,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.753,
+      "tEnd": 7.046,
+      "type": "check",
+      "ok": true,
+      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
+      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
+      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
+      "sha256": "1b40b5a61f3f506d245563f6811f78bd6c9c0079aa7747050f081b182717ebe4"
+    },
+    {
+      "t": 3.753,
+      "tEnd": 7.046,
+      "type": "check",
+      "ok": true,
+      "what": "A memória do console é idêntica no início e no fim da pausa",
+      "whatEn": "The console memory is identical at the start and at the end of the pause",
+      "whatEs": "La memoria de la consola es idéntica al inicio y al final de la pausa"
+    },
+    {
+      "t": 7.05,
+      "tEnd": 7.051,
+      "waitedS": 0.001,
+      "frame": 797,
+      "type": "resume"
+    },
+    {
+      "t": 7.051,
+      "tEnd": 10.034,
+      "type": "state",
+      "state": "running"
+    }
+  ]
+}

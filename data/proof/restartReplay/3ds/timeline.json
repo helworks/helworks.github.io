@@ -1,0 +1,219 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "3ds",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 130.971,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T21:25:12.875Z",
+  "subject": {
+    "adapter": "azahar (emucap-azahar-host, rebuilt with the VRAM-after-load fix and the frame stream; libretro core unchanged)",
+    "emulatorSha256": "4a007db96b74bec7a0d4ce3e14c6e06052602529febc12b9a58aced5167e962b",
+    "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+    "discSha256": "190aacd907d8de3bfa12f2ee908838e6bfab68746c33d8709523d8c50c8a24a2",
+    "contentName": "helengine_3ds.3dsx (Demo Disc, games/3ds)",
+    "scene": "Power-on and boot to the main menu, menu navigation (Down, Down, Up, Up), A into the Rendering submenu, A into Cube Test (renders magenta/black on this build)."
+  },
+  "start": {
+    "frame": null,
+    "state": "frozen"
+  },
+  "completeness": "partial",
+  "completenessNote": "The step calls of both runs (4 step items of the script per run; pacing: \"steps split into exact 2-frame steps with 0.0s between them; taps run as one call\") have no times in the manifest (eventsSource: \"every real emucap call in the recorded window (step, tap, reset) with its ack time; the status call after each ack gives the guest frame and state; all step calls are in capture.json\"), so they are not listed. The stop of the first emulator process and the launch of the second are known only as manifest segments (shown as the \"restarting\" state), not as logged commands. Input and reset times are the acknowledgement times (the manifest does not log when each was sent).",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 1.003,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 130.971,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem nunca muda enquanto o jogo está congelado",
+      "whatEn": "In the recording, the picture never changes while the game is frozen",
+      "whatEs": "En la grabación, la imagen nunca cambia mientras el juego está congelado"
+    },
+    {
+      "t": 1.003,
+      "tEnd": 63.188,
+      "type": "note",
+      "what": "Primeira execução: o roteiro de entradas é tocado",
+      "whatEn": "First run: the input script is played",
+      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+    },
+    {
+      "t": 48.105,
+      "frame": null,
+      "frameAfter": 646,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 53.34,
+      "frame": null,
+      "frameAfter": 700,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 55.629,
+      "frame": null,
+      "frameAfter": 724,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 57.917,
+      "frame": null,
+      "frameAfter": 748,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 59.712,
+      "frame": null,
+      "frameAfter": 772,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 62.443,
+      "frame": null,
+      "frameAfter": 826,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 63.188,
+      "tEnd": 65.66,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 65.66,
+      "tEnd": 66.662,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 66.662,
+      "tEnd": 129.569,
+      "type": "note",
+      "what": "Segunda execução: o mesmo roteiro é repetido",
+      "whatEn": "Second run: the same script is replayed",
+      "whatEs": "Segunda ejecución: se repite el mismo guion"
+    },
+    {
+      "t": 66.662,
+      "tEnd": 129.569,
+      "type": "check",
+      "ok": true,
+      "what": "Cada quadro mostrado na repetição é idêntico, pixel a pixel e com o mesmo número de quadro, ao da primeira execução",
+      "whatEn": "Every frame shown in the replay is pixel-identical, with the same frame number, to the first run",
+      "whatEs": "Cada cuadro mostrado en la repetición es idéntico, píxel a píxel y con el mismo número de cuadro, al de la primera ejecución"
+    },
+    {
+      "t": 114.52,
+      "frame": null,
+      "frameAfter": 646,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 119.622,
+      "frame": null,
+      "frameAfter": 700,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 121.928,
+      "frame": null,
+      "frameAfter": 724,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 124.219,
+      "frame": null,
+      "frameAfter": 748,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 126.023,
+      "frame": null,
+      "frameAfter": 772,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 128.837,
+      "frame": null,
+      "frameAfter": 826,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 129.569,
+      "tEnd": 130.971,
+      "type": "state",
+      "state": "frozen"
+    }
+  ]
+}

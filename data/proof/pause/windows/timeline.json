@@ -1,0 +1,122 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "windows",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 9.983,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T19:37:50.601Z",
+  "subject": {
+    "adapter": "external debugger, Win32 debug API (docs/cpu-tracing-pause-20261207/windows/run4/driver/hwpause_win.py)",
+    "executableSha256": "f974d146c966abac05cf3614a305b4f265a88d30db026262c902d44da8f73b9d",
+    "pdbSha256": "5ddf24714c5e2f9bdc6b73ad001706b8abf7282b1527a329d07228c5f31b97db",
+    "launchArgs": [
+      "--idle-throttle",
+      "off",
+      "--frames",
+      "2000000000",
+      "--scene",
+      "cube_test"
+    ],
+    "contentName": "builds/windows/package/helengine_windows.exe (Demo Disc, profiler build of 2026-10-18)",
+    "scene": "cube_test (launched with --scene cube_test)"
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "full",
+  "completenessNote": "freezeCheck.frameCounterAdvancedAfterResume is not listed: the manifest does not say when that counter was read. Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 3.001,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 0,
+      "tEnd": 9.983,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem se move antes e depois da pausa",
+      "whatEn": "In the recording, the picture moves before and after the pause",
+      "whatEs": "En la grabación, la imagen se mueve antes y después de la pausa"
+    },
+    {
+      "t": 3.001,
+      "tEnd": 6.983,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.001,
+      "tEnd": 3.001,
+      "waitedS": 0,
+      "frame": null,
+      "frameAfter": 3278,
+      "type": "pause"
+    },
+    {
+      "t": 3.001,
+      "tEnd": 6.983,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação (vídeo com perdas), a imagem fica parada durante toda a pausa",
+      "whatEn": "In the recording (lossy video), the picture stays still for the whole pause",
+      "whatEs": "En la grabación (vídeo con pérdidas), la imagen queda quieta durante toda la pausa"
+    },
+    {
+      "t": 3.053,
+      "tEnd": 6.927,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.053,
+      "tEnd": 6.927,
+      "type": "check",
+      "ok": true,
+      "what": "Os registradores de todas as threads do jogo são idênticos no início e no fim da pausa",
+      "whatEn": "The registers of every game thread are identical at the start and at the end of the pause",
+      "whatEs": "Los registros de todos los hilos del juego son idénticos al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.053,
+      "tEnd": 6.927,
+      "type": "check",
+      "ok": true,
+      "what": "Todas as threads do jogo estão paradas na mesma instrução no início e no fim da pausa",
+      "whatEn": "Every game thread is stopped at the same instruction at the start and at the end of the pause",
+      "whatEs": "Todos los hilos del juego están detenidos en la misma instrucción al inicio y al final de la pausa"
+    },
+    {
+      "t": 6.927,
+      "type": "check",
+      "ok": true,
+      "what": "O Windows não marcou a janela como \"Não respondendo\" no fim da pausa",
+      "whatEn": "Windows did not mark the window \"Not Responding\" at the end of the pause",
+      "whatEs": "Windows no marcó la ventana como \"No responde\" al final de la pausa"
+    },
+    {
+      "t": 6.983,
+      "tEnd": 9.983,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 6.983,
+      "tEnd": 6.983,
+      "waitedS": 0,
+      "frame": 3278,
+      "type": "resume"
+    }
+  ]
+}

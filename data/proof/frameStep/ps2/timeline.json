@@ -1,0 +1,368 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "ps2",
+  "feature": "frameStep",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 9.867,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T19:56:08.683Z",
+  "subject": {
+    "adapter": "pcsx2 (emucap PINE bridge)",
+    "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
+    "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
+    "contentName": "current-rendering.iso",
+    "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses"
+  },
+  "start": {
+    "frame": 2029,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 1.184,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1.184,
+      "tEnd": 1.3,
+      "waitedS": 0.116,
+      "frame": 2029,
+      "frameAfter": 2030,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.184,
+      "tEnd": 8.674,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem não muda entre um step e outro",
+      "whatEn": "In the recording, the picture does not change between steps",
+      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
+    },
+    {
+      "t": 1.3,
+      "tEnd": 1.695,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1.3,
+      "tEnd": 1.695,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 1.695,
+      "tEnd": 1.811,
+      "waitedS": 0.116,
+      "frame": 2030,
+      "frameAfter": 2031,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.811,
+      "tEnd": 2.193,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1.811,
+      "tEnd": 2.193,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 2.193,
+      "tEnd": 2.311,
+      "waitedS": 0.118,
+      "frame": 2031,
+      "frameAfter": 2032,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.311,
+      "tEnd": 2.713,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.311,
+      "tEnd": 2.713,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 2.713,
+      "tEnd": 2.831,
+      "waitedS": 0.118,
+      "frame": 2032,
+      "frameAfter": 2033,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.831,
+      "tEnd": 3.197,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.831,
+      "tEnd": 3.197,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 3.197,
+      "tEnd": 3.32,
+      "waitedS": 0.123,
+      "frame": 2033,
+      "frameAfter": 2034,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.32,
+      "tEnd": 3.696,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.32,
+      "tEnd": 3.696,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 3.696,
+      "tEnd": 3.814,
+      "waitedS": 0.118,
+      "frame": 2034,
+      "frameAfter": 2035,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.814,
+      "tEnd": 4.2,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.814,
+      "tEnd": 4.2,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 4.2,
+      "tEnd": 4.317,
+      "waitedS": 0.117,
+      "frame": 2035,
+      "frameAfter": 2036,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.317,
+      "tEnd": 4.705,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 4.317,
+      "tEnd": 4.705,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 4.705,
+      "tEnd": 4.819,
+      "waitedS": 0.114,
+      "frame": 2036,
+      "frameAfter": 2037,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.819,
+      "tEnd": 5.233,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 4.819,
+      "tEnd": 5.233,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 5.233,
+      "tEnd": 5.349,
+      "waitedS": 0.116,
+      "frame": 2037,
+      "frameAfter": 2038,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.349,
+      "tEnd": 5.72,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.349,
+      "tEnd": 5.72,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 5.72,
+      "tEnd": 5.842,
+      "waitedS": 0.122,
+      "frame": 2038,
+      "frameAfter": 2039,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.842,
+      "tEnd": 6.222,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.842,
+      "tEnd": 6.222,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 6.222,
+      "tEnd": 6.343,
+      "waitedS": 0.121,
+      "frame": 2039,
+      "frameAfter": 2040,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 6.343,
+      "tEnd": 6.735,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 6.343,
+      "tEnd": 6.735,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 6.735,
+      "tEnd": 6.852,
+      "waitedS": 0.117,
+      "frame": 2040,
+      "frameAfter": 2041,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 6.852,
+      "tEnd": 7.738,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 6.852,
+      "tEnd": 7.738,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    },
+    {
+      "t": 7.738,
+      "tEnd": 8.674,
+      "waitedS": 0.936,
+      "frame": 2041,
+      "frameAfter": 2071,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 8.674,
+      "tEnd": 9.867,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 8.674,
+      "tEnd": 9.867,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
+      "whatEn": "In the recording, the picture stays still after this step until the next command",
+      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+    }
+  ]
+}

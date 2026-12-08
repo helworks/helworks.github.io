@@ -1,0 +1,142 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "wiiu",
+  "feature": "saveLoad",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 68.583,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T20:21:21.283Z",
+  "subject": {
+    "adapter": "cemu (emucap host, deterministic mode)",
+    "emulatorSha256": "13c21e71169b1a9b80c24aca5f6beb49a19b0116932c4f505d9f01645ce77b4e",
+    "discSha256": "c83ee3e677e2a48f1c786d7f9b682e93233a2bc920f161ed87cf9b88f5e40944",
+    "contentName": "helengine_wiiu.wuhb",
+    "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two A presses",
+    "displayMode": "Cemu main window (OpenGL, software llvmpipe) on a private Xvfb display with openbox decorations"
+  },
+  "start": {
+    "frame": 520,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "The state comparison with the save point (loadCheck, identical) was read 0.269 s after the clip ends, so it is not listed.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 1.151,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 2.169,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada no momento salvo",
+      "whatEn": "In the recording, the picture stays still at the saved moment",
+      "whatEs": "En la grabación, la imagen queda quieta en el momento guardado"
+    },
+    {
+      "t": 0.996,
+      "tEnd": 1.151,
+      "waitedS": 0.155,
+      "frame": 520,
+      "frameAfter": 520,
+      "type": "save",
+      "sha256": "e35ce4342a2e468f2507838562960be1d9955f81705b8f56235378eac762d5f2"
+    },
+    {
+      "t": 1.151,
+      "tEnd": 2.172,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.169,
+      "tEnd": 2.172,
+      "waitedS": 0.003,
+      "frame": 520,
+      "type": "resume"
+    },
+    {
+      "t": 2.172,
+      "tEnd": 5.31,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 5.241,
+      "tEnd": 5.31,
+      "waitedS": 0.069,
+      "frame": null,
+      "frameAfter": 557,
+      "type": "pause"
+    },
+    {
+      "t": 5.31,
+      "tEnd": 6.327,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.31,
+      "tEnd": 6.327,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
+      "whatEn": "In the recording, the picture stays still between the pause and the load",
+      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+    },
+    {
+      "t": 6.327,
+      "tEnd": 65.539,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 6.327,
+      "tEnd": 65.539,
+      "waitedS": 59.212,
+      "frame": 557,
+      "frameAfter": 520,
+      "type": "load",
+      "sha256": "e35ce4342a2e468f2507838562960be1d9955f81705b8f56235378eac762d5f2",
+      "restoredBy": "restart"
+    },
+    {
+      "t": 6.327,
+      "type": "check",
+      "ok": true,
+      "what": "Na pausa a imagem é diferente da do momento salvo (o jogo andou)",
+      "whatEn": "While paused the picture differs from the saved moment (the game moved on)",
+      "whatEs": "En la pausa la imagen es distinta de la del momento guardado (el juego avanzó)"
+    },
+    {
+      "t": 65.539,
+      "tEnd": 68.583,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 65.539,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem volta para a do momento salvo",
+      "whatEn": "In the recording, the picture goes back to the saved moment",
+      "whatEs": "En la grabación, la imagen vuelve a la del momento guardado"
+    },
+    {
+      "t": 65.539,
+      "tEnd": 68.583,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois do load",
+      "whatEn": "In the recording, the picture stays still after the load",
+      "whatEs": "En la grabación, la imagen queda quieta después del load"
+    }
+  ]
+}

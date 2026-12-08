@@ -1,0 +1,98 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "wii",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.217,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T17:33:03.500Z",
+  "subject": {
+    "adapter": "dolphin (emucap, dolphin-emu-nogui)",
+    "emulatorSha256": "53aa7614de1b2a7328aa22f5460d4ccdc7c9ede402877283f83886bdc3d8abd4",
+    "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
+    "contentName": "game.iso",
+    "scene": "1. Cube Test (rotating cube), reached with the qualification menu path A, A"
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "full",
+  "completenessNote": "Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 2.998,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 2.985,
+      "tEnd": 2.998,
+      "waitedS": 0.013,
+      "frame": null,
+      "frameAfter": 1414,
+      "type": "pause"
+    },
+    {
+      "t": 2.998,
+      "tEnd": 7.208,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.998,
+      "tEnd": 7.196,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
+      "whatEn": "In the recording, the picture stays identical for the whole pause",
+      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+    },
+    {
+      "t": 2.998,
+      "tEnd": 7.196,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
+      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
+      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+    },
+    {
+      "t": 3.034,
+      "tEnd": 7.172,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.034,
+      "tEnd": 7.172,
+      "type": "check",
+      "ok": true,
+      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
+      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
+      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
+      "sha256": "e29f1073c0d2df454c454c432b994135cc2e820fade93441f1edac3af207b58e"
+    },
+    {
+      "t": 7.196,
+      "tEnd": 7.208,
+      "waitedS": 0.012,
+      "frame": 1414,
+      "type": "resume"
+    },
+    {
+      "t": 7.208,
+      "tEnd": 10.2,
+      "type": "state",
+      "state": "running"
+    }
+  ]
+}

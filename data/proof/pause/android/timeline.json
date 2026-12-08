@@ -1,0 +1,68 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "android",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.333,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-08T16:46:49.219Z",
+  "subject": {
+    "adapter": "native-android lldb-server (gdbserver mode, ptrace) driver over adb (emucap adapters/native-android, Windows copy in docs/cpu-tracing-pause-20261207/android/driver)",
+    "apkSha256": "a24d11664e43a1dff7296caa03d0ac898eafef15b6300db18e067fa2946c2ff8",
+    "scene": "cube_test (launched with --es helengine.startup_scene cube_test)"
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "full",
+  "completenessNote": "Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 3,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 3,
+      "tEnd": 7.228,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3,
+      "tEnd": 3.027,
+      "waitedS": 0.027,
+      "frame": null,
+      "frameAfter": 865,
+      "type": "pause"
+    },
+    {
+      "t": 3.031,
+      "tEnd": 6.728,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 7.228,
+      "tEnd": 10.333,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 7.229,
+      "tEnd": 7.229,
+      "waitedS": 0,
+      "frame": 865,
+      "type": "resume"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "dc",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 23.868,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T20:16:58.640Z",
+  "subject": {
+    "adapter": "flycast (native emucap adapter)",
+    "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
+    "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+    "contentName": "current-rendering.runtime.elf",
+    "scene": "Rendering (rotating cube) reached from the main menu with two A presses at exact frames"
+  },
+  "start": {
+    "frame": null,
+    "state": "frozen"
+  },
+  "completeness": "partial",
+  "completenessNote": "The buttons and press length of the 2 \"segment-input\" commands were not logged (shown as notes); the tap commands do not log their press length. All times are acknowledgement times (the manifest does not log when each command was sent). \"frame\" is the frame the guest was frozen at after the previous command of the same process.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 0.724,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0.724,
+      "tEnd": 2.566,
+      "type": "note",
+      "what": "Primeira execução: o roteiro de entradas é tocado",
+      "whatEn": "First run: the input script is played",
+      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+    },
+    {
+      "t": 1.914,
+      "type": "note",
+      "what": "Comando de entrada do roteiro (os botões não foram registrados)",
+      "whatEn": "Script input command (the buttons were not logged)",
+      "whatEs": "Comando de entrada del guion (los botones no se registraron)"
+    },
+    {
+      "t": 2.559,
+      "frame": 1264,
+      "frameAfter": 1294,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 3.584,
+      "tEnd": 19.924,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 3.628,
+      "frame": null,
+      "type": "restart"
+    },
+    {
+      "t": 4.852,
+      "type": "note",
+      "what": "O emulador é aberto (início controlado, jogo congelado)",
+      "whatEn": "The emulator is launched (controlled start, game frozen)",
+      "whatEs": "Se abre el emulador (inicio controlado, juego congelado)"
+    },
+    {
+      "t": 4.881,
+      "type": "note",
+      "what": "Velocidade do emulador sem limite (só a do computador; o tempo do jogo não muda)",
+      "whatEn": "Emulator speed unlimited (host speed only; game time does not change)",
+      "whatEs": "Velocidad del emulador sin límite (solo la del ordenador; el tiempo del juego no cambia)"
+    },
+    {
+      "t": 15.977,
+      "frame": 0,
+      "frameAfter": 760,
+      "type": "step",
+      "frames": 760,
+      "buttons": []
+    },
+    {
+      "t": 17.302,
+      "frame": 760,
+      "frameAfter": 892,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 19.903,
+      "frame": 892,
+      "frameAfter": 1204,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 19.922,
+      "type": "note",
+      "what": "Velocidade do emulador volta ao normal",
+      "whatEn": "Emulator speed back to normal",
+      "whatEs": "La velocidad del emulador vuelve a la normal"
+    },
+    {
+      "t": 20.932,
+      "tEnd": 22.478,
+      "type": "note",
+      "what": "Segunda execução: o mesmo roteiro é repetido",
+      "whatEn": "Second run: the same script is replayed",
+      "whatEs": "Segunda ejecución: se repite el mismo guion"
+    },
+    {
+      "t": 20.932,
+      "type": "check",
+      "ok": true,
+      "what": "A imagem parada no ponto de partida é a mesma nas duas execuções",
+      "whatEn": "The still picture at the starting point is the same in both runs",
+      "whatEs": "La imagen quieta en el punto de partida es la misma en las dos ejecuciones"
+    },
+    {
+      "t": 20.932,
+      "tEnd": 22.478,
+      "type": "check",
+      "ok": true,
+      "what": "As imagens do trecho com entrada da segunda execução aparecem na primeira, na mesma ordem",
+      "whatEn": "The pictures of the second run input stretch appear in the first run, in the same order",
+      "whatEs": "Las imágenes del tramo con entrada de la segunda ejecución aparecen en la primera, en el mismo orden"
+    },
+    {
+      "t": 21.962,
+      "type": "note",
+      "what": "Comando de entrada do roteiro (os botões não foram registrados)",
+      "whatEn": "Script input command (the buttons were not logged)",
+      "whatEs": "Comando de entrada del guion (los botones no se registraron)"
+    },
+    {
+      "t": 22.476,
+      "frame": 1264,
+      "frameAfter": 1294,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 22.478,
+      "tEnd": 23.868,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 22.478,
+      "tEnd": 23.868,
+      "type": "check",
+      "ok": true,
+      "what": "A imagem final é a mesma nas duas execuções",
+      "whatEn": "The final picture is the same in both runs",
+      "whatEs": "La imagen final es la misma en las dos ejecuciones"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "switch",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.983,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T18:18:32.150Z",
+  "subject": {
+    "adapter": "patched Eden GDB stub (fork of v0.2.0-rc2 f0a4ac7359 + docs/cpu-tracing-pause-20261207/switch/run2/fork/eden-stub-all-halted.patch), driver docs/cpu-tracing-pause-20261207/switch/run2/driver",
+    "emulatorSha256": "a6faf607ee9a53dadd248d8f37d04cca39c1c3db571c6a4e0d94eca3c5166a85",
+    "elfSha256": "bb77707ff4c2075062cf56dd131f15c1493599203439d791b6b1429f12c36e50",
+    "contentName": "helengine_switch.nro",
+    "contentSha256": "b961aef9316b363f56c839be7eabcac8982f66eb434e4fd7a22025408f68e46e",
+    "scene": "HelenOfCodeSplash (startup splash fading in); no input injection exists in eden-cli, so no later scene is reachable"
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "partial",
+  "completenessNote": "The resume that starts the clip and the pause whose ACK ends it are described in the manifest notes but were not logged with times, so they are not listed. Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 3.5,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 0,
+      "tEnd": 10.983,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem se move antes e depois da pausa",
+      "whatEn": "In the recording, the picture moves before and after the pause",
+      "whatEs": "En la grabación, la imagen se mueve antes y después de la pausa"
+    },
+    {
+      "t": 3.499,
+      "tEnd": 3.5,
+      "waitedS": 0.001,
+      "frame": null,
+      "frameAfter": 5,
+      "type": "pause"
+    },
+    {
+      "t": 3.5,
+      "tEnd": 7.486,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.5,
+      "tEnd": 7.486,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.5,
+      "tEnd": 7.486,
+      "type": "check",
+      "ok": true,
+      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
+      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
+      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
+      "sha256": "4999933d85ad8356b9220a4df0cde8c306df5fae2a7e348d828e4e6f8b89a810"
+    },
+    {
+      "t": 3.5,
+      "tEnd": 7.486,
+      "type": "check",
+      "ok": true,
+      "what": "Todas as threads do jogo estão paradas no início e no fim da pausa",
+      "whatEn": "Every game thread is halted at the start and at the end of the pause",
+      "whatEs": "Todos los hilos del juego están detenidos al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.5,
+      "tEnd": 7.486,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação (vídeo com perdas), a imagem fica parada durante toda a pausa",
+      "whatEn": "In the recording (lossy video), the picture stays still for the whole pause",
+      "whatEs": "En la grabación (vídeo con pérdidas), la imagen queda quieta durante toda la pausa"
+    },
+    {
+      "t": 7.486,
+      "tEnd": 10.983,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 7.486,
+      "tEnd": 7.486,
+      "waitedS": 0,
+      "frame": 5,
+      "type": "resume"
+    },
+    {
+      "t": 10.983,
+      "type": "check",
+      "ok": true,
+      "what": "No fim do clipe o contador de quadros avançou depois da retomada",
+      "whatEn": "At the end of the clip the frame counter has moved on after the resume",
+      "whatEs": "Al final del clip el contador de cuadros avanzó después de la reanudación"
+    }
+  ]
+}

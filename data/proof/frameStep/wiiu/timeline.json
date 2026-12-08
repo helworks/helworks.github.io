@@ -1,0 +1,410 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "wiiu",
+  "feature": "frameStep",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.867,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T19:39:20.183Z",
+  "subject": {
+    "adapter": "cemu (emucap host, deterministic mode)",
+    "emulatorSha256": "13c21e71169b1a9b80c24aca5f6beb49a19b0116932c4f505d9f01645ce77b4e",
+    "discSha256": "c83ee3e677e2a48f1c786d7f9b682e93233a2bc920f161ed87cf9b88f5e40944",
+    "contentName": "helengine_wiiu.wuhb",
+    "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two A presses",
+    "displayMode": "Cemu main window (OpenGL, software llvmpipe) on a private Xvfb display with openbox decorations"
+  },
+  "start": {
+    "frame": 520,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "The state observations taken just before and just after the recorded window are outside the clip; the checks built on them are shown over the whole clip.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 1.193,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 10.867,
+      "type": "check",
+      "ok": true,
+      "what": "O jogo não avançou nada além dos steps pedidos",
+      "whatEn": "The game did not advance beyond the steps asked for",
+      "whatEs": "El juego no avanzó nada más allá de los pasos pedidos"
+    },
+    {
+      "t": 0,
+      "tEnd": 10.867,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros avançou no total exatamente a soma dos steps",
+      "whatEn": "The frame counter advanced in total exactly the sum of the steps",
+      "whatEs": "El contador de cuadros avanzó en total exactamente la suma de los pasos"
+    },
+    {
+      "t": 0,
+      "tEnd": 10.867,
+      "type": "check",
+      "ok": true,
+      "what": "A memória do console mudou do início ao fim (os steps executaram o jogo)",
+      "whatEn": "The console memory changed from start to end (the steps ran the game)",
+      "whatEs": "La memoria de la consola cambió del inicio al final (los pasos ejecutaron el juego)"
+    },
+    {
+      "t": 0,
+      "tEnd": 10.867,
+      "type": "check",
+      "ok": true,
+      "what": "Os registradores da CPU mudaram do início ao fim (os steps executaram o jogo)",
+      "whatEn": "The CPU registers changed from start to end (the steps ran the game)",
+      "whatEs": "Los registros de la CPU cambiaron del inicio al final (los pasos ejecutaron el juego)"
+    },
+    {
+      "t": 1.193,
+      "tEnd": 1.338,
+      "waitedS": 0.145,
+      "frame": 520,
+      "frameAfter": 521,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.193,
+      "tEnd": 9.679,
+      "type": "check",
+      "ok": true,
+      "what": "Cada step avançou exatamente o número de quadros pedido",
+      "whatEn": "Every step advanced exactly the number of frames asked for",
+      "whatEs": "Cada paso avanzó exactamente el número de cuadros pedido"
+    },
+    {
+      "t": 1.193,
+      "tEnd": 9.679,
+      "type": "check",
+      "ok": true,
+      "what": "Entre um step e outro o contador de quadros fica parado",
+      "whatEn": "Between steps the frame counter stays still",
+      "whatEs": "Entre un paso y otro el contador de cuadros queda quieto"
+    },
+    {
+      "t": 1.193,
+      "tEnd": 9.679,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem não muda entre um step e outro",
+      "whatEn": "In the recording, the picture does not change between steps",
+      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
+    },
+    {
+      "t": 1.338,
+      "tEnd": 1.703,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1.338,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 1.703,
+      "tEnd": 1.825,
+      "waitedS": 0.122,
+      "frame": 521,
+      "frameAfter": 522,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.825,
+      "tEnd": 2.214,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1.825,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 2.214,
+      "tEnd": 2.344,
+      "waitedS": 0.13,
+      "frame": 522,
+      "frameAfter": 523,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.344,
+      "tEnd": 2.703,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.344,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 2.703,
+      "tEnd": 2.825,
+      "waitedS": 0.122,
+      "frame": 523,
+      "frameAfter": 524,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.825,
+      "tEnd": 3.247,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.825,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 3.247,
+      "tEnd": 3.356,
+      "waitedS": 0.109,
+      "frame": 524,
+      "frameAfter": 525,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.356,
+      "tEnd": 3.699,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.356,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 3.699,
+      "tEnd": 3.8,
+      "waitedS": 0.101,
+      "frame": 525,
+      "frameAfter": 526,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.8,
+      "tEnd": 4.233,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.8,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 4.233,
+      "tEnd": 4.352,
+      "waitedS": 0.119,
+      "frame": 526,
+      "frameAfter": 527,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.352,
+      "tEnd": 4.699,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 4.352,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 4.699,
+      "tEnd": 4.789,
+      "waitedS": 0.09,
+      "frame": 527,
+      "frameAfter": 528,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.789,
+      "tEnd": 5.205,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 4.789,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 5.205,
+      "tEnd": 5.31,
+      "waitedS": 0.105,
+      "frame": 528,
+      "frameAfter": 529,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.31,
+      "tEnd": 5.728,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.31,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 5.728,
+      "tEnd": 5.812,
+      "waitedS": 0.084,
+      "frame": 529,
+      "frameAfter": 530,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.812,
+      "tEnd": 6.227,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.812,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 6.227,
+      "tEnd": 6.295,
+      "waitedS": 0.068,
+      "frame": 530,
+      "frameAfter": 531,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 6.295,
+      "tEnd": 6.707,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 6.295,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 6.707,
+      "tEnd": 6.784,
+      "waitedS": 0.077,
+      "frame": 531,
+      "frameAfter": 532,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 6.784,
+      "tEnd": 7.702,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 6.784,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    },
+    {
+      "t": 7.702,
+      "tEnd": 9.679,
+      "waitedS": 1.977,
+      "frame": 532,
+      "frameAfter": 562,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 9.679,
+      "tEnd": 10.867,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 9.679,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem mudou com este step",
+      "whatEn": "In the recording, the picture changed with this step",
+      "whatEs": "En la grabación, la imagen cambió con este paso"
+    }
+  ]
+}

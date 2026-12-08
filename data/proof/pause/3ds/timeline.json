@@ -1,0 +1,98 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "3ds",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.15,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T18:01:03.950Z",
+  "subject": {
+    "adapter": "azahar (emucap-azahar-host, frame-stream build; azahar_libretro core unchanged)",
+    "emulatorSha256": "fd9acb9769f0b22f24434aeff57c32bbae2b7b28a555837548242d66d6a242f6",
+    "discSha256": "190aacd907d8de3bfa12f2ee908838e6bfab68746c33d8709523d8c50c8a24a2",
+    "contentName": "helengine_3ds.3dsx",
+    "scene": "Main menu with the animated helengine cat logo (top screen; bottom screen: menu list). Cube Test was not used: on 3DS it renders a solid magenta top screen over a black bottom screen (a real rendering problem of this Demo Disc build under Azahar's software renderer, also seen in the qualification)."
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "full",
+  "completenessNote": "Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 3.096,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 2.996,
+      "tEnd": 3.096,
+      "waitedS": 0.1,
+      "frame": null,
+      "frameAfter": 510,
+      "type": "pause"
+    },
+    {
+      "t": 3.096,
+      "tEnd": 7.136,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.096,
+      "tEnd": 7.134,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
+      "whatEn": "In the recording, the picture stays identical for the whole pause",
+      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+    },
+    {
+      "t": 3.096,
+      "tEnd": 7.134,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
+      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
+      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+    },
+    {
+      "t": 3.104,
+      "tEnd": 7.131,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.104,
+      "tEnd": 7.131,
+      "type": "check",
+      "ok": true,
+      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
+      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
+      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
+      "sha256": "544ed05de29be9e6c4c127a7086823a37e430fe11b48ba1c9ff9f7770be4b747"
+    },
+    {
+      "t": 7.134,
+      "tEnd": 7.136,
+      "waitedS": 0.002,
+      "frame": 510,
+      "type": "resume"
+    },
+    {
+      "t": 7.136,
+      "tEnd": 10.133,
+      "type": "state",
+      "state": "running"
+    }
+  ]
+}

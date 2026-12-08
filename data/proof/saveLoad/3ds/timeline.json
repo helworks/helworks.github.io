@@ -1,0 +1,189 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "3ds",
+  "feature": "saveLoad",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 19.577,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T20:58:29.512Z",
+  "subject": {
+    "adapter": "azahar (emucap-azahar-host, rebuilt with the VRAM-after-load fix and the frame stream; libretro core unchanged)",
+    "emulatorSha256": "4a007db96b74bec7a0d4ce3e14c6e06052602529febc12b9a58aced5167e962b",
+    "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+    "discSha256": "190aacd907d8de3bfa12f2ee908838e6bfab68746c33d8709523d8c50c8a24a2",
+    "contentName": "helengine_3ds.3dsx (Demo Disc, games/3ds)",
+    "scene": "Main menu with the animated helengine cat logo (top screen; bottom screen: menu list)."
+  },
+  "start": {
+    "frame": 622,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "Command times are acknowledgement times (the manifest does not log when each was sent); the step starts at the manifest's matching \"stepping\" segment. \"frame\" is the frame the guest was frozen at after the previous command.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 2.927,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 19.577,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem nunca muda enquanto o jogo está congelado",
+      "whatEn": "In the recording, the picture never changes while the game is frozen",
+      "whatEs": "En la grabación, la imagen nunca cambia mientras el juego está congelado"
+    },
+    {
+      "t": 2.927,
+      "tEnd": 3.931,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.927,
+      "frame": null,
+      "frameAfter": 622,
+      "type": "save"
+    },
+    {
+      "t": 2.927,
+      "type": "check",
+      "ok": true,
+      "what": "O save_state terminou e o jogo continua congelado no mesmo quadro",
+      "whatEn": "save_state completed and the game is still frozen at the same frame",
+      "whatEs": "save_state terminó y el juego sigue congelado en el mismo cuadro"
+    },
+    {
+      "t": 3.931,
+      "tEnd": 9.666,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 3.933,
+      "frame": 622,
+      "frameAfter": 622,
+      "type": "resume"
+    },
+    {
+      "t": 9.666,
+      "tEnd": 12.135,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 9.666,
+      "frame": null,
+      "frameAfter": 668,
+      "type": "pause"
+    },
+    {
+      "t": 9.666,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do save o jogo rodou e avançou",
+      "whatEn": "After the save the game ran and moved on",
+      "whatEs": "Después del save el juego corrió y avanzó"
+    },
+    {
+      "t": 12.135,
+      "tEnd": 12.837,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 12.135,
+      "frame": 668,
+      "frameAfter": 622,
+      "type": "load"
+    },
+    {
+      "t": 12.135,
+      "type": "check",
+      "ok": true,
+      "what": "O load_state voltou o jogo ao quadro salvo",
+      "whatEn": "load_state took the game back to the saved frame",
+      "whatEs": "load_state devolvió el juego al cuadro guardado"
+    },
+    {
+      "t": 12.837,
+      "tEnd": 12.997,
+      "waitedS": 0.16,
+      "frame": 622,
+      "frameAfter": 623,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 12.997,
+      "tEnd": 14.499,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 12.997,
+      "type": "check",
+      "ok": true,
+      "what": "O step depois do load avançou exatamente 1 quadro",
+      "whatEn": "The step after the load advanced exactly 1 frame",
+      "whatEs": "El paso después del load avanzó exactamente 1 cuadro"
+    },
+    {
+      "t": 12.997,
+      "type": "check",
+      "ok": true,
+      "what": "O primeiro quadro mostrado depois do load é idêntico, pixel a pixel, ao mesmo quadro da primeira vez",
+      "whatEn": "The first frame shown after the load is pixel-identical to the same frame the first time",
+      "whatEs": "El primer cuadro mostrado después del load es idéntico, píxel a píxel, al mismo cuadro de la primera vez"
+    },
+    {
+      "t": 14.499,
+      "tEnd": 18.374,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 14.502,
+      "frame": 623,
+      "frameAfter": 623,
+      "type": "resume"
+    },
+    {
+      "t": 14.502,
+      "tEnd": 18.374,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do load, os quadros com o mesmo número são idênticos pixel a pixel aos da primeira vez",
+      "whatEn": "After the load, frames with the same number are pixel-identical to the first time",
+      "whatEs": "Después del load, los cuadros con el mismo número son idénticos píxel a píxel a los de la primera vez"
+    },
+    {
+      "t": 18.374,
+      "tEnd": 19.577,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 18.374,
+      "frame": null,
+      "frameAfter": 669,
+      "type": "pause"
+    },
+    {
+      "t": 18.374,
+      "type": "check",
+      "ok": true,
+      "what": "Depois de rodar de novo, a pausa congelou o jogo",
+      "whatEn": "After running again, the pause froze the game",
+      "whatEs": "Después de correr de nuevo, la pausa congeló el juego"
+    }
+  ]
+}

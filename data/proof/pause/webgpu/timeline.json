@@ -1,0 +1,148 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "webgpu",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T18:12:48.043Z",
+  "subject": {
+    "adapter": "Chrome DevTools Protocol Debugger domain (docs/cpu-tracing-pause-20261207/webgpu/driver/hwpause_webgpu.py)",
+    "browser": "Chrome/158.0.8127.108",
+    "browserSha256": "b0e30c8a3b531dee8f5688da8dac56c8d3beef311d45ad4f304830f47dfc6ce7",
+    "browserArgs": [
+      "--enable-unsafe-webgpu",
+      "--remote-debugging-port=9261",
+      "--user-data-dir=C:\\temp\\helworks-proof-win\\webgpu\\run2\\chrome-profile",
+      "--no-first-run",
+      "--no-default-browser-check",
+      "--disable-extensions",
+      "--mute-audio",
+      "--disable-backgrounding-occluded-windows",
+      "--disable-renderer-backgrounding",
+      "--disable-background-timer-throttling",
+      "--window-position=80,80",
+      "--window-size=1100,700",
+      "--app=http://127.0.0.1:8261/"
+    ],
+    "contentName": "builds/helengine-webgpu/renderer-parity/player (Demo Disc WebGPU export)",
+    "contentSha256": {
+      "index.html": "57935ce36f28ce694e9a9357b1763cae45455eb238234bdf3bf3d46ea021da61",
+      "bootstrap.js": "b0fa45d2d400a5084f969ac0e6e7b7cfb4a36e680b09d626673e722acc8827d5",
+      "audio.js": "af68a6e96259c1b75c21cc55ce0f2b830102b524a7277d7086d8d83e009c00c0",
+      "helengine_webgpu.js": "e413e4c4a53dd0201be88b48ac120acdea8500dd5f0d30f6d1782cb7c6acbdb3",
+      "helengine_webgpu.wasm": "ef857af4a993b22ff080a89e50473a17dfd466777e685f8b456a99cec8d3bc23",
+      "helengine_webgpu.data": "24d221d89ca4b48d8348911904d8a455849f08f81202b93a01b8687200004016"
+    },
+    "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with Enter, Enter (CDP key events)"
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "full",
+  "completenessNote": "freezeCheck.frameCounterAdvancedAfterResume is not listed: the manifest does not say when that counter was read. Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 2.997,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 0,
+      "tEnd": 10,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem se move antes e depois da pausa",
+      "whatEn": "In the recording, the picture moves before and after the pause",
+      "whatEs": "En la grabación, la imagen se mueve antes y después de la pausa"
+    },
+    {
+      "t": 2.932,
+      "tEnd": 2.997,
+      "waitedS": 0.065,
+      "frame": null,
+      "frameAfter": 3106,
+      "type": "pause"
+    },
+    {
+      "t": 2.997,
+      "tEnd": 7.008,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 2.997,
+      "tEnd": 6.773,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 2.997,
+      "tEnd": 6.773,
+      "type": "check",
+      "ok": true,
+      "what": "A memória WebAssembly do jogo é idêntica no início e no fim da pausa",
+      "whatEn": "The game WebAssembly memory is identical at the start and at the end of the pause",
+      "whatEs": "La memoria WebAssembly del juego es idéntica al inicio y al final de la pausa",
+      "sha256": "2bf6e31116f5cf2300348a3877e30f00219c6a07407cbdfd0e8fe2e129e55510"
+    },
+    {
+      "t": 2.997,
+      "tEnd": 6.773,
+      "type": "check",
+      "ok": true,
+      "what": "As posições dos objetos da cena são as mesmas no início e no fim da pausa",
+      "whatEn": "The scene object positions are the same at the start and at the end of the pause",
+      "whatEs": "Las posiciones de los objetos de la escena son las mismas al inicio y al final de la pausa"
+    },
+    {
+      "t": 2.997,
+      "tEnd": 6.773,
+      "type": "check",
+      "ok": true,
+      "what": "O código do jogo está parado no mesmo ponto no início e no fim da pausa",
+      "whatEn": "The game code is stopped at the same point at the start and at the end of the pause",
+      "whatEs": "El código del juego está detenido en el mismo punto al inicio y al final de la pausa"
+    },
+    {
+      "t": 2.997,
+      "tEnd": 6.773,
+      "type": "check",
+      "ok": true,
+      "what": "Todas as partes da página (página e workers) estão pausadas",
+      "whatEn": "Every part of the page (page and workers) is paused",
+      "whatEs": "Todas las partes de la página (página y workers) están en pausa"
+    },
+    {
+      "t": 2.997,
+      "tEnd": 6.932,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação (vídeo com perdas), a imagem fica parada durante toda a pausa",
+      "whatEn": "In the recording (lossy video), the picture stays still for the whole pause",
+      "whatEs": "En la grabación (vídeo con pérdidas), la imagen queda quieta durante toda la pausa"
+    },
+    {
+      "t": 6.932,
+      "tEnd": 7.008,
+      "waitedS": 0.076,
+      "frame": 3106,
+      "type": "resume"
+    },
+    {
+      "t": 7.008,
+      "tEnd": 10,
+      "type": "state",
+      "state": "running"
+    }
+  ]
+}

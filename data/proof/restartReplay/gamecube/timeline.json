@@ -1,0 +1,274 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "gamecube",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 27.567,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T21:16:06.683Z",
+  "subject": {
+    "adapter": "dolphin (emucap, single-core controlled start)",
+    "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
+    "discSha256": "d1b01aaf5ab82a05eedec4449f94b9fec40c13a2980183c8963b66281b320324",
+    "scene": "boot and main menu (cursor moved down three times)"
+  },
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "partial",
+  "completenessNote": "The launch of the second emulator process has no logged time (only its launchId); it is inside the manifest's \"restart\" segment. Script item times are acknowledgement times (the manifest does not log when each item was sent); the restart is placed at the logged stop time of the first emulator process.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 12.37,
+      "type": "note",
+      "what": "Primeira execução: o roteiro de entradas é tocado",
+      "whatEn": "First run: the input script is played",
+      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+    },
+    {
+      "t": 0.884,
+      "frame": null,
+      "frameAfter": 51,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 2.231,
+      "frame": null,
+      "frameAfter": 101,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 3.62,
+      "frame": null,
+      "frameAfter": 151,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 5.029,
+      "frame": null,
+      "frameAfter": 201,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 6.421,
+      "frame": null,
+      "frameAfter": 251,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 7.821,
+      "frame": null,
+      "frameAfter": 301,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 8.613,
+      "frame": null,
+      "frameAfter": 324,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 9.406,
+      "frame": null,
+      "frameAfter": 347,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 10.21,
+      "frame": null,
+      "frameAfter": 370,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 11.123,
+      "frame": null,
+      "frameAfter": 400,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 12.37,
+      "tEnd": 14.228,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 12.37,
+      "frame": null,
+      "type": "restart"
+    },
+    {
+      "t": 14.228,
+      "tEnd": 27.29,
+      "type": "note",
+      "what": "Segunda execução: o mesmo roteiro é repetido",
+      "whatEn": "Second run: the same script is replayed",
+      "whatEs": "Segunda ejecución: se repite el mismo guion"
+    },
+    {
+      "t": 14.228,
+      "tEnd": 27.29,
+      "type": "check",
+      "ok": true,
+      "what": "As imagens mostradas com o jogo congelado depois de cada passo são as mesmas, na mesma ordem, nas duas execuções",
+      "whatEn": "The pictures shown with the game frozen after each item are the same, in the same order, in both runs",
+      "whatEs": "Las imágenes mostradas con el juego congelado después de cada paso son las mismas, en el mismo orden, en las dos ejecuciones"
+    },
+    {
+      "t": 14.228,
+      "tEnd": 27.29,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros depois de cada passo do roteiro é o mesmo nas duas execuções",
+      "whatEn": "The frame counter after each script item is the same in both runs",
+      "whatEs": "El contador de cuadros después de cada paso del guion es el mismo en las dos ejecuciones"
+    },
+    {
+      "t": 14.228,
+      "tEnd": 27.29,
+      "type": "check",
+      "ok": true,
+      "what": "A janela do emulador novo ocupa o mesmo lugar da anterior",
+      "whatEn": "The new emulator window has the same place and size as the previous one",
+      "whatEs": "La ventana del emulador nuevo ocupa el mismo lugar que la anterior"
+    },
+    {
+      "t": 15.132,
+      "frame": null,
+      "frameAfter": 51,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 16.499,
+      "frame": null,
+      "frameAfter": 101,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 17.944,
+      "frame": null,
+      "frameAfter": 151,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 19.4,
+      "frame": null,
+      "frameAfter": 201,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 20.897,
+      "frame": null,
+      "frameAfter": 251,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 22.398,
+      "frame": null,
+      "frameAfter": 301,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 23.256,
+      "frame": null,
+      "frameAfter": 324,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 24.129,
+      "frame": null,
+      "frameAfter": 347,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 25.036,
+      "frame": null,
+      "frameAfter": 370,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 3
+    },
+    {
+      "t": 26.021,
+      "frame": null,
+      "frameAfter": 400,
+      "type": "step",
+      "frames": 30,
+      "buttons": []
+    },
+    {
+      "t": 27.29,
+      "type": "note",
+      "what": "O emulador é fechado",
+      "whatEn": "The emulator is closed",
+      "whatEs": "Se cierra el emulador"
+    },
+    {
+      "t": 27.29,
+      "type": "check",
+      "ok": true,
+      "what": "A imagem final é a mesma nas duas execuções",
+      "whatEn": "The final picture is the same in both runs",
+      "whatEs": "La imagen final es la misma en las dos ejecuciones"
+    }
+  ]
+}

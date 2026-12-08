@@ -1,0 +1,1147 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "psvita",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 28.567,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-08T15:51:08.453Z",
+  "subject": {
+    "adapter": "vita3k (emucap host, managed deterministic mode)",
+    "emulatorSha256": "66918d65c184a40eda9039a2a96bcda7883eb62946336495edae905862211da0",
+    "discSha256": "f5d90ef520f477e1afa3d601d451852c72e573461ff253e8f82ea493858517e4",
+    "contentName": "current-rendering.vpk",
+    "scene": "Demo Disc main menu; the input sequence presses Down twice (frames 5-8 and 30-33), moving the highlight from Rendering to Games",
+    "renderer": "Vulkan (software, lavapipe) for this recording; the qualification checks ran with Vita3K's OpenGL renderer (software, llvmpipe)",
+    "displayMode": "Vita3K SDL window (Vulkan renderer, software lavapipe) on a private Xvfb display with openbox decorations; the qualification used the OpenGL renderer (llvmpipe)"
+  },
+  "start": {
+    "frame": 332,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "Step times are acknowledgement times (the manifest does not log when each step was sent); each step is 1 frame with the buttons held during it.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 1,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 1,
+      "tEnd": 5.911,
+      "type": "note",
+      "what": "Primeira execução: o roteiro de entradas é tocado",
+      "whatEn": "First run: the input script is played",
+      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+    },
+    {
+      "t": 1,
+      "tEnd": 5.911,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem muda enquanto o roteiro é gravado",
+      "whatEn": "In the recording, the picture changes while the script is recorded",
+      "whatEs": "En la grabación, la imagen cambia mientras se graba el guion"
+    },
+    {
+      "t": 1.041,
+      "frame": 332,
+      "frameAfter": 333,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.122,
+      "frame": 333,
+      "frameAfter": 334,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.203,
+      "frame": 334,
+      "frameAfter": 335,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.283,
+      "frame": 335,
+      "frameAfter": 336,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.364,
+      "frame": 336,
+      "frameAfter": 337,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.448,
+      "frame": 337,
+      "frameAfter": 338,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 1.527,
+      "frame": 338,
+      "frameAfter": 339,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 1.607,
+      "frame": 339,
+      "frameAfter": 340,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 1.687,
+      "frame": 340,
+      "frameAfter": 341,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 1.775,
+      "frame": 341,
+      "frameAfter": 342,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.857,
+      "frame": 342,
+      "frameAfter": 343,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.942,
+      "frame": 343,
+      "frameAfter": 344,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.023,
+      "frame": 344,
+      "frameAfter": 345,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.109,
+      "frame": 345,
+      "frameAfter": 346,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.191,
+      "frame": 346,
+      "frameAfter": 347,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.271,
+      "frame": 347,
+      "frameAfter": 348,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.352,
+      "frame": 348,
+      "frameAfter": 349,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.43,
+      "frame": 349,
+      "frameAfter": 350,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.509,
+      "frame": 350,
+      "frameAfter": 351,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.587,
+      "frame": 351,
+      "frameAfter": 352,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.669,
+      "frame": 352,
+      "frameAfter": 353,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.757,
+      "frame": 353,
+      "frameAfter": 354,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.843,
+      "frame": 354,
+      "frameAfter": 355,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.926,
+      "frame": 355,
+      "frameAfter": 356,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.007,
+      "frame": 356,
+      "frameAfter": 357,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.086,
+      "frame": 357,
+      "frameAfter": 358,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.167,
+      "frame": 358,
+      "frameAfter": 359,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.252,
+      "frame": 359,
+      "frameAfter": 360,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.334,
+      "frame": 360,
+      "frameAfter": 361,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.42,
+      "frame": 361,
+      "frameAfter": 362,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.506,
+      "frame": 362,
+      "frameAfter": 363,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 3.587,
+      "frame": 363,
+      "frameAfter": 364,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 3.666,
+      "frame": 364,
+      "frameAfter": 365,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 3.748,
+      "frame": 365,
+      "frameAfter": 366,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 3.834,
+      "frame": 366,
+      "frameAfter": 367,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.914,
+      "frame": 367,
+      "frameAfter": 368,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.995,
+      "frame": 368,
+      "frameAfter": 369,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.076,
+      "frame": 369,
+      "frameAfter": 370,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.157,
+      "frame": 370,
+      "frameAfter": 371,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.242,
+      "frame": 371,
+      "frameAfter": 372,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.327,
+      "frame": 372,
+      "frameAfter": 373,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.406,
+      "frame": 373,
+      "frameAfter": 374,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.485,
+      "frame": 374,
+      "frameAfter": 375,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.566,
+      "frame": 375,
+      "frameAfter": 376,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.649,
+      "frame": 376,
+      "frameAfter": 377,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.732,
+      "frame": 377,
+      "frameAfter": 378,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.813,
+      "frame": 378,
+      "frameAfter": 379,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.894,
+      "frame": 379,
+      "frameAfter": 380,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.975,
+      "frame": 380,
+      "frameAfter": 381,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.057,
+      "frame": 381,
+      "frameAfter": 382,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.139,
+      "frame": 382,
+      "frameAfter": 383,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.217,
+      "frame": 383,
+      "frameAfter": 384,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.299,
+      "frame": 384,
+      "frameAfter": 385,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.379,
+      "frame": 385,
+      "frameAfter": 386,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.46,
+      "frame": 386,
+      "frameAfter": 387,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.544,
+      "frame": 387,
+      "frameAfter": 388,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.624,
+      "frame": 388,
+      "frameAfter": 389,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.702,
+      "frame": 389,
+      "frameAfter": 390,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.78,
+      "frame": 390,
+      "frameAfter": 391,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.861,
+      "frame": 391,
+      "frameAfter": 392,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 5.911,
+      "tEnd": 8.194,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 5.911,
+      "tEnd": 8.194,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois da gravação do roteiro",
+      "whatEn": "In the recording, the picture stays still after the script is recorded",
+      "whatEs": "En la grabación, la imagen queda quieta después de grabar el guion"
+    },
+    {
+      "t": 6.678,
+      "type": "check",
+      "ok": true,
+      "what": "O roteiro gravado mudou o estado do jogo (memória, registradores e quadro)",
+      "whatEn": "The recorded script changed the game state (memory, registers and frame)",
+      "whatEs": "El guion grabado cambió el estado del juego (memoria, registros y cuadro)"
+    },
+    {
+      "t": 8.194,
+      "tEnd": 18.467,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 8.194,
+      "tEnd": 18.467,
+      "waitedS": 10.273,
+      "frame": 392,
+      "frameAfter": 332,
+      "type": "load",
+      "sha256": "6d7b95c065259595c0b76d18005b0d93655433b9baebbe3a5ad2a2de15f2a546",
+      "restoredBy": "restart"
+    },
+    {
+      "t": 18.467,
+      "tEnd": 20.798,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 18.467,
+      "tEnd": 20.798,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do reinício a imagem é a mesma do ponto de partida",
+      "whatEn": "After the restart the picture is the same as at the starting point",
+      "whatEs": "Después del reinicio la imagen es la misma del punto de partida"
+    },
+    {
+      "t": 19.283,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do reinício o estado do jogo é idêntico ao do ponto de partida (memória, registradores e quadro)",
+      "whatEn": "After the restart the game state is identical to the starting point (memory, registers and frame)",
+      "whatEs": "Después del reinicio el estado del juego es idéntico al del punto de partida (memoria, registros y cuadro)"
+    },
+    {
+      "t": 20.798,
+      "tEnd": 25.696,
+      "type": "note",
+      "what": "Segunda execução: o mesmo roteiro é repetido",
+      "whatEn": "Second run: the same script is replayed",
+      "whatEs": "Segunda ejecución: se repite el mismo guion"
+    },
+    {
+      "t": 20.833,
+      "frame": 332,
+      "frameAfter": 333,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 20.913,
+      "frame": 333,
+      "frameAfter": 334,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 20.994,
+      "frame": 334,
+      "frameAfter": 335,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.075,
+      "frame": 335,
+      "frameAfter": 336,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.156,
+      "frame": 336,
+      "frameAfter": 337,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.241,
+      "frame": 337,
+      "frameAfter": 338,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 21.324,
+      "frame": 338,
+      "frameAfter": 339,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 21.403,
+      "frame": 339,
+      "frameAfter": 340,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 21.483,
+      "frame": 340,
+      "frameAfter": 341,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 21.567,
+      "frame": 341,
+      "frameAfter": 342,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.651,
+      "frame": 342,
+      "frameAfter": 343,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.737,
+      "frame": 343,
+      "frameAfter": 344,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.82,
+      "frame": 344,
+      "frameAfter": 345,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.901,
+      "frame": 345,
+      "frameAfter": 346,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 21.983,
+      "frame": 346,
+      "frameAfter": 347,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.065,
+      "frame": 347,
+      "frameAfter": 348,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.146,
+      "frame": 348,
+      "frameAfter": 349,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.223,
+      "frame": 349,
+      "frameAfter": 350,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.305,
+      "frame": 350,
+      "frameAfter": 351,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.385,
+      "frame": 351,
+      "frameAfter": 352,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.466,
+      "frame": 352,
+      "frameAfter": 353,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.547,
+      "frame": 353,
+      "frameAfter": 354,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.626,
+      "frame": 354,
+      "frameAfter": 355,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.705,
+      "frame": 355,
+      "frameAfter": 356,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.784,
+      "frame": 356,
+      "frameAfter": 357,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.867,
+      "frame": 357,
+      "frameAfter": 358,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 22.953,
+      "frame": 358,
+      "frameAfter": 359,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.031,
+      "frame": 359,
+      "frameAfter": 360,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.11,
+      "frame": 360,
+      "frameAfter": 361,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.188,
+      "frame": 361,
+      "frameAfter": 362,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.273,
+      "frame": 362,
+      "frameAfter": 363,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 23.352,
+      "frame": 363,
+      "frameAfter": 364,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 23.43,
+      "frame": 364,
+      "frameAfter": 365,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 23.511,
+      "frame": 365,
+      "frameAfter": 366,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 23.596,
+      "frame": 366,
+      "frameAfter": 367,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.676,
+      "frame": 367,
+      "frameAfter": 368,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.756,
+      "frame": 368,
+      "frameAfter": 369,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.835,
+      "frame": 369,
+      "frameAfter": 370,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.918,
+      "frame": 370,
+      "frameAfter": 371,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.999,
+      "frame": 371,
+      "frameAfter": 372,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.078,
+      "frame": 372,
+      "frameAfter": 373,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.158,
+      "frame": 373,
+      "frameAfter": 374,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.242,
+      "frame": 374,
+      "frameAfter": 375,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.323,
+      "frame": 375,
+      "frameAfter": 376,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.405,
+      "frame": 376,
+      "frameAfter": 377,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.486,
+      "frame": 377,
+      "frameAfter": 378,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.568,
+      "frame": 378,
+      "frameAfter": 379,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.649,
+      "frame": 379,
+      "frameAfter": 380,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.73,
+      "frame": 380,
+      "frameAfter": 381,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.811,
+      "frame": 381,
+      "frameAfter": 382,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.896,
+      "frame": 382,
+      "frameAfter": 383,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 24.98,
+      "frame": 383,
+      "frameAfter": 384,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.062,
+      "frame": 384,
+      "frameAfter": 385,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.144,
+      "frame": 385,
+      "frameAfter": 386,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.229,
+      "frame": 386,
+      "frameAfter": 387,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.312,
+      "frame": 387,
+      "frameAfter": 388,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.394,
+      "frame": 388,
+      "frameAfter": 389,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.475,
+      "frame": 389,
+      "frameAfter": 390,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.561,
+      "frame": 390,
+      "frameAfter": 391,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.646,
+      "frame": 391,
+      "frameAfter": 392,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.696,
+      "tEnd": 28.564,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 25.696,
+      "tEnd": 28.564,
+      "type": "check",
+      "ok": true,
+      "what": "Depois da repetição a imagem é a mesma do fim da gravação",
+      "whatEn": "After the replay the picture is the same as at the end of the recording",
+      "whatEs": "Después de la repetición la imagen es la misma del final de la grabación"
+    },
+    {
+      "t": 25.696,
+      "tEnd": 28.564,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois da repetição",
+      "whatEn": "In the recording, the picture stays still after the replay",
+      "whatEs": "En la grabación, la imagen queda quieta después de la repetición"
+    },
+    {
+      "t": 26.462,
+      "type": "check",
+      "ok": true,
+      "what": "Depois da repetição o estado do jogo é idêntico ao do fim da gravação (memória, registradores e quadro)",
+      "whatEn": "After the replay the game state is identical to the end of the recording (memory, registers and frame)",
+      "whatEs": "Después de la repetición el estado del juego es idéntico al del final de la grabación (memoria, registros y cuadro)"
+    }
+  ]
+}

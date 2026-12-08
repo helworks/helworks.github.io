@@ -1,0 +1,107 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "ps1",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.117,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T16:15:17.400Z",
+  "subject": {
+    "adapter": "mednafen (emucap fork)",
+    "emulatorSha256": "ce15c7720c22461afbda90c8a7c79eee4cef9e25860b5b574309c59fc7ae2c32",
+    "discSha256": "4ba2b4f42332cd89d7d5064991aa3e20d33377aade8372a49ab8ec40bd6d62a3",
+    "contentName": "current-rendering/helengine_ps1.cue (discSha256 is the .bin track; .cue sha256 7a2d9f1cf2e916b4dfef49e604a5fceb4df44f49f8f255b20834715148146add)",
+    "scene": "rotating cube scene, after two Cross presses as in the qualification"
+  },
+  "start": {
+    "frame": null,
+    "state": "running"
+  },
+  "completeness": "full",
+  "completenessNote": "Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 3.011,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 2.995,
+      "tEnd": 3.011,
+      "waitedS": 0.016,
+      "frame": null,
+      "frameAfter": 1722,
+      "type": "pause"
+    },
+    {
+      "t": 3.011,
+      "tEnd": 7.112,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 3.011,
+      "tEnd": 7.109,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
+      "whatEn": "In the recording, the picture stays identical for the whole pause",
+      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+    },
+    {
+      "t": 3.011,
+      "tEnd": 7.109,
+      "type": "check",
+      "ok": false,
+      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
+      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
+      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+    },
+    {
+      "t": 3.039,
+      "tEnd": 7.103,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
+      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
+      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+    },
+    {
+      "t": 3.039,
+      "tEnd": 7.103,
+      "type": "check",
+      "ok": true,
+      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
+      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
+      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
+      "sha256": "ac202d358d15c24d9bd7c88fdae8afd4b3c21bf17435bbb2ce8db2b74e8d1403"
+    },
+    {
+      "t": 3.039,
+      "tEnd": 7.103,
+      "type": "check",
+      "ok": true,
+      "what": "A memória do console é idêntica no início e no fim da pausa",
+      "whatEn": "The console memory is identical at the start and at the end of the pause",
+      "whatEs": "La memoria de la consola es idéntica al inicio y al final de la pausa"
+    },
+    {
+      "t": 7.109,
+      "tEnd": 7.112,
+      "waitedS": 0.003,
+      "frame": 1722,
+      "type": "resume"
+    },
+    {
+      "t": 7.112,
+      "tEnd": 10.1,
+      "type": "state",
+      "state": "running"
+    }
+  ]
+}

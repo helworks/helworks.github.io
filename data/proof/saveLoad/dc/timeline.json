@@ -1,0 +1,175 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "dc",
+  "feature": "saveLoad",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 11.178,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T20:07:36.859Z",
+  "subject": {
+    "adapter": "flycast (native emucap adapter)",
+    "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
+    "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
+    "contentName": "current-rendering.runtime.elf",
+    "scene": "Rendering (rotating cube) reached from the main menu with two A presses"
+  },
+  "start": {
+    "frame": 1331,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": "\"frame\" is the frame the guest was frozen at after the previous command. The register read after the load has no logged time; its check is shown at the load acknowledgement.",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 2.262,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 2.258,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada antes do save",
+      "whatEn": "In the recording, the picture stays still before the save",
+      "whatEs": "En la grabación, la imagen queda quieta antes del save"
+    },
+    {
+      "t": 0.63,
+      "tEnd": 0.733,
+      "waitedS": 0.103,
+      "frame": null,
+      "frameAfter": 1331,
+      "type": "save"
+    },
+    {
+      "t": 2.258,
+      "tEnd": 2.262,
+      "waitedS": 0.004,
+      "frame": 1331,
+      "frameAfter": 1331,
+      "type": "resume"
+    },
+    {
+      "t": 2.262,
+      "tEnd": 4.953,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 4.918,
+      "tEnd": 4.953,
+      "waitedS": 0.035,
+      "frame": null,
+      "frameAfter": 1481,
+      "type": "pause"
+    },
+    {
+      "t": 4.953,
+      "tEnd": 7.588,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 4.953,
+      "tEnd": 5.977,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
+      "whatEn": "In the recording, the picture stays still between the pause and the load",
+      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+    },
+    {
+      "t": 4.953,
+      "type": "check",
+      "ok": true,
+      "what": "Depois de rodar, a imagem é diferente da do momento salvo (o jogo andou)",
+      "whatEn": "After running, the picture differs from the saved moment (the game moved on)",
+      "whatEs": "Después de correr, la imagen es distinta de la del momento guardado (el juego avanzó)"
+    },
+    {
+      "t": 5.977,
+      "tEnd": 6.038,
+      "waitedS": 0.061,
+      "frame": 1481,
+      "frameAfter": 1481,
+      "type": "load"
+    },
+    {
+      "t": 6.038,
+      "tEnd": 7.572,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
+      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
+      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
+    },
+    {
+      "t": 6.038,
+      "type": "check",
+      "ok": false,
+      "what": "Logo depois do load a janela mostra a imagem do momento salvo",
+      "whatEn": "Right after the load the window shows the saved-moment picture",
+      "whatEs": "Justo después del load la ventana muestra la imagen del momento guardado"
+    },
+    {
+      "t": 6.038,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do load os registradores da CPU são iguais aos do momento salvo",
+      "whatEn": "After the load the CPU registers equal those of the saved moment",
+      "whatEs": "Después del load los registros de la CPU son iguales a los del momento guardado"
+    },
+    {
+      "t": 7.572,
+      "tEnd": 7.588,
+      "waitedS": 0.016,
+      "frame": 1481,
+      "frameAfter": 1481,
+      "type": "resume"
+    },
+    {
+      "t": 7.572,
+      "tEnd": 10.267,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do load o jogo repete as mesmas imagens que mostrou depois do save, na mesma ordem e a partir da mesma primeira imagem",
+      "whatEn": "After the load the game repeats the pictures it showed after the save, in the same order and from the same first picture",
+      "whatEs": "Después del load el juego repite las mismas imágenes que mostró después del save, en el mismo orden y desde la misma primera imagen"
+    },
+    {
+      "t": 7.588,
+      "tEnd": 10.267,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 10.256,
+      "tEnd": 10.267,
+      "waitedS": 0.011,
+      "frame": null,
+      "frameAfter": 1627,
+      "type": "pause"
+    },
+    {
+      "t": 10.267,
+      "tEnd": 11.178,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 10.267,
+      "tEnd": 11.178,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem fica parada depois da última pausa",
+      "whatEn": "In the recording, the picture stays still after the last pause",
+      "whatEs": "En la grabación, la imagen queda quieta después de la última pausa"
+    }
+  ]
+}

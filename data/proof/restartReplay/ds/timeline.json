@@ -1,0 +1,225 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "ds",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 29.417,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-07T21:03:44.568Z",
+  "subject": {
+    "adapter": "melonds (emucap-melonds-host, rebuilt with the rejected-load fix and the frame stream)",
+    "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
+    "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
+    "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
+    "contentName": "helengine_ds-nullguard.nds (the nullguard-patched Demo Disc from harness/continuation/ds-menu-fix)",
+    "scene": "Boot to the main menu, menu navigation (Down, Down, Up, Up), A into the Rendering submenu, A into Cube Test (a static grey square on DS)."
+  },
+  "start": {
+    "frame": null,
+    "state": "frozen"
+  },
+  "completeness": "partial",
+  "completenessNote": "The step calls of both runs (4 step items of the script per run; pacing: \"steps split into exact 2-frame steps with 0.02s between them; taps run as one call\") have no times in the manifest (eventsSource: \"every real emucap call in the recorded window (step, tap, reset) with its ack time; the status call after each ack gives the guest frame and state; all step calls are in capture.json\"), so they are not listed. Input and reset times are the acknowledgement times (the manifest does not log when each was sent).",
+  "source": "manifest.json",
+  "events": [
+    {
+      "t": 0,
+      "tEnd": 1.002,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0,
+      "tEnd": 29.417,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem nunca muda enquanto o jogo está congelado",
+      "whatEn": "In the recording, the picture never changes while the game is frozen",
+      "whatEs": "En la grabación, la imagen nunca cambia mientras el juego está congelado"
+    },
+    {
+      "t": 1.002,
+      "tEnd": 13.232,
+      "type": "note",
+      "what": "Primeira execução: o roteiro de entradas é tocado",
+      "whatEn": "First run: the input script is played",
+      "whatEs": "Primera ejecución: se reproduce el guion de entradas"
+    },
+    {
+      "t": 6.831,
+      "frame": null,
+      "frameAfter": 264,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 8.476,
+      "frame": null,
+      "frameAfter": 318,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 9.095,
+      "frame": null,
+      "frameAfter": 342,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 9.715,
+      "frame": null,
+      "frameAfter": 366,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 10.3,
+      "frame": null,
+      "frameAfter": 390,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 11.947,
+      "frame": null,
+      "frameAfter": 444,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 13.232,
+      "tEnd": 14.767,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 14.767,
+      "tEnd": 15.772,
+      "type": "state",
+      "state": "restarting"
+    },
+    {
+      "t": 14.767,
+      "frame": null,
+      "frameAfter": 504,
+      "type": "restart"
+    },
+    {
+      "t": 15.772,
+      "tEnd": 27.995,
+      "type": "note",
+      "what": "Segunda execução: o mesmo roteiro é repetido",
+      "whatEn": "Second run: the same script is replayed",
+      "whatEs": "Segunda ejecución: se repite el mismo guion"
+    },
+    {
+      "t": 15.772,
+      "tEnd": 27.995,
+      "type": "check",
+      "ok": true,
+      "what": "Cada quadro mostrado na repetição é idêntico, pixel a pixel e com o mesmo número de quadro, ao da primeira execução",
+      "whatEn": "Every frame shown in the replay is pixel-identical, with the same frame number, to the first run",
+      "whatEs": "Cada cuadro mostrado en la repetición es idéntico, píxel a píxel y con el mismo número de cuadro, al de la primera ejecución"
+    },
+    {
+      "t": 21.568,
+      "frame": null,
+      "frameAfter": 768,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 23.213,
+      "frame": null,
+      "frameAfter": 822,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "down"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 23.829,
+      "frame": null,
+      "frameAfter": 846,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 24.439,
+      "frame": null,
+      "frameAfter": 870,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 25.022,
+      "frame": null,
+      "frameAfter": 894,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 26.694,
+      "frame": null,
+      "frameAfter": 948,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "a"
+      ],
+      "frames": 4
+    },
+    {
+      "t": 27.995,
+      "tEnd": 29.417,
+      "type": "state",
+      "state": "frozen"
+    }
+  ]
+}
