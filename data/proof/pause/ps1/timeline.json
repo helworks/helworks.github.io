@@ -5,103 +5,1358 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.117,
+    "durationS": 25.665999889,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T16:15:17.400Z",
+  "recordedUtc": "2026-12-09T14:26:44.633000Z",
   "subject": {
-    "adapter": "mednafen (emucap fork)",
-    "emulatorSha256": "ce15c7720c22461afbda90c8a7c79eee4cef9e25860b5b574309c59fc7ae2c32",
-    "discSha256": "4ba2b4f42332cd89d7d5064991aa3e20d33377aade8372a49ab8ec40bd6d62a3",
-    "contentName": "current-rendering/helengine_ps1.cue (discSha256 is the .bin track; .cue sha256 7a2d9f1cf2e916b4dfef49e604a5fceb4df44f49f8f255b20834715148146add)",
-    "scene": "rotating cube scene, after two Cross presses as in the qualification"
+    "adapter": "mednafen",
+    "emulatorSha256": "081fd4f08d02548682c7e8bca40f177659c8bb7cfdc1b84fc7ba5db8c54c8401",
+    "contentName": "Demo Disc PS1 (same user data, MODE2/2352 container)",
+    "contentSha256": "c9efc56d534eb62a90cf263ffaa2cd6fdd8e545d4a559b61dc5af2979004f55a",
+    "biosSha256": "6e47b4ec230ccd742d5f1afbd565a0516e2e13923b68272403a4c4e1d43bde46",
+    "serverSha256": "4b7d23f4ede35d860202124f6882c4601878af4adf8c9a6f613a137b86da52c9",
+    "renderer": "Mednafen native window on private Xvfb"
   },
   "start": {
     "frame": null,
     "state": "running"
   },
   "completeness": "full",
-  "completenessNote": "Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
-  "source": "manifest.json",
+  "completenessNote": null,
+  "source": "recording",
   "events": [
     {
       "t": 0,
-      "tEnd": 3.011,
+      "tEnd": 1.990897889,
       "type": "state",
       "state": "running"
     },
     {
-      "t": 2.995,
-      "tEnd": 3.011,
-      "waitedS": 0.016,
-      "frame": null,
-      "frameAfter": 1722,
+      "t": 0.016946889,
+      "tEnd": 0.031502889,
+      "waitedS": 0.014555999999998903,
+      "frame": 3049,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3053
+    },
+    {
+      "t": 0.081943889,
+      "tEnd": 0.094452889,
+      "waitedS": 0.012509000000008541,
+      "frame": 3053,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3057
+    },
+    {
+      "t": 0.144871889,
+      "tEnd": 0.158841889,
+      "waitedS": 0.013970000000000482,
+      "frame": 3057,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3061
+    },
+    {
+      "t": 0.209374889,
+      "tEnd": 0.226425889,
+      "waitedS": 0.017051000000009253,
+      "frame": 3061,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3065
+    },
+    {
+      "t": 0.276907889,
+      "tEnd": 0.294051889,
+      "waitedS": 0.017144000000001824,
+      "frame": 3065,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3069
+    },
+    {
+      "t": 0.344516889,
+      "tEnd": 0.359128889,
+      "waitedS": 0.014611999999999625,
+      "frame": 3069,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3073
+    },
+    {
+      "t": 0.409606889,
+      "tEnd": 0.426334889,
+      "waitedS": 0.01672800000000052,
+      "frame": 3073,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3077
+    },
+    {
+      "t": 0.477684889,
+      "tEnd": 0.495292889,
+      "waitedS": 0.017608000000009838,
+      "frame": 3077,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3081
+    },
+    {
+      "t": 0.545863889,
+      "tEnd": 0.560605889,
+      "waitedS": 0.014741999999998256,
+      "frame": 3081,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3085
+    },
+    {
+      "t": 0.611021889,
+      "tEnd": 0.628945889,
+      "waitedS": 0.017924000000007823,
+      "frame": 3085,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3089
+    },
+    {
+      "t": 0.679415889,
+      "tEnd": 0.698270889,
+      "waitedS": 0.018854999999987854,
+      "frame": 3089,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3093
+    },
+    {
+      "t": 0.748698889,
+      "tEnd": 0.763409889,
+      "waitedS": 0.014710999999991259,
+      "frame": 3093,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3097
+    },
+    {
+      "t": 0.813888889,
+      "tEnd": 0.827973889,
+      "waitedS": 0.014084999999994352,
+      "frame": 3097,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3101
+    },
+    {
+      "t": 0.878527889,
+      "tEnd": 0.902782889,
+      "waitedS": 0.024254999999996585,
+      "frame": 3101,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3105
+    },
+    {
+      "t": 0.953274889,
+      "tEnd": 0.969810889,
+      "waitedS": 0.016536000000002105,
+      "frame": 3105,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3109
+    },
+    {
+      "t": 1.020457889,
+      "tEnd": 1.035022889,
+      "waitedS": 0.014565000000004602,
+      "frame": 3109,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3114
+    },
+    {
+      "t": 1.085482889,
+      "tEnd": 1.095966889,
+      "waitedS": 0.010484000000005267,
+      "frame": 3114,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3117
+    },
+    {
+      "t": 1.146360889,
+      "tEnd": 1.164099889,
+      "waitedS": 0.017738999999991734,
+      "frame": 3117,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3121
+    },
+    {
+      "t": 1.214497889,
+      "tEnd": 1.229919889,
+      "waitedS": 0.015422000000000935,
+      "frame": 3121,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3125
+    },
+    {
+      "t": 1.280431889,
+      "tEnd": 1.297950889,
+      "waitedS": 0.017519000000007168,
+      "frame": 3125,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3129
+    },
+    {
+      "t": 1.348367889,
+      "tEnd": 1.365647889,
+      "waitedS": 0.017279999999999518,
+      "frame": 3129,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3133
+    },
+    {
+      "t": 1.416125889,
+      "tEnd": 1.430485889,
+      "waitedS": 0.014360000000010587,
+      "frame": 3133,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3137
+    },
+    {
+      "t": 1.480922889,
+      "tEnd": 1.497928889,
+      "waitedS": 0.01700600000000918,
+      "frame": 3137,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3141
+    },
+    {
+      "t": 1.548370889,
+      "tEnd": 1.569282889,
+      "waitedS": 0.0209119999999956,
+      "frame": 3141,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3145
+    },
+    {
+      "t": 1.619762889,
+      "tEnd": 1.632490889,
+      "waitedS": 0.012728000000009843,
+      "frame": 3145,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3149
+    },
+    {
+      "t": 1.683120889,
+      "tEnd": 1.696918889,
+      "waitedS": 0.013797999999994204,
+      "frame": 3149,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3153
+    },
+    {
+      "t": 1.747367889,
+      "tEnd": 1.763840889,
+      "waitedS": 0.016473000000004845,
+      "frame": 3153,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3157
+    },
+    {
+      "t": 1.814324889,
+      "tEnd": 1.829954889,
+      "waitedS": 0.015630000000001587,
+      "frame": 3157,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3161
+    },
+    {
+      "t": 1.880417889,
+      "tEnd": 1.898580889,
+      "waitedS": 0.01816300000000126,
+      "frame": 3161,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3165
+    },
+    {
+      "t": 1.949117889,
+      "tEnd": 1.966336889,
+      "waitedS": 0.01721899999999721,
+      "frame": 3165,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3169
+    },
+    {
+      "t": 1.966782889,
+      "tEnd": 1.982955889,
+      "waitedS": 0.016173000000009097,
+      "frame": 3169,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3170
+    },
+    {
+      "t": 1.983407889,
+      "tEnd": 1.990897889,
+      "waitedS": 0.0074900000000042155,
+      "frame": 3170,
       "type": "pause"
     },
     {
-      "t": 3.011,
-      "tEnd": 7.112,
+      "t": 1.990897889,
+      "tEnd": 21.969742889,
       "type": "state",
-      "state": "frozen"
+      "state": "frozen",
+      "frame": 3170
     },
     {
-      "t": 3.011,
-      "tEnd": 7.109,
+      "t": 1.991219889,
+      "tEnd": 2.002705889,
+      "waitedS": 0.011486000000004992,
+      "frame": 3170,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 2.003065889,
+      "tEnd": 2.004872889,
+      "waitedS": 0.0018070000000136588,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 2.005022889,
+      "tEnd": 2.031662889,
+      "waitedS": 0.02664000000000044,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 2.034752889,
+      "tEnd": 2.037157889,
+      "waitedS": 0.0024049999999959937,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 2.038942889,
+      "type": "note",
+      "what": "Guest observation scene-frozen-0",
+      "whatEn": "Guest observation scene-frozen-0",
+      "whatEs": "Guest observation scene-frozen-0",
+      "frame": 3172
+    },
+    {
+      "t": 2.339288889,
+      "tEnd": 2.343331889,
+      "waitedS": 0.004043000000010011,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 2.343700889,
+      "tEnd": 2.345835889,
+      "waitedS": 0.002134999999995557,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 2.345997889,
+      "tEnd": 2.370193889,
+      "waitedS": 0.024196000000003437,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 2.372912889,
+      "tEnd": 2.376877889,
+      "waitedS": 0.003964999999993779,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 2.378940889,
+      "type": "note",
+      "what": "Guest observation scene-frozen-1",
+      "whatEn": "Guest observation scene-frozen-1",
+      "whatEs": "Guest observation scene-frozen-1",
+      "frame": 3172
+    },
+    {
+      "t": 3.079261889,
+      "tEnd": 3.081492889,
+      "waitedS": 0.002230999999994765,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 3.081765889,
+      "tEnd": 3.082753889,
+      "waitedS": 0.0009879999999924394,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 3.082932889,
+      "tEnd": 3.109925889,
+      "waitedS": 0.026993000000004486,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 3.112604889,
+      "tEnd": 3.114954889,
+      "waitedS": 0.0023499999999927468,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 3.116795889,
+      "type": "note",
+      "what": "Guest observation scene-frozen-2",
+      "whatEn": "Guest observation scene-frozen-2",
+      "whatEs": "Guest observation scene-frozen-2",
+      "frame": 3172
+    },
+    {
+      "t": 4.617223889,
+      "tEnd": 4.619390889,
+      "waitedS": 0.00216700000000003,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 4.619671889,
+      "tEnd": 4.621041889,
+      "waitedS": 0.001370000000008531,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 4.621477889,
+      "tEnd": 4.658384889,
+      "waitedS": 0.03690699999999936,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 4.661594889,
+      "tEnd": 4.664858889,
+      "waitedS": 0.003264000000001488,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 4.667193889,
+      "type": "note",
+      "what": "Guest observation scene-frozen-3",
+      "whatEn": "Guest observation scene-frozen-3",
+      "whatEs": "Guest observation scene-frozen-3",
+      "frame": 3172
+    },
+    {
+      "t": 7.667522889,
+      "tEnd": 7.671005889,
+      "waitedS": 0.0034829999999885786,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 7.671333889,
+      "tEnd": 7.675324889,
+      "waitedS": 0.00399099999999919,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 7.675752889,
+      "tEnd": 7.704463889,
+      "waitedS": 0.028711000000001263,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 7.707046889,
+      "tEnd": 7.710639889,
+      "waitedS": 0.0035929999999950724,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 7.712575889,
+      "type": "note",
+      "what": "Guest observation scene-frozen-4",
+      "whatEn": "Guest observation scene-frozen-4",
+      "whatEs": "Guest observation scene-frozen-4",
+      "frame": 3172
+    },
+    {
+      "t": 12.712904889,
+      "tEnd": 12.714870889,
+      "waitedS": 0.0019660000000101263,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 12.715203889,
+      "tEnd": 12.718541889,
+      "waitedS": 0.003337999999999397,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 12.718906889,
+      "tEnd": 12.742999889,
+      "waitedS": 0.02409299999999348,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 12.745582889,
+      "tEnd": 12.747775889,
+      "waitedS": 0.0021930000000054406,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 12.749343889,
+      "type": "note",
+      "what": "Guest observation scene-frozen-5",
+      "whatEn": "Guest observation scene-frozen-5",
+      "whatEs": "Guest observation scene-frozen-5",
+      "frame": 3172
+    },
+    {
+      "t": 12.749505889,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
-      "whatEn": "In the recording, the picture stays identical for the whole pause",
-      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+      "what": "scene.memory_changed_since_previous_phase",
+      "whatEn": "scene.memory_changed_since_previous_phase",
+      "whatEs": "scene.memory_changed_since_previous_phase",
+      "frame": 3172
     },
     {
-      "t": 3.011,
-      "tEnd": 7.109,
-      "type": "check",
-      "ok": false,
-      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
-      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
-      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
-    },
-    {
-      "t": 3.039,
-      "tEnd": 7.103,
+      "t": 12.749577889,
       "type": "check",
       "ok": true,
-      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
-      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
-      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+      "what": "scene.pause_ack_ok",
+      "whatEn": "scene.pause_ack_ok",
+      "whatEs": "scene.pause_ack_ok",
+      "frame": 3172
     },
     {
-      "t": 3.039,
-      "tEnd": 7.103,
+      "t": 12.749624889,
       "type": "check",
       "ok": true,
-      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
-      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
-      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
-      "sha256": "ac202d358d15c24d9bd7c88fdae8afd4b3c21bf17435bbb2ce8db2b74e8d1403"
+      "what": "scene.all_observations_frozen",
+      "whatEn": "scene.all_observations_frozen",
+      "whatEs": "scene.all_observations_frozen",
+      "frame": 3172
     },
     {
-      "t": 3.039,
-      "tEnd": 7.103,
+      "t": 12.749667889,
       "type": "check",
       "ok": true,
-      "what": "A memória do console é idêntica no início e no fim da pausa",
-      "whatEn": "The console memory is identical at the start and at the end of the pause",
-      "whatEs": "La memoria de la consola es idéntica al inicio y al final de la pausa"
+      "what": "scene.frame_counter_constant",
+      "whatEn": "scene.frame_counter_constant",
+      "whatEs": "scene.frame_counter_constant",
+      "frame": 3172
     },
     {
-      "t": 7.109,
-      "tEnd": 7.112,
-      "waitedS": 0.003,
-      "frame": 1722,
+      "t": 12.749707889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.observations_identical",
+      "whatEn": "scene.observations_identical",
+      "whatEs": "scene.observations_identical",
+      "frame": 3172
+    },
+    {
+      "t": 12.749746889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.coverage_complete",
+      "whatEn": "scene.coverage_complete",
+      "whatEs": "scene.coverage_complete",
+      "frame": 3172
+    },
+    {
+      "t": 12.749785889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.identity.code",
+      "whatEn": "scene.identity.code",
+      "whatEs": "scene.identity.code",
+      "frame": 3172
+    },
+    {
+      "t": 12.749832889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.identity.pc",
+      "whatEn": "scene.identity.pc",
+      "whatEs": "scene.identity.pc",
+      "frame": 3172
+    },
+    {
+      "t": 21.967050889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.visual_frozen",
+      "whatEn": "scene.visual_frozen",
+      "whatEs": "scene.visual_frozen",
+      "frame": 3172,
+      "requirement": "freeze"
+    },
+    {
+      "t": 21.967218889,
+      "tEnd": 21.969742889,
+      "waitedS": 0.0025239999999939755,
+      "frame": 3172,
       "type": "resume"
     },
     {
-      "t": 7.112,
-      "tEnd": 10.1,
+      "t": 21.969742889,
+      "tEnd": 23.024623889,
       "type": "state",
-      "state": "running"
+      "state": "running",
+      "frame": 3172
+    },
+    {
+      "t": 21.969998889,
+      "tEnd": 22.004119889,
+      "waitedS": 0.03412099999999896,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3172
+    },
+    {
+      "t": 22.004470889,
+      "tEnd": 22.014251889,
+      "waitedS": 0.009781000000003814,
+      "frame": 3172,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3174
+    },
+    {
+      "t": 22.064763889,
+      "tEnd": 22.078956889,
+      "waitedS": 0.014193000000005895,
+      "frame": 3174,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3177
+    },
+    {
+      "t": 22.129406889,
+      "tEnd": 22.145868889,
+      "waitedS": 0.016461999999989985,
+      "frame": 3177,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3181
+    },
+    {
+      "t": 22.196322889,
+      "tEnd": 22.213139889,
+      "waitedS": 0.01681700000000319,
+      "frame": 3181,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3185
+    },
+    {
+      "t": 22.263529889,
+      "tEnd": 22.280203889,
+      "waitedS": 0.01667399999999475,
+      "frame": 3185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3189
+    },
+    {
+      "t": 22.330645889,
+      "tEnd": 22.346986889,
+      "waitedS": 0.016340999999997052,
+      "frame": 3189,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3193
+    },
+    {
+      "t": 22.397394889,
+      "tEnd": 22.413845889,
+      "waitedS": 0.016450999999989335,
+      "frame": 3193,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3197
+    },
+    {
+      "t": 22.464302889,
+      "tEnd": 22.480153889,
+      "waitedS": 0.01585099999999784,
+      "frame": 3197,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3201
+    },
+    {
+      "t": 22.530586889,
+      "tEnd": 22.546371889,
+      "waitedS": 0.015784999999993943,
+      "frame": 3201,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3205
+    },
+    {
+      "t": 22.596789889,
+      "tEnd": 22.613581889,
+      "waitedS": 0.016791999999995255,
+      "frame": 3205,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3209
+    },
+    {
+      "t": 22.664051889,
+      "tEnd": 22.681031889,
+      "waitedS": 0.01698000000000377,
+      "frame": 3209,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3213
+    },
+    {
+      "t": 22.731588889,
+      "tEnd": 22.747592889,
+      "waitedS": 0.016003999999995244,
+      "frame": 3213,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3217
+    },
+    {
+      "t": 22.798097889,
+      "tEnd": 22.815904889,
+      "waitedS": 0.01780700000000479,
+      "frame": 3217,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3221
+    },
+    {
+      "t": 22.866314889,
+      "tEnd": 22.880576889,
+      "waitedS": 0.014262000000002217,
+      "frame": 3221,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3225
+    },
+    {
+      "t": 22.931069889,
+      "tEnd": 22.945841889,
+      "waitedS": 0.014772000000007779,
+      "frame": 3225,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3229
+    },
+    {
+      "t": 22.996275889,
+      "tEnd": 23.018679889,
+      "waitedS": 0.02240400000000875,
+      "frame": 3229,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3233
+    },
+    {
+      "t": 23.019036889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.resume_ack",
+      "whatEn": "scene.resume_ack",
+      "whatEs": "scene.resume_ack",
+      "frame": 3233
+    },
+    {
+      "t": 23.019110889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.resume_progress",
+      "whatEn": "scene.resume_progress",
+      "whatEs": "scene.resume_progress",
+      "frame": 3233
+    },
+    {
+      "t": 23.019200889,
+      "tEnd": 23.024623889,
+      "waitedS": 0.005423000000007505,
+      "frame": 3233,
+      "type": "pause"
+    },
+    {
+      "t": 23.024623889,
+      "tEnd": 23.072426889,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3233
+    },
+    {
+      "t": 23.025089889,
+      "tEnd": 23.036451889,
+      "waitedS": 0.011362000000005423,
+      "frame": 3233,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3235
+    },
+    {
+      "t": 23.036878889,
+      "tEnd": 23.038174889,
+      "waitedS": 0.0012959999999964111,
+      "frame": 3235,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 23.038533889,
+      "tEnd": 23.060564889,
+      "waitedS": 0.022030999999998357,
+      "frame": 3235,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 23.063564889,
+      "tEnd": 23.066761889,
+      "waitedS": 0.0031970000000001164,
+      "frame": 3235,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3235
+    },
+    {
+      "t": 23.068800889,
+      "type": "note",
+      "what": "Guest observation scene-after-resume",
+      "whatEn": "Guest observation scene-after-resume",
+      "whatEs": "Guest observation scene-after-resume",
+      "frame": 3235
+    },
+    {
+      "t": 23.069005889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.identity.counter",
+      "whatEn": "scene.identity.counter",
+      "whatEs": "scene.identity.counter",
+      "frame": 3235
+    },
+    {
+      "t": 23.069072889,
+      "type": "check",
+      "ok": true,
+      "what": "scene.guest_memory_changed",
+      "whatEn": "scene.guest_memory_changed",
+      "whatEs": "scene.guest_memory_changed",
+      "frame": 3235
+    },
+    {
+      "t": 23.069151889,
+      "tEnd": 23.072426889,
+      "waitedS": 0.0032749999999879265,
+      "frame": 3235,
+      "type": "resume"
+    },
+    {
+      "t": 23.072426889,
+      "tEnd": 23.657967889,
+      "type": "state",
+      "state": "running",
+      "frame": 3235
+    },
+    {
+      "t": 23.072697889,
+      "tEnd": 23.096864889,
+      "waitedS": 0.02416699999999139,
+      "frame": 3235,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3235
+    },
+    {
+      "t": 23.147396889,
+      "tEnd": 23.162071889,
+      "waitedS": 0.014674999999996885,
+      "frame": 3235,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3239
+    },
+    {
+      "t": 23.212553889,
+      "tEnd": 23.231131889,
+      "waitedS": 0.01857800000000509,
+      "frame": 3239,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3243
+    },
+    {
+      "t": 23.281690889,
+      "tEnd": 23.297775889,
+      "waitedS": 0.0160850000000039,
+      "frame": 3243,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3247
+    },
+    {
+      "t": 23.348321889,
+      "tEnd": 23.365654889,
+      "waitedS": 0.017333000000007814,
+      "frame": 3247,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3251
+    },
+    {
+      "t": 23.416085889,
+      "tEnd": 23.434177889,
+      "waitedS": 0.01809200000000999,
+      "frame": 3251,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3255
+    },
+    {
+      "t": 23.484604889,
+      "tEnd": 23.498152889,
+      "waitedS": 0.013548000000000116,
+      "frame": 3255,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3259
+    },
+    {
+      "t": 23.548567889,
+      "tEnd": 23.565109889,
+      "waitedS": 0.016541999999986956,
+      "frame": 3259,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3263
+    },
+    {
+      "t": 23.615539889,
+      "tEnd": 23.635333889,
+      "waitedS": 0.01979400000000453,
+      "frame": 3263,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3267
+    },
+    {
+      "t": 23.635688889,
+      "tEnd": 23.650645889,
+      "waitedS": 0.014956999999995446,
+      "frame": 3267,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3268
+    },
+    {
+      "t": 23.650957889,
+      "tEnd": 23.657967889,
+      "waitedS": 0.0070099999999939655,
+      "frame": 3268,
+      "type": "pause"
+    },
+    {
+      "t": 23.657967889,
+      "tEnd": 25.665999889,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3268
+    },
+    {
+      "t": 23.658224889,
+      "tEnd": 23.668404889,
+      "waitedS": 0.010179999999991196,
+      "frame": 3268,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3270
+    },
+    {
+      "t": 23.668615889,
+      "tEnd": 23.670106889,
+      "waitedS": 0.0014910000000014634,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 23.670349889,
+      "tEnd": 23.694517889,
+      "waitedS": 0.024168000000003076,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 23.697191889,
+      "tEnd": 23.699618889,
+      "waitedS": 0.0024269999999972924,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3270
+    },
+    {
+      "t": 23.701203889,
+      "type": "note",
+      "what": "Guest observation scene-after-resume-frozen-0",
+      "whatEn": "Guest observation scene-after-resume-frozen-0",
+      "whatEs": "Guest observation scene-after-resume-frozen-0",
+      "frame": 3270
+    },
+    {
+      "t": 24.001491889,
+      "tEnd": 24.004119889,
+      "waitedS": 0.002628000000001407,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3270
+    },
+    {
+      "t": 24.004457889,
+      "tEnd": 24.007715889,
+      "waitedS": 0.0032580000000024256,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 24.007965889,
+      "tEnd": 24.032584889,
+      "waitedS": 0.02461900000000128,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 24.035703889,
+      "tEnd": 24.037788889,
+      "waitedS": 0.002085000000008108,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3270
+    },
+    {
+      "t": 24.040146889,
+      "type": "note",
+      "what": "Guest observation scene-after-resume-frozen-1",
+      "whatEn": "Guest observation scene-after-resume-frozen-1",
+      "whatEs": "Guest observation scene-after-resume-frozen-1",
+      "frame": 3270
+    },
+    {
+      "t": 24.740568889,
+      "tEnd": 24.743759889,
+      "waitedS": 0.003191000000001054,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3270
+    },
+    {
+      "t": 24.744111889,
+      "tEnd": 24.746899889,
+      "waitedS": 0.0027879999999953498,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 24.747073889,
+      "tEnd": 24.774613889,
+      "waitedS": 0.027540000000001896,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 24.778231889,
+      "tEnd": 24.780190889,
+      "waitedS": 0.001958999999999378,
+      "frame": 3270,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status",
+      "frameAfter": 3270
+    },
+    {
+      "t": 24.782579889,
+      "type": "note",
+      "what": "Guest observation scene-after-resume-frozen-2",
+      "whatEn": "Guest observation scene-after-resume-frozen-2",
+      "whatEs": "Guest observation scene-after-resume-frozen-2",
+      "frame": 3270
     }
   ]
 }

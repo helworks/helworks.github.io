@@ -1,333 +1,190 @@
 {
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T16:15:17.400Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 3.011,
-   "state": "running"
-  },
-  {
-   "t0": 3.011,
-   "t1": 7.112,
-   "state": "paused"
-  },
-  {
-   "t0": 7.112,
-   "t1": 10.1,
-   "state": "running"
-  }
- ],
- "frames": [
-  {
-   "t": 0.033,
-   "guestFrame": 1543
-  },
-  {
-   "t": 0.249,
-   "guestFrame": 1556
-  },
-  {
-   "t": 0.46,
-   "guestFrame": 1569
-  },
-  {
-   "t": 0.668,
-   "guestFrame": 1581
-  },
-  {
-   "t": 0.876,
-   "guestFrame": 1594
-  },
-  {
-   "t": 1.087,
-   "guestFrame": 1606
-  },
-  {
-   "t": 1.303,
-   "guestFrame": 1619
-  },
-  {
-   "t": 1.518,
-   "guestFrame": 1632
-  },
-  {
-   "t": 1.728,
-   "guestFrame": 1645
-  },
-  {
-   "t": 1.937,
-   "guestFrame": 1657
-  },
-  {
-   "t": 2.144,
-   "guestFrame": 1670
-  },
-  {
-   "t": 2.353,
-   "guestFrame": 1682
-  },
-  {
-   "t": 2.569,
-   "guestFrame": 1695
-  },
-  {
-   "t": 2.779,
-   "guestFrame": 1708
-  },
-  {
-   "t": 2.987,
-   "guestFrame": 1720
-  },
-  {
-   "t": 3.013,
-   "guestFrame": 1722
-  },
-  {
-   "t": 3.045,
-   "guestFrame": 1722
-  },
-  {
-   "t": 3.549,
-   "guestFrame": 1722
-  },
-  {
-   "t": 4.053,
-   "guestFrame": 1722
-  },
-  {
-   "t": 4.557,
-   "guestFrame": 1722
-  },
-  {
-   "t": 5.061,
-   "guestFrame": 1722
-  },
-  {
-   "t": 5.564,
-   "guestFrame": 1722
-  },
-  {
-   "t": 6.067,
-   "guestFrame": 1722
-  },
-  {
-   "t": 6.571,
-   "guestFrame": 1722
-  },
-  {
-   "t": 7.107,
-   "guestFrame": 1722
-  },
-  {
-   "t": 7.12,
-   "guestFrame": 1722
-  },
-  {
-   "t": 7.341,
-   "guestFrame": 1735
-  },
-  {
-   "t": 7.556,
-   "guestFrame": 1748
-  },
-  {
-   "t": 7.772,
-   "guestFrame": 1761
-  },
-  {
-   "t": 7.989,
-   "guestFrame": 1774
-  },
-  {
-   "t": 8.199,
-   "guestFrame": 1787
-  },
-  {
-   "t": 8.408,
-   "guestFrame": 1799
-  },
-  {
-   "t": 8.616,
-   "guestFrame": 1812
-  },
-  {
-   "t": 8.824,
-   "guestFrame": 1824
-  },
-  {
-   "t": 9.031,
-   "guestFrame": 1836
-  },
-  {
-   "t": 9.241,
-   "guestFrame": 1849
-  },
-  {
-   "t": 9.45,
-   "guestFrame": 1862
-  },
-  {
-   "t": 9.658,
-   "guestFrame": 1874
-  },
-  {
-   "t": 9.865,
-   "guestFrame": 1886
-  },
-  {
-   "t": 10.073,
-   "guestFrame": 1899
-  }
- ],
- "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
- "caption": "Gravação real e contínua da janela do Mednafen rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 4,1 s (pause real via emucap) e retoma por mais 3,0 s.",
- "captionEn": "Real continuous recording of the Mednafen window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 4.1 s (a real emucap pause) and resumes for 3.0 more seconds.",
- "captionEs": "Grabación real y continua de la ventana de Mednafen ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 4,1 s (pausa real vía emucap) y se reanuda 3,0 s más.",
- "pausedFrames": "recorded",
- "pause": {
-  "requestUtc": "2026-12-07T16:15:20.395Z",
-  "ackUtc": "2026-12-07T16:15:20.411Z",
-  "ackFrame": 1722,
-  "resumeRequestUtc": "2026-12-07T16:15:24.509Z",
-  "resumeAckUtc": "2026-12-07T16:15:24.512Z"
- },
- "freezeCheck": {
-  "observations": 2,
-  "frameCounterEqual": true,
-  "registersDigestEqual": true,
-  "ramDigestEqual": true,
-  "ramBytes": 3670016,
-  "observationUtc": [
-   "2026-12-07T16:15:20.439Z",
-   "2026-12-07T16:15:24.503Z"
+  "platform": "ps1",
+  "feature": "pause",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "2cdd89c6400c9c70213e6b71a9029562fe79da3eee75ece30eb3a7955e73f2cc",
+      "durationS": 25.666667,
+      "fps": 60.0
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "669a243d02c0f3b1d1528d1b422a8d4bae39c429859c99e7074b0223008182cc",
+      "durationS": 25.666667,
+      "fps": 60.0
+    }
   ],
-  "frozenFrame": 1722,
-  "registersSha256": "ac202d358d15c24d9bd7c88fdae8afd4b3c21bf17435bbb2ce8db2b74e8d1403",
-  "ram": {
-   "gpu.bin": {
-    "sha256": "f90cef19c0094603df3e044ef1c321d3d321d827afe63fd49ec648aa93c817e9",
-    "bytes": 1048576
-   },
-   "ram.bin": {
-    "sha256": "45844d1096c353c52fe8ffdacee83aaba0ba2cf3e3cbda278e3410f3aad16c06",
-    "bytes": 2097152
-   },
-   "spu.bin": {
-    "sha256": "3500bbd93a8d7366aaea4ed95a8eddb9c6f28b22d6a243f2d340429530dfabb1",
-    "bytes": 524288
-   }
-  }
- },
- "videoFreezeCheck": {
-  "pausedIntervalFramesIdentical": true,
-  "pausedIntervalRecordedFrames": 246,
-  "strictFromPauseAckIdentical": false,
-  "displaySettledMsAfterPauseAck": 22.3,
-  "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 245,
-  "distinctFramesBefore": 179,
-  "distinctFramesAfter": 167,
-  "recordedFramesBefore": 180,
-  "recordedFramesAfter": 180,
-  "lastImageChangeBeforeResumeMsAfterPauseAck": 22.3,
-  "firstImageChangeAfterResumeMsAfterResumeAck": 38.0,
-  "method": "framemd5 of the lossless x11grab recording, game area crop=962:742:0:0 of the recorded window",
-  "wholeWindowIdenticalAfterSettle": true,
-  "wholeWindowChangesWhilePaused": 0
- },
- "captureRateFps": {
-  "before": 60.34,
-  "after": 60.34
- },
- "presentedFps": {
-  "before": 60.0,
-  "after": 55.98
- },
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x200175 (has no name): ()  962x743+480+240  +480+240",
-   "frame": "0x200175 (has no name): ()  962x743+480+240  +480+240",
-   "decorated": true,
-   "x": 480,
-   "y": 240,
-   "w": 962,
-   "h": 742,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 962,
-    "h": 743
-   }
+  "subject": {
+    "adapter": "mednafen",
+    "emulatorSha256": "081fd4f08d02548682c7e8bca40f177659c8bb7cfdc1b84fc7ba5db8c54c8401",
+    "contentName": "Demo Disc PS1 (same user data, MODE2/2352 container)",
+    "contentSha256": "c9efc56d534eb62a90cf263ffaa2cd6fdd8e545d4a559b61dc5af2979004f55a",
+    "biosSha256": "6e47b4ec230ccd742d5f1afbd565a0516e2e13923b68272403a4c4e1d43bde46",
+    "serverSha256": "4b7d23f4ede35d860202124f6882c4601878af4adf8c9a6f613a137b86da52c9",
+    "renderer": "Mednafen native window on private Xvfb"
   },
-  "display": ":178"
- },
- "platform": "ps1",
- "adapter": "mednafen (emucap fork)",
- "emulatorSha256": "ce15c7720c22461afbda90c8a7c79eee4cef9e25860b5b574309c59fc7ae2c32",
- "discSha256": "4ba2b4f42332cd89d7d5064991aa3e20d33377aade8372a49ab8ec40bd6d62a3",
- "scene": "rotating cube scene, after two Cross presses as in the qualification",
- "notes": [
-  "Mednafen SDL window (display:true instead of the qualification's headless dummy video) with openbox decorations on a private Xvfb display."
- ],
- "contentName": "current-rendering/helengine_ps1.cue (discSha256 is the .bin track; .cue sha256 7a2d9f1cf2e916b4dfef49e604a5fceb4df44f49f8f255b20834715148146add)",
- "clipSha256": "f26eb1c0a7fa1e0ab1d48778a66d3b25c3956959d6c427af16a76c40e1321b9b",
- "clipH264Sha256": "57f8546d894668e4c1195de1f3f620e5a5ffe331afddaff9bff220e3f7155c39",
- "bytes": 352976,
- "fallbackBytes": 417321,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 934,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "607"
-    }
-   ],
-   "format": {
-    "duration": "10.116667",
-    "size": "352976"
-   }
+  "recordedUtc": "2026-12-09T14:26:44.633000Z",
+  "bytes": 284106,
+  "fallbackBytes": 231569,
+  "sha256": "2cdd89c6400c9c70213e6b71a9029562fe79da3eee75ece30eb3a7955e73f2cc",
+  "fallbackSha256": "669a243d02c0f3b1d1528d1b422a8d4bae39c429859c99e7074b0223008182cc",
+  "caption": "Pausa e retomada no Cube Test do Demo Disc PS1, com pausas adicionais para conferir o estado. Trecho contínuo da mesma execução que passou os 55 critérios. Conteúdo original em MODE2/2352, OpenBIOS e Mednafen corrigido; master e registros completos preservados.",
+  "captionEn": "Pause and resume in the PS1 Demo Disc Cube Test, including follow-up pauses to inspect state. A continuous excerpt of the same run that passed all 55 checks. Original content in a MODE2/2352 container, OpenBIOS and patched Mednafen; full master and logs preserved.",
+  "captionEs": "Pausa y reanudación en Cube Test del Demo Disc PS1, con pausas adicionales para comprobar el estado. Fragmento continuo de la misma ejecución que superó los 55 criterios. Contenido original en MODE2/2352, OpenBIOS y Mednafen corregido; master y registros completos conservados.",
+  "qualification": {
+    "runId": "ps1-pause-20261209-r2",
+    "singleRun": true,
+    "passed": 55,
+    "total": 55,
+    "clipWindow": {
+      "startS": 85.83400011062622,
+      "endS": 111.5
+    },
+    "fullReceiptSha256": "9d272b0be779265eb6aae8ffd7975fd60774855d3ee5f6a01f2fe64a3469b530",
+    "runTimelineSha256": "ccaed01bca6f45d8212957dfbe3895f0ddb3f8ad2b9131d6e3d70ecc208810e7",
+    "masterSha256": "e40d840365a2579905fa3ef99077ff0c0f75064aff75e79a6f1e89c6d77f3ac6",
+    "logsSha256": [
+      "8d3c06349db0e437da138952302e893d9ea8254cf63c3f7c10900285091f0bdf"
+    ],
+    "policySha256": "0a0cdf68e18d4e3f14de8455e71bd083dbc0dd4b0a97896a06ae134a3c0820d1",
+    "preservation": "Full master, qualification logs and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
   },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 934,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "607"
-    }
-   ],
-   "format": {
-    "duration": "10.116667",
-    "size": "417321"
-   }
-  },
-  "filter": "trim=start=0.766667:end=10.883334,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     352976
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     417321
-    ]
-   ]
-  }
- }
+  "sourceEvents": [
+    "e000894",
+    "e000862",
+    "e000863",
+    "e000864",
+    "e000865",
+    "e000866",
+    "e000867",
+    "e000868",
+    "e000869",
+    "e000870",
+    "e000871",
+    "e000872",
+    "e000873",
+    "e000874",
+    "e000875",
+    "e000876",
+    "e000877",
+    "e000878",
+    "e000879",
+    "e000880",
+    "e000881",
+    "e000882",
+    "e000883",
+    "e000884",
+    "e000885",
+    "e000886",
+    "e000887",
+    "e000888",
+    "e000889",
+    "e000890",
+    "e000891",
+    "e000892",
+    "e000893",
+    "e000935",
+    "e000895",
+    "e000896",
+    "e000897",
+    "e000898",
+    "e000899",
+    "e000900",
+    "e000901",
+    "e000902",
+    "e000903",
+    "e000904",
+    "e000905",
+    "e000906",
+    "e000907",
+    "e000908",
+    "e000909",
+    "e000910",
+    "e000911",
+    "e000912",
+    "e000913",
+    "e000914",
+    "e000915",
+    "e000916",
+    "e000917",
+    "e000918",
+    "e000919",
+    "e000920",
+    "e000921",
+    "e000922",
+    "e000923",
+    "e000924",
+    "e000925",
+    "e000926",
+    "e000927",
+    "e000928",
+    "e000929",
+    "e000930",
+    "e000931",
+    "e000932",
+    "e000933",
+    "e000934",
+    "e000956",
+    "e000936",
+    "e000937",
+    "e000938",
+    "e000939",
+    "e000940",
+    "e000941",
+    "e000942",
+    "e000943",
+    "e000944",
+    "e000945",
+    "e000946",
+    "e000947",
+    "e000948",
+    "e000949",
+    "e000950",
+    "e000951",
+    "e000952",
+    "e000953",
+    "e000954",
+    "e000955",
+    "e000965",
+    "e000957",
+    "e000958",
+    "e000959",
+    "e000960",
+    "e000961",
+    "e000962",
+    "e000963",
+    "e000964",
+    "e000977",
+    "e000966",
+    "e000967",
+    "e000968",
+    "e000969",
+    "e000970",
+    "e000971",
+    "e000972",
+    "e000973",
+    "e000974",
+    "e000975",
+    "e000976",
+    "e001021",
+    "e000978",
+    "e000979",
+    "e000980",
+    "e000981",
+    "e000982",
+    "e000983",
+    "e000984",
+    "e000985",
+    "e000986",
+    "e000987",
+    "e000988",
+    "e000989",
+    "e000990",
+    "e000991",
+    "e000992"
+  ]
 }

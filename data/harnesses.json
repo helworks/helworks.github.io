@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:28:45.661Z",
+  "updatedAt": "2026-12-09T15:00:36.378Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -458,10 +458,17 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "unverified",
-          "scope": "Prova retirada em 2026-12-08. A gravação anterior não era do Demo Disc: o emulador não reconhecia a imagem do disco e o que rodava era a tela de abertura do BIOS aberto (um cubo girando). As provas de Pausa, Frames e Save/load do PS1 foram feitas sobre essa tela, e por isso foram retiradas até serem refeitas no Demo Disc de verdade.",
-          "scopeEn": "Proof withdrawn on 2026-12-08. The earlier recording was not the Demo Disc: the emulator did not recognise the disc image and what ran was the open BIOS start-up screen (a spinning cube). The PS1 Pause, Frames and Save/load proofs were made on that screen, so they were withdrawn until they are redone on the real Demo Disc.",
-          "scopeEs": "Prueba retirada el 2026-12-08. La grabación anterior no era del Demo Disc: el emulador no reconocía la imagen del disco y lo que corría era la pantalla de inicio del BIOS abierto (un cubo girando). Las pruebas de Pausa, Frames y Save/load de PS1 se hicieron sobre esa pantalla, por eso se retiraron hasta rehacerlas en el Demo Disc real."
+          "status": "verified",
+          "scope": "55/55 verificações na mesma execução gravada do Demo Disc PS1: pausa e retomada no início do jogo, menu e Cube Test; registradores, toda a memória anunciada, código, PC e contador do jogo conferidos. Vídeo de 25,7 s é um trecho contínuo do master de 133,1 s. Mednafen corrigido, OpenBIOS e conteúdo original em contêiner MODE2/2352. Boot significa início do jogo, não BIOS. Master, logs e timeline completos preservados e vinculados por hashes.",
+          "scopeEn": "55/55 checks in one recorded PS1 Demo Disc run: pause and resume at game startup, menu and Cube Test; registers, all advertised memory, game code, PC and game counter checked. The 25.7 s video is a continuous excerpt of the 133.1 s master. Patched Mednafen, OpenBIOS and original content in a MODE2/2352 container. Boot means game startup, not BIOS. Full master, logs and timeline preserved and linked by hashes.",
+          "scopeEs": "55/55 comprobaciones en una sola ejecución grabada del Demo Disc PS1: pausa y reanudación al inicio del juego, menú y Cube Test; registros, toda la memoria anunciada, código, PC y contador del juego comprobados. El vídeo de 25,7 s es un fragmento continuo del máster de 133,1 s. Mednafen corregido, OpenBIOS y contenido original en contenedor MODE2/2352. Boot significa inicio del juego, no BIOS. Máster, registros y timeline completos conservados y vinculados por hashes.",
+          "before": {
+            "status": "unverified",
+            "scope": "Prova retirada em 2026-12-08. A gravação anterior não era do Demo Disc: o emulador não reconhecia a imagem do disco e o que rodava era a tela de abertura do BIOS aberto (um cubo girando). As provas de Pausa, Frames e Save/load do PS1 foram feitas sobre essa tela, e por isso foram retiradas até serem refeitas no Demo Disc de verdade.",
+            "scopeEn": "Proof withdrawn on 2026-12-08. The earlier recording was not the Demo Disc: the emulator did not recognise the disc image and what ran was the open BIOS start-up screen (a spinning cube). The PS1 Pause, Frames and Save/load proofs were made on that screen, so they were withdrawn until they are redone on the real Demo Disc.",
+            "scopeEs": "Prueba retirada el 2026-12-08. La grabación anterior no era del Demo Disc: el emulador no reconocía la imagen del disco y lo que corría era la pantalla de inicio del BIOS abierto (un cubo girando). Las pruebas de Pausa, Frames y Save/load de PS1 se hicieron sobre esa pantalla, por eso se retiraron hasta rehacerlas en el Demo Disc real."
+          },
+          "source": "data/proof/pause/ps1/receipt.json"
         },
         "frameStep": {
           "status": "supported",

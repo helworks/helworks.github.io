@@ -68,6 +68,14 @@ test('technical validity alone never certifies the feature policy', t => {
   const f = fixture(t); const r = f.validate(undefined, { policy: undefined });
   assert.deepEqual(r.errors, []); assert.equal(r.policyValidated, false); assert.equal(r.fullApproval, false);
 });
+test('presentation check requirements are valid only for their feature',t=>{
+  const f=fixture(t),tl=projectRunTimeline(f.run,f.manifest);
+  const check=tl.events.find(e=>e.type==='check');
+  check.requirement='freeze';
+  assert.deepEqual(validateTimeline(tl,'pause','ps1'),[]);
+  check.requirement='allKeys';
+  assert.match(validateTimeline(tl,'pause','ps1').join(';'),/requirement/);
+});
 test('rejects conflicting identity metadata advertised by the manifest', t => {
   for (const [key, value] of Object.entries({ platform: 'wii', feature: 'saveLoad', subject: { renderer: 'different' }, recordedUtc: '2020-01-01T00:00:00Z' })) {
     const f = fixture(t);

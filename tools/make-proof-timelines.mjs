@@ -743,7 +743,12 @@ const COMMON = ['t', 'tEnd', 'waitedS', 'frame', 'frameAfter', 'type'];
 const TYPES = {
   state: ['state'], pause: [], resume: [], step: ['frames', 'buttons'], input: ['action', 'buttons', 'frames'],
   save: ['sha256'], load: ['sha256', 'restoredBy'], restart: [], seek: ['target', 'checkpoint', 'framesRerun'],
-  check: ['ok', 'what', 'whatEn', 'whatEs', 'sha256'], note: ['what', 'whatEn', 'whatEs'],
+  check: ['ok', 'what', 'whatEn', 'whatEs', 'sha256', 'requirement'], note: ['what', 'whatEn', 'whatEs'],
+};
+const REQUIREMENTS = {
+  pause: ['pause', 'freeze', 'resume'], frameStep: ['exactStep', 'freeze', 'repeatSteps'],
+  saveLoad: ['save', 'load', 'stateMatch', 'resume'], restartReplay: ['restart', 'allKeys', 'stateMatch', 'divergence'],
+  timelineSeek: ['record', 'seekBoth', 'stateMatch', 'resume'], codeRerun: ['restore', 'patch', 'rerun', 'result'],
 };
 const isNum = x => typeof x === 'number' && Number.isFinite(x);
 const isStr = x => typeof x === 'string' && x.length > 0;
@@ -804,6 +809,7 @@ export function validate(tl, column, platform) {
         if (e.sha256 !== undefined) need(/^[0-9a-f]{64}$/.test(e.sha256), `${at} sha256`);
         if (e.restoredBy !== undefined) need(isStr(e.restoredBy), `${at} restoredBy`); break;
       case 'check': need(typeof e.ok === 'boolean', `${at} ok`);
+        if (e.requirement !== undefined) need(REQUIREMENTS[column]?.includes(e.requirement), `${at} requirement is not valid for ${column}`);
         if (e.sha256 !== undefined) need(/^[0-9a-f]{64}$/.test(e.sha256), `${at} sha256`);
       // fall through
       case 'note': for (const k of ['what', 'whatEn', 'whatEs']) need(isStr(e[k]), `${at} ${k}`); break;

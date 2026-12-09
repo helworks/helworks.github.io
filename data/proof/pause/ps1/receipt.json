@@ -1,0 +1,14 @@
+{
+  "platform": "ps1",
+  "feature": "pause",
+  "passed": 55,
+  "total": 55,
+  "date": "2026-12-09",
+  "runId": "ps1-pause-20261209-r2",
+  "singleRun": true,
+  "fullReceiptSha256": "9d272b0be779265eb6aae8ffd7975fd60774855d3ee5f6a01f2fe64a3469b530",
+  "summary": "55/55 verificações na mesma execução gravada do Demo Disc PS1: pausa e retomada no início do jogo, menu e Cube Test; registradores, toda a memória anunciada, código, PC e contador do jogo conferidos. Vídeo de 25,7 s é um trecho contínuo do master de 133,1 s. Mednafen corrigido, OpenBIOS e conteúdo original em contêiner MODE2/2352. Boot significa início do jogo, não BIOS. Master, logs e timeline completos preservados e vinculados por hashes.",
+  "summaryEn": "55/55 checks in one recorded PS1 Demo Disc run: pause and resume at game startup, menu and Cube Test; registers, all advertised memory, game code, PC and game counter checked. The 25.7 s video is a continuous excerpt of the 133.1 s master. Patched Mednafen, OpenBIOS and original content in a MODE2/2352 container. Boot means game startup, not BIOS. Full master, logs and timeline preserved and linked by hashes.",
+  "summaryEs": "55/55 comprobaciones en una sola ejecución grabada del Demo Disc PS1: pausa y reanudación al inicio del juego, menú y Cube Test; registros, toda la memoria anunciada, código, PC y contador del juego comprobados. El vídeo de 25,7 s es un fragmento continuo del máster de 133,1 s. Mednafen corregido, OpenBIOS y contenido original en contenedor MODE2/2352. Boot significa inicio del juego, no BIOS. Máster, registros y timeline completos conservados y vinculados por hashes.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
+}
