@@ -1,0 +1,352 @@
+{
+ "feature": "timelineSeek",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-09T01:20:51.333Z",
+ "timelineSource": "recording",
+ "timeline": "timeline.json",
+ "clipZero": {
+  "utc": "2026-12-09T01:20:51.333Z",
+  "method": "host-clock capture time of the first recorded frame kept by the trim (ffmpeg x11grab -use_wallclock_as_timestamps 1 -copyts; read back with framemd5 -copyts); all clip times = host time - this instant"
+ },
+ "segments": [
+  {
+   "t0": 1.498,
+   "t1": 38.166,
+   "state": "advance (recording)"
+  },
+  {
+   "t0": 39.684,
+   "t1": 76.633,
+   "state": "advance (recording)"
+  },
+  {
+   "t0": 78.151,
+   "t1": 196.461,
+   "state": "seek to Timeline frame 20"
+  },
+  {
+   "t0": 197.985,
+   "t1": 327.855,
+   "state": "seek to Timeline frame 40"
+  }
+ ],
+ "actions": [
+  {
+   "t": 38.166,
+   "tSent": 1.498,
+   "action": "timeline_advance",
+   "requestUtc": "2026-12-09T01:20:52.831Z",
+   "ackUtc": "2026-12-09T01:21:29.499Z",
+   "guestFrameBefore": 61,
+   "guestFrameAfter": 81,
+   "timelineFrameAfter": 20,
+   "reply": {
+    "advanced": 20,
+    "checkpoints_created": [
+     20
+    ],
+    "digest": {
+     "memory_bytes": 536870912,
+     "memory_sha256": "e0835b613048458b9f5317eac1bb1977792d84a58a20933b9d8424317ba7df20",
+     "registers_sha256": "39d5d54a26734ee09345a061d8b5b093ab0077ed294da38f1ad0c98220373eca",
+     "sha256": "9c95dc5ff7ba26dbe326f2332b26ae78f4aa7f8b5874cd5e38a08ec3ac6abe03"
+    },
+    "emulator_frame": 81,
+    "frame": 20,
+    "state": "frozen",
+    "status": "completed"
+   }
+  },
+  {
+   "t": 76.633,
+   "tSent": 39.684,
+   "action": "timeline_advance",
+   "requestUtc": "2026-12-09T01:21:31.017Z",
+   "ackUtc": "2026-12-09T01:22:07.966Z",
+   "guestFrameBefore": 81,
+   "guestFrameAfter": 101,
+   "timelineFrameAfter": 40,
+   "reply": {
+    "advanced": 20,
+    "checkpoints_created": [
+     40
+    ],
+    "digest": {
+     "memory_bytes": 536870912,
+     "memory_sha256": "555c9e693066ce93babfe5b426044a22b92fda56de0b4ca8e57ffc2e21ef8a9d",
+     "registers_sha256": "d2d4a63dc079fc9dc06bbd6c4f1e5bb172680ef54a0a654cb2c7d81b8e82e49d",
+     "sha256": "1c48d9390763e02679e3405e17814c1f752b75a96642f184a5cd12ef62b80379"
+    },
+    "emulator_frame": 101,
+    "frame": 40,
+    "state": "frozen",
+    "status": "completed"
+   }
+  },
+  {
+   "t": 196.461,
+   "tSent": 78.151,
+   "action": "timeline_seek",
+   "requestUtc": "2026-12-09T01:22:09.484Z",
+   "ackUtc": "2026-12-09T01:24:07.794Z",
+   "guestFrameBefore": 101,
+   "guestFrameAfter": 81,
+   "timelineFrameAfter": 20,
+   "reply": {
+    "checkpoint_used": 20,
+    "cost": {
+     "frames_stepped": 0,
+     "full_digests": 1,
+     "host_ms_informational": 118307,
+     "loads": 1
+    },
+    "digest": {
+     "memory_bytes": 536870912,
+     "memory_sha256": "e0835b613048458b9f5317eac1bb1977792d84a58a20933b9d8424317ba7df20",
+     "registers_sha256": "39d5d54a26734ee09345a061d8b5b093ab0077ed294da38f1ad0c98220373eca",
+     "sha256": "9c95dc5ff7ba26dbe326f2332b26ae78f4aa7f8b5874cd5e38a08ec3ac6abe03"
+    },
+    "emulator_frame": 81,
+    "frame": 20,
+    "frames_rerun": 0,
+    "load": {
+     "frame": 81,
+     "frame_before": 101,
+     "path": "/home/helena/dev/helworks-emu/scratch/timeline-x360/clip/emu-home/sessions/48362/generations/launch-01m9c63wpz0k92fy5xgeztdqfg/timeline/checkpoint-000000020.state",
+     "restored_by": "restart",
+     "sha256": "1d90380cef9f54db98183c2e778bef460cd86f0b6b3a37e417f96f1b0ddbf9e8",
+     "state": "frozen",
+     "status": "completed"
+    },
+    "state": "frozen",
+    "status": "completed",
+    "verified": {
+     "full_digest_frames": [
+      20
+     ],
+     "register_witness_frames": 0,
+     "target_has_recorded_full_digest": true
+    }
+   }
+  },
+  {
+   "t": 327.855,
+   "tSent": 197.985,
+   "action": "timeline_seek",
+   "requestUtc": "2026-12-09T01:24:09.318Z",
+   "ackUtc": "2026-12-09T01:26:19.188Z",
+   "guestFrameBefore": 81,
+   "guestFrameAfter": 101,
+   "timelineFrameAfter": 40,
+   "reply": {
+    "checkpoint_used": 40,
+    "cost": {
+     "frames_stepped": 0,
+     "full_digests": 1,
+     "host_ms_informational": 129867,
+     "loads": 1
+    },
+    "digest": {
+     "memory_bytes": 536870912,
+     "memory_sha256": "555c9e693066ce93babfe5b426044a22b92fda56de0b4ca8e57ffc2e21ef8a9d",
+     "registers_sha256": "d2d4a63dc079fc9dc06bbd6c4f1e5bb172680ef54a0a654cb2c7d81b8e82e49d",
+     "sha256": "1c48d9390763e02679e3405e17814c1f752b75a96642f184a5cd12ef62b80379"
+    },
+    "emulator_frame": 101,
+    "frame": 40,
+    "frames_rerun": 0,
+    "load": {
+     "frame": 101,
+     "frame_before": 81,
+     "path": "/home/helena/dev/helworks-emu/scratch/timeline-x360/clip/emu-home/sessions/48362/generations/launch-01m9c63wpz0k92fy5xgeztdqfg/timeline/checkpoint-000000040.state",
+     "restored_by": "restart",
+     "sha256": "0174a377766950b77c61d02c35dd4da405c1f0e5191c79b8bbac5166ad403883",
+     "state": "frozen",
+     "status": "completed"
+    },
+    "state": "frozen",
+    "status": "completed",
+    "verified": {
+     "full_digest_frames": [
+      40
+     ],
+     "register_witness_frames": 0,
+     "target_has_recorded_full_digest": true
+    }
+   }
+  }
+ ],
+ "caption": "Gravação real e contínua da janela do Xenia no menu principal do Demo Disc, sem cortes nem aceleração (vídeo em 30 quadros por segundo e 540 linhas para caber no limite de tamanho). Antes do vídeo o emucap começou a gravar a Timeline com o jogo congelado no quadro 61 do emulador (quadro 0 da Timeline, destaque em Rendering). No vídeo, dois comandos timeline_advance gravam a Timeline: Baixo (o destaque vai para Physics, quadro 20 da Timeline) e Baixo de novo (Games, quadro 40); o fundo quadriculado se mexe a cada quadro. Aos 78,2 s o emucap pula de volta para o quadro 20 (timeline_seek): no Xbox 360 isso reinicia o Xenia e repete o jogo desde a partida (a janela fica preta e depois o jogo corre de novo, devagar), e o pulo termina 118 s depois com a imagem de volta ao momento do quadro 20 (Physics), congelada. Aos 198,0 s pula para frente, para o quadro 40, e depois de 130 s a imagem é a de Games no quadro 40, congelada. Depois de cada pulo o resumo completo do estado (registradores e 512 MiB de RAM) é igual ao gravado naquele quadro, e a imagem parada é a mesma mostrada quando o quadro foi gravado. O Xenia em modo determinístico roda bem abaixo da velocidade real nesta máquina. Este vídeo usa o Xenia corrigido (334deb4a…), o mesmo em que a Timeline foi qualificada.",
+ "captionEn": "Real continuous recording of the Xenia window in the Demo Disc's main menu, nothing cut or sped up (video at 30 frames per second and 540 lines to fit the size limit). Before the video emucap started recording the Timeline with the game frozen at emulator frame 61 (Timeline frame 0, Rendering highlighted). In the video, two timeline_advance commands record the Timeline: Down (the highlight moves to Physics, Timeline frame 20) and Down again (Games, frame 40); the grid background moves every frame. At 78.2 s emucap seeks back to frame 20 (timeline_seek): on Xbox 360 this restarts Xenia and replays the game from the start (the window goes black, then the game runs again, slowly), and the seek finishes 118 s later with the picture back at the moment of frame 20 (Physics), frozen. At 198.0 s it seeks forward to frame 40, and after 130 s the picture is Games at frame 40, frozen. After each seek the full state digest (registers and 512 MiB of RAM) equals the one recorded at that frame, and the still picture is the same one shown when the frame was recorded. Xenia in deterministic mode runs far below real-time speed on this host. This video uses the fixed Xenia build (334deb4a…), the one Timeline was qualified on.",
+ "captionEs": "Grabación real y continua de la ventana de Xenia en el menú principal del Demo Disc, sin cortes ni aceleración (vídeo a 30 cuadros por segundo y 540 líneas para caber en el límite de tamaño). Antes del vídeo emucap empezó la grabación de la Timeline con el juego congelado en el cuadro 61 del emulador (cuadro 0 de la Timeline, Rendering resaltado). En el vídeo, dos comandos timeline_advance graban la Timeline: Abajo (el resaltado pasa a Physics, cuadro 20 de la Timeline) y Abajo otra vez (Games, cuadro 40); el fondo cuadriculado se mueve en cada cuadro. A los 78,2 s emucap salta de vuelta al cuadro 20 (timeline_seek): en Xbox 360 esto reinicia Xenia y repite el juego desde el inicio (la ventana queda negra y luego el juego corre de nuevo, despacio), y el salto termina 118 s después con la imagen de vuelta al momento del cuadro 20 (Physics), congelada. A los 198,0 s salta hacia adelante, al cuadro 40, y tras 130 s la imagen es Games en el cuadro 40, congelada. Después de cada salto el resumen completo del estado (registros y 512 MiB de RAM) es igual al grabado en ese cuadro, y la imagen fija es la misma que se mostró cuando se grabó el cuadro. Xenia en modo determinista corre muy por debajo de la velocidad real en esta máquina. Este vídeo usa el Xenia corregido (334deb4a…), el mismo en el que se calificó la Timeline.",
+ "videoSeekCheck": {
+  "heldPictureAfterEachCommandStable": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "leadStable": true,
+  "seeks": [
+   {
+    "target": 20,
+    "sameAsWhenRecorded": true,
+    "pictureJumped": true
+   },
+   {
+    "target": 40,
+    "sameAsWhenRecorded": true,
+    "pictureJumped": true
+   }
+  ],
+  "distinctHeldPicturesWhileRecording": 2,
+  "method": "framemd5 of the lossless x11grab recording, Xenia game area (crop=1280:722:1:44); for each timeline_advance and timeline_seek the picture held while frozen after its acknowledgement (+150 ms) until the next command is taken; after a seek it must equal the picture held when that timeline frame was first reached, and differ from the picture before the seek"
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
+  "window": {
+   "client": "0x400004 \"Xenia-canary (detached@44e17ac on Dec  8 2026) | [00000000] <Vulkan - FBO - NOP>\": (\"xenia_canary\" \"Xenia_canary\")  1280x745+1+22  +320+236",
+   "frame": "0x200175 (has no name): ()  1282x772+319+214  +319+214",
+   "decorated": true,
+   "x": 319,
+   "y": 214,
+   "w": 1282,
+   "h": 772,
+   "client_rel": {
+    "x": 1,
+    "y": 22,
+    "w": 1280,
+    "h": 745
+   }
+  },
+  "display": ":2"
+ },
+ "platform": "x360",
+ "adapter": "xenia (emucap, Xenia Canary deterministic mode, controlled start; fixed build)",
+ "emulatorSha256": "334deb4a758c240de889e027fa4475c13ef2b5f8a35e810e2ea50173f66b49ba",
+ "discSha256": "e63b390111bd44cbecf702938ffb3cedcfd9611fdb0fc5b824114d7695e302a4",
+ "scene": "main menu (animated background; highlight moved with recorded inputs)",
+ "notes": [
+  "emucap-mcp: /home/helena/dev/helworks-emu/emucap/target/release/emucap-mcp (sha256 4b7d23f4..., emucap 5f2d890); Xenia: the FIXED build adapters/xenia/work/build/xenia_canary (sha256 334deb4a..., a diverged restart replay is rejected and the session survives) with emucap-xenia-host 7a639181... (unchanged); same disc and deterministic mode as the earlier x360 columns, which were qualified on the previous Xenia build (d778b3bc...). start_frozen; checkpoint_interval 20 so both seek targets are checkpoints (no extra frames rerun); Xenia window with openbox decorations on a private Xvfb display, Vulkan on the container's software rasterizer.",
+  "Navigation before the recording (not in the clip): run from the frozen start to emulator frame 60, pause, timeline_start.",
+  "Inside the recorded window only status samples, timeline_advance and timeline_seek were called; no screenshot and no memory read. Checks in the clip use the server's own full-state digest in each reply; the driver's independent full-memory comparisons are in the qualification receipt.",
+  "The clip is in the main menu, not the cube scene: in the scene every seek takes about 320 s (Xenia replays ~600 frames from boot). The seeks are kept as early as possible (checkpoints at Timeline frames 20 and 40, a few dozen emulator frames after boot) so each restart-based load is as short as it can be.",
+  "Encoded at a lower frame rate and resolution than the other clips (see encode.note) to fit the 2,000,000-byte limit; the recording itself is continuous and real-time."
+ ],
+ "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-timeline-20261207\\x360\\receipt.json",
+ "clipSha256": "4c73a6f887b40ffdd28ff32d8ddb6ec5ce2d171f5ec4cfb4665d298627dd8b94",
+ "clipH264Sha256": "b5c5cf57b7b882560b78c1c88ce455656592cdf7c3733bb2ed45a897e43cfcca",
+ "bytes": 1835651,
+ "fallbackBytes": 1709186,
+ "encode": {
+  "clip.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "hevc",
+     "codec_tag_string": "hvc1",
+     "width": 896,
+     "height": 540,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "nb_frames": "9929"
+    }
+   ],
+   "format": {
+    "duration": "330.966667",
+    "size": "1835651"
+   }
+  },
+  "clip-h264.mp4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_tag_string": "avc1",
+     "width": 896,
+     "height": 540,
+     "pix_fmt": "yuv420p",
+     "r_frame_rate": "30/1",
+     "nb_frames": "9929"
+    }
+   ],
+   "format": {
+    "duration": "330.966667",
+    "size": "1709186"
+   }
+  },
+  "filter": "trim=start=0.095667:end=331.039667,setpts=PTS-STARTPTS,fps=30,scale=-2:540:flags=lanczos,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     720,
+     34,
+     3773887
+    ],
+    [
+     720,
+     36,
+     3296821
+    ],
+    [
+     720,
+     38,
+     2890352
+    ],
+    [
+     720,
+     40,
+     2928842
+    ],
+    [
+     720,
+     42,
+     2430716
+    ],
+    [
+     540,
+     34,
+     2695340
+    ],
+    [
+     540,
+     36,
+     2381556
+    ],
+    [
+     540,
+     38,
+     2094376
+    ],
+    [
+     540,
+     40,
+     1835651
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     540,
+     34,
+     2362461
+    ],
+    [
+     540,
+     36,
+     2006844
+    ],
+    [
+     540,
+     38,
+     1709186
+    ]
+   ]
+  },
+  "fps": 30,
+  "height": 540,
+  "note": "encoded at 30 fps (CFR) and 540 lines to fit the 2,000,000-byte limit; captured at a 60 fps request from the 1280x720 Xenia game area; nothing sped up, cut or looped"
+ }
+}

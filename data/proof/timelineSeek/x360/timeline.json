@@ -1,0 +1,800 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "x360",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 330.967,
+    "fps": 30
+  },
+  "recordedUtc": "2026-12-09T01:20:51.333Z",
+  "subject": {
+    "adapter": "xenia (emucap, Xenia Canary deterministic mode, controlled start; fixed build)",
+    "emulatorSha256": "334deb4a758c240de889e027fa4475c13ef2b5f8a35e810e2ea50173f66b49ba",
+    "contentName": "current-rendering.xex",
+    "contentSha256": "e63b390111bd44cbecf702938ffb3cedcfd9611fdb0fc5b824114d7695e302a4",
+    "scene": "main menu (animated background; highlight moved with recorded inputs)",
+    "renderer": "Vulkan on the container's software rasterizer",
+    "emucapServerBuild": "f86bbaf-dirty",
+    "emucapMcpSha256": "4b7d23f4ede35d860202124f6882c4601878af4adf8c9a6f613a137b86da52c9"
+  },
+  "start": {
+    "frame": 61,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "t": 0.0,
+      "tEnd": 1.498,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 0.0,
+      "frame": null,
+      "type": "note",
+      "what": "Relógio deste registro: o tempo 0 do vídeo é 2026-12-09T01:20:51.333Z (UTC, relógio do computador que gravou; horário de captura do primeiro quadro do vídeo). Todos os tempos abaixo são o horário de envio de cada comando menos esse instante.",
+      "whatEn": "Clock of this log: video time 0 is 2026-12-09T01:20:51.333Z (UTC, clock of the recording computer; capture time of the video's first frame). Every time below is the moment each command was sent minus that instant.",
+      "whatEs": "Reloj de este registro: el tiempo 0 del vídeo es 2026-12-09T01:20:51.333Z (UTC, reloj del ordenador que grabó; hora de captura del primer cuadro del vídeo). Todos los tiempos de abajo son la hora de envío de cada comando menos ese instante."
+    },
+    {
+      "t": 0.0,
+      "frame": 61,
+      "type": "note",
+      "what": "Antes do vídeo: o emucap começou a gravação da Timeline (timeline_start) com o jogo congelado no quadro 61 do emulador. A Timeline conta os seus próprios quadros: quadro 0 da Timeline = quadro 61 do emulador. Abaixo, 'quadro' é o contador do emulador.",
+      "whatEn": "Before the video: emucap started the Timeline recording (timeline_start) with the game frozen at emulator frame 61. The Timeline counts its own frames: Timeline frame 0 = emulator frame 61. Below, 'frame' is the emulator's counter.",
+      "whatEs": "Antes del vídeo: emucap empezó la grabación de la Timeline (timeline_start) con el juego congelado en el cuadro 61 del emulador. La Timeline cuenta sus propios cuadros: cuadro 0 de la Timeline = cuadro 61 del emulador. Abajo, 'cuadro' es el contador del emulador."
+    },
+    {
+      "t": 0.0,
+      "tEnd": 1.496,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem fica parada antes do primeiro comando",
+      "whatEn": "Video: the picture stays still before the first command",
+      "whatEs": "Vídeo: la imagen queda quieta antes del primer comando"
+    },
+    {
+      "t": 0.235,
+      "tEnd": 0.237,
+      "waitedS": 0.002,
+      "frame": 61,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 61 (esperado 61)",
+      "whatEn": "State read: frozen at frame 61 (expected 61)",
+      "whatEs": "Estado leído: congelado en el cuadro 61 (esperado 61)"
+    },
+    {
+      "t": 0.487,
+      "tEnd": 0.489,
+      "waitedS": 0.002,
+      "frame": 61,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 61 (esperado 61)",
+      "whatEn": "State read: frozen at frame 61 (expected 61)",
+      "whatEs": "Estado leído: congelado en el cuadro 61 (esperado 61)"
+    },
+    {
+      "t": 0.74,
+      "tEnd": 0.742,
+      "waitedS": 0.002,
+      "frame": 61,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 61 (esperado 61)",
+      "whatEn": "State read: frozen at frame 61 (expected 61)",
+      "whatEs": "Estado leído: congelado en el cuadro 61 (esperado 61)"
+    },
+    {
+      "t": 0.992,
+      "tEnd": 0.994,
+      "waitedS": 0.002,
+      "frame": 61,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 61 (esperado 61)",
+      "whatEn": "State read: frozen at frame 61 (expected 61)",
+      "whatEs": "Estado leído: congelado en el cuadro 61 (esperado 61)"
+    },
+    {
+      "t": 1.244,
+      "tEnd": 1.246,
+      "waitedS": 0.002,
+      "frame": 61,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 61 (esperado 61)",
+      "whatEn": "State read: frozen at frame 61 (expected 61)",
+      "whatEs": "Estado leído: congelado en el cuadro 61 (esperado 61)"
+    },
+    {
+      "t": 1.496,
+      "tEnd": 1.498,
+      "waitedS": 0.002,
+      "frame": 61,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 61 (esperado 61)",
+      "whatEn": "State read before the command: frozen at frame 61 (expected 61)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 61 (esperado 61)"
+    },
+    {
+      "t": 1.498,
+      "tEnd": 38.166,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 1.498,
+      "type": "note",
+      "what": "Cada toque é UM comando timeline_advance com um filme de entradas: aperta down por 8 quadros, solta e avança o resto, tudo dentro do mesmo comando, que grava as entradas na Timeline. Por isso aperto e soltura têm o mesmo horário de envio; o quadro de cada um vem do filme enviado.",
+      "whatEn": "Each press is ONE timeline_advance command carrying an input movie: it holds down for 8 frames, releases it and advances the rest, all inside the same command, which records the inputs in the Timeline. So press and release share one send time; the frame of each comes from the movie sent.",
+      "whatEs": "Cada pulsación es UN comando timeline_advance con una película de entradas: mantiene down durante 8 cuadros, lo suelta y avanza el resto, todo dentro del mismo comando, que graba las entradas en la Timeline. Por eso pulsación y liberación comparten la hora de envío; el cuadro de cada una viene de la película enviada."
+    },
+    {
+      "t": 1.498,
+      "tEnd": 38.166,
+      "waitedS": 36.668,
+      "frame": 61,
+      "frameAfter": 69,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ],
+      "frames": 8
+    },
+    {
+      "t": 1.498,
+      "tEnd": 38.166,
+      "waitedS": 36.668,
+      "frame": 69,
+      "frameAfter": 81,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 38.166,
+      "tEnd": 39.682,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 38.166,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Resposta: gravado até o quadro 20 da Timeline (quadro 81 do emulador), 20 quadros avançados, congelado; pontos de retorno criados: [20]; resumo completo do estado 9c95dc5ff7ba26db…",
+      "whatEn": "Reply: recorded up to Timeline frame 20 (emulator frame 81), 20 frames advanced, frozen; checkpoints created: [20]; full state digest 9c95dc5ff7ba26db…",
+      "whatEs": "Respuesta: grabado hasta el cuadro 20 de la Timeline (cuadro 81 del emulador), 20 cuadros avanzados, congelado; puntos de retorno creados: [20]; resumen completo del estado 9c95dc5ff7ba26db…",
+      "sha256": "9c95dc5ff7ba26dbe326f2332b26ae78f4aa7f8b5874cd5e38a08ec3ac6abe03"
+    },
+    {
+      "t": 38.166,
+      "tEnd": 38.168,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read after the command: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 38.166,
+      "tEnd": 39.682,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem fica parada até o próximo comando",
+      "whatEn": "Video: the picture stays still until the next command",
+      "whatEs": "Vídeo: la imagen queda quieta hasta el siguiente comando"
+    },
+    {
+      "t": 38.168,
+      "tEnd": 38.17,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 38.42,
+      "tEnd": 38.422,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 38.672,
+      "tEnd": 38.674,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 38.924,
+      "tEnd": 38.926,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 39.177,
+      "tEnd": 39.179,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 39.429,
+      "tEnd": 39.431,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 39.682,
+      "tEnd": 39.684,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read before the command: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 39.684,
+      "tEnd": 76.633,
+      "type": "state",
+      "state": "running"
+    },
+    {
+      "t": 39.684,
+      "tEnd": 76.633,
+      "waitedS": 36.949,
+      "frame": 81,
+      "frameAfter": 89,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ],
+      "frames": 8
+    },
+    {
+      "t": 39.684,
+      "tEnd": 76.633,
+      "waitedS": 36.949,
+      "frame": 89,
+      "frameAfter": 101,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 76.633,
+      "tEnd": 78.149,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 76.633,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Resposta: gravado até o quadro 40 da Timeline (quadro 101 do emulador), 20 quadros avançados, congelado; pontos de retorno criados: [40]; resumo completo do estado 1c48d9390763e026…",
+      "whatEn": "Reply: recorded up to Timeline frame 40 (emulator frame 101), 20 frames advanced, frozen; checkpoints created: [40]; full state digest 1c48d9390763e026…",
+      "whatEs": "Respuesta: grabado hasta el cuadro 40 de la Timeline (cuadro 101 del emulador), 20 cuadros avanzados, congelado; puntos de retorno creados: [40]; resumen completo del estado 1c48d9390763e026…",
+      "sha256": "1c48d9390763e02679e3405e17814c1f752b75a96642f184a5cd12ef62b80379"
+    },
+    {
+      "t": 76.633,
+      "tEnd": 76.635,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read after the command: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 76.633,
+      "tEnd": 78.149,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem fica parada até o próximo comando",
+      "whatEn": "Video: the picture stays still until the next command",
+      "whatEs": "Vídeo: la imagen queda quieta hasta el siguiente comando"
+    },
+    {
+      "t": 76.635,
+      "tEnd": 76.636,
+      "waitedS": 0.001,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 76.887,
+      "tEnd": 76.889,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 77.139,
+      "tEnd": 77.141,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 77.391,
+      "tEnd": 77.394,
+      "waitedS": 0.003,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 77.644,
+      "tEnd": 77.646,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 77.897,
+      "tEnd": 77.899,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 78.149,
+      "tEnd": 78.151,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read before the command: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 78.151,
+      "tEnd": 196.461,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 78.151,
+      "type": "note",
+      "what": "Pulo para o quadro 20 da Timeline: o emucap carrega o ponto de retorno do quadro 20 (no Xbox 360 isso reinicia o Xenia e repete o jogo desde a partida até ali: a janela fecha, reabre e o jogo corre até o ponto) e depois repete 0 quadros com as entradas gravadas, conferindo os registradores a cada quadro e o estado completo no ponto de retorno e no destino.",
+      "whatEn": "Seek to Timeline frame 20: emucap loads the checkpoint of frame 20 (on Xbox 360 this restarts Xenia and replays the game from the start up to there: the window closes, reopens and the game runs up to that point) and then reruns 0 frames with the recorded inputs, comparing the registers at every frame and the full state at the checkpoint and at the target.",
+      "whatEs": "Salto al cuadro 20 de la Timeline: emucap carga el punto de retorno del cuadro 20 (en Xbox 360 esto reinicia Xenia y repite el juego desde el inicio hasta ahí: la ventana se cierra, se reabre y el juego corre hasta ese punto) y luego repite 0 cuadros con las entradas grabadas, comparando los registros en cada cuadro y el estado completo en el punto de retorno y en el destino."
+    },
+    {
+      "t": 78.151,
+      "tEnd": 196.461,
+      "waitedS": 118.31,
+      "frame": 101,
+      "frameAfter": 81,
+      "type": "seek",
+      "target": 20,
+      "checkpoint": 20,
+      "framesRerun": 0
+    },
+    {
+      "t": 196.461,
+      "tEnd": 197.982,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 196.461,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "sha256": "9c95dc5ff7ba26dbe326f2332b26ae78f4aa7f8b5874cd5e38a08ec3ac6abe03",
+      "what": "Resposta do pulo: congelado no quadro 20 da Timeline (quadro 81 do emulador); resumo completo do estado (registradores + 512 MiB de RAM) IGUAL ao gravado quando esse quadro foi alcançado pela primeira vez; custo: 1 load, 0 quadros repetidos, 1 resumos completos",
+      "whatEn": "Seek reply: frozen at Timeline frame 20 (emulator frame 81); full state digest (registers + 512 MiB RAM) EQUAL to the one recorded when that frame was first reached; cost: 1 load, 0 frames rerun, 1 full digests",
+      "whatEs": "Respuesta del salto: congelado en el cuadro 20 de la Timeline (cuadro 81 del emulador); resumen completo del estado (registros + 512 MiB de RAM) IGUAL al grabado cuando ese cuadro se alcanzó por primera vez; coste: 1 carga, 0 cuadros repetidos, 1 resúmenes completos"
+    },
+    {
+      "t": 196.461,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem muda no pulo (salta para outro momento)",
+      "whatEn": "Video: the picture changes at the seek (it jumps to another moment)",
+      "whatEs": "Vídeo: la imagen cambia en el salto (salta a otro momento)"
+    },
+    {
+      "t": 196.461,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois do pulo é a mesma mostrada quando o quadro 20 da Timeline foi gravado",
+      "whatEn": "Video: the still picture after the seek is the same one shown when Timeline frame 20 was recorded",
+      "whatEs": "Vídeo: la imagen fija después del salto es la misma que se mostró cuando se grabó el cuadro 20 de la Timeline"
+    },
+    {
+      "t": 196.461,
+      "tEnd": 196.463,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read after the command: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 196.461,
+      "tEnd": 197.982,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem fica parada até o próximo comando",
+      "whatEn": "Video: the picture stays still until the next command",
+      "whatEs": "Vídeo: la imagen queda quieta hasta el siguiente comando"
+    },
+    {
+      "t": 196.463,
+      "type": "check",
+      "ok": true,
+      "what": "A janela reaberta tem o mesmo lugar e tamanho (vista pelo gravador, não é um comando)",
+      "whatEn": "The reopened window has the same place and size (seen by the recorder, not a command)",
+      "whatEs": "La ventana reabierta tiene el mismo lugar y tamaño (vista por el grabador, no es un comando)"
+    },
+    {
+      "t": 196.468,
+      "tEnd": 196.47,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 196.72,
+      "tEnd": 196.722,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 196.972,
+      "tEnd": 196.974,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 197.225,
+      "tEnd": 197.226,
+      "waitedS": 0.001,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 197.477,
+      "tEnd": 197.479,
+      "waitedS": 0.002,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 197.729,
+      "tEnd": 197.732,
+      "waitedS": 0.003,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 197.982,
+      "tEnd": 197.985,
+      "waitedS": 0.003,
+      "frame": 81,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido antes do comando: congelado no quadro 81 (esperado 81)",
+      "whatEn": "State read before the command: frozen at frame 81 (expected 81)",
+      "whatEs": "Estado leído antes del comando: congelado en el cuadro 81 (esperado 81)"
+    },
+    {
+      "t": 197.985,
+      "tEnd": 327.855,
+      "type": "state",
+      "state": "loading"
+    },
+    {
+      "t": 197.985,
+      "type": "note",
+      "what": "Pulo para o quadro 40 da Timeline: o emucap carrega o ponto de retorno do quadro 40 (no Xbox 360 isso reinicia o Xenia e repete o jogo desde a partida até ali: a janela fecha, reabre e o jogo corre até o ponto) e depois repete 0 quadros com as entradas gravadas, conferindo os registradores a cada quadro e o estado completo no ponto de retorno e no destino.",
+      "whatEn": "Seek to Timeline frame 40: emucap loads the checkpoint of frame 40 (on Xbox 360 this restarts Xenia and replays the game from the start up to there: the window closes, reopens and the game runs up to that point) and then reruns 0 frames with the recorded inputs, comparing the registers at every frame and the full state at the checkpoint and at the target.",
+      "whatEs": "Salto al cuadro 40 de la Timeline: emucap carga el punto de retorno del cuadro 40 (en Xbox 360 esto reinicia Xenia y repite el juego desde el inicio hasta ahí: la ventana se cierra, se reabre y el juego corre hasta ese punto) y luego repite 0 cuadros con las entradas grabadas, comparando los registros en cada cuadro y el estado completo en el punto de retorno y en el destino."
+    },
+    {
+      "t": 197.985,
+      "tEnd": 327.855,
+      "waitedS": 129.87,
+      "frame": 81,
+      "frameAfter": 101,
+      "type": "seek",
+      "target": 40,
+      "checkpoint": 40,
+      "framesRerun": 0
+    },
+    {
+      "t": 327.855,
+      "tEnd": 330.94,
+      "type": "state",
+      "state": "frozen"
+    },
+    {
+      "t": 327.855,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "sha256": "1c48d9390763e02679e3405e17814c1f752b75a96642f184a5cd12ef62b80379",
+      "what": "Resposta do pulo: congelado no quadro 40 da Timeline (quadro 101 do emulador); resumo completo do estado (registradores + 512 MiB de RAM) IGUAL ao gravado quando esse quadro foi alcançado pela primeira vez; custo: 1 load, 0 quadros repetidos, 1 resumos completos",
+      "whatEn": "Seek reply: frozen at Timeline frame 40 (emulator frame 101); full state digest (registers + 512 MiB RAM) EQUAL to the one recorded when that frame was first reached; cost: 1 load, 0 frames rerun, 1 full digests",
+      "whatEs": "Respuesta del salto: congelado en el cuadro 40 de la Timeline (cuadro 101 del emulador); resumen completo del estado (registros + 512 MiB de RAM) IGUAL al grabado cuando ese cuadro se alcanzó por primera vez; coste: 1 carga, 0 cuadros repetidos, 1 resúmenes completos"
+    },
+    {
+      "t": 327.855,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem muda no pulo (salta para outro momento)",
+      "whatEn": "Video: the picture changes at the seek (it jumps to another moment)",
+      "whatEs": "Vídeo: la imagen cambia en el salto (salta a otro momento)"
+    },
+    {
+      "t": 327.855,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem parada depois do pulo é a mesma mostrada quando o quadro 40 da Timeline foi gravado",
+      "whatEn": "Video: the still picture after the seek is the same one shown when Timeline frame 40 was recorded",
+      "whatEs": "Vídeo: la imagen fija después del salto es la misma que se mostró cuando se grabó el cuadro 40 de la Timeline"
+    },
+    {
+      "t": 327.855,
+      "tEnd": 327.857,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido depois do comando: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read after the command: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído después del comando: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 327.855,
+      "tEnd": 330.94,
+      "type": "check",
+      "ok": true,
+      "what": "Vídeo: a imagem fica parada até o próximo comando",
+      "whatEn": "Video: the picture stays still until the next command",
+      "whatEs": "Vídeo: la imagen queda quieta hasta el siguiente comando"
+    },
+    {
+      "t": 327.857,
+      "type": "check",
+      "ok": true,
+      "what": "A janela reaberta tem o mesmo lugar e tamanho (vista pelo gravador, não é um comando)",
+      "whatEn": "The reopened window has the same place and size (seen by the recorder, not a command)",
+      "whatEs": "La ventana reabierta tiene el mismo lugar y tamaño (vista por el grabador, no es un comando)"
+    },
+    {
+      "t": 327.861,
+      "tEnd": 327.863,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 328.113,
+      "tEnd": 328.115,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 328.366,
+      "tEnd": 328.368,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 328.618,
+      "tEnd": 328.62,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 328.871,
+      "tEnd": 328.873,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 329.123,
+      "tEnd": 329.125,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 329.375,
+      "tEnd": 329.377,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 329.628,
+      "tEnd": 329.63,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 329.88,
+      "tEnd": 329.882,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 330.133,
+      "tEnd": 330.135,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 330.385,
+      "tEnd": 330.387,
+      "waitedS": 0.002,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    },
+    {
+      "t": 330.637,
+      "tEnd": 330.64,
+      "waitedS": 0.003,
+      "frame": 101,
+      "type": "check",
+      "ok": true,
+      "what": "Estado lido: congelado no quadro 101 (esperado 101)",
+      "whatEn": "State read: frozen at frame 101 (expected 101)",
+      "whatEs": "Estado leído: congelado en el cuadro 101 (esperado 101)"
+    }
+  ]
+}
