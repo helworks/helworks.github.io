@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:07:22.528Z",
+  "updatedAt": "2026-12-09T22:32:11.515Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1311,10 +1311,10 @@
       "capabilities": {
         "pause": {
           "status": "verified",
-          "scope": "Executado em 2026-12-07 no Demo Disc: 46/46 verificações. Pausa confirmada e estado congelado (contador de frames, registradores do PowerPC e 88 MiB de RAM idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalva: testado só em modo single-core; a pausa com thread de GPU separada (dual-core) não foi exercitada.",
-          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 46/46 checks. Pause acknowledged and state frozen (frame counter, PowerPC registers and 88 MiB of RAM identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveat: tested in single-core mode only; pause with a separate GPU thread (dual-core) was not exercised.",
-          "source": "helworks/docs/cpu-tracing-pause-20261207/wii/receipt.json [sha256:8350b8313d960193518986627dbf26f91f74a5f10c2fc2ce769af52c235e34f4]; emucap/adapters/dolphin/EmuCap.cpp:916-928",
-          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 46/46 comprobaciones. Pausa confirmada y estado congelado (contador de fotogramas, registros del PowerPC y 88 MiB de RAM idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedad: probado solo en modo single-core; la pausa con hilo de GPU separado (dual-core) no se ejercitó."
+          "scope": "44/44 verificações em uma execução gravada da cena Pause do Demo Disc Wii: cinco observações congeladas por fase, todos os registradores anunciados e 88 MiB de RAM, pausas repetidas, retomada e identidade real de código/PC/contador. Três fases da mesma cena; menu não aplicável. O trecho de 12 s vem do master contínuo de 254,1 s. Testado neste build/perfil Dolphin em modo single-core.",
+          "scopeEn": "44/44 checks in one recorded Wii Demo Disc Pause-scene run: five frozen observations per phase, all advertised registers and 88 MiB of RAM, repeated pause, resume, and real code/PC/counter identity. Three phases in the same scene; no menu applies. The 12 s excerpt comes from the continuous 254.1 s master. Tested in this single-core Dolphin build/profile.",
+          "source": "data/proof/pause/wii/receipt.json",
+          "scopeEs": "44/44 comprobaciones en una ejecución grabada de la escena Pause de Demo Disc Wii: cinco observaciones congeladas por fase, todos los registros anunciados y 88 MiB de RAM, pausa repetida, reanudación e identidad real de código/PC/contador. Tres fases de la misma escena; no hay menú aplicable. El fragmento de 12 s procede del máster continuo de 254,1 s. Probado en este build/perfil Dolphin en modo single-core."
         },
         "frameStep": {
           "status": "verified",
