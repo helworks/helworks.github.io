@@ -73,3 +73,145 @@ Button names are lower case: `up`, `down`, `left`, `right`, `a`, `b`, `x`, `y`, 
 
 Times are seconds in the clip, not wall-clock times; when the source has UTC times, subtract the UTC
 time of the clip's first frame.
+
+## Single-run evidence, version 1
+
+Historical `helworks-proof-timeline/1` files remain readable unchanged. They do not acquire
+`singleRun` by conversion. New recordings preserve a separate **canonical full-run** document:
+
+```json
+{
+  "format": "helworks-proof-run/1",
+  "runId": "ps1-pause-20261209-unique",
+  "platform": "ps1", "feature": "pause", "timeBase": "run",
+  "durationS": 120, "fps": 30, "recordedUtc": "2026-12-09T12:00:00Z",
+  "subject": { "emulatorSha256": "64 lowercase hex digits", "contentSha256": "64 lowercase hex digits", "renderer": "software" },
+  "start": { "frame": null, "state": null },
+  "master": { "path": "master.mp4", "sha256": "64 lowercase hex digits", "durationS": 120, "fps": 30 },
+  "logs": [{ "path": "events.jsonl", "sha256": "64 lowercase hex digits" }],
+  "criteria": {
+    "id": "ps1-pause/1", "requiredChecks": ["scene.pause", "scene.code", "scene.pc", "scene.counter"],
+    "identity": [{ "phase": "scene", "code": "scene.code", "pc": "scene.pc", "counter": "scene.counter" }]
+  },
+  "events": []
+}
+```
+
+This is a structural example, not a complete qualification. The external policy must enumerate
+every required feature criterion and phase. `subject` must also preserve all recorded environment,
+firmware, server, disc packaging and renderer information; its entire object must match the receipt.
+The first frame of the master is `t=0`. Capture must cover the launch and every check/cleanup.
+Times arrange evidence; they never decide an emulated-state result.
+
+Full-run events use the event types above, plus a unique nonempty `id`. Check events additionally
+have `checkId` and, when the receipt check has `evidence`, the identical `evidence` object recorded
+during the run. Events are sorted by `t`, preserving the producer's order for ties. Command events
+must include acknowledgement `tEnd`; `waitedS`, if supplied, equals `tEnd-t`. A debug/status/read
+request can use `note` with the three descriptions and its actual `t`/`tEnd`. State intervals are
+positive, non-overlapping, and describe observed state, not an inferred result. Use `null` or omit
+unknown frames. Unrecorded activity must not be invented to fill a gap.
+
+Every log is UTF-8 JSONL. Each nonempty line is `{ "runId": "...", "event": { ... }, "raw": ... }`.
+`raw` is free-form original request/response/observation material. Each canonical event must occur
+exactly once with identical content across the logs, and every logged event must be in the canonical
+timeline. Append order may differ from timeline order: an interval can be appended when it closes.
+Record immutable event objects; do not append provisional and replacement versions with the same id.
+Logs must be collected during the run, not reconstructed from captions or a second execution.
+
+The full receipt has `format: "helworks-proof-receipt/1"`, the same `runId`, `platform`, `feature`,
+`subject`, `master`, `logs`, `criteria`, a `runTimeline: {path,sha256}`, and `checks`:
+
+```json
+{ "id": "scene.code", "eventId": "check-42", "runId": "ps1-pause-20261209-unique", "ok": true,
+  "evidence": { "kind": "code", "expectedSha256": "...", "actualSha256": "...", "bytesCompared": 4096 } }
+```
+
+Each receipt check matches exactly one canonical check event by `eventId`, `checkId`, `ok`, and
+`evidence` (including its absence). Numerical evidence cannot be added or changed only in the receipt.
+Every check event has a receipt entry. Any false check, even outside the published clip or outside
+`requiredChecks`, prevents approval. Explicit `aborted`, `singleRun:false` or `captureVerified:false`
+on the receipt also prevents approval. No `passed/total` shortcut exists. Each declared identity phase
+requires three required checks with these evidence payloads:
+
+- `code`: `expectedSha256`, `actualSha256` must match, `bytesCompared` must be a positive integer.
+- `pc`: safe integer `value`, `codeStart`, `codeEnd`; `codeStart <= value < codeEnd`. Ranges are game
+  executable code, never BIOS, import wait loops or emulator idle stubs. Preserve range provenance
+  and raw observations with the recording.
+- `counter`: safe integer `before`, `after`, where `after > before >= 0`; `beforeEventId` and
+  `afterEventId` reference distinct ordered observations in the full run, before its identity check.
+  Version 1 deliberately does not infer wraparound. Choose observations without counter overflow.
+
+For `restartReplay`, declare `criteria.digitalButtons` and a required check for every button with
+`evidence: {kind:"digital-button", button:"a", observedInGame:true}`. The external policy must contain
+the complete platform button list, so deleting a button from the declaration cannot qualify.
+Offline video analysis may be preserved separately in the receipt; it must not masquerade as an
+in-run check at a fabricated timestamp and does not automatically fulfill a required check.
+
+The clip manifest keeps its existing video fields and adds:
+
+```json
+{
+  "runId": "ps1-pause-20261209-unique", "singleRun": true, "timelineSource": "recording",
+  "video": "clip.mp4", "videoFallback": "clip-h264.mp4",
+  "clipWindow": { "startS": 30, "endS": 50 },
+  "master": { "path": "master.mp4", "sha256": "...", "durationS": 120, "fps": 30 },
+  "logs": [{ "path": "events.jsonl", "sha256": "..." }],
+  "runTimeline": { "path": "run-timeline.json", "sha256": "..." },
+  "receipt": { "path": "receipt-full.json", "sha256": "..." },
+  "clips": [
+    { "path": "clip.mp4", "sha256": "...", "durationS": 20, "fps": 30 },
+    { "path": "clip-h264.mp4", "sha256": "...", "durationS": 20, "fps": 30 }
+  ]
+}
+```
+
+All reference paths in all these documents resolve relative to the **manifest directory**, including
+references inside a receipt/timeline located elsewhere. Local `../` paths allow evidence preserved
+in the sibling `docs` tree. Absolute paths and URLs are rejected. SHA-256 covers the original bytes,
+not normalized JSON. Ordering avoids cycles: master/logs → full timeline → full receipt → manifest
+→ published timeline. Preserve master, logs, full timeline and full receipt permanently.
+
+`projectRunTimeline(run, manifest)` in `tools/proof-run.mjs` returns the published player format with
+`runId`, `singleRun:true`, `timeBase:"clip"`, `clipWindow` and all evidence references. Each published
+event has `sourceEventId` instead of `id`; the full `evidence` payload remains in the canonical source
+and log, not the player event. It keeps points in `[startS,endS)` and shifts their times;
+commands ending exactly at `endS` are kept. It clips only state intervals. Cutting through any other
+pending interval is rejected. A clipped state loses `frame` at a clipped start and `frameAfter` at a
+clipped end, since those original observations no longer describe its boundaries. No synthetic
+command or check is inserted. Source data is unchanged. Times are rounded to nanoseconds after
+subtraction. `completeness:"full"` describes the selected interval; full checks remain in the source.
+
+`validateRunBundle({manifest,timeline,receipt?,baseDir,policy?,mediaProbe?})` returns
+`{errors,singleRun,policyValidated,fullApproval}`. It reads/hashes referenced bytes, checks all log
+events and receipt checks, regenerates the projection for deep equality, and validates identity.
+The optional `receipt` object must equal the hashed receipt if supplied. Default media inspection is
+`ffprobe`; media duration is checked against the declaration and window with tolerance of one master
+capture frame, and frame rate is checked too. `mediaProbe(file)` may replace ffprobe only with another
+trusted inspector returning `{durationS,fps}`; never feed it manifest values. Tests use an explicit
+stub for tiny synthetic media, not a production bypass.
+For Matroska masters that retain epoch timestamps, the inspector measures the relative span rather
+than treating the absolute container end timestamp as a duration; explicit stream duration takes
+precedence when available.
+
+`singleRun` in the result reports technical consistency of declared checks; **it does not certify
+feature coverage**. `fullApproval` also requires a trusted external `policy` with `platform`, `feature`
+and exactly the declared `id`, `requiredChecks`, `identity`, `digitalButtons` (arrays order-sensitive).
+Do not obtain the policy by copying the submitted receipt: the coordinator reviews the independent
+feature requirements first. With no policy, `policyValidated` and `fullApproval` are false even if
+`errors` is empty. Hashes link evidence but do not authenticate capture or prove truthful raw inputs;
+code-range provenance and visual continuity still require qualification/audit of the producer.
+
+The existing audit command is read-only:
+
+```sh
+node tools/make-proof-timelines.mjs --check
+node tools/make-proof-timelines.mjs --check --policy /path/to/reviewed-policies.json
+node --test --test-isolation=none tools/proof-run.test.mjs
+```
+
+`--policy` accepts one policy object or an array, selected by platform/feature. Missing policies for
+new evidence fail when the flag is supplied. Without it, the CLI explicitly reports
+`FEATURE POLICY NOT VERIFIED` for technically valid new bundles. Old files keep their existing
+format checks and are never labeled single-run. Single-run files are never regenerated by this
+tool, even when their recording flag was removed; use the pure projection API to prepare a new
+artifact for review. This change does not alter the site's UI, receipts, or `unlock.mjs` behavior.

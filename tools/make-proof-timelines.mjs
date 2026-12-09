@@ -11,6 +11,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
+import { fileURLToPath } from 'node:url';
+import { validateRunBundle } from './proof-run.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const PROOF = path.join(ROOT, 'data', 'proof');
@@ -745,13 +747,16 @@ const TYPES = {
 };
 const isNum = x => typeof x === 'number' && Number.isFinite(x);
 const isStr = x => typeof x === 'string' && x.length > 0;
+const RUN_FIELDS = ['runId', 'singleRun', 'timeBase', 'clipWindow', 'runTimeline', 'receipt', 'master', 'logs'];
+const hasRunBinding = doc => doc && RUN_FIELDS.some(key => Object.hasOwn(doc, key));
 
-function validate(tl, column, platform) {
+export function validate(tl, column, platform) {
   const errs = [];
   const need = (cond, msg) => { if (!cond) errs.push(msg); };
   need(tl && typeof tl === 'object', 'not an object');
   if (!tl || typeof tl !== 'object') return errs;
   const allowedTop = ['format', 'platform', 'feature', 'video', 'recordedUtc', 'subject', 'start', 'completeness', 'completenessNote', 'source', 'events'];
+  if (hasRunBinding(tl)) allowedTop.push(...RUN_FIELDS);
   for (const k of Object.keys(tl)) need(allowedTop.includes(k), `unknown field "${k}"`);
   need(tl.format === FORMAT, 'format');
   need(tl.platform === platform, `platform is "${tl.platform}"`);
@@ -774,12 +779,12 @@ function validate(tl, column, platform) {
   need(Array.isArray(tl.events), 'events');
   const dur = v.durationS;
   let prevT = -Infinity;
-  (tl.events || []).forEach((e, i) => {
+  (Array.isArray(tl.events) ? tl.events : []).forEach((e, i) => {
     const at = `events[${i}]`;
     need(e && typeof e === 'object', `${at} not an object`);
     if (!e || typeof e !== 'object') return;
     need(Object.hasOwn(TYPES, e.type), `${at} unknown type "${e.type}"`);
-    const allowed = [...COMMON, ...(TYPES[e.type] || [])];
+    const allowed = [...COMMON, ...(TYPES[e.type] || []), ...(hasRunBinding(tl) ? ['sourceEventId', 'checkId'] : [])];
     for (const k of Object.keys(e)) need(allowed.includes(k), `${at} (${e.type}) unknown field "${k}"`);
     need(isNum(e.t), `${at} t`);
     need(e.t >= -TOLERANCE_S && e.t <= dur + TOLERANCE_S, `${at} t=${e.t} outside 0..${dur}`);
@@ -808,10 +813,29 @@ function validate(tl, column, platform) {
   return errs;
 }
 
+// Kept separate from syntax validation so callers cannot confuse legacy format checks with evidence.
+export function validateProofArtifacts({ manifest, timeline, column, platform, baseDir, policy, mediaProbe }) {
+  const errors = validate(timeline, column, platform);
+  if (!hasRunBinding(manifest) && !hasRunBinding(timeline)) return { errors, singleRun: false, policyValidated: false, fullApproval: false };
+  const bound = validateRunBundle({ manifest, timeline, baseDir, policy, mediaProbe });
+  errors.push(...bound.errors);
+  return { ...bound, errors, singleRun: bound.singleRun && !errors.length, policyValidated: bound.policyValidated && !errors.length, fullApproval: bound.fullApproval && !errors.length };
+}
+
 // ---------------------------------------------------------------------------------------------------
 // Main
 // ---------------------------------------------------------------------------------------------------
 const serialize = obj => JSON.stringify(obj, null, 2) + '\n';
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+let policies;
+const policyIndex = process.argv.indexOf('--policy');
+if (policyIndex !== -1) {
+  try {
+    if (!process.argv[policyIndex + 1]) throw new Error('missing file after --policy');
+    const supplied = readJson(process.argv[policyIndex + 1]);
+    policies = Array.isArray(supplied) ? supplied : [supplied];
+  } catch (e) { console.error(`FAIL policy: ${e.message}`); process.exit(1); }
+}
 let failures = 0, written = 0, unchanged = 0;
 const summary = [];
 for (const column of fs.readdirSync(PROOF).sort()) {
@@ -827,15 +851,20 @@ for (const column of fs.readdirSync(PROOF).sort()) {
     // A timeline written by the recording run itself is never regenerated; it is only validated.
     let manifest;
     try { manifest = readJson(manifestFile); } catch (e) { console.log(`FAIL     ${where}: manifest.json is not valid JSON`); failures++; continue; }
-    if (manifest.timelineSource === 'recording') {
-      let own;
-      try { own = readJson(outFile); } catch { console.log(`FAIL     ${where}: recorded timeline.json is missing or not valid JSON`); failures++; continue; }
-      const errs = validate(own, column, platform);
+    let own;
+    try { own = readJson(outFile); } catch { /* handled below if recording-owned */ }
+    if (manifest.timelineSource === 'recording' || hasRunBinding(manifest) || hasRunBinding(own)) {
+      if (!own) { console.log(`FAIL     ${where}: recorded timeline.json is missing or not valid JSON`); failures++; continue; }
+      const policy = policies?.find(p => p.platform === platform && p.feature === column);
+      const validation = validateProofArtifacts({ manifest, timeline: own, column, platform, baseDir: dir, policy });
+      const errs = validation.errors;
+      if (policies && !policy && (hasRunBinding(manifest) || hasRunBinding(own))) errs.push('no external policy for this platform/feature');
       if (own.source !== 'recording') errs.push('source is not "recording"');
       if (errs.length) { console.log(`FAIL     ${where}: ${errs.join('; ')}`); failures++; continue; }
       const counts = {};
       for (const e of own.events) counts[e.type] = (counts[e.type] || 0) + 1;
-      summary.push(`${own.completeness.padEnd(8)} ${where.padEnd(24)} ${Object.entries(counts).map(([k, n]) => `${k}:${n}`).join(' ')} (recorded)`);
+      const qualification = validation.singleRun ? (validation.fullApproval ? '; single-run policy verified' : '; single-run links valid, FEATURE POLICY NOT VERIFIED') : '';
+      summary.push(`${own.completeness.padEnd(8)} ${where.padEnd(24)} ${Object.entries(counts).map(([k, n]) => `${k}:${n}`).join(' ')} (recorded${qualification})`);
       continue;
     }
     try { made = convert(column, platform, manifest); } catch (e) { console.log(`FAIL     ${where}: ${e.message}`); failures++; continue; }
@@ -862,3 +891,4 @@ for (const line of summary) console.log(line);
 if (checkOnly) console.log(failures ? `${failures} problem(s)` : `all ${summary.length} timeline.json files are valid and current`);
 else console.log(`${written} written, ${unchanged} unchanged${failures ? `, ${failures} failed` : ''}`);
 process.exit(failures ? 1 : 0);
+}
