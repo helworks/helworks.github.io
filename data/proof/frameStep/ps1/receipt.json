@@ -1,0 +1,14 @@
+{
+  "platform": "ps1",
+  "feature": "frameStep",
+  "passed": 83,
+  "total": 83,
+  "date": "2026-12-09",
+  "runId": "ps1-frames-r3-20261209",
+  "singleRun": true,
+  "fullReceiptSha256": "66e0c9154c9535fcfe36bd420aacf1d7d29fd46f2b5f9ceaab09fee72078dd7c",
+  "summary": "83/83 verificações na mesma execução gravada do Demo Disc PS1: avanço exato, estado congelado, additividade, entrada e rejeições sem efeitos; código, PC, contador do jogo e toda a memória anunciada conferidos no início do jogo, menu e Cube Test. Vídeo de 11.1 s é trecho contínuo do master de 122,6 s. Mednafen e OpenBIOS; boot é o próprio jogo. Master, logs e timeline completos preservados e vinculados por hashes.",
+  "summaryEn": "83/83 checks in one recorded PS1 Demo Disc run: exact stepping, frozen state, additivity, input and clean rejections; code, PC, game counter and all advertised memory checked at game startup, menu and Cube Test. The 11.1 s video is a continuous excerpt of the 122.6 s master. Mednafen and OpenBIOS; boot is the game itself. Full master, logs and timeline preserved and linked by hashes.",
+  "summaryEs": "83/83 comprobaciones en una sola ejecución grabada del Demo Disc PS1: avance exacto, estado congelado, aditividad, entrada y rechazos sin efectos; código, PC, contador del juego y toda la memoria anunciada comprobados al inicio del juego, menú y Cube Test. El vídeo de 11.1 s es un fragmento continuo del máster de 122,6 s. Mednafen y OpenBIOS; boot es el propio juego. Máster, registros y timeline completos conservados y vinculados por hashes.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:00:36.378Z",
+  "updatedAt": "2026-12-09T20:07:22.528Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -471,11 +471,18 @@
           "source": "data/proof/pause/ps1/receipt.json"
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
-          "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
-          "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471",
-          "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión."
+          "status": "verified",
+          "scope": "83/83 verificações na mesma execução gravada do Demo Disc PS1: avanço exato, estado congelado, additividade, entrada e rejeições sem efeitos; código, PC, contador do jogo e toda a memória anunciada conferidos no início do jogo, menu e Cube Test. Vídeo de 11.1 s é trecho contínuo do master de 122,6 s. Mednafen e OpenBIOS; boot é o próprio jogo. Master, logs e timeline completos preservados e vinculados por hashes.",
+          "scopeEn": "83/83 checks in one recorded PS1 Demo Disc run: exact stepping, frozen state, additivity, input and clean rejections; code, PC, game counter and all advertised memory checked at game startup, menu and Cube Test. The 11.1 s video is a continuous excerpt of the 122.6 s master. Mednafen and OpenBIOS; boot is the game itself. Full master, logs and timeline preserved and linked by hashes.",
+          "source": "data/proof/frameStep/ps1/receipt.json",
+          "scopeEs": "83/83 comprobaciones en una sola ejecución grabada del Demo Disc PS1: avance exacto, estado congelado, aditividad, entrada y rechazos sin efectos; código, PC, contador del juego y toda la memoria anunciada comprobados al inicio del juego, menú y Cube Test. El vídeo de 11.1 s es un fragmento continuo del máster de 122,6 s. Mednafen y OpenBIOS; boot es el propio juego. Máster, registros y timeline completos conservados y vinculados por hashes.",
+          "before": {
+            "status": "supported",
+            "scope": "Avanço exato em unidades de frame, com retorno congelado. A unidade e os limites são os anunciados pelo status da sessão.",
+            "scopeEn": "Advertised exact frame-unit step returns frozen; unit and allowed count follow live status/contracts.",
+            "scopeEs": "Avance exacto en unidades de fotograma, con retorno a un estado detenido. La unidad y los límites son los anunciados por el estado de la sesión.",
+            "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+          }
         },
         "input": {
           "status": "supported",

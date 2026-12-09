@@ -5,364 +5,754 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 9.5,
+    "durationS": 11.133000135,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T19:53:29.100Z",
-  "subject": {
-    "adapter": "mednafen (emucap fork)",
-    "emulatorSha256": "ce15c7720c22461afbda90c8a7c79eee4cef9e25860b5b574309c59fc7ae2c32",
-    "discSha256": "4ba2b4f42332cd89d7d5064991aa3e20d33377aade8372a49ab8ec40bd6d62a3",
-    "contentName": "current-rendering/helengine_ps1.cue (discSha256 is the .bin track)",
-    "scene": "rotating cube scene, a later moment after boot (this disc has no menu and does not read the controller)"
-  },
+  "recordedUtc": "2026-12-09T20:01:17.083000+00:00",
   "start": {
-    "frame": 1394,
-    "state": "frozen"
+    "frame": null,
+    "state": null
   },
   "completeness": "full",
   "completenessNote": null,
-  "source": "manifest.json",
+  "source": "recording",
+  "subject": {
+    "adapter": "mednafen",
+    "emulatorSha256": "081fd4f08d02548682c7e8bca40f177659c8bb7cfdc1b84fc7ba5db8c54c8401",
+    "contentName": "Demo Disc PS1 full existing artifact MODE2/2352",
+    "contentSha256": "c9efc56d534eb62a90cf263ffaa2cd6fdd8e545d4a559b61dc5af2979004f55a",
+    "biosSha256": "6e47b4ec230ccd742d5f1afbd565a0516e2e13923b68272403a4c4e1d43bde46",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "renderer": "Mednafen native window on private Xvfb"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.192,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.573224985,
+      "frame": 4004,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 1.192,
-      "tEnd": 1.228,
-      "waitedS": 0.036,
-      "frame": 1394,
-      "frameAfter": 1395,
+      "t": 0.573224985,
+      "tEnd": 0.583045985,
+      "waitedS": 0.00982099999998809,
+      "frame": 4004,
+      "frameAfter": 4004,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.587680985,
+      "frame": 4004,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 0.587680985,
+      "tEnd": 0.635853985,
+      "waitedS": 0.04817300000000557,
+      "frame": 4004,
+      "frameAfter": 4005,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 1.192,
-      "tEnd": 8.276,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem não muda entre um step e outro",
-      "whatEn": "In the recording, the picture does not change between steps",
-      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
+      "t": 0.639407985,
+      "frame": 4005,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 1.228,
-      "tEnd": 1.698,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.639407985,
+      "tEnd": 0.653346985,
+      "waitedS": 0.013938999999993484,
+      "frame": 4005,
+      "frameAfter": 4005,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 1.228,
-      "tEnd": 1.698,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 1.357828985,
+      "frame": 4005,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 1.698,
-      "tEnd": 1.74,
-      "waitedS": 0.042,
-      "frame": 1395,
-      "frameAfter": 1396,
+      "t": 1.357828985,
+      "tEnd": 1.371653985,
+      "waitedS": 0.01382499999999709,
+      "frame": 4005,
+      "frameAfter": 4005,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.375459985,
+      "frame": 4005,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 1.375459985,
+      "tEnd": 1.418257985,
+      "waitedS": 0.04279800000000478,
+      "frame": 4005,
+      "frameAfter": 4006,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 1.74,
-      "tEnd": 2.195,
-      "type": "state",
-      "state": "frozen"
+      "t": 1.422595985,
+      "frame": 4006,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 1.74,
-      "tEnd": 2.195,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 1.422595985,
+      "tEnd": 1.435956985,
+      "waitedS": 0.013361000000003287,
+      "frame": 4006,
+      "frameAfter": 4006,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 2.195,
-      "tEnd": 2.229,
-      "waitedS": 0.034,
-      "frame": 1396,
-      "frameAfter": 1397,
+      "t": 2.139806985,
+      "frame": 4006,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.139806985,
+      "tEnd": 2.152640985,
+      "waitedS": 0.012833999999998014,
+      "frame": 4006,
+      "frameAfter": 4006,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.156409985,
+      "frame": 4006,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 2.156409985,
+      "tEnd": 2.198850985,
+      "waitedS": 0.04244099999999662,
+      "frame": 4006,
+      "frameAfter": 4007,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 2.229,
-      "tEnd": 2.704,
-      "type": "state",
-      "state": "frozen"
+      "t": 2.202456985,
+      "frame": 4007,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 2.229,
-      "tEnd": 2.704,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 2.202456985,
+      "tEnd": 2.216500985,
+      "waitedS": 0.014044000000012602,
+      "frame": 4007,
+      "frameAfter": 4007,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 2.704,
-      "tEnd": 2.742,
-      "waitedS": 0.038,
-      "frame": 1397,
-      "frameAfter": 1398,
+      "t": 2.920295985,
+      "frame": 4007,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.920295985,
+      "tEnd": 2.932217985,
+      "waitedS": 0.011921999999998434,
+      "frame": 4007,
+      "frameAfter": 4007,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.936049985,
+      "frame": 4007,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 2.936049985,
+      "tEnd": 2.984634985,
+      "waitedS": 0.048584999999988554,
+      "frame": 4007,
+      "frameAfter": 4008,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 2.742,
-      "tEnd": 3.206,
-      "type": "state",
-      "state": "frozen"
+      "t": 2.988503985,
+      "frame": 4008,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 2.742,
-      "tEnd": 3.206,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 2.988503985,
+      "tEnd": 3.001911985,
+      "waitedS": 0.01340799999999831,
+      "frame": 4008,
+      "frameAfter": 4008,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 3.206,
-      "tEnd": 3.244,
-      "waitedS": 0.038,
-      "frame": 1398,
-      "frameAfter": 1399,
+      "t": 3.705937985,
+      "frame": 4008,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.705937985,
+      "tEnd": 3.715514985,
+      "waitedS": 0.009576999999993063,
+      "frame": 4008,
+      "frameAfter": 4008,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.719371985,
+      "frame": 4008,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 3.719371985,
+      "tEnd": 3.772936985,
+      "waitedS": 0.05356499999999187,
+      "frame": 4008,
+      "frameAfter": 4009,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 3.244,
-      "tEnd": 3.707,
-      "type": "state",
-      "state": "frozen"
+      "t": 3.776881985,
+      "frame": 4009,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 3.244,
-      "tEnd": 3.707,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 3.776881985,
+      "tEnd": 3.791543985,
+      "waitedS": 0.014662000000001285,
+      "frame": 4009,
+      "frameAfter": 4009,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 3.707,
-      "tEnd": 3.732,
-      "waitedS": 0.025,
-      "frame": 1399,
-      "frameAfter": 1400,
+      "t": 4.495707985,
+      "frame": 4009,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 4.495707985,
+      "tEnd": 4.507376985,
+      "waitedS": 0.011668999999997709,
+      "frame": 4009,
+      "frameAfter": 4009,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.511275985,
+      "frame": 4009,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 4.511275985,
+      "tEnd": 4.557082985,
+      "waitedS": 0.04580699999999638,
+      "frame": 4009,
+      "frameAfter": 4010,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 3.732,
-      "tEnd": 4.214,
-      "type": "state",
-      "state": "frozen"
+      "t": 4.560822985,
+      "frame": 4010,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 3.732,
-      "tEnd": 4.214,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 4.560822985,
+      "tEnd": 4.574539985,
+      "waitedS": 0.013716999999999757,
+      "frame": 4010,
+      "frameAfter": 4010,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.214,
-      "tEnd": 4.247,
-      "waitedS": 0.033,
-      "frame": 1400,
-      "frameAfter": 1401,
+      "t": 5.278660985,
+      "frame": 4010,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 5.278660985,
+      "tEnd": 5.286947985,
+      "waitedS": 0.008287000000009925,
+      "frame": 4010,
+      "frameAfter": 4010,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 5.291241985,
+      "frame": 4010,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 5.291241985,
+      "tEnd": 5.334761985,
+      "waitedS": 0.04352000000000089,
+      "frame": 4010,
+      "frameAfter": 4011,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 4.247,
-      "tEnd": 4.726,
-      "type": "state",
-      "state": "frozen"
+      "t": 5.338180985,
+      "frame": 4011,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 4.247,
-      "tEnd": 4.726,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 5.338180985,
+      "tEnd": 5.352031985,
+      "waitedS": 0.0138510000000025,
+      "frame": 4011,
+      "frameAfter": 4011,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.726,
-      "tEnd": 4.757,
-      "waitedS": 0.031,
-      "frame": 1401,
-      "frameAfter": 1402,
+      "t": 6.055876985,
+      "frame": 4011,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 6.055876985,
+      "tEnd": 6.061245985,
+      "waitedS": 0.005368999999987523,
+      "frame": 4011,
+      "frameAfter": 4011,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.064986985,
+      "frame": 4011,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 6.064986985,
+      "tEnd": 6.108937985,
+      "waitedS": 0.04395100000000696,
+      "frame": 4011,
+      "frameAfter": 4012,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 4.757,
-      "tEnd": 5.233,
-      "type": "state",
-      "state": "frozen"
+      "t": 6.112641985,
+      "frame": 4012,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 4.757,
-      "tEnd": 5.233,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 6.112641985,
+      "tEnd": 6.128890985,
+      "waitedS": 0.016248999999987745,
+      "frame": 4012,
+      "frameAfter": 4012,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.233,
-      "tEnd": 5.272,
-      "waitedS": 0.039,
-      "frame": 1402,
-      "frameAfter": 1403,
+      "t": 6.832842985,
+      "frame": 4012,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 6.832842985,
+      "tEnd": 6.838999985,
+      "waitedS": 0.006157000000001744,
+      "frame": 4012,
+      "frameAfter": 4012,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.842660985,
+      "frame": 4012,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 6.842660985,
+      "tEnd": 6.888881985,
+      "waitedS": 0.04622100000000273,
+      "frame": 4012,
+      "frameAfter": 4013,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.272,
-      "tEnd": 5.743,
-      "type": "state",
-      "state": "frozen"
+      "t": 6.897187985,
+      "frame": 4013,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 5.272,
-      "tEnd": 5.743,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 6.897187985,
+      "tEnd": 6.913008985,
+      "waitedS": 0.015821000000002527,
+      "frame": 4013,
+      "frameAfter": 4013,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.743,
-      "tEnd": 5.793,
-      "waitedS": 0.05,
-      "frame": 1403,
-      "frameAfter": 1404,
+      "t": 7.616950985,
+      "frame": 4013,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 7.616950985,
+      "tEnd": 7.625934985,
+      "waitedS": 0.008983999999998105,
+      "frame": 4013,
+      "frameAfter": 4013,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.630017985,
+      "frame": 4013,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 7.630017985,
+      "tEnd": 7.673735985,
+      "waitedS": 0.04371799999999837,
+      "frame": 4013,
+      "frameAfter": 4014,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.793,
-      "tEnd": 6.239,
-      "type": "state",
-      "state": "frozen"
+      "t": 7.677193985,
+      "frame": 4014,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 5.793,
-      "tEnd": 6.239,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 7.677193985,
+      "tEnd": 7.691575985,
+      "waitedS": 0.014381999999997674,
+      "frame": 4014,
+      "frameAfter": 4014,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.239,
-      "tEnd": 6.271,
-      "waitedS": 0.032,
-      "frame": 1404,
-      "frameAfter": 1405,
+      "t": 8.400080985,
+      "frame": 4014,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 8.400080985,
+      "tEnd": 8.414162985,
+      "waitedS": 0.014082000000001926,
+      "frame": 4014,
+      "frameAfter": 4014,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.418078985,
+      "frame": 4014,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 8.418078985,
+      "tEnd": 8.468944985,
+      "waitedS": 0.05086599999999919,
+      "frame": 4014,
+      "frameAfter": 4015,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 6.271,
-      "tEnd": 6.745,
-      "type": "state",
-      "state": "frozen"
+      "t": 8.472638985,
+      "frame": 4015,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 6.271,
-      "tEnd": 6.745,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 8.472638985,
+      "tEnd": 8.486917985,
+      "waitedS": 0.014279000000001929,
+      "frame": 4015,
+      "frameAfter": 4015,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.745,
-      "tEnd": 6.783,
-      "waitedS": 0.038,
-      "frame": 1405,
-      "frameAfter": 1406,
+      "t": 9.191176985,
+      "frame": 4015,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 9.191176985,
+      "tEnd": 9.206851985,
+      "waitedS": 0.01567500000000166,
+      "frame": 4015,
+      "frameAfter": 4015,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.210659985,
+      "frame": 4015,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 9.210659985,
+      "tEnd": 9.255193985,
+      "waitedS": 0.04453399999999874,
+      "frame": 4015,
+      "frameAfter": 4016,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 6.783,
-      "tEnd": 7.755,
-      "type": "state",
-      "state": "frozen"
+      "t": 9.258772985,
+      "frame": 4016,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 6.783,
-      "tEnd": 7.755,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 9.258772985,
+      "tEnd": 9.273114985,
+      "waitedS": 0.014341999999999189,
+      "frame": 4016,
+      "frameAfter": 4016,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 7.755,
-      "tEnd": 8.276,
-      "waitedS": 0.521,
-      "frame": 1406,
-      "frameAfter": 1436,
+      "t": 9.977120985,
+      "frame": 4016,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 9.977120985,
+      "tEnd": 9.983960985,
+      "waitedS": 0.0068400000000110595,
+      "frame": 4016,
+      "frameAfter": 4016,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.988108985,
+      "frame": 4016,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 9.988108985,
+      "tEnd": 10.524843985,
+      "waitedS": 0.5367349999999931,
+      "frame": 4016,
+      "frameAfter": 4046,
       "type": "step",
       "frames": 30,
       "buttons": []
     },
     {
-      "t": 8.276,
-      "tEnd": 9.483,
-      "type": "state",
-      "state": "frozen"
+      "t": 10.528493985,
+      "frame": 4046,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
     },
     {
-      "t": 8.276,
-      "tEnd": 9.5,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 10.528493985,
+      "tEnd": 10.542771985,
+      "waitedS": 0.014277999999990243,
+      "frame": 4046,
+      "frameAfter": 4046,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     }
   ]
 }
