@@ -5,94 +5,760 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.05,
+    "durationS": 14.0,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T18:02:49.750Z",
-  "subject": {
-    "adapter": "ppsspp (emucap PPSSPPSDL display:true build + PSP-qualified emucap-mcp/bridge)",
-    "emulatorSha256": "566c8a84fef541971f4b109526f7167df8314caac252fa3b6dc42ea7781d95a5",
-    "discSha256": "c620c6d63b7a9abd3a690e5e2ad56638934e8fff73bb357f63f7d1401bc0a529",
-    "contentName": "HELENGINE/EBOOT.PBP",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses, as in the qualification"
-  },
+  "recordedUtc": "2026-12-09T22:57:34.364000+00:00",
   "start": {
-    "frame": null,
+    "frame": 24,
     "state": "running"
   },
   "completeness": "full",
-  "completenessNote": "Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
-  "source": "manifest.json",
+  "completenessNote": "All recorded commands dispatched inside this excerpt are retained. The frozen-video check completes here but examines an earlier interval of this same run.",
+  "source": "recording",
+  "subject": {
+    "emulatorSha256": "80d86da4c1dc263fc6f4cbd286616cd85bace9d88e38b3bd9d6dda8f904478ea",
+    "contentSha256": "fc48fd9b421d49bdac430d4cce062cd2474c293580be4fb2133c19386ab288cf",
+    "serverSha256": "cf7b6cd514a94114a90bd45cf1ea810cb685548420dbdcecd24f4023456d3a59",
+    "bridgeSha256": "6d5643121f5116dc06fdf453f2324fd8bce11fb4bb4cdf31ef58d18ab785813b",
+    "renderer": "PPSSPPHeadless SDL3 OpenGL via EGL, EMUCAP_HEADLESS_PRESENT=1, private Xvfb",
+    "adapter": "ppsspp",
+    "contentName": "Demo Disc PSP - dedicated Pause scene",
+    "scene": "harness-pause (Scenario 1)"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 3.014,
-      "type": "state",
-      "state": "running"
+      "t": 0.050218,
+      "tEnd": 0.080723,
+      "waitedS": 0.030505,
+      "frame": 31,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 2.999,
-      "tEnd": 3.014,
-      "waitedS": 0.015,
-      "frame": null,
-      "frameAfter": 1683,
+      "t": 0.18146,
+      "tEnd": 0.237716,
+      "waitedS": 0.056256,
+      "frame": 39,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.338472,
+      "tEnd": 0.365084,
+      "waitedS": 0.026612,
+      "frame": 49,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.365645,
+      "frame": 57,
+      "type": "check",
+      "ok": true,
+      "what": "startup-game.running_before_pause",
+      "whatEn": "startup-game.running_before_pause",
+      "whatEs": "startup-game.running_before_pause"
+    },
+    {
+      "t": 0.365793,
+      "tEnd": 0.430501,
+      "waitedS": 0.064708,
+      "frame": 57,
       "type": "pause"
     },
     {
-      "t": 3.014,
-      "tEnd": 7.045,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 3.014,
-      "tEnd": 7.031,
+      "t": 0.431747,
+      "frame": 57,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
-      "whatEn": "In the recording, the picture stays identical for the whole pause",
-      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+      "what": "startup-game.pause_ack",
+      "whatEn": "startup-game.pause_ack",
+      "whatEs": "startup-game.pause_ack"
     },
     {
-      "t": 3.014,
-      "tEnd": 7.031,
+      "t": 0.431915,
+      "tEnd": 0.449023,
+      "waitedS": 0.017108,
+      "frame": 57,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.449599,
+      "tEnd": 0.454111,
+      "waitedS": 0.004512,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 0.454324,
+      "tEnd": 1.365009,
+      "waitedS": 0.910685,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 1.380152,
+      "tEnd": 1.383081,
+      "waitedS": 0.002929,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 1.383462,
+      "tEnd": 1.387766,
+      "waitedS": 0.004304,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 1.388011,
+      "tEnd": 1.398311,
+      "waitedS": 0.0103,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.399028,
+      "frame": 58,
+      "type": "note",
+      "what": "Frozen observation startup-game-00",
+      "whatEn": "Frozen observation startup-game-00",
+      "whatEs": "Frozen observation startup-game-00"
+    },
+    {
+      "t": 2.399516,
+      "tEnd": 2.409388,
+      "waitedS": 0.009872,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.40992,
+      "tEnd": 2.413454,
+      "waitedS": 0.003534,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 2.413763,
+      "tEnd": 3.564482,
+      "waitedS": 1.150719,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 3.579528,
+      "tEnd": 3.58278,
+      "waitedS": 0.003252,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 3.583233,
+      "tEnd": 3.587764,
+      "waitedS": 0.004531,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 3.58808,
+      "tEnd": 3.596022,
+      "waitedS": 0.007942,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.596831,
+      "frame": 58,
+      "type": "note",
+      "what": "Frozen observation startup-game-01",
+      "whatEn": "Frozen observation startup-game-01",
+      "whatEs": "Frozen observation startup-game-01"
+    },
+    {
+      "t": 4.597288,
+      "tEnd": 4.608023,
+      "waitedS": 0.010735,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.608591,
+      "tEnd": 4.612297,
+      "waitedS": 0.003706,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 4.612604,
+      "tEnd": 5.4755,
+      "waitedS": 0.862896,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 5.490538,
+      "tEnd": 5.493947,
+      "waitedS": 0.003409,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 5.494382,
+      "tEnd": 5.498525,
+      "waitedS": 0.004143,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 5.498871,
+      "tEnd": 5.508981,
+      "waitedS": 0.01011,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 5.509715,
+      "frame": 58,
+      "type": "note",
+      "what": "Frozen observation startup-game-02",
+      "whatEn": "Frozen observation startup-game-02",
+      "whatEs": "Frozen observation startup-game-02"
+    },
+    {
+      "t": 6.510153,
+      "tEnd": 6.521128,
+      "waitedS": 0.010975,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.521685,
+      "tEnd": 6.525391,
+      "waitedS": 0.003706,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 6.525776,
+      "tEnd": 7.481934,
+      "waitedS": 0.956158,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 7.497384,
+      "tEnd": 7.50157,
+      "waitedS": 0.004186,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 7.501949,
+      "tEnd": 7.506123,
+      "waitedS": 0.004174,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 7.506375,
+      "tEnd": 7.516165,
+      "waitedS": 0.00979,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.51687,
+      "frame": 58,
+      "type": "note",
+      "what": "Frozen observation startup-game-03",
+      "whatEn": "Frozen observation startup-game-03",
+      "whatEs": "Frozen observation startup-game-03"
+    },
+    {
+      "t": 8.517332,
+      "tEnd": 8.527876,
+      "waitedS": 0.010544,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.528794,
+      "tEnd": 8.532694,
+      "waitedS": 0.0039,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 8.5331,
+      "tEnd": 9.647436,
+      "waitedS": 1.114336,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 9.6628,
+      "tEnd": 9.665238,
+      "waitedS": 0.002438,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 9.665586,
+      "tEnd": 9.669998,
+      "waitedS": 0.004412,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 9.670364,
+      "tEnd": 9.680883,
+      "waitedS": 0.010519,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.681618,
+      "frame": 58,
+      "type": "note",
+      "what": "Frozen observation startup-game-04",
+      "whatEn": "Frozen observation startup-game-04",
+      "whatEs": "Frozen observation startup-game-04"
+    },
+    {
+      "t": 9.681901,
+      "frame": 58,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
-      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
-      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+      "what": "startup-game.frozen_observations",
+      "whatEn": "startup-game.frozen_observations",
+      "whatEs": "startup-game.frozen_observations"
     },
     {
-      "t": 3.131,
-      "tEnd": 6.962,
+      "t": 9.681967,
+      "frame": 58,
       "type": "check",
       "ok": true,
-      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
-      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
-      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+      "what": "startup-game.coverage_complete",
+      "whatEn": "startup-game.coverage_complete",
+      "whatEs": "startup-game.coverage_complete"
     },
     {
-      "t": 3.131,
-      "tEnd": 6.962,
+      "t": 9.682087,
+      "tEnd": 9.684246,
+      "waitedS": 0.002159,
+      "frame": 58,
+      "type": "pause"
+    },
+    {
+      "t": 9.684625,
+      "tEnd": 9.694951,
+      "waitedS": 0.010326,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.695561,
+      "tEnd": 9.699121,
+      "waitedS": 0.00356,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 9.699505,
+      "tEnd": 10.646223,
+      "waitedS": 0.946718,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
+    },
+    {
+      "t": 10.661815,
+      "tEnd": 10.664893,
+      "waitedS": 0.003078,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 10.665381,
+      "tEnd": 10.669598,
+      "waitedS": 0.004217,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 10.670008,
+      "tEnd": 10.680145,
+      "waitedS": 0.010137,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 10.681133,
+      "frame": 58,
+      "type": "note",
+      "what": "Frozen observation startup-game-pause-again",
+      "whatEn": "Frozen observation startup-game-pause-again",
+      "whatEs": "Frozen observation startup-game-pause-again"
+    },
+    {
+      "t": 10.681378,
+      "frame": 58,
       "type": "check",
       "ok": true,
-      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
-      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
-      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
-      "sha256": "f116c59e177f4eb2d9dc9867a95fed1807a88eb874e6a54817bff546c62ee365"
+      "what": "startup-game.pause_idempotent",
+      "whatEn": "startup-game.pause_idempotent",
+      "whatEs": "startup-game.pause_idempotent"
     },
     {
-      "t": 7.031,
-      "tEnd": 7.045,
-      "waitedS": 0.014,
-      "frame": 1683,
+      "t": 11.938108,
+      "frame": 58,
+      "type": "check",
+      "ok": true,
+      "what": "Verificação do trecho congelado anterior desta execução concluída.",
+      "whatEn": "Verification of the earlier frozen interval in this run completed.",
+      "whatEs": "Finalizada la comprobación del intervalo congelado anterior de esta ejecución."
+    },
+    {
+      "t": 11.938279,
+      "tEnd": 11.941087,
+      "waitedS": 0.002808,
+      "frame": 58,
       "type": "resume"
     },
     {
-      "t": 7.045,
-      "tEnd": 10.033,
-      "type": "state",
-      "state": "running"
+      "t": 11.941353,
+      "frame": 58,
+      "type": "check",
+      "ok": true,
+      "what": "startup-game.resume_ack",
+      "whatEn": "startup-game.resume_ack",
+      "whatEs": "startup-game.resume_ack"
+    },
+    {
+      "t": 11.941482,
+      "tEnd": 11.97391,
+      "waitedS": 0.032428,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.074648,
+      "tEnd": 12.107005,
+      "waitedS": 0.032357,
+      "frame": 60,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.207933,
+      "tEnd": 12.244349,
+      "waitedS": 0.036416,
+      "frame": 68,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.345024,
+      "tEnd": 12.376043,
+      "waitedS": 0.031019,
+      "frame": 76,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.476946,
+      "tEnd": 12.506453,
+      "waitedS": 0.029507,
+      "frame": 84,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.607207,
+      "tEnd": 12.624719,
+      "waitedS": 0.017512,
+      "frame": 92,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.725875,
+      "tEnd": 12.757643,
+      "waitedS": 0.031768,
+      "frame": 99,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.858365,
+      "tEnd": 12.890542,
+      "waitedS": 0.032177,
+      "frame": 107,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.991365,
+      "tEnd": 13.022694,
+      "waitedS": 0.031329,
+      "frame": 114,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.023287,
+      "frame": 122,
+      "type": "check",
+      "ok": true,
+      "what": "startup-game.resume_progress",
+      "whatEn": "startup-game.resume_progress",
+      "whatEs": "startup-game.resume_progress"
+    },
+    {
+      "t": 13.023423,
+      "tEnd": 13.026082,
+      "waitedS": 0.002659,
+      "frame": 122,
+      "type": "resume"
+    },
+    {
+      "t": 13.026317,
+      "frame": 122,
+      "type": "check",
+      "ok": true,
+      "what": "startup-game.resume_running_ack",
+      "whatEn": "startup-game.resume_running_ack",
+      "whatEs": "startup-game.resume_running_ack"
+    },
+    {
+      "t": 13.026444,
+      "tEnd": 13.054416,
+      "waitedS": 0.027972,
+      "frame": 122,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.155243,
+      "tEnd": 13.175666,
+      "waitedS": 0.020423,
+      "frame": 125,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.276363,
+      "tEnd": 13.309786,
+      "waitedS": 0.033423,
+      "frame": 132,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.410535,
+      "tEnd": 13.447587,
+      "waitedS": 0.037052,
+      "frame": 140,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.548312,
+      "tEnd": 13.575225,
+      "waitedS": 0.026913,
+      "frame": 148,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.575694,
+      "frame": 156,
+      "type": "check",
+      "ok": true,
+      "what": "startup-game.resume_running_progress",
+      "whatEn": "startup-game.resume_running_progress",
+      "whatEs": "startup-game.resume_running_progress"
+    },
+    {
+      "t": 13.575808,
+      "tEnd": 13.597,
+      "waitedS": 0.021192,
+      "frame": 156,
+      "type": "pause"
+    },
+    {
+      "t": 13.597411,
+      "tEnd": 13.653417,
+      "waitedS": 0.056006,
+      "frame": 156,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.654079,
+      "tEnd": 13.658823,
+      "waitedS": 0.004744,
+      "frame": 157,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 13.65919,
+      "tEnd": 14.0,
+      "waitedS": 0.34081,
+      "frame": 157,
+      "type": "note",
+      "what": "MCP debug",
+      "whatEn": "MCP debug",
+      "whatEs": "MCP debug"
     }
   ]
 }
