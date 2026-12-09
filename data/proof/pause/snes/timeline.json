@@ -1,0 +1,130 @@
+{
+ "format": "helworks-proof-timeline/1",
+ "platform": "snes",
+ "feature": "pause",
+ "video": {
+  "file": "clip.mp4",
+  "fallback": "clip-h264.mp4",
+  "durationS": 8.717,
+  "fps": 60
+ },
+ "recordedUtc": "2026-12-09T02:16:10.200Z",
+ "subject": {
+  "adapter": "mesen2 (emucap Lua adapter in MesenCE 2.2.1 + 27 emucap patches)",
+  "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+  "emulatorBuild": "f86bbaf-dirty",
+  "mcpSha256": "4b7d23f4ede35d860202124f6882c4601878af4adf8c9a6f613a137b86da52c9",
+  "contentName": "helengine_snes.sfc",
+  "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+  "scene": "Splash screen fade-out into the main menu (the SNES Demo Disc has no scenes yet)"
+ },
+ "start": {
+  "frame": 235,
+  "state": "frozen"
+ },
+ "completeness": "full",
+ "completenessNote": "Every emucap request sent inside the clip is in the run's request log with send and acknowledgement times. The 40 status reads (frame samples) are not listed as events: their frames are the frame/frameAfter of the commands. The read-only requests of the two freeze observations (get_state, read_memory, read_memory_batch) are grouped into one note per observation. Clip time origin: the first recorded frame kept, wall time 2026-12-09T02:16:10.200Z (unix 1796782570.200000, CLOCK_REALTIME stamps of ffmpeg x11grab); clip seconds = wall time - origin.",
+ "source": "recording",
+ "events": [
+  {
+   "t": 0.0,
+   "tEnd": 1.017,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 0.99,
+   "tEnd": 1.017,
+   "waitedS": 0.0269,
+   "frame": 235,
+   "type": "resume"
+  },
+  {
+   "t": 1.017,
+   "tEnd": 1.633,
+   "type": "state",
+   "state": "running"
+  },
+  {
+   "t": 1.626,
+   "tEnd": 1.633,
+   "waitedS": 0.0069,
+   "frame": 270,
+   "frameAfter": 273,
+   "type": "pause"
+  },
+  {
+   "t": 1.633,
+   "tEnd": 6.052,
+   "type": "state",
+   "state": "frozen"
+  },
+  {
+   "t": 1.633,
+   "tEnd": 6.028,
+   "type": "check",
+   "ok": true,
+   "what": "Na gravação, a imagem fica idêntica durante toda a pausa a partir de 33.6 ms depois da confirmação (quando o Mesen desenha o ícone de pausa)",
+   "whatEn": "In the recording, the picture stays identical for the whole pause from 33.6 ms after the confirmation (when Mesen draws its pause icon)",
+   "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa desde 33.6 ms después de la confirmación (cuando Mesen dibuja su icono de pausa)"
+  },
+  {
+   "t": 1.707,
+   "tEnd": 2.001,
+   "type": "note",
+   "what": "Leitura do estado congelado (7 pedidos de leitura: quadro, contador do jogo, registradores da CPU e memória)",
+   "whatEn": "Reading the frozen state (7 read requests: frame, game counter, CPU registers and memory)",
+   "whatEs": "Lectura del estado congelado (7 peticiones de lectura: cuadro, contador del juego, registros de la CPU y memoria)"
+  },
+  {
+   "t": 1.769,
+   "tEnd": 5.73,
+   "type": "check",
+   "ok": true,
+   "what": "O contador de quadros do emucap e o contador de quadros do próprio jogo são os mesmos no início e no fim da pausa",
+   "whatEn": "The emucap frame counter and the game's own frame counter are the same at the start and at the end of the pause",
+   "whatEs": "El contador de cuadros de emucap y el contador de cuadros del propio juego son los mismos al inicio y al final de la pausa"
+  },
+  {
+   "t": 1.769,
+   "tEnd": 5.73,
+   "type": "check",
+   "ok": true,
+   "sha256": "f74953e2ea3c9fe1cddcd3c4d0d265adf4a787dd4012cc2b641312f929bb8ca3",
+   "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
+   "whatEn": "The CPU registers are identical at the start and at the end of the pause",
+   "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa"
+  },
+  {
+   "t": 1.769,
+   "tEnd": 5.73,
+   "type": "check",
+   "ok": true,
+   "sha256": "b10f4ecd08635897978d898a0e14265a77cbe333a43f319f9403e447e395372f",
+   "what": "A memória do console (RAM de trabalho, de vídeo, paleta e sprites, 197664 bytes) é idêntica no início e no fim da pausa",
+   "whatEn": "The console memory (work RAM, video RAM, palette and sprite memory, 197664 bytes) is identical at the start and at the end of the pause",
+   "whatEs": "La memoria de la consola (RAM de trabajo, de vídeo, paleta y sprites, 197664 bytes) es idéntica al inicio y al final de la pausa"
+  },
+  {
+   "t": 5.668,
+   "tEnd": 6.005,
+   "type": "note",
+   "what": "Leitura do estado congelado (7 pedidos de leitura: quadro, contador do jogo, registradores da CPU e memória)",
+   "whatEn": "Reading the frozen state (7 read requests: frame, game counter, CPU registers and memory)",
+   "whatEs": "Lectura del estado congelado (7 peticiones de lectura: cuadro, contador del juego, registros de la CPU y memoria)"
+  },
+  {
+   "t": 6.028,
+   "tEnd": 6.052,
+   "waitedS": 0.0245,
+   "frame": 273,
+   "type": "resume"
+  },
+  {
+   "t": 6.052,
+   "tEnd": 8.717,
+   "type": "state",
+   "state": "running"
+  }
+ ]
+}

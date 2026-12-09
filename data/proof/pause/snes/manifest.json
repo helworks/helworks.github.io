@@ -1,0 +1,319 @@
+{
+ "feature": "pause",
+ "platform": "snes",
+ "video": "clip.mp4",
+ "videoFallback": "clip-h264.mp4",
+ "recordedUtc": "2026-12-09T02:16:10.200Z",
+ "durationS": 8.717,
+ "timelineSource": "recording",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 1.017,
+   "state": "frozen"
+  },
+  {
+   "t0": 1.017,
+   "t1": 1.633,
+   "state": "running"
+  },
+  {
+   "t0": 1.633,
+   "t1": 6.052,
+   "state": "paused"
+  },
+  {
+   "t0": 6.052,
+   "t1": 8.717,
+   "state": "running"
+  }
+ ],
+ "frames": [
+  {
+   "t": 0.99,
+   "guestFrame": 235
+  },
+  {
+   "t": 1.072,
+   "guestFrame": 237
+  },
+  {
+   "t": 1.194,
+   "guestFrame": 243
+  },
+  {
+   "t": 1.286,
+   "guestFrame": 250
+  },
+  {
+   "t": 1.413,
+   "guestFrame": 256
+  },
+  {
+   "t": 1.518,
+   "guestFrame": 263
+  },
+  {
+   "t": 1.626,
+   "guestFrame": 270
+  },
+  {
+   "t": 1.685,
+   "guestFrame": 273
+  },
+  {
+   "t": 2.043,
+   "guestFrame": 273
+  },
+  {
+   "t": 2.561,
+   "guestFrame": 273
+  },
+  {
+   "t": 3.078,
+   "guestFrame": 273
+  },
+  {
+   "t": 3.596,
+   "guestFrame": 273
+  },
+  {
+   "t": 4.114,
+   "guestFrame": 273
+  },
+  {
+   "t": 4.631,
+   "guestFrame": 273
+  },
+  {
+   "t": 5.149,
+   "guestFrame": 273
+  },
+  {
+   "t": 6.111,
+   "guestFrame": 275
+  },
+  {
+   "t": 6.23,
+   "guestFrame": 281
+  },
+  {
+   "t": 6.339,
+   "guestFrame": 288
+  },
+  {
+   "t": 6.456,
+   "guestFrame": 295
+  },
+  {
+   "t": 6.561,
+   "guestFrame": 302
+  },
+  {
+   "t": 6.661,
+   "guestFrame": 308
+  },
+  {
+   "t": 6.762,
+   "guestFrame": 314
+  },
+  {
+   "t": 6.865,
+   "guestFrame": 320
+  },
+  {
+   "t": 6.967,
+   "guestFrame": 326
+  },
+  {
+   "t": 7.085,
+   "guestFrame": 333
+  },
+  {
+   "t": 7.204,
+   "guestFrame": 340
+  },
+  {
+   "t": 7.32,
+   "guestFrame": 347
+  },
+  {
+   "t": 7.442,
+   "guestFrame": 354
+  },
+  {
+   "t": 7.543,
+   "guestFrame": 361
+  },
+  {
+   "t": 7.647,
+   "guestFrame": 367
+  },
+  {
+   "t": 7.747,
+   "guestFrame": 373
+  },
+  {
+   "t": 7.839,
+   "guestFrame": 379
+  },
+  {
+   "t": 7.948,
+   "guestFrame": 385
+  },
+  {
+   "t": 8.058,
+   "guestFrame": 392
+  },
+  {
+   "t": 8.157,
+   "guestFrame": 398
+  },
+  {
+   "t": 8.257,
+   "guestFrame": 404
+  }
+ ],
+ "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only)",
+ "caption": "Gravação real e contínua da janela do Mesen (MesenCE 2.2.1 com os patches do emucap) rodando o Demo Disc de Super Nintendo, no fim da tela de abertura. Congelado 1 s; roda 0.6 s (a abertura começa a escurecer), pausa aos 1.6 s por 4.4 s (pause real via emucap, quadro 273), e retoma: a abertura termina de escurecer e o menu principal aparece. Durante a pausa o Mesen desenha o próprio ícone de pausa (duas barras no canto superior esquerdo); fora isso a imagem fica idêntica. O SNES não tem cenas neste Demo Disc (só abertura e menu); o movimento visível são os esmaecimentos.",
+ "captionEn": "Real continuous recording of the Mesen window (MesenCE 2.2.1 with the emucap patches) running the Super Nintendo Demo Disc, at the end of the splash screen. Frozen for 1 s; runs 0.6 s (the splash starts to fade out), pauses at 1.6 s for 4.4 s (a real emucap pause, frame 273), then resumes: the splash finishes fading out and the main menu fades in. While paused Mesen draws its own pause icon (two bars, top left); apart from it the picture stays identical. The SNES Demo Disc has no scenes yet (only splash and menu); the visible motion is its fades.",
+ "captionEs": "Grabación real y continua de la ventana de Mesen (MesenCE 2.2.1 con los parches de emucap) ejecutando el Demo Disc de Super Nintendo, al final de la pantalla de presentación. Congelado 1 s; corre 0.6 s (la presentación empieza a oscurecerse), se pausa a los 1.6 s durante 4.4 s (pausa real vía emucap, cuadro 273) y se reanuda: la presentación termina de oscurecerse y aparece el menú principal. Durante la pausa Mesen dibuja su propio icono de pausa (dos barras, arriba a la izquierda); aparte de eso la imagen queda idéntica. El Demo Disc de SNES aún no tiene escenas (solo presentación y menú); el movimiento visible son los fundidos.",
+ "pause": {
+  "requestUtc": "2026-12-09T02:16:11.826Z",
+  "ackUtc": "2026-12-09T02:16:11.833Z",
+  "ackFrame": 273,
+  "resumeRequestUtc": "2026-12-09T02:16:16.227Z",
+  "resumeAckUtc": "2026-12-09T02:16:16.252Z"
+ },
+ "freezeCheck": {
+  "observations": 2,
+  "frameCounterEqual": true,
+  "demoDiscCounterEqual": true,
+  "registersDigestEqual": true,
+  "ramDigestEqual": true,
+  "ramBytes": 197664,
+  "ramWindows": [
+   "snesCgRam",
+   "snesSpriteRam",
+   "snesVideoRam",
+   "snesWorkRam"
+  ],
+  "observationUtc": [
+   "2026-12-09T02:16:11.969Z",
+   "2026-12-09T02:16:15.930Z"
+  ],
+  "frozenFrame": 273,
+  "registersSha256": "f74953e2ea3c9fe1cddcd3c4d0d265adf4a787dd4012cc2b641312f929bb8ca3",
+  "ramSha256": "b10f4ecd08635897978d898a0e14265a77cbe333a43f319f9403e447e395372f",
+  "note": "In the clip the RAM windows (WRAM 128 KiB, VRAM 64 KiB, CGRAM, OAM) are read; the 16 MiB CPU bus view was read in full at every pause of the qualification"
+ },
+ "videoFreezeCheck": {
+  "method": "framemd5 of the lossless recording (recording.mkv), game picture area 512x448 cropped from the window",
+  "recordedFramesInClip": 523,
+  "pausedIntervalRecordedFrames": 264,
+  "displaySettledMsAfterPauseAck": 33.6,
+  "settleToleranceMs": 50.0,
+  "identicalFramesAfterSettle": 261,
+  "pausedIntervalIdenticalAfterSettle": true,
+  "whatChangesAtSettle": "within the settle time the window shows the last frame the guest rendered before the halt, then Mesen draws its own pause icon (two white bars, top left of the picture) over it; that same last frame reappears without the icon right after resume",
+  "distinctFramesBeforePause": 7,
+  "distinctFramesAfterResume": 25,
+  "ok": true
+ },
+ "capture": {
+  "method": "ffmpeg x11grab, 60 fps request, of the decorated Mesen window (openbox) on a private Xvfb display; lossless libx264rgb intermediate; per-frame host wall-clock timestamps",
+  "client": "0x400017 \"MesenCE - helengine_snes\": (\"Mesen\" \"Mesen\")  512x473+1+22  +704+356",
+  "frame": "0x200176 (has no name): ()  514x500+703+334  +703+334",
+  "decorated": true,
+  "x": 703,
+  "y": 334,
+  "w": 514,
+  "h": 500,
+  "client_rel": {
+   "x": 1,
+   "y": 22,
+   "w": 512,
+   "h": 473
+  },
+  "start_req_s": 1796782565.267754,
+  "start_ret_s": 1796782570.1731615,
+  "stop_req_s": 1796782578.4574316,
+  "rc": 255
+ },
+ "captureMethod": "ffmpeg x11grab, 60 fps request, of the decorated Mesen window (openbox) on a private Xvfb display; lossless libx264rgb intermediate; per-frame host wall-clock timestamps",
+ "windowDecorations": true,
+ "adapter": "mesen2 (emucap Lua adapter in MesenCE 2.2.1 + 27 emucap patches)",
+ "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+ "discSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+ "mcpSha256": "4b7d23f4ede35d860202124f6882c4601878af4adf8c9a6f613a137b86da52c9",
+ "contentName": "helengine_snes.sfc",
+ "scene": "Splash screen fade-out into the main menu (the SNES Demo Disc has no scenes yet)",
+ "qualification": "docs/cpu-tracing-pause-20261207/snes/receipt.json (sha256 cf3c1297a33dc13cb9cd1a00b762a8618572b094cc8e319a008cbdcbc9177b16): 40/40 checks",
+ "notes": [
+  "Decorated MesenCE window (openbox) on a private Xvfb display. No screenshot calls inside the recorded window.",
+  "Navigation to the start frame was done with exact emucap steps before recording; the leading idle part of the recording before 1 s ahead of the first command is not in the clip.",
+  "The two white bars at the top left of the picture while frozen are Mesen's own pause indicator."
+ ],
+ "encode": {
+  "filter": "trim=start=1796782570.200000:end=1796782578.916667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
+  "crf_tries": {
+   "clip.mp4": [
+    [
+     22,
+     366092
+    ]
+   ],
+   "clip-h264.mp4": [
+    [
+     22,
+     445488
+    ]
+   ]
+  },
+  "probe": {
+   "clip.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "hevc",
+      "codec_tag_string": "hvc1",
+      "width": 740,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "523"
+     }
+    ],
+    "format": {
+     "duration": "8.716667",
+     "size": "366092"
+    }
+   },
+   "clip-h264.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+     {
+      "codec_name": "h264",
+      "codec_tag_string": "avc1",
+      "width": 740,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "60/1",
+      "nb_frames": "523"
+     }
+    ],
+    "format": {
+     "duration": "8.716667",
+     "size": "445488"
+    }
+   }
+  }
+ },
+ "clipSha256": "bf59e05d121502a076c2a84f903aec647b5a5ae46034a3af635479c0efb3c8e3",
+ "clipH264Sha256": "0d9076203ba8b25e00adf74e9d79939f0d966d3110603f0c66aa5a6f571a1f16",
+ "bytes": 366092,
+ "fallbackBytes": 445488,
+ "recordingLosslessSha256": "bfd8b44a75e5ad7c25357b78b79928374d0aa8d7a7122bc1b19fe6dbfc9e6ed8"
+}
