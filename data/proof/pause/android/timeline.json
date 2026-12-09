@@ -5,64 +5,712 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.333,
+    "durationS": 11.331,
     "fps": 60
   },
-  "recordedUtc": "2026-12-08T16:46:49.219Z",
+  "recordedUtc": "2026-12-09T00:18:30.375Z",
   "subject": {
-    "adapter": "native-android lldb-server (gdbserver mode, ptrace) driver over adb (emucap adapters/native-android, Windows copy in docs/cpu-tracing-pause-20261207/android/driver)",
-    "apkSha256": "a24d11664e43a1dff7296caa03d0ac898eafef15b6300db18e067fa2946c2ff8",
-    "scene": "cube_test (launched with --es helengine.startup_scene cube_test)"
+    "adapter": "native-android lldb-server (gdbserver mode, ptrace) driver over wireless adb (docs/cpu-tracing-pause-20261207/android/driver), recording driver clip_rec.py",
+    "device": "Samsung SM-F766B (Galaxy Z Flip7), Android 17",
+    "contentName": "helengine_android_host-debug.apk",
+    "contentSha256": "f3a6fe2e69470e4034c9338f05d472e55a24b9b02f10bcad92cc373ae1936838",
+    "scene": "cube_test (launched with --es helengine.startup_scene cube_test)",
+    "renderer": "Vulkan",
+    "gameArea": "1920x1080 at 300,0 on a 2520x1080 surface (fixed 16:9)"
   },
   "start": {
     "frame": null,
     "state": "running"
   },
   "completeness": "full",
-  "completenessNote": "Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
-  "source": "manifest.json",
+  "completenessNote": "Written by the recording run (clip_rec.py) from its own command log (recording-log.jsonl). It lists every command the run sent to the game while the clip was recorded: the live frame-counter reads (hwprobe peek of /proc/<pid>/mem over adb), the pause (RSP ^C, acknowledged by the stop reply), the reads made while paused (all-thread register file over RSP, grouped as one reading; frame counter over RSP 'm') and the resume (RSP vCont;c). No input was sent. Clip t = host time - (pause acknowledgement - raw time of the last picture before the freeze) - 0.793 s (trim start). The last picture before the freeze was shown no later than the pause acknowledgement and the first new picture no earlier than the resume request, so the true origin lies within 0.021 s before the one used: every t may be up to that much too small.",
+  "source": "recording",
   "events": [
     {
-      "t": 0,
-      "tEnd": 3,
+      "t": 0.0,
+      "tEnd": 3.0,
       "type": "state",
       "state": "running"
     },
     {
-      "t": 3,
-      "tEnd": 7.228,
+      "t": 0.0,
+      "tEnd": 2.975,
+      "type": "check",
+      "ok": true,
+      "what": "Antes da pausa o contador de quadros sobe a cada leitura",
+      "whatEn": "Before the pause the frame counter goes up at every reading",
+      "whatEs": "Antes de la pausa el contador de cuadros sube en cada lectura"
+    },
+    {
+      "t": 0.0,
+      "tEnd": 11.331,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, a imagem se move antes e depois da pausa (359 e 361 imagens diferentes)",
+      "whatEn": "In the recording, the picture moves before and after the pause (359 and 361 distinct pictures)",
+      "whatEs": "En la grabación, la imagen se mueve antes y después de la pausa (359 y 361 imágenes distintas)"
+    },
+    {
+      "t": 0.037,
+      "tEnd": 0.194,
+      "waitedS": 0.157,
+      "frame": 545,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 545",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 545",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 545"
+    },
+    {
+      "t": 0.194,
+      "tEnd": 0.315,
+      "waitedS": 0.1215,
+      "frame": 560,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 560",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 560",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 560"
+    },
+    {
+      "t": 0.316,
+      "tEnd": 0.436,
+      "waitedS": 0.1203,
+      "frame": 575,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 575",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 575",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 575"
+    },
+    {
+      "t": 0.436,
+      "tEnd": 0.584,
+      "waitedS": 0.1474,
+      "frame": 592,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 592",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 592",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 592"
+    },
+    {
+      "t": 0.584,
+      "tEnd": 0.7,
+      "waitedS": 0.1164,
+      "frame": 607,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 607",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 607",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 607"
+    },
+    {
+      "t": 0.7,
+      "tEnd": 0.817,
+      "waitedS": 0.1171,
+      "frame": 620,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 620",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 620",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 620"
+    },
+    {
+      "t": 0.817,
+      "tEnd": 0.939,
+      "waitedS": 0.1215,
+      "frame": 636,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 636",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 636",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 636"
+    },
+    {
+      "t": 0.939,
+      "tEnd": 1.05,
+      "waitedS": 0.1117,
+      "frame": 649,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 649",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 649",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 649"
+    },
+    {
+      "t": 1.05,
+      "tEnd": 1.148,
+      "waitedS": 0.0974,
+      "frame": 661,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 661",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 661",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 661"
+    },
+    {
+      "t": 1.148,
+      "tEnd": 1.286,
+      "waitedS": 0.1381,
+      "frame": 678,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 678",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 678",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 678"
+    },
+    {
+      "t": 1.286,
+      "tEnd": 1.376,
+      "waitedS": 0.0902,
+      "frame": 688,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 688",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 688",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 688"
+    },
+    {
+      "t": 1.376,
+      "tEnd": 1.521,
+      "waitedS": 0.1444,
+      "frame": 705,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 705",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 705",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 705"
+    },
+    {
+      "t": 1.521,
+      "tEnd": 1.647,
+      "waitedS": 0.1261,
+      "frame": 720,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 720",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 720",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 720"
+    },
+    {
+      "t": 1.647,
+      "tEnd": 1.771,
+      "waitedS": 0.1247,
+      "frame": 736,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 736",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 736",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 736"
+    },
+    {
+      "t": 1.772,
+      "tEnd": 1.88,
+      "waitedS": 0.1083,
+      "frame": 749,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 749",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 749",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 749"
+    },
+    {
+      "t": 1.881,
+      "tEnd": 1.988,
+      "waitedS": 0.1066,
+      "frame": 762,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 762",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 762",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 762"
+    },
+    {
+      "t": 1.988,
+      "tEnd": 2.094,
+      "waitedS": 0.1058,
+      "frame": 775,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 775",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 775",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 775"
+    },
+    {
+      "t": 2.094,
+      "tEnd": 2.221,
+      "waitedS": 0.1277,
+      "frame": 790,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 790",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 790",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 790"
+    },
+    {
+      "t": 2.222,
+      "tEnd": 2.318,
+      "waitedS": 0.0968,
+      "frame": 802,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 802",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 802",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 802"
+    },
+    {
+      "t": 2.319,
+      "tEnd": 2.435,
+      "waitedS": 0.1163,
+      "frame": 815,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 815",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 815",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 815"
+    },
+    {
+      "t": 2.436,
+      "tEnd": 2.553,
+      "waitedS": 0.1171,
+      "frame": 830,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 830",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 830",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 830"
+    },
+    {
+      "t": 2.553,
+      "tEnd": 2.69,
+      "waitedS": 0.137,
+      "frame": 846,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 846",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 846",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 846"
+    },
+    {
+      "t": 2.69,
+      "tEnd": 2.831,
+      "waitedS": 0.141,
+      "frame": 863,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 863",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 863",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 863"
+    },
+    {
+      "t": 2.831,
+      "tEnd": 2.975,
+      "waitedS": 0.1432,
+      "frame": 880,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 880",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 880",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 880"
+    },
+    {
+      "t": 2.975,
+      "tEnd": 3.0,
+      "waitedS": 0.0248,
+      "frame": null,
+      "frameAfter": 884,
+      "type": "pause"
+    },
+    {
+      "t": 3.0,
+      "tEnd": 8.31,
       "type": "state",
       "state": "frozen"
     },
     {
-      "t": 3,
-      "tEnd": 3.027,
-      "waitedS": 0.027,
-      "frame": null,
-      "frameAfter": 865,
-      "type": "pause"
+      "t": 3.0,
+      "tEnd": 3.439,
+      "waitedS": 0.4386,
+      "type": "note",
+      "what": "Leitura dos registradores da CPU de todas as 40 threads pelo depurador",
+      "whatEn": "Reading the CPU registers of all 40 threads through the debugger",
+      "whatEs": "Lectura de los registros de la CPU de los 40 hilos con el depurador"
     },
     {
-      "t": 3.031,
-      "tEnd": 6.728,
+      "t": 3.0,
+      "tEnd": 8.301,
       "type": "check",
       "ok": true,
-      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
-      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
-      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+      "what": "Os registradores da CPU de todas as 40 threads são idênticos no início e no fim da pausa",
+      "whatEn": "The CPU registers of all 40 threads are identical at the start and at the end of the pause",
+      "whatEs": "Los registros de la CPU de los 40 hilos son idénticos al inicio y al final de la pausa",
+      "sha256": "07cb4c8b50f584a3e0d47d3bf6694454669fa1dd3fcce46b9657358bb2761093"
     },
     {
-      "t": 7.228,
-      "tEnd": 10.333,
+      "t": 3.0,
+      "tEnd": 8.31,
+      "type": "check",
+      "ok": true,
+      "what": "Na gravação, o celular não produz nenhuma imagem nova entre a pausa e a retomada (5.331 s sem imagem nova)",
+      "whatEn": "In the recording, the phone produces no new picture between the pause and the resume (5.331 s without a new picture)",
+      "whatEs": "En la grabación, el teléfono no produce ninguna imagen nueva entre la pausa y la reanudación (5.331 s sin imagen nueva)"
+    },
+    {
+      "t": 3.439,
+      "tEnd": 3.443,
+      "waitedS": 0.004,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 3.439,
+      "tEnd": 8.31,
+      "type": "check",
+      "ok": true,
+      "what": "O contador de quadros do jogo é o mesmo em todas as leituras durante a pausa (quadro 884)",
+      "whatEn": "The game frame counter is the same in every reading during the pause (frame 884)",
+      "whatEs": "El contador de cuadros del juego es el mismo en todas las lecturas durante la pausa (cuadro 884)"
+    },
+    {
+      "t": 3.943,
+      "tEnd": 4.006,
+      "waitedS": 0.0628,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 4.507,
+      "tEnd": 4.622,
+      "waitedS": 0.1154,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 5.123,
+      "tEnd": 5.241,
+      "waitedS": 0.1178,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 5.741,
+      "tEnd": 5.85,
+      "waitedS": 0.1086,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 6.351,
+      "tEnd": 6.469,
+      "waitedS": 0.1181,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 6.97,
+      "tEnd": 7.082,
+      "waitedS": 0.1126,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 7.583,
+      "tEnd": 7.797,
+      "waitedS": 0.2136,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 7.797,
+      "tEnd": 8.301,
+      "waitedS": 0.5041,
+      "type": "note",
+      "what": "Leitura dos registradores da CPU de todas as 40 threads pelo depurador",
+      "whatEn": "Reading the CPU registers of all 40 threads through the debugger",
+      "whatEs": "Lectura de los registros de la CPU de los 40 hilos con el depurador"
+    },
+    {
+      "t": 8.301,
+      "tEnd": 8.31,
+      "waitedS": 0.0085,
+      "frame": 884,
+      "type": "note",
+      "what": "Leitura do contador de quadros pelo depurador, jogo pausado: quadro 884",
+      "whatEn": "Reading the frame counter through the debugger, game paused: frame 884",
+      "whatEs": "Lectura del contador de cuadros con el depurador, juego pausado: cuadro 884"
+    },
+    {
+      "t": 8.31,
+      "tEnd": 11.331,
       "type": "state",
       "state": "running"
     },
     {
-      "t": 7.229,
-      "tEnd": 7.229,
-      "waitedS": 0,
-      "frame": 865,
+      "t": 8.31,
+      "tEnd": 8.31,
+      "waitedS": 0.0,
+      "frame": 884,
       "type": "resume"
+    },
+    {
+      "t": 8.31,
+      "tEnd": 8.43,
+      "waitedS": 0.1206,
+      "frame": 897,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 897",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 897",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 897"
+    },
+    {
+      "t": 8.43,
+      "tEnd": 8.507,
+      "waitedS": 0.0769,
+      "frame": 907,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 907",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 907",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 907"
+    },
+    {
+      "t": 8.43,
+      "tEnd": 11.315,
+      "type": "check",
+      "ok": true,
+      "what": "Depois da retomada o contador de quadros volta a subir (quadro 1243)",
+      "whatEn": "After the resume the frame counter goes up again (frame 1243)",
+      "whatEs": "Después de la reanudación el contador de cuadros vuelve a subir (cuadro 1243)"
+    },
+    {
+      "t": 8.507,
+      "tEnd": 8.6,
+      "waitedS": 0.0932,
+      "frame": 918,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 918",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 918",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 918"
+    },
+    {
+      "t": 8.601,
+      "tEnd": 8.714,
+      "waitedS": 0.1128,
+      "frame": 931,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 931",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 931",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 931"
+    },
+    {
+      "t": 8.714,
+      "tEnd": 8.847,
+      "waitedS": 0.133,
+      "frame": 947,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 947",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 947",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 947"
+    },
+    {
+      "t": 8.847,
+      "tEnd": 8.956,
+      "waitedS": 0.1094,
+      "frame": 960,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 960",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 960",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 960"
+    },
+    {
+      "t": 8.956,
+      "tEnd": 9.077,
+      "waitedS": 0.1207,
+      "frame": 975,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 975",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 975",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 975"
+    },
+    {
+      "t": 9.078,
+      "tEnd": 9.194,
+      "waitedS": 0.1163,
+      "frame": 989,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 989",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 989",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 989"
+    },
+    {
+      "t": 9.194,
+      "tEnd": 9.317,
+      "waitedS": 0.1223,
+      "frame": 1004,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1004",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1004",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1004"
+    },
+    {
+      "t": 9.317,
+      "tEnd": 9.459,
+      "waitedS": 0.1419,
+      "frame": 1021,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1021",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1021",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1021"
+    },
+    {
+      "t": 9.459,
+      "tEnd": 9.593,
+      "waitedS": 0.1345,
+      "frame": 1035,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1035",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1035",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1035"
+    },
+    {
+      "t": 9.593,
+      "tEnd": 9.706,
+      "waitedS": 0.1125,
+      "frame": 1051,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1051",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1051",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1051"
+    },
+    {
+      "t": 9.706,
+      "tEnd": 9.835,
+      "waitedS": 0.1288,
+      "frame": 1065,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1065",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1065",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1065"
+    },
+    {
+      "t": 9.835,
+      "tEnd": 9.98,
+      "waitedS": 0.1451,
+      "frame": 1083,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1083",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1083",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1083"
+    },
+    {
+      "t": 9.98,
+      "tEnd": 10.076,
+      "waitedS": 0.0964,
+      "frame": 1095,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1095",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1095",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1095"
+    },
+    {
+      "t": 10.076,
+      "tEnd": 10.2,
+      "waitedS": 0.124,
+      "frame": 1109,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1109",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1109",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1109"
+    },
+    {
+      "t": 10.2,
+      "tEnd": 10.361,
+      "waitedS": 0.1611,
+      "frame": 1128,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1128",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1128",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1128"
+    },
+    {
+      "t": 10.362,
+      "tEnd": 10.495,
+      "waitedS": 0.1338,
+      "frame": 1144,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1144",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1144",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1144"
+    },
+    {
+      "t": 10.495,
+      "tEnd": 10.64,
+      "waitedS": 0.1443,
+      "frame": 1162,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1162",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1162",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1162"
+    },
+    {
+      "t": 10.64,
+      "tEnd": 10.736,
+      "waitedS": 0.0964,
+      "frame": 1174,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1174",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1174",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1174"
+    },
+    {
+      "t": 10.736,
+      "tEnd": 10.849,
+      "waitedS": 0.1127,
+      "frame": 1188,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1188",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1188",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1188"
+    },
+    {
+      "t": 10.849,
+      "tEnd": 10.956,
+      "waitedS": 0.1071,
+      "frame": 1201,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1201",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1201",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1201"
+    },
+    {
+      "t": 10.956,
+      "tEnd": 11.094,
+      "waitedS": 0.1379,
+      "frame": 1216,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1216",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1216",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1216"
+    },
+    {
+      "t": 11.094,
+      "tEnd": 11.218,
+      "waitedS": 0.124,
+      "frame": 1231,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1231",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1231",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1231"
+    },
+    {
+      "t": 11.218,
+      "tEnd": 11.315,
+      "waitedS": 0.0967,
+      "frame": 1243,
+      "type": "note",
+      "what": "Leitura do contador de quadros na memória do jogo rodando: quadro 1243",
+      "whatEn": "Reading the frame counter from the running game's memory: frame 1243",
+      "whatEs": "Lectura del contador de cuadros en la memoria del juego en ejecución: cuadro 1243"
     }
   ]
 }
