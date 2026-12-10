@@ -5,364 +5,677 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 9.6,
-    "fps": 60
+    "durationS": 13.450999975204468,
+    "fps": 59.995539365102964
   },
-  "recordedUtc": "2026-12-07T19:59:01.027Z",
-  "subject": {
-    "adapter": "ppsspp (emucap PPSSPPSDL display:true build + emucap bridge)",
-    "emulatorSha256": "566c8a84fef541971f4b109526f7167df8314caac252fa3b6dc42ea7781d95a5",
-    "discSha256": "c620c6d63b7a9abd3a690e5e2ad56638934e8fff73bb357f63f7d1401bc0a529",
-    "contentName": "HELENGINE/EBOOT.PBP",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses, as in the qualification"
-  },
+  "recordedUtc": "2026-12-10T01:06:55.861000+00:00",
   "start": {
-    "frame": 1393,
+    "frame": 1040,
     "state": "frozen"
   },
   "completeness": "full",
-  "completenessNote": null,
-  "source": "manifest.json",
+  "source": "recording",
+  "subject": {
+    "emulatorSha256": "9e695280534cc02770477923d3631bfcf9ec55c037680d9388d6607f9665c403",
+    "contentSha256": "52ed17acdf16b0cdf7b16de9f29bf0ea3ebf726648d6c2f4257800ad98002750",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "bridgeSha256": "6d5643121f5116dc06fdf453f2324fd8bce11fb4bb4cdf31ef58d18ab785813b",
+    "renderer": "PPSSPPHeadless SDL3 OpenGL via EGL, EMUCAP_HEADLESS_PRESENT=1, EMUCAP_HEADLESS_PRESENT_FROZEN=1, private Xvfb",
+    "adapter": "ppsspp",
+    "contentName": "Demo Disc PSP - Frames",
+    "scene": "harness-frames (Scenario 2)"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.195,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.641578,
+      "tEnd": 0.651202,
+      "waitedS": 0.009624,
+      "frame": 1040,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 1.196,
-      "tEnd": 1.286,
-      "waitedS": 0.09,
-      "frame": 1393,
-      "frameAfter": 1394,
+      "t": 0.651696,
+      "tEnd": 0.662109,
+      "waitedS": 0.010413,
+      "frame": 1040,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.662649,
+      "tEnd": 0.829548,
+      "waitedS": 0.166899,
+      "frame": 1040,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1041
     },
     {
-      "t": 1.196,
-      "tEnd": 8.345,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem não muda entre um step e outro",
-      "whatEn": "In the recording, the picture does not change between steps",
-      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
+      "t": 0.830037,
+      "tEnd": 0.846565,
+      "waitedS": 0.016528,
+      "frame": 1040,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 1.285,
-      "tEnd": 1.697,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.847226,
+      "tEnd": 0.857625,
+      "waitedS": 0.010399,
+      "frame": 1041,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 1.286,
-      "tEnd": 1.698,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 1.5584,
+      "tEnd": 1.568589,
+      "waitedS": 0.010189,
+      "frame": 1041,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 1.698,
-      "tEnd": 1.839,
-      "waitedS": 0.141,
-      "frame": 1394,
-      "frameAfter": 1395,
+      "t": 1.569247,
+      "tEnd": 1.581327,
+      "waitedS": 0.01208,
+      "frame": 1041,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.581871,
+      "tEnd": 1.754634,
+      "waitedS": 0.172763,
+      "frame": 1041,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1042
     },
     {
-      "t": 1.838,
-      "tEnd": 2.213,
-      "type": "state",
-      "state": "frozen"
+      "t": 1.755067,
+      "tEnd": 1.774011,
+      "waitedS": 0.018944,
+      "frame": 1041,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 1.839,
-      "tEnd": 2.214,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 1.774736,
+      "tEnd": 1.784145,
+      "waitedS": 0.009409,
+      "frame": 1042,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 2.214,
-      "tEnd": 2.354,
-      "waitedS": 0.14,
-      "frame": 1395,
-      "frameAfter": 1396,
+      "t": 2.48486,
+      "tEnd": 2.496853,
+      "waitedS": 0.011993,
+      "frame": 1042,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.497738,
+      "tEnd": 2.50809,
+      "waitedS": 0.010352,
+      "frame": 1042,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.508706,
+      "tEnd": 2.695648,
+      "waitedS": 0.186942,
+      "frame": 1042,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1043
     },
     {
-      "t": 2.353,
-      "tEnd": 2.702,
-      "type": "state",
-      "state": "frozen"
+      "t": 2.696082,
+      "tEnd": 2.713369,
+      "waitedS": 0.017287,
+      "frame": 1042,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 2.354,
-      "tEnd": 2.703,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 2.713982,
+      "tEnd": 2.724842,
+      "waitedS": 0.01086,
+      "frame": 1043,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 2.703,
-      "tEnd": 2.846,
-      "waitedS": 0.143,
-      "frame": 1396,
-      "frameAfter": 1397,
+      "t": 3.425613,
+      "tEnd": 3.436893,
+      "waitedS": 0.01128,
+      "frame": 1043,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.437975,
+      "tEnd": 3.448384,
+      "waitedS": 0.010409,
+      "frame": 1043,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.448915,
+      "tEnd": 3.618756,
+      "waitedS": 0.169841,
+      "frame": 1043,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1044
     },
     {
-      "t": 2.845,
-      "tEnd": 3.219,
-      "type": "state",
-      "state": "frozen"
+      "t": 3.619149,
+      "tEnd": 3.63566,
+      "waitedS": 0.016511,
+      "frame": 1043,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 2.846,
-      "tEnd": 3.22,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 3.636527,
+      "tEnd": 3.688296,
+      "waitedS": 0.051769,
+      "frame": 1044,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 3.22,
-      "tEnd": 3.36,
-      "waitedS": 0.14,
-      "frame": 1397,
-      "frameAfter": 1398,
+      "t": 4.389147,
+      "tEnd": 4.400509,
+      "waitedS": 0.011362,
+      "frame": 1044,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.401232,
+      "tEnd": 4.411344,
+      "waitedS": 0.010112,
+      "frame": 1044,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.41208,
+      "tEnd": 4.585476,
+      "waitedS": 0.173396,
+      "frame": 1044,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1045
     },
     {
-      "t": 3.359,
-      "tEnd": 3.724,
-      "type": "state",
-      "state": "frozen"
+      "t": 4.58584,
+      "tEnd": 4.604105,
+      "waitedS": 0.018265,
+      "frame": 1044,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 3.36,
-      "tEnd": 3.725,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 4.605262,
+      "tEnd": 4.615249,
+      "waitedS": 0.009987,
+      "frame": 1045,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 3.725,
-      "tEnd": 3.869,
-      "waitedS": 0.144,
-      "frame": 1398,
-      "frameAfter": 1399,
+      "t": 5.316078,
+      "tEnd": 5.325469,
+      "waitedS": 0.009391,
+      "frame": 1045,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 5.326169,
+      "tEnd": 5.336977,
+      "waitedS": 0.010808,
+      "frame": 1045,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 5.338118,
+      "tEnd": 5.716038,
+      "waitedS": 0.37792,
+      "frame": 1045,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1046
     },
     {
-      "t": 3.868,
-      "tEnd": 4.227,
-      "type": "state",
-      "state": "frozen"
+      "t": 5.716438,
+      "tEnd": 5.832065,
+      "waitedS": 0.115627,
+      "frame": 1045,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 3.869,
-      "tEnd": 4.228,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 5.832645,
+      "tEnd": 5.841979,
+      "waitedS": 0.009334,
+      "frame": 1046,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.228,
-      "tEnd": 4.372,
-      "waitedS": 0.144,
-      "frame": 1399,
-      "frameAfter": 1400,
+      "t": 6.542856,
+      "tEnd": 6.552675,
+      "waitedS": 0.009819,
+      "frame": 1046,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.553244,
+      "tEnd": 6.563135,
+      "waitedS": 0.009891,
+      "frame": 1046,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.563678,
+      "tEnd": 6.732177,
+      "waitedS": 0.168499,
+      "frame": 1046,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1047
     },
     {
-      "t": 4.371,
-      "tEnd": 4.729,
-      "type": "state",
-      "state": "frozen"
+      "t": 6.732541,
+      "tEnd": 6.754646,
+      "waitedS": 0.022105,
+      "frame": 1046,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.372,
-      "tEnd": 4.73,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 6.755389,
+      "tEnd": 6.765442,
+      "waitedS": 0.010053,
+      "frame": 1047,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.73,
-      "tEnd": 4.874,
-      "waitedS": 0.144,
-      "frame": 1400,
-      "frameAfter": 1401,
+      "t": 7.466162,
+      "tEnd": 7.47414,
+      "waitedS": 0.007978,
+      "frame": 1047,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.474938,
+      "tEnd": 7.485687,
+      "waitedS": 0.010749,
+      "frame": 1047,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.48639,
+      "tEnd": 7.65816,
+      "waitedS": 0.17177,
+      "frame": 1047,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1048
     },
     {
-      "t": 4.873,
-      "tEnd": 5.233,
-      "type": "state",
-      "state": "frozen"
+      "t": 7.658676,
+      "tEnd": 7.675084,
+      "waitedS": 0.016408,
+      "frame": 1047,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.874,
-      "tEnd": 5.234,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 7.675864,
+      "tEnd": 7.686458,
+      "waitedS": 0.010594,
+      "frame": 1048,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.234,
-      "tEnd": 5.374,
-      "waitedS": 0.14,
-      "frame": 1401,
-      "frameAfter": 1402,
+      "t": 8.387329,
+      "tEnd": 8.396918,
+      "waitedS": 0.009589,
+      "frame": 1048,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.397633,
+      "tEnd": 8.407443,
+      "waitedS": 0.00981,
+      "frame": 1048,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.40831,
+      "tEnd": 8.58811,
+      "waitedS": 0.1798,
+      "frame": 1048,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1049
     },
     {
-      "t": 5.373,
-      "tEnd": 5.736,
-      "type": "state",
-      "state": "frozen"
+      "t": 8.588561,
+      "tEnd": 8.605875,
+      "waitedS": 0.017314,
+      "frame": 1048,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.374,
-      "tEnd": 5.737,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 8.606518,
+      "tEnd": 8.61643,
+      "waitedS": 0.009912,
+      "frame": 1049,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.737,
-      "tEnd": 5.879,
-      "waitedS": 0.142,
-      "frame": 1402,
-      "frameAfter": 1403,
+      "t": 9.317221,
+      "tEnd": 9.32692,
+      "waitedS": 0.009699,
+      "frame": 1049,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.328335,
+      "tEnd": 9.339528,
+      "waitedS": 0.011193,
+      "frame": 1049,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.34033,
+      "tEnd": 9.508046,
+      "waitedS": 0.167716,
+      "frame": 1049,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1050
     },
     {
-      "t": 5.878,
-      "tEnd": 6.24,
-      "type": "state",
-      "state": "frozen"
+      "t": 9.508493,
+      "tEnd": 9.528337,
+      "waitedS": 0.019844,
+      "frame": 1049,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.879,
-      "tEnd": 6.241,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 9.529595,
+      "tEnd": 9.541192,
+      "waitedS": 0.011597,
+      "frame": 1050,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.241,
-      "tEnd": 6.384,
-      "waitedS": 0.143,
-      "frame": 1403,
-      "frameAfter": 1404,
+      "t": 10.241984,
+      "tEnd": 10.253363,
+      "waitedS": 0.011379,
+      "frame": 1050,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 10.253962,
+      "tEnd": 10.305079,
+      "waitedS": 0.051117,
+      "frame": 1050,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 10.30584,
+      "tEnd": 10.471695,
+      "waitedS": 0.165855,
+      "frame": 1050,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1051
     },
     {
-      "t": 6.383,
-      "tEnd": 6.742,
-      "type": "state",
-      "state": "frozen"
+      "t": 10.472441,
+      "tEnd": 10.489659,
+      "waitedS": 0.017218,
+      "frame": 1050,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.384,
-      "tEnd": 6.743,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 10.490396,
+      "tEnd": 10.501322,
+      "waitedS": 0.010926,
+      "frame": 1051,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.743,
-      "tEnd": 6.888,
-      "waitedS": 0.145,
-      "frame": 1404,
-      "frameAfter": 1405,
+      "t": 11.20218,
+      "tEnd": 11.212396,
+      "waitedS": 0.010216,
+      "frame": 1051,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 11.213105,
+      "tEnd": 11.222869,
+      "waitedS": 0.009764,
+      "frame": 1051,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 11.223293,
+      "tEnd": 11.395285,
+      "waitedS": 0.171992,
+      "frame": 1051,
       "type": "step",
       "frames": 1,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1052
     },
     {
-      "t": 6.887,
-      "tEnd": 7.75,
-      "type": "state",
-      "state": "frozen"
+      "t": 11.395706,
+      "tEnd": 11.41314,
+      "waitedS": 0.017434,
+      "frame": 1051,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.888,
-      "tEnd": 7.751,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 11.413685,
+      "tEnd": 11.423641,
+      "waitedS": 0.009956,
+      "frame": 1052,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 7.751,
-      "tEnd": 8.345,
-      "waitedS": 0.594,
-      "frame": 1405,
-      "frameAfter": 1435,
+      "t": 12.124375,
+      "tEnd": 12.134573,
+      "waitedS": 0.010198,
+      "frame": 1052,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.135424,
+      "tEnd": 12.147085,
+      "waitedS": 0.011661,
+      "frame": 1052,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.147804,
+      "tEnd": 12.764483,
+      "waitedS": 0.616679,
+      "frame": 1052,
       "type": "step",
       "frames": 30,
-      "buttons": []
+      "buttons": [],
+      "frameAfter": 1082
     },
     {
-      "t": 8.344,
-      "tEnd": 9.576,
-      "type": "state",
-      "state": "frozen"
+      "t": 12.765005,
+      "tEnd": 12.782935,
+      "waitedS": 0.01793,
+      "frame": 1052,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 8.345,
-      "tEnd": 9.6,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 12.783473,
+      "tEnd": 12.792972,
+      "waitedS": 0.009499,
+      "frame": 1082,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     }
-  ]
+  ],
+  "completenessNote": "Every command in this continuous excerpt is retained; step events are projected from the same logged MCP call and terminal acknowledgment. Full 84-check qualification and input-onset evidence remain privately preserved."
 }
