@@ -5,103 +5,131 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.2,
-    "fps": 60
+    "durationS": 10.549000024795532,
+    "fps": 60.0
   },
-  "recordedUtc": "2026-12-07T16:20:29.881Z",
+  "recordedUtc": "2026-12-10T13:22:39.699000+00:00",
   "subject": {
-    "adapter": "mupen64plus (emucap, angrylion RDP + cxd4 RSP, LLE)",
-    "emulatorSha256": "5f636464afa611131d8c81e30bef1e62a4687199c9469a8b588160370b964d65",
-    "discSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
-    "contentName": "helengine_n64.z64",
-    "scene": "1. Cube Test (rotating cube), reached with the qualification menu path A, A, Down, A"
+    "emulatorSha256": "c74ed85d2f8d0455e52b17d1450bf9d39cd395dc7747cd5a8e3370b70ff2201c",
+    "contentSha256": "143bb35b3c21ea71551481441ce19c12286612239e32bf59f0095d6738dec269",
+    "renderer": "angrylion-plus LLE",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "adapter": "mupen64plus",
+    "contentName": "Demo Disc N64 - Pause",
+    "scene": "harness-pause (Scenario 1)"
   },
   "start": {
     "frame": null,
     "state": "running"
   },
   "completeness": "full",
-  "completenessNote": "Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
-  "source": "manifest.json",
+  "completenessNote": "Every command in this continuous excerpt is retained. The complete 44-check qualification is preserved privately.",
+  "source": "recording",
   "events": [
     {
-      "t": 0,
-      "tEnd": 3.009,
-      "type": "state",
-      "state": "running"
+      "t": 0.491934,
+      "type": "check",
+      "ok": true,
+      "what": "scene-motion.running_before_pause",
+      "whatEn": "scene-motion.running_before_pause",
+      "whatEs": "scene-motion.running_before_pause"
     },
     {
-      "t": 2.996,
-      "tEnd": 3.009,
-      "waitedS": 0.013,
-      "frame": null,
-      "frameAfter": 2781,
+      "t": 0.492434,
+      "tEnd": 0.503518,
       "type": "pause"
     },
     {
-      "t": 3.009,
-      "tEnd": 7.198,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 3.009,
-      "tEnd": 7.195,
+      "t": 0.503796,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
-      "whatEn": "In the recording, the picture stays identical for the whole pause",
-      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+      "what": "scene-motion.pause_ack",
+      "whatEn": "scene-motion.pause_ack",
+      "whatEs": "scene-motion.pause_ack"
     },
     {
-      "t": 3.009,
-      "tEnd": 7.195,
+      "t": 1.371505,
+      "type": "note",
+      "what": "scene-motion-00",
+      "whatEn": "scene-motion-00",
+      "whatEs": "scene-motion-00"
+    },
+    {
+      "t": 3.20463,
+      "type": "note",
+      "what": "scene-motion-01",
+      "whatEn": "scene-motion-01",
+      "whatEs": "scene-motion-01"
+    },
+    {
+      "t": 5.029306,
+      "type": "note",
+      "what": "scene-motion-02",
+      "whatEn": "scene-motion-02",
+      "whatEs": "scene-motion-02"
+    },
+    {
+      "t": 6.862497,
+      "type": "note",
+      "what": "scene-motion-03",
+      "whatEn": "scene-motion-03",
+      "whatEs": "scene-motion-03"
+    },
+    {
+      "t": 8.716019,
+      "type": "note",
+      "what": "scene-motion-04",
+      "whatEn": "scene-motion-04",
+      "whatEs": "scene-motion-04"
+    },
+    {
+      "t": 8.716407,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
-      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
-      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+      "what": "scene-motion.coverage_complete",
+      "whatEn": "scene-motion.coverage_complete",
+      "whatEs": "scene-motion.coverage_complete"
     },
     {
-      "t": 3.61,
-      "tEnd": 7.181,
+      "t": 8.717449,
       "type": "check",
       "ok": true,
-      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
-      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
-      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
+      "what": "scene-motion.frozen_observations",
+      "whatEn": "scene-motion.frozen_observations",
+      "whatEs": "scene-motion.frozen_observations"
     },
     {
-      "t": 3.61,
-      "tEnd": 7.181,
+      "t": 8.71861,
+      "tEnd": 8.721762,
+      "type": "pause"
+    },
+    {
+      "t": 9.536191,
+      "type": "note",
+      "what": "scene-motion-pause-again",
+      "whatEn": "scene-motion-pause-again",
+      "whatEs": "scene-motion-pause-again"
+    },
+    {
+      "t": 9.536609,
       "type": "check",
       "ok": true,
-      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
-      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
-      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
-      "sha256": "b7a1f9b1aba5f11b4d1887bd46fcc5435b7fd5a24bd162ca7e57481f10c0dd2c"
+      "what": "scene-motion.pause_idempotent",
+      "whatEn": "scene-motion.pause_idempotent",
+      "whatEs": "scene-motion.pause_idempotent"
     },
     {
-      "t": 3.61,
-      "tEnd": 7.181,
-      "type": "check",
-      "ok": true,
-      "what": "A memória do console é idêntica no início e no fim da pausa",
-      "whatEn": "The console memory is identical at the start and at the end of the pause",
-      "whatEs": "La memoria de la consola es idéntica al inicio y al final de la pausa"
-    },
-    {
-      "t": 7.195,
-      "tEnd": 7.198,
-      "waitedS": 0.003,
-      "frame": 2781,
+      "t": 9.538226,
+      "tEnd": 9.539958,
       "type": "resume"
     },
     {
-      "t": 7.198,
-      "tEnd": 10.186,
-      "type": "state",
-      "state": "running"
+      "t": 9.54168,
+      "type": "check",
+      "ok": true,
+      "what": "scene-motion.resume_ack",
+      "whatEn": "scene-motion.resume_ack",
+      "whatEs": "scene-motion.resume_ack"
     }
   ]
 }

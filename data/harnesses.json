@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:17:00.520Z",
+  "updatedAt": "2026-12-10T13:27:10.127Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1059,10 +1059,10 @@
       "capabilities": {
         "pause": {
           "status": "verified",
-          "scope": "Executado em 2026-12-07 no Demo Disc: 50/50 verificações. Pausa confirmada e estado congelado (registradores, 8 MiB de RDRAM, contadores e estado do RSP idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Um defeito foi corrigido nesta rodada: a resposta da pausa (e a do avanço por frame) informava um PC antigo. A correção está integrada no emucap, e a pausa foi requalificada com o binário novo: 50/50.",
-          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 50/50 checks. Pause acknowledged and state frozen (registers, 8 MiB of RDRAM, counters and RSP state identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. One defect was fixed in this round: the pause reply (and the frame-step reply) reported a stale PC. The fix is integrated in emucap, and pause was requalified with the new binary: 50/50.",
-          "source": "helworks/docs/cpu-tracing-pause-20261207/n64/receipt.json [sha256:9de9dc3c49f72560de8415ab900b48d00183745e6aaeddd22867d9f494fd0e1f]; emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64",
-          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 50/50 comprobaciones. Pausa confirmada y estado congelado (registros, 8 MiB de RDRAM, contadores y estado del RSP idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. En esta ronda se corrigió un defecto: la respuesta de la pausa (y la del avance por fotograma) informaba un PC antiguo. La corrección está integrada en emucap, y la pausa se recalificó con el binario nuevo: 50/50."
+          "scope": "Pause N64: movimento, pausa e retomada em um trecho contínuo da mesma execução com 44/44 verificações. Janela real sem redimensionamento. Cobertura: 8 MiB de RDRAM e 35 registradores da CPU principal anunciados. VI, quadros apresentados e GAME UPDATES são observações distintas. Sem alegação sobre estado interno do RSP ou VRAM; esta política dedicada não equivale aos 50 critérios legados.",
+          "scopeEn": "N64 Pause: motion, pause and resume in one continuous excerpt from the same 44/44-check run. Actual window without scaling. Coverage: advertised 8 MiB RDRAM and 35 main CPU registers. VI, rendered frames and GAME UPDATES are separate observations. No internal RSP or VRAM claim; this dedicated policy is not equivalent to the legacy 50 criteria.",
+          "source": "data/proof/pause/n64/receipt.json; n64-pause-full-20261210-r2 [full receipt sha256:abf0b62f3d11ad4604082857c5bbd7cace95e19824e281e74b57c67be7a04138]; policy n64-harness-pause-single-run-v1",
+          "scopeEs": "Pause N64: movimiento, pausa y reanudación en un fragmento continuo de la misma ejecución con 44/44 comprobaciones. Ventana real sin redimensionar. Cobertura: 8 MiB de RDRAM y 35 registros anunciados de la CPU principal. VI, cuadros presentados y GAME UPDATES son observaciones distintas. Sin afirmación sobre RSP interno ni VRAM; esta política no equivale a los 50 criterios anteriores."
         },
         "frameStep": {
           "status": "verified",
