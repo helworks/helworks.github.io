@@ -1,512 +1,125 @@
 {
- "feature": "frameStep",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T21:07:31.237Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 1.533,
-   "state": "frozen"
-  },
-  {
-   "t0": 1.533,
-   "t1": 8.225,
-   "state": "stepping"
-  },
-  {
-   "t0": 8.225,
-   "t1": 9.207,
-   "state": "frozen"
-  }
- ],
- "steps": [
-  {
-   "t": 1.572,
-   "frames": 1,
-   "guestFrameBefore": 1069,
-   "guestFrameAfter": 1070,
-   "requestUtc": "2026-12-07T21:07:32.770Z",
-   "ackUtc": "2026-12-07T21:07:32.809Z"
-  },
-  {
-   "t": 2.093,
-   "frames": 1,
-   "guestFrameBefore": 1070,
-   "guestFrameAfter": 1071,
-   "requestUtc": "2026-12-07T21:07:33.282Z",
-   "ackUtc": "2026-12-07T21:07:33.330Z"
-  },
-  {
-   "t": 2.616,
-   "frames": 1,
-   "guestFrameBefore": 1071,
-   "guestFrameAfter": 1072,
-   "requestUtc": "2026-12-07T21:07:33.796Z",
-   "ackUtc": "2026-12-07T21:07:33.853Z"
-  },
-  {
-   "t": 3.121,
-   "frames": 1,
-   "guestFrameBefore": 1072,
-   "guestFrameAfter": 1073,
-   "requestUtc": "2026-12-07T21:07:34.310Z",
-   "ackUtc": "2026-12-07T21:07:34.358Z"
-  },
-  {
-   "t": 3.635,
-   "frames": 1,
-   "guestFrameBefore": 1073,
-   "guestFrameAfter": 1074,
-   "requestUtc": "2026-12-07T21:07:34.824Z",
-   "ackUtc": "2026-12-07T21:07:34.872Z"
-  },
-  {
-   "t": 4.148,
-   "frames": 1,
-   "guestFrameBefore": 1074,
-   "guestFrameAfter": 1075,
-   "requestUtc": "2026-12-07T21:07:35.337Z",
-   "ackUtc": "2026-12-07T21:07:35.385Z"
-  },
-  {
-   "t": 4.663,
-   "frames": 1,
-   "guestFrameBefore": 1075,
-   "guestFrameAfter": 1076,
-   "requestUtc": "2026-12-07T21:07:35.850Z",
-   "ackUtc": "2026-12-07T21:07:35.900Z"
-  },
-  {
-   "t": 5.174,
-   "frames": 1,
-   "guestFrameBefore": 1076,
-   "guestFrameAfter": 1077,
-   "requestUtc": "2026-12-07T21:07:36.363Z",
-   "ackUtc": "2026-12-07T21:07:36.411Z"
-  },
-  {
-   "t": 5.688,
-   "frames": 1,
-   "guestFrameBefore": 1077,
-   "guestFrameAfter": 1078,
-   "requestUtc": "2026-12-07T21:07:36.876Z",
-   "ackUtc": "2026-12-07T21:07:36.925Z"
-  },
-  {
-   "t": 6.203,
-   "frames": 1,
-   "guestFrameBefore": 1078,
-   "guestFrameAfter": 1079,
-   "requestUtc": "2026-12-07T21:07:37.390Z",
-   "ackUtc": "2026-12-07T21:07:37.440Z"
-  },
-  {
-   "t": 6.717,
-   "frames": 1,
-   "guestFrameBefore": 1079,
-   "guestFrameAfter": 1080,
-   "requestUtc": "2026-12-07T21:07:37.904Z",
-   "ackUtc": "2026-12-07T21:07:37.954Z"
-  },
-  {
-   "t": 7.229,
-   "frames": 1,
-   "guestFrameBefore": 1080,
-   "guestFrameAfter": 1081,
-   "requestUtc": "2026-12-07T21:07:38.418Z",
-   "ackUtc": "2026-12-07T21:07:38.466Z"
-  },
-  {
-   "t": 8.225,
-   "frames": 30,
-   "guestFrameBefore": 1081,
-   "guestFrameAfter": 1111,
-   "requestUtc": "2026-12-07T21:07:38.931Z",
-   "ackUtc": "2026-12-07T21:07:39.462Z"
-  }
- ],
- "frames": [
-  {
-   "t": -0.051,
-   "guestFrame": 1069
-  },
-  {
-   "t": 0.212,
-   "guestFrame": 1069
-  },
-  {
-   "t": 0.475,
-   "guestFrame": 1069
-  },
-  {
-   "t": 0.738,
-   "guestFrame": 1069
-  },
-  {
-   "t": 1.0,
-   "guestFrame": 1069
-  },
-  {
-   "t": 1.264,
-   "guestFrame": 1069
-  },
-  {
-   "t": 1.578,
-   "guestFrame": 1070
-  },
-  {
-   "t": 1.815,
-   "guestFrame": 1070
-  },
-  {
-   "t": 2.099,
-   "guestFrame": 1071
-  },
-  {
-   "t": 2.332,
-   "guestFrame": 1071
-  },
-  {
-   "t": 2.622,
-   "guestFrame": 1072
-  },
-  {
-   "t": 2.85,
-   "guestFrame": 1072
-  },
-  {
-   "t": 3.128,
-   "guestFrame": 1073
-  },
-  {
-   "t": 3.36,
-   "guestFrame": 1073
-  },
-  {
-   "t": 3.641,
-   "guestFrame": 1074
-  },
-  {
-   "t": 3.873,
-   "guestFrame": 1074
-  },
-  {
-   "t": 4.155,
-   "guestFrame": 1075
-  },
-  {
-   "t": 4.387,
-   "guestFrame": 1075
-  },
-  {
-   "t": 4.669,
-   "guestFrame": 1076
-  },
-  {
-   "t": 4.901,
-   "guestFrame": 1076
-  },
-  {
-   "t": 5.181,
-   "guestFrame": 1077
-  },
-  {
-   "t": 5.413,
-   "guestFrame": 1077
-  },
-  {
-   "t": 5.694,
-   "guestFrame": 1078
-  },
-  {
-   "t": 5.926,
-   "guestFrame": 1078
-  },
-  {
-   "t": 6.209,
-   "guestFrame": 1079
-  },
-  {
-   "t": 6.44,
-   "guestFrame": 1079
-  },
-  {
-   "t": 6.723,
-   "guestFrame": 1080
-  },
-  {
-   "t": 6.955,
-   "guestFrame": 1080
-  },
-  {
-   "t": 7.235,
-   "guestFrame": 1081
-  },
-  {
-   "t": 7.468,
-   "guestFrame": 1081
-  },
-  {
-   "t": 8.231,
-   "guestFrame": 1111
-  },
-  {
-   "t": 8.722,
-   "guestFrame": 1111
-  },
-  {
-   "t": 9.2,
-   "guestFrame": 1111
-  }
- ],
- "framesSource": "guest frame counter read through emucap status during the recording (real samples only)",
- "caption": "Gravação real e contínua da janela do Dolphin rodando o Demo Disc (GameCube), com o jogo congelado. Cada salto é um step real do emucap: 12 steps de 1 quadro do console, um a cada ~0,5 s, depois um step de 30 quadros. A imagem mudou em 11 dos 12 steps e ficou idêntica entre eles. Um step pode não trazer imagem nova (por exemplo o primeiro depois de uma pausa termina num campo de vídeo sem imagem nova); o quadro do console avança mesmo assim.",
- "captionEn": "Real continuous recording of the Dolphin window running the Demo Disc (GameCube) with the game frozen. Each jump is a real emucap step: 12 steps of 1 console frame, one about every 0.5 s, then one step of 30 frames. The picture changed at 11 of the 12 steps and stayed identical between them. A step can bring no new image (e.g. the first one after a pause ends on a video field without a new image); the console frame still advances.",
- "captionEs": "Grabación real y continua de la ventana de Dolphin ejecutando el Demo Disc (GameCube) con el juego congelado. Cada salto es un step real de emucap: 12 steps de 1 cuadro de la consola, uno cada ~0,5 s, y luego un step de 30 cuadros. La imagen cambió en 11 de los 12 steps y quedó idéntica entre ellos. Un step puede no traer imagen nueva (por ejemplo el primero después de una pausa termina en un campo de video sin imagen nueva); el cuadro de la consola avanza igual.",
- "videoStepCheck": {
-  "stepsIssued": 13,
-  "singleStepSize": 1,
-  "imageChangesAtSingleSteps": 11,
-  "singleSteps": 12,
-  "identicalBetweenSteps": true,
-  "settleMs": 100.0,
-  "perStep": [
-   {
-    "i": 0,
-    "frames": 1,
-    "guestFrameBefore": 1069,
-    "guestFrameAfter": 1070,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": false,
-    "changesDuringStep": 0
-   },
-   {
-    "i": 1,
-    "frames": 1,
-    "guestFrameBefore": 1070,
-    "guestFrameAfter": 1071,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 21,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 2,
-    "frames": 1,
-    "guestFrameBefore": 1071,
-    "guestFrameAfter": 1072,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 21,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 3,
-    "frames": 1,
-    "guestFrameBefore": 1072,
-    "guestFrameAfter": 1073,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 4,
-    "frames": 1,
-    "guestFrameBefore": 1073,
-    "guestFrameAfter": 1074,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 21,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 5,
-    "frames": 1,
-    "guestFrameBefore": 1074,
-    "guestFrameAfter": 1075,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 23,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 6,
-    "frames": 1,
-    "guestFrameBefore": 1075,
-    "guestFrameAfter": 1076,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 0
-   },
-   {
-    "i": 7,
-    "frames": 1,
-    "guestFrameBefore": 1076,
-    "guestFrameAfter": 1077,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 8,
-    "frames": 1,
-    "guestFrameBefore": 1077,
-    "guestFrameAfter": 1078,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 9,
-    "frames": 1,
-    "guestFrameBefore": 1078,
-    "guestFrameAfter": 1079,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 23,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 10,
-    "frames": 1,
-    "guestFrameBefore": 1079,
-    "guestFrameAfter": 1080,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 21,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 11,
-    "frames": 1,
-    "guestFrameBefore": 1080,
-    "guestFrameAfter": 1081,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 12,
-    "frames": 30,
-    "guestFrameBefore": 1081,
-    "guestFrameAfter": 1111,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 53,
-    "imageChanged": true,
-    "changesDuringStep": 29
-   }
+  "platform": "gamecube",
+  "feature": "frameStep",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "b2e29336cff08199ce634ab15b0a57032ed446160b30c9d90ed64c35028a7a95",
+      "durationS": 13.216667,
+      "fps": 60.0
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "f3616935a986412a5e7cbb93027090f393fd8f17570c06bb5b01647e6a57fd54",
+      "durationS": 13.216667,
+      "fps": 60.0
+    }
   ],
-  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0"
- },
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "frame": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "decorated": true,
-   "x": 639,
-   "y": 346,
-   "w": 642,
-   "h": 506,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 642,
-    "h": 507
-   }
+  "recordedUtc": "2026-12-11T01:32:23.131000+00:00",
+  "bytes": 303300,
+  "fallbackBytes": 306894,
+  "sha256": "b2e29336cff08199ce634ab15b0a57032ed446160b30c9d90ed64c35028a7a95",
+  "fallbackSha256": "f3616935a986412a5e7cbb93027090f393fd8f17570c06bb5b01647e6a57fd54",
+  "caption": "Frames na cena dedicada do Demo Disc GameCube: doze passos de 1 quadro, cada um com uma imagem nova, e um passo de 30. Trecho contínuo da mesma execução de 252,101 s com 84/84 verificações. Aqui um quadro é um quadro de vídeo do Dolphin; nesta cena cada passo de 1 quadro rodou exatamente uma atualização do jogo (GAME UPDATES e CELL avançam 1). As 80 linhas de cima da imagem (o título da cena) foram cortadas: o Dolphin escreveu ali uma mensagem com um caminho de arquivo privado. Não há menu nesta cena.",
+  "captionEn": "Frames in the dedicated GameCube Demo Disc scene: twelve 1-frame steps, each showing a new picture, then one step of 30. A continuous excerpt of the same 252.101 s run with 84/84 checks. A frame here is one Dolphin video frame; in this scene every 1-frame step ran exactly one game update (GAME UPDATES and CELL advance by 1). The top 80 rows of the picture (the scene title) are cropped out: Dolphin wrote a message with a private file path there. This scene has no menu.",
+  "captionEs": "Frames en la escena dedicada de Demo Disc GameCube: doce pasos de 1 cuadro, cada uno con una imagen nueva, y un paso de 30. Fragmento continuo de la misma ejecución de 252,101 s con 84/84 comprobaciones. Aquí un cuadro es un cuadro de vídeo de Dolphin; en esta escena cada paso de 1 cuadro ejecutó exactamente una actualización del juego (GAME UPDATES y CELL avanzan 1). Las 80 filas superiores de la imagen (el título de la escena) se recortaron: Dolphin escribió allí un mensaje con una ruta de archivo privada. Esta escena no tiene menú.",
+  "subject": {
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "contentSha256": "941d8c58983301ffc4962294ae0f32f2f5fba51e4784bd4d9bc79ab2374344e0",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "renderer": "Dolphin native X11 on private Xvfb, no window manager or decorations",
+    "adapter": "dolphin",
+    "contentName": "Demo Disc GameCube - dedicated Frames scene",
+    "scene": "harness-frames (Scenario 2)"
   },
-  "display": ":2"
- },
- "platform": "gamecube",
- "adapter": "dolphin (emucap, single-core controlled start)",
- "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
- "discSha256": "d1b01aaf5ab82a05eedec4449f94b9fec40c13a2980183c8963b66281b320324",
- "scene": "1. Cube Test (rotating cube), reached with the menu path A, A",
- "notes": [
-  "The qualified dolphin-emu-nogui (sha256 0f499f04...) run through a wrapper that only swaps --platform=headless for --platform=x11, so its own render window can be recorded; openbox decorations on a private Xvfb display.",
-  "This binary differs from the one in the pause clip (53aa7614...): it adds the field-exact frame step, the savestate header guard, the last-presented frozen screenshot and the IOS fd restore on load.",
-  "No screenshot is taken in the recorded window.",
-  "For the recording, Dolphin's on-screen messages were switched off (--config=Dolphin.Interface.OnScreenDisplayMessages=False in the wrapper); otherwise Dolphin prints 'Screenshot saved' over the game for the internal capture each step arms. This changes no guest state."
- ],
- "contentName": "game.gcm",
- "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-frames-20261207\\gamecube\receipt.json (70/70)",
- "clipSha256": "f6d22f0b9f8f243b237e226bfd708b1ffedca3f4b077f57ee5ec2a22b2be1845",
- "clipH264Sha256": "648fa06b63b51fcfe080c99bcb2468af3aa3b6a7c3cce2de3b7a2cf014d7b1de",
- "bytes": 94480,
- "fallbackBytes": 75665,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "554"
-    }
-   ],
-   "format": {
-    "duration": "9.233333",
-    "size": "94480"
-   }
+  "qualification": {
+    "runId": "gamecube-frames-full-20261210-r3",
+    "singleRun": true,
+    "passed": 84,
+    "total": 84,
+    "policyId": "gamecube-harness-frames-single-run-v1",
+    "clipWindow": {
+      "startS": 212.633,
+      "endS": 225.851
+    },
+    "fullReceiptSha256": "ac1fe858d213878e9976868246ceca71793dbeba006fd3b4298b07eef739cdc2",
+    "runTimelineSha256": "387aa9505a2a93a97ed2e079ab58d6a21d672c6ca3d00594be0cf322312815ea",
+    "masterSha256": "4c03ba1226e3973e9b4d1d70d30cfe60579ee465be345b18f73a2dfb2519fad0",
+    "logsSha256": [
+      "a13a3b895a437f355d1e80145bd68b8d5506e6d5b366a71c671b138a3ad673f5"
+    ],
+    "policySha256": "4b74303992754e18d0dccf57289d5347a65ad298a0880c04a2fc669fce02fda7",
+    "scope": "Step unit is the Dolphin adapter frame counter (dolphin.vi_frame). In this scene the 52 single steps ran exactly 52 game updates (22 measured individually, 1 each) and each of the twelve showcase steps changed the captured picture; step600, started from a pause taken while running (mid-frame, after that frame's update), advanced 600 frames and 599 game updates. Coverage: GameCube MEM1 24 MiB and 38 CPU registers. Runtime: private Dolphin candidate (memory-window fix, JIT block cache emptied before every stepped frame) and private MCP candidate (step refused before dispatch while running). Dolphin's on-screen message 'Screenshot saved to <private path>' (written after each step's frame capture) appears over the top of the captured picture; when two messages stack the lower one reaches window rows 60-87; the public excerpt drops the top 80 native rows. The visibility checks were also re-run offline on the same master with that band excluded: 14 stable plateaus, 13/13 changes.",
+    "preservation": "Full master, raw observations and canonical timeline preserved privately; publication contains one continuous excerpt and its presentation timeline."
   },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "554"
-    }
-   ],
-   "format": {
-    "duration": "9.233333",
-    "size": "75665"
-   }
-  },
-  "filter": "trim=start=0.000000:end=9.223379,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     94480
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     75665
-    ]
-   ]
-  }
- }
+  "sourceEvents": [
+    "e020045",
+    "e020046",
+    "e020047",
+    "e020048",
+    "e020049",
+    "e020050",
+    "e020051",
+    "e020052",
+    "e020053",
+    "e020054",
+    "e020055",
+    "e020056",
+    "e020057",
+    "e020058",
+    "e020059",
+    "e020060",
+    "e020061",
+    "e020062",
+    "e020063",
+    "e020064",
+    "e020065",
+    "e020066",
+    "e020067",
+    "e020068",
+    "e020069",
+    "e020070",
+    "e020071",
+    "e020072",
+    "e020073",
+    "e020074",
+    "e020075",
+    "e020076",
+    "e020077",
+    "e020078",
+    "e020079",
+    "e020080",
+    "e020081",
+    "e020082",
+    "e020083",
+    "e020084",
+    "e020085",
+    "e020086",
+    "e020087",
+    "e020088",
+    "e020089",
+    "e020090",
+    "e020091",
+    "e020092",
+    "e020093",
+    "e020094",
+    "e020095",
+    "e020096",
+    "e020097",
+    "e020098",
+    "e020099",
+    "e020100",
+    "e020101",
+    "e020102",
+    "e020103",
+    "e020104",
+    "e020105",
+    "e020106",
+    "e020107",
+    "e020108",
+    "e020109"
+  ]
 }
