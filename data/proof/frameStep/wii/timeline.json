@@ -5,396 +5,663 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 9.25,
+    "durationS": 13.15,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T21:08:05.322Z",
-  "subject": {
-    "adapter": "dolphin (emucap, single-core controlled start)",
-    "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
-    "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
-    "contentName": "game.iso",
-    "scene": "1. Cube Test (rotating cube), reached with the menu path A, A"
-  },
+  "recordedUtc": "2026-12-11T02:37:51.265000+00:00",
   "start": {
-    "frame": 1071,
+    "frame": 1076,
     "state": "frozen"
   },
   "completeness": "full",
-  "completenessNote": null,
-  "source": "manifest.json",
+  "completenessNote": "Every command sent inside this continuous excerpt is retained, including the status and memory reads between steps. The full 84-check qualification, identity, additivity and input evidence remain privately preserved. The published picture is the whole Dolphin window, uncropped; Dolphin's on-screen messages were disabled for the run.",
+  "source": "recording",
+  "subject": {
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "contentSha256": "8ec7f6aa48912bf9f278ba84429a566b2bc8073275442ba8e7f115f1d50db40a",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "renderer": "Dolphin native X11 on private Xvfb, no window manager or decorations",
+    "adapter": "dolphin",
+    "contentName": "Demo Disc Wii - dedicated Frames scene",
+    "scene": "harness-frames (Scenario 2)"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.537,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 1.537,
-      "tEnd": 1.576,
-      "waitedS": 0.039,
-      "frame": 1071,
-      "frameAfter": 1072,
-      "type": "step",
-      "frames": 1,
-      "buttons": []
-    },
-    {
-      "t": 1.537,
-      "tEnd": 8.246,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem não muda entre um step e outro",
-      "whatEn": "In the recording, the picture does not change between steps",
-      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
-    },
-    {
-      "t": 1.576,
-      "type": "check",
-      "ok": false,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 1.576,
-      "tEnd": 2.051,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 2.051,
-      "tEnd": 2.102,
-      "waitedS": 0.051,
-      "frame": 1072,
-      "frameAfter": 1073,
-      "type": "step",
-      "frames": 1,
-      "buttons": []
-    },
-    {
-      "t": 2.102,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 2.102,
-      "tEnd": 2.566,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 2.566,
-      "tEnd": 2.627,
-      "waitedS": 0.061,
-      "frame": 1073,
-      "frameAfter": 1074,
-      "type": "step",
-      "frames": 1,
-      "buttons": []
-    },
-    {
-      "t": 2.627,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 2.627,
-      "tEnd": 3.08,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 3.08,
-      "tEnd": 3.127,
-      "waitedS": 0.047,
-      "frame": 1074,
-      "frameAfter": 1075,
-      "type": "step",
-      "frames": 1,
-      "buttons": []
-    },
-    {
-      "t": 3.127,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 3.127,
-      "tEnd": 3.595,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 3.595,
-      "tEnd": 3.642,
-      "waitedS": 0.047,
-      "frame": 1075,
-      "frameAfter": 1076,
-      "type": "step",
-      "frames": 1,
-      "buttons": []
-    },
-    {
-      "t": 3.642,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 3.642,
-      "tEnd": 4.108,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 4.108,
-      "tEnd": 4.158,
-      "waitedS": 0.05,
+      "t": 0.494853,
+      "tEnd": 0.49631,
+      "waitedS": 0.001457,
       "frame": 1076,
-      "frameAfter": 1077,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 0.496616,
+      "tEnd": 0.498689,
+      "waitedS": 0.002073,
+      "frame": 1076,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.499178,
+      "tEnd": 0.593306,
+      "waitedS": 0.094128,
+      "frame": 1076,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 4.158,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 0.593687,
+      "tEnd": 0.603392,
+      "waitedS": 0.009705,
+      "frame": 1076,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.158,
-      "tEnd": 4.622,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 4.622,
-      "tEnd": 4.67,
-      "waitedS": 0.048,
+      "t": 0.604245,
+      "tEnd": 0.606616,
+      "waitedS": 0.002371,
       "frame": 1077,
-      "frameAfter": 1078,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 1.307409,
+      "tEnd": 1.309475,
+      "waitedS": 0.002066,
+      "frame": 1077,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 1.309973,
+      "tEnd": 1.312342,
+      "waitedS": 0.002369,
+      "frame": 1077,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.313036,
+      "tEnd": 1.408515,
+      "waitedS": 0.095479,
+      "frame": 1077,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 4.67,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 1.409021,
+      "tEnd": 1.41964,
+      "waitedS": 0.010619,
+      "frame": 1077,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 4.67,
-      "tEnd": 5.136,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 5.136,
-      "tEnd": 5.185,
-      "waitedS": 0.049,
+      "t": 1.420508,
+      "tEnd": 1.422788,
+      "waitedS": 0.00228,
       "frame": 1078,
-      "frameAfter": 1079,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 2.123598,
+      "tEnd": 2.12556,
+      "waitedS": 0.001962,
+      "frame": 1078,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 2.126064,
+      "tEnd": 2.128927,
+      "waitedS": 0.002863,
+      "frame": 1078,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.129611,
+      "tEnd": 2.223687,
+      "waitedS": 0.094076,
+      "frame": 1078,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.185,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 2.224241,
+      "tEnd": 2.236569,
+      "waitedS": 0.012328,
+      "frame": 1078,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.185,
-      "tEnd": 5.65,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 5.65,
-      "tEnd": 5.706,
-      "waitedS": 0.056,
+      "t": 2.23729,
+      "tEnd": 2.239815,
+      "waitedS": 0.002525,
       "frame": 1079,
-      "frameAfter": 1080,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 2.940486,
+      "tEnd": 2.942345,
+      "waitedS": 0.001859,
+      "frame": 1079,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 2.942696,
+      "tEnd": 2.944922,
+      "waitedS": 0.002226,
+      "frame": 1079,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.945496,
+      "tEnd": 3.038222,
+      "waitedS": 0.092726,
+      "frame": 1079,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.706,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 3.038882,
+      "tEnd": 3.050877,
+      "waitedS": 0.011995,
+      "frame": 1079,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 5.706,
-      "tEnd": 6.165,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 6.165,
-      "tEnd": 6.217,
-      "waitedS": 0.052,
+      "t": 3.051438,
+      "tEnd": 3.052743,
+      "waitedS": 0.001305,
       "frame": 1080,
-      "frameAfter": 1081,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 3.753192,
+      "tEnd": 3.755962,
+      "waitedS": 0.00277,
+      "frame": 1080,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 3.756321,
+      "tEnd": 3.759277,
+      "waitedS": 0.002956,
+      "frame": 1080,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.759798,
+      "tEnd": 3.846148,
+      "waitedS": 0.08635,
+      "frame": 1080,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 6.217,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 3.846515,
+      "tEnd": 3.856217,
+      "waitedS": 0.009702,
+      "frame": 1080,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.217,
-      "tEnd": 6.679,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 6.679,
-      "tEnd": 6.728,
-      "waitedS": 0.049,
+      "t": 3.856833,
+      "tEnd": 3.858148,
+      "waitedS": 0.001315,
       "frame": 1081,
-      "frameAfter": 1082,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 4.558556,
+      "tEnd": 4.560085,
+      "waitedS": 0.001529,
+      "frame": 1081,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 4.560504,
+      "tEnd": 4.562569,
+      "waitedS": 0.002065,
+      "frame": 1081,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.56309,
+      "tEnd": 4.65893,
+      "waitedS": 0.09584,
+      "frame": 1081,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 6.728,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 4.659339,
+      "tEnd": 4.668973,
+      "waitedS": 0.009634,
+      "frame": 1081,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 6.728,
-      "tEnd": 7.195,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 7.195,
-      "tEnd": 7.232,
-      "waitedS": 0.037,
+      "t": 4.669556,
+      "tEnd": 4.670916,
+      "waitedS": 0.00136,
       "frame": 1082,
-      "frameAfter": 1083,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 5.371671,
+      "tEnd": 5.374124,
+      "waitedS": 0.002453,
+      "frame": 1082,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 5.374617,
+      "tEnd": 5.376971,
+      "waitedS": 0.002354,
+      "frame": 1082,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 5.37758,
+      "tEnd": 5.474697,
+      "waitedS": 0.097117,
+      "frame": 1082,
       "type": "step",
       "frames": 1,
       "buttons": []
     },
     {
-      "t": 7.232,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 5.475184,
+      "tEnd": 5.486389,
+      "waitedS": 0.011205,
+      "frame": 1082,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 7.232,
-      "tEnd": 7.711,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 7.711,
-      "tEnd": 8.246,
-      "waitedS": 0.535,
+      "t": 5.487002,
+      "tEnd": 5.488433,
+      "waitedS": 0.001431,
       "frame": 1083,
-      "frameAfter": 1113,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 6.188994,
+      "tEnd": 6.190776,
+      "waitedS": 0.001782,
+      "frame": 1083,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 6.191119,
+      "tEnd": 6.193163,
+      "waitedS": 0.002044,
+      "frame": 1083,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.193702,
+      "tEnd": 6.284034,
+      "waitedS": 0.090332,
+      "frame": 1083,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 6.284411,
+      "tEnd": 6.294125,
+      "waitedS": 0.009714,
+      "frame": 1083,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.294707,
+      "tEnd": 6.295934,
+      "waitedS": 0.001227,
+      "frame": 1084,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 6.996334,
+      "tEnd": 6.997698,
+      "waitedS": 0.001364,
+      "frame": 1084,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 6.998004,
+      "tEnd": 7.000167,
+      "waitedS": 0.002163,
+      "frame": 1084,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.000716,
+      "tEnd": 7.092368,
+      "waitedS": 0.091652,
+      "frame": 1084,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 7.092715,
+      "tEnd": 7.102655,
+      "waitedS": 0.00994,
+      "frame": 1084,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.103254,
+      "tEnd": 7.104781,
+      "waitedS": 0.001527,
+      "frame": 1085,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 7.805591,
+      "tEnd": 7.807225,
+      "waitedS": 0.001634,
+      "frame": 1085,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 7.807613,
+      "tEnd": 7.809815,
+      "waitedS": 0.002202,
+      "frame": 1085,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.810455,
+      "tEnd": 7.89838,
+      "waitedS": 0.087925,
+      "frame": 1085,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 7.898732,
+      "tEnd": 7.908673,
+      "waitedS": 0.009941,
+      "frame": 1085,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.909723,
+      "tEnd": 7.911306,
+      "waitedS": 0.001583,
+      "frame": 1086,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 8.611882,
+      "tEnd": 8.613406,
+      "waitedS": 0.001524,
+      "frame": 1086,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 8.613743,
+      "tEnd": 8.615592,
+      "waitedS": 0.001849,
+      "frame": 1086,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.616222,
+      "tEnd": 8.708299,
+      "waitedS": 0.092077,
+      "frame": 1086,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 8.70874,
+      "tEnd": 8.720262,
+      "waitedS": 0.011522,
+      "frame": 1086,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.721063,
+      "tEnd": 8.722635,
+      "waitedS": 0.001572,
+      "frame": 1087,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 9.423391,
+      "tEnd": 9.425801,
+      "waitedS": 0.00241,
+      "frame": 1087,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 9.426485,
+      "tEnd": 9.429184,
+      "waitedS": 0.002699,
+      "frame": 1087,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.429914,
+      "tEnd": 9.523397,
+      "waitedS": 0.093483,
+      "frame": 1087,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 9.523907,
+      "tEnd": 9.53397,
+      "waitedS": 0.010063,
+      "frame": 1087,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.534587,
+      "tEnd": 9.536077,
+      "waitedS": 0.00149,
+      "frame": 1088,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 10.236563,
+      "tEnd": 10.2394,
+      "waitedS": 0.002837,
+      "frame": 1088,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 10.239981,
+      "tEnd": 10.242544,
+      "waitedS": 0.002563,
+      "frame": 1088,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 10.243298,
+      "tEnd": 12.130892,
+      "waitedS": 1.887594,
+      "frame": 1088,
       "type": "step",
       "frames": 30,
       "buttons": []
     },
     {
-      "t": 8.246,
-      "tEnd": 9.224,
-      "type": "state",
-      "state": "frozen"
+      "t": 12.131483,
+      "tEnd": 12.141886,
+      "waitedS": 0.010403,
+      "frame": 1088,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 8.246,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 8.246,
-      "tEnd": 9.25,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 12.142916,
+      "tEnd": 12.144415,
+      "waitedS": 0.001499,
+      "frame": 1118,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
     }
   ]
 }

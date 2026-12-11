@@ -1,512 +1,125 @@
 {
- "feature": "frameStep",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T21:08:05.322Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 1.537,
-   "state": "frozen"
-  },
-  {
-   "t0": 1.537,
-   "t1": 8.246,
-   "state": "stepping"
-  },
-  {
-   "t0": 8.246,
-   "t1": 9.224,
-   "state": "frozen"
-  }
- ],
- "steps": [
-  {
-   "t": 1.576,
-   "frames": 1,
-   "guestFrameBefore": 1071,
-   "guestFrameAfter": 1072,
-   "requestUtc": "2026-12-07T21:08:06.859Z",
-   "ackUtc": "2026-12-07T21:08:06.898Z"
-  },
-  {
-   "t": 2.102,
-   "frames": 1,
-   "guestFrameBefore": 1072,
-   "guestFrameAfter": 1073,
-   "requestUtc": "2026-12-07T21:08:07.373Z",
-   "ackUtc": "2026-12-07T21:08:07.424Z"
-  },
-  {
-   "t": 2.627,
-   "frames": 1,
-   "guestFrameBefore": 1073,
-   "guestFrameAfter": 1074,
-   "requestUtc": "2026-12-07T21:08:07.888Z",
-   "ackUtc": "2026-12-07T21:08:07.949Z"
-  },
-  {
-   "t": 3.127,
-   "frames": 1,
-   "guestFrameBefore": 1074,
-   "guestFrameAfter": 1075,
-   "requestUtc": "2026-12-07T21:08:08.402Z",
-   "ackUtc": "2026-12-07T21:08:08.449Z"
-  },
-  {
-   "t": 3.642,
-   "frames": 1,
-   "guestFrameBefore": 1075,
-   "guestFrameAfter": 1076,
-   "requestUtc": "2026-12-07T21:08:08.917Z",
-   "ackUtc": "2026-12-07T21:08:08.964Z"
-  },
-  {
-   "t": 4.158,
-   "frames": 1,
-   "guestFrameBefore": 1076,
-   "guestFrameAfter": 1077,
-   "requestUtc": "2026-12-07T21:08:09.430Z",
-   "ackUtc": "2026-12-07T21:08:09.480Z"
-  },
-  {
-   "t": 4.67,
-   "frames": 1,
-   "guestFrameBefore": 1077,
-   "guestFrameAfter": 1078,
-   "requestUtc": "2026-12-07T21:08:09.944Z",
-   "ackUtc": "2026-12-07T21:08:09.992Z"
-  },
-  {
-   "t": 5.185,
-   "frames": 1,
-   "guestFrameBefore": 1078,
-   "guestFrameAfter": 1079,
-   "requestUtc": "2026-12-07T21:08:10.458Z",
-   "ackUtc": "2026-12-07T21:08:10.507Z"
-  },
-  {
-   "t": 5.706,
-   "frames": 1,
-   "guestFrameBefore": 1079,
-   "guestFrameAfter": 1080,
-   "requestUtc": "2026-12-07T21:08:10.972Z",
-   "ackUtc": "2026-12-07T21:08:11.028Z"
-  },
-  {
-   "t": 6.217,
-   "frames": 1,
-   "guestFrameBefore": 1080,
-   "guestFrameAfter": 1081,
-   "requestUtc": "2026-12-07T21:08:11.487Z",
-   "ackUtc": "2026-12-07T21:08:11.539Z"
-  },
-  {
-   "t": 6.728,
-   "frames": 1,
-   "guestFrameBefore": 1081,
-   "guestFrameAfter": 1082,
-   "requestUtc": "2026-12-07T21:08:12.001Z",
-   "ackUtc": "2026-12-07T21:08:12.050Z"
-  },
-  {
-   "t": 7.232,
-   "frames": 1,
-   "guestFrameBefore": 1082,
-   "guestFrameAfter": 1083,
-   "requestUtc": "2026-12-07T21:08:12.517Z",
-   "ackUtc": "2026-12-07T21:08:12.554Z"
-  },
-  {
-   "t": 8.246,
-   "frames": 30,
-   "guestFrameBefore": 1083,
-   "guestFrameAfter": 1113,
-   "requestUtc": "2026-12-07T21:08:13.033Z",
-   "ackUtc": "2026-12-07T21:08:13.568Z"
-  }
- ],
- "frames": [
-  {
-   "t": -0.052,
-   "guestFrame": 1071
-  },
-  {
-   "t": 0.212,
-   "guestFrame": 1071
-  },
-  {
-   "t": 0.476,
-   "guestFrame": 1071
-  },
-  {
-   "t": 0.74,
-   "guestFrame": 1071
-  },
-  {
-   "t": 1.003,
-   "guestFrame": 1071
-  },
-  {
-   "t": 1.267,
-   "guestFrame": 1071
-  },
-  {
-   "t": 1.582,
-   "guestFrame": 1072
-  },
-  {
-   "t": 1.819,
-   "guestFrame": 1072
-  },
-  {
-   "t": 2.108,
-   "guestFrame": 1073
-  },
-  {
-   "t": 2.339,
-   "guestFrame": 1073
-  },
-  {
-   "t": 2.633,
-   "guestFrame": 1074
-  },
-  {
-   "t": 2.86,
-   "guestFrame": 1074
-  },
-  {
-   "t": 3.134,
-   "guestFrame": 1075
-  },
-  {
-   "t": 3.367,
-   "guestFrame": 1075
-  },
-  {
-   "t": 3.649,
-   "guestFrame": 1076
-  },
-  {
-   "t": 3.883,
-   "guestFrame": 1076
-  },
-  {
-   "t": 4.165,
-   "guestFrame": 1077
-  },
-  {
-   "t": 4.397,
-   "guestFrame": 1077
-  },
-  {
-   "t": 4.677,
-   "guestFrame": 1078
-  },
-  {
-   "t": 4.909,
-   "guestFrame": 1078
-  },
-  {
-   "t": 5.191,
-   "guestFrame": 1079
-  },
-  {
-   "t": 5.423,
-   "guestFrame": 1079
-  },
-  {
-   "t": 5.712,
-   "guestFrame": 1080
-  },
-  {
-   "t": 5.941,
-   "guestFrame": 1080
-  },
-  {
-   "t": 6.223,
-   "guestFrame": 1081
-  },
-  {
-   "t": 6.454,
-   "guestFrame": 1081
-  },
-  {
-   "t": 6.734,
-   "guestFrame": 1082
-  },
-  {
-   "t": 6.967,
-   "guestFrame": 1082
-  },
-  {
-   "t": 7.239,
-   "guestFrame": 1083
-  },
-  {
-   "t": 7.478,
-   "guestFrame": 1083
-  },
-  {
-   "t": 8.252,
-   "guestFrame": 1113
-  },
-  {
-   "t": 8.741,
-   "guestFrame": 1113
-  },
-  {
-   "t": 9.217,
-   "guestFrame": 1113
-  }
- ],
- "framesSource": "guest frame counter read through emucap status during the recording (real samples only)",
- "caption": "Gravação real e contínua da janela do Dolphin rodando o Demo Disc (Wii), com o jogo congelado. Cada salto é um step real do emucap: 12 steps de 1 quadro do console, um a cada ~0,5 s, depois um step de 30 quadros. A imagem mudou em 11 dos 12 steps e ficou idêntica entre eles. Um step pode não trazer imagem nova (por exemplo o primeiro depois de uma pausa termina num campo de vídeo sem imagem nova); o quadro do console avança mesmo assim.",
- "captionEn": "Real continuous recording of the Dolphin window running the Demo Disc (Wii) with the game frozen. Each jump is a real emucap step: 12 steps of 1 console frame, one about every 0.5 s, then one step of 30 frames. The picture changed at 11 of the 12 steps and stayed identical between them. A step can bring no new image (e.g. the first one after a pause ends on a video field without a new image); the console frame still advances.",
- "captionEs": "Grabación real y continua de la ventana de Dolphin ejecutando el Demo Disc (Wii) con el juego congelado. Cada salto es un step real de emucap: 12 steps de 1 cuadro de la consola, uno cada ~0,5 s, y luego un step de 30 cuadros. La imagen cambió en 11 de los 12 steps y quedó idéntica entre ellos. Un step puede no traer imagen nueva (por ejemplo el primero después de una pausa termina en un campo de video sin imagen nueva); el cuadro de la consola avanza igual.",
- "videoStepCheck": {
-  "stepsIssued": 13,
-  "singleStepSize": 1,
-  "imageChangesAtSingleSteps": 11,
-  "singleSteps": 12,
-  "identicalBetweenSteps": true,
-  "settleMs": 100.0,
-  "perStep": [
-   {
-    "i": 0,
-    "frames": 1,
-    "guestFrameBefore": 1071,
-    "guestFrameAfter": 1072,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 24,
-    "imageChanged": false,
-    "changesDuringStep": 0
-   },
-   {
-    "i": 1,
-    "frames": 1,
-    "guestFrameBefore": 1072,
-    "guestFrameAfter": 1073,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 2,
-    "frames": 1,
-    "guestFrameBefore": 1073,
-    "guestFrameAfter": 1074,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 21,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 3,
-    "frames": 1,
-    "guestFrameBefore": 1074,
-    "guestFrameAfter": 1075,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 4,
-    "frames": 1,
-    "guestFrameBefore": 1075,
-    "guestFrameAfter": 1076,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 5,
-    "frames": 1,
-    "guestFrameBefore": 1076,
-    "guestFrameAfter": 1077,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 21,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 6,
-    "frames": 1,
-    "guestFrameBefore": 1077,
-    "guestFrameAfter": 1078,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 7,
-    "frames": 1,
-    "guestFrameBefore": 1078,
-    "guestFrameAfter": 1079,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 8,
-    "frames": 1,
-    "guestFrameBefore": 1079,
-    "guestFrameAfter": 1080,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 21,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 9,
-    "frames": 1,
-    "guestFrameBefore": 1080,
-    "guestFrameAfter": 1081,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 23,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 10,
-    "frames": 1,
-    "guestFrameBefore": 1081,
-    "guestFrameAfter": 1082,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 22,
-    "imageChanged": true,
-    "changesDuringStep": 0
-   },
-   {
-    "i": 11,
-    "frames": 1,
-    "guestFrameBefore": 1082,
-    "guestFrameAfter": 1083,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 23,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 12,
-    "frames": 30,
-    "guestFrameBefore": 1083,
-    "guestFrameAfter": 1113,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 53,
-    "imageChanged": true,
-    "changesDuringStep": 27
-   }
+  "platform": "wii",
+  "feature": "frameStep",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "767d8757491cb81a273614410ce914f8376b8ea01b3bdb271155117da1a88b86",
+      "durationS": 13.15,
+      "fps": 60.0
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "dfeed28373b36ac264c7c3d49dbe8680ba0615a4b4810b48c5f66f4815222ff9",
+      "durationS": 13.15,
+      "fps": 60.0
+    }
   ],
-  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0"
- },
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "frame": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "decorated": true,
-   "x": 639,
-   "y": 346,
-   "w": 642,
-   "h": 506,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 642,
-    "h": 507
-   }
+  "recordedUtc": "2026-12-11T02:37:51.265000+00:00",
+  "bytes": 242508,
+  "fallbackBytes": 229128,
+  "sha256": "767d8757491cb81a273614410ce914f8376b8ea01b3bdb271155117da1a88b86",
+  "fallbackSha256": "dfeed28373b36ac264c7c3d49dbe8680ba0615a4b4810b48c5f66f4815222ff9",
+  "caption": "Frames na cena dedicada do Demo Disc Wii: doze passos de 1 quadro, cada um com uma imagem nova, e um passo de 30. Trecho contínuo da mesma execução de 630,676 s com 84/84 verificações. Aqui um quadro é um quadro de vídeo do Dolphin; neste trecho cada passo de 1 quadro rodou exatamente uma atualização do jogo (GAME UPDATES e CELL avançam 1). A imagem não foi cortada: as mensagens na tela do Dolphin estavam desligadas no perfil privado da execução. Não há menu nesta cena.",
+  "captionEn": "Frames in the dedicated Wii Demo Disc scene: twelve 1-frame steps, each showing a new picture, then one step of 30. A continuous excerpt of the same 630.676 s run with 84/84 checks. A frame here is one Dolphin video frame; in this excerpt every 1-frame step ran exactly one game update (GAME UPDATES and CELL advance by 1). The picture is not cropped: Dolphin's on-screen messages were turned off in the run's private profile. This scene has no menu.",
+  "captionEs": "Frames en la escena dedicada de Demo Disc Wii: doce pasos de 1 cuadro, cada uno con una imagen nueva, y un paso de 30. Fragmento continuo de la misma ejecución de 630,676 s con 84/84 comprobaciones. Aquí un cuadro es un cuadro de vídeo de Dolphin; en este fragmento cada paso de 1 cuadro ejecutó exactamente una actualización del juego (GAME UPDATES y CELL avanzan 1). La imagen no se recortó: los mensajes en pantalla de Dolphin estaban desactivados en el perfil privado de la ejecución. Esta escena no tiene menú.",
+  "subject": {
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "contentSha256": "8ec7f6aa48912bf9f278ba84429a566b2bc8073275442ba8e7f115f1d50db40a",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "renderer": "Dolphin native X11 on private Xvfb, no window manager or decorations",
+    "adapter": "dolphin",
+    "contentName": "Demo Disc Wii - dedicated Frames scene",
+    "scene": "harness-frames (Scenario 2)"
   },
-  "display": ":2"
- },
- "platform": "wii",
- "adapter": "dolphin (emucap, single-core controlled start)",
- "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
- "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
- "scene": "1. Cube Test (rotating cube), reached with the menu path A, A",
- "notes": [
-  "The qualified dolphin-emu-nogui (sha256 0f499f04...) run through a wrapper that only swaps --platform=headless for --platform=x11, so its own render window can be recorded; openbox decorations on a private Xvfb display.",
-  "This binary differs from the one in the pause clip (53aa7614...): it adds the field-exact frame step, the savestate header guard, the last-presented frozen screenshot and the IOS fd restore on load.",
-  "No screenshot is taken in the recorded window.",
-  "For the recording, Dolphin's on-screen messages were switched off (--config=Dolphin.Interface.OnScreenDisplayMessages=False in the wrapper); otherwise Dolphin prints 'Screenshot saved' over the game for the internal capture each step arms. This changes no guest state."
- ],
- "contentName": "game.iso",
- "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-frames-20261207\\wii\receipt.json (70/70)",
- "clipSha256": "ed3e37177ffacb2bd7e06d04dc5c5e6c3b456010b1c7a25168f0de0871b9fd1e",
- "clipH264Sha256": "55aa12960440f2a721880ed7e69ce4449114154a368d8f684f0ac77a032d25a7",
- "bytes": 85665,
- "fallbackBytes": 65474,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "555"
-    }
-   ],
-   "format": {
-    "duration": "9.250000",
-    "size": "85665"
-   }
+  "qualification": {
+    "runId": "wii-frames-full-20261210-r1",
+    "singleRun": true,
+    "passed": 84,
+    "total": 84,
+    "policyId": "wii-harness-frames-single-run-v1",
+    "clipWindow": {
+      "startS": 556.075,
+      "endS": 569.225
+    },
+    "fullReceiptSha256": "e04a81726942f0248240f7064d415e36898fe66b368ef5c5940309e4246e7dce",
+    "runTimelineSha256": "923ed956986a59c3589037b9d62076ab9dbea03180d8b694aaff7aaf52e22275",
+    "masterSha256": "8eae9b5ddf3af2f75526d58fdc0c6ba94735c60d8d12f2f35f800fbe57c90266",
+    "logsSha256": [
+      "c04842451426bd17689b62102fbd7acfe05b22cbe1397d1a9ac2e4a052a6f584"
+    ],
+    "policySha256": "9c3e847a56728db615f420634ae8c6e4c6ded24811c583f53dfefdd076399fab",
+    "scope": "Step unit is the Dolphin adapter frame counter (dolphin.vi_frame). The 52 single steps ran exactly 52 game updates (22 measured individually, 1 each) and each of the twelve showcase steps changed the captured picture. Exceptions: right after the scene starts its first game updates span several frames, so in the startup-game phase the steps of 2, 10 and 60 frames ran 0, 0 and 29 game updates; step600, started from a pause taken while running (mid-frame, after that frame's update), advanced 600 frames and 599 game updates. Coverage: Wii MEM1 24 MiB, MEM2 64 MiB and 38 CPU registers in each of 50 complete observations. Runtime: private Dolphin candidate (memory-window fix, JIT block cache emptied before every stepped frame) and private MCP candidate (step refused before dispatch while running). Dolphin on-screen messages disabled in the private per-launch profile; no crop.",
+    "preservation": "Full master, raw observations and canonical timeline preserved privately; publication contains one continuous excerpt and its presentation timeline."
   },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "555"
-    }
-   ],
-   "format": {
-    "duration": "9.250000",
-    "size": "65474"
-   }
-  },
-  "filter": "trim=start=0.000000:end=9.240633,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     85665
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     65474
-    ]
-   ]
-  }
- }
+  "sourceEvents": [
+    "e071269",
+    "e071270",
+    "e071271",
+    "e071272",
+    "e071273",
+    "e071274",
+    "e071275",
+    "e071276",
+    "e071277",
+    "e071278",
+    "e071279",
+    "e071280",
+    "e071281",
+    "e071282",
+    "e071283",
+    "e071284",
+    "e071285",
+    "e071286",
+    "e071287",
+    "e071288",
+    "e071289",
+    "e071290",
+    "e071291",
+    "e071292",
+    "e071293",
+    "e071294",
+    "e071295",
+    "e071296",
+    "e071297",
+    "e071298",
+    "e071299",
+    "e071300",
+    "e071301",
+    "e071302",
+    "e071303",
+    "e071304",
+    "e071305",
+    "e071306",
+    "e071307",
+    "e071308",
+    "e071309",
+    "e071310",
+    "e071311",
+    "e071312",
+    "e071313",
+    "e071314",
+    "e071315",
+    "e071316",
+    "e071317",
+    "e071318",
+    "e071319",
+    "e071320",
+    "e071321",
+    "e071322",
+    "e071323",
+    "e071324",
+    "e071325",
+    "e071326",
+    "e071327",
+    "e071328",
+    "e071329",
+    "e071330",
+    "e071331",
+    "e071332",
+    "e071333"
+  ]
 }
