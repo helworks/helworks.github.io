@@ -5,396 +5,346 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 9.133,
-    "fps": 60
+    "durationS": 31.51799988746643,
+    "fps": 59.997461767878676
   },
-  "recordedUtc": "2026-12-07T21:02:54.200Z",
-  "subject": {
-    "adapter": "mupen64plus (emucap, angrylion RDP + cxd4 RSP, LLE)",
-    "emulatorSha256": "2b7bb59254c31cb9de7c460c2814b0db95e0e6efb71ca59d48b7210eab72fd40",
-    "discSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
-    "contentName": "helengine_n64.z64",
-    "scene": "1. Cube Test (rotating cube), reached with the menu path A, A, Down, A"
-  },
+  "recordedUtc": "2026-12-11T01:07:06.352000+00:00",
   "start": {
-    "frame": 2557,
+    "frame": 1001,
     "state": "frozen"
   },
   "completeness": "full",
-  "completenessNote": null,
-  "source": "manifest.json",
+  "source": "recording",
+  "subject": {
+    "emulatorSha256": "b167ed2e342fb6e874e22fa45debd0988a58922655e8fb55517f2b8a21b3bcaf",
+    "contentSha256": "7103e80cb8ccfaf8c97c1f57db29bb8471a6ecb19a36f0cf53f3dfcf899dcee2",
+    "renderer": "angrylion-plus LLE, private candidate plugin; frame domain n64.rdp_completed_color_target_present",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "pluginSha256": "67c8f2138bf0792a15cb0f0d2123d6eff18766d130c5ba6a386a89adf891c8c4",
+    "adapter": "mupen64plus",
+    "contentName": "Demo Disc N64 - Frames",
+    "scene": "harness-frames (Scenario 2)"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.501,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.67719,
+      "type": "note",
+      "what": "Leitura congelada showcase-00-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-00-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-00-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 1.501,
-      "tEnd": 1.616,
-      "waitedS": 0.115,
-      "frame": 2557,
-      "frameAfter": 2559,
+      "t": 1.866559,
+      "type": "note",
+      "what": "Leitura congelada showcase-00-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-00-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-00-b: 8 MiB de RDRAM y 35 registros"
+    },
+    {
+      "t": 1.875711,
+      "tEnd": 2.054502,
+      "waitedS": 0.17879,
+      "frame": 1001,
+      "frameAfter": 1002,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 1.501,
-      "tEnd": 8.503,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem não muda entre um step e outro",
-      "whatEn": "In the recording, the picture does not change between steps",
-      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
+      "t": 2.954112,
+      "type": "note",
+      "what": "Leitura congelada showcase-01-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-01-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-01-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 1.616,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 4.100642,
+      "type": "note",
+      "what": "Leitura congelada showcase-01-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-01-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-01-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 1.616,
-      "tEnd": 2.009,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 2.009,
-      "tEnd": 2.152,
-      "waitedS": 0.143,
-      "frame": 2559,
-      "frameAfter": 2561,
+      "t": 4.110956,
+      "tEnd": 4.312372,
+      "waitedS": 0.201416,
+      "frame": 1002,
+      "frameAfter": 1003,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 2.152,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 5.130785,
+      "type": "note",
+      "what": "Leitura congelada showcase-02-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-02-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-02-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 2.152,
-      "tEnd": 2.517,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 6.23158,
+      "type": "note",
+      "what": "Leitura congelada showcase-02-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-02-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-02-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 2.517,
-      "tEnd": 2.657,
-      "waitedS": 0.14,
-      "frame": 2561,
-      "frameAfter": 2563,
+      "t": 6.241637,
+      "tEnd": 6.425753,
+      "waitedS": 0.184117,
+      "frame": 1003,
+      "frameAfter": 1004,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 2.657,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 7.28932,
+      "type": "note",
+      "what": "Leitura congelada showcase-03-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-03-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-03-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 2.657,
-      "tEnd": 3.025,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 8.386904,
+      "type": "note",
+      "what": "Leitura congelada showcase-03-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-03-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-03-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 3.025,
-      "tEnd": 3.166,
-      "waitedS": 0.141,
-      "frame": 2563,
-      "frameAfter": 2565,
+      "t": 8.398529,
+      "tEnd": 8.583996,
+      "waitedS": 0.185467,
+      "frame": 1004,
+      "frameAfter": 1005,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 3.166,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 9.40975,
+      "type": "note",
+      "what": "Leitura congelada showcase-04-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-04-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-04-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 3.166,
-      "tEnd": 3.533,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 10.553415,
+      "type": "note",
+      "what": "Leitura congelada showcase-04-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-04-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-04-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 3.533,
-      "tEnd": 3.673,
-      "waitedS": 0.14,
-      "frame": 2565,
-      "frameAfter": 2567,
+      "t": 10.562188,
+      "tEnd": 10.743612,
+      "waitedS": 0.181424,
+      "frame": 1005,
+      "frameAfter": 1006,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 3.673,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 11.58199,
+      "type": "note",
+      "what": "Leitura congelada showcase-05-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-05-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-05-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 3.673,
-      "tEnd": 4.041,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 12.733707,
+      "type": "note",
+      "what": "Leitura congelada showcase-05-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-05-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-05-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 4.041,
-      "tEnd": 4.181,
-      "waitedS": 0.14,
-      "frame": 2567,
-      "frameAfter": 2569,
+      "t": 12.745555,
+      "tEnd": 12.915534,
+      "waitedS": 0.169979,
+      "frame": 1006,
+      "frameAfter": 1007,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 4.181,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 13.851015,
+      "type": "note",
+      "what": "Leitura congelada showcase-06-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-06-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-06-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 4.181,
-      "tEnd": 4.548,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 14.999112,
+      "type": "note",
+      "what": "Leitura congelada showcase-06-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-06-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-06-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 4.548,
-      "tEnd": 4.69,
-      "waitedS": 0.142,
-      "frame": 2569,
-      "frameAfter": 2571,
+      "t": 15.008954,
+      "tEnd": 15.180184,
+      "waitedS": 0.17123,
+      "frame": 1007,
+      "frameAfter": 1008,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 4.69,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 16.025059,
+      "type": "note",
+      "what": "Leitura congelada showcase-07-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-07-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-07-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 4.69,
-      "tEnd": 5.055,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 17.18893,
+      "type": "note",
+      "what": "Leitura congelada showcase-07-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-07-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-07-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 5.055,
-      "tEnd": 5.196,
-      "waitedS": 0.141,
-      "frame": 2571,
-      "frameAfter": 2573,
+      "t": 17.198464,
+      "tEnd": 17.370435,
+      "waitedS": 0.171972,
+      "frame": 1008,
+      "frameAfter": 1009,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.196,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 18.263671,
+      "type": "note",
+      "what": "Leitura congelada showcase-08-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-08-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-08-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 5.196,
-      "tEnd": 5.563,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 19.401368,
+      "type": "note",
+      "what": "Leitura congelada showcase-08-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-08-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-08-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 5.563,
-      "tEnd": 5.704,
-      "waitedS": 0.141,
-      "frame": 2573,
-      "frameAfter": 2575,
+      "t": 19.411342,
+      "tEnd": 19.582645,
+      "waitedS": 0.171303,
+      "frame": 1009,
+      "frameAfter": 1010,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.704,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 20.486774,
+      "type": "note",
+      "what": "Leitura congelada showcase-09-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-09-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-09-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 5.704,
-      "tEnd": 6.07,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 21.623394,
+      "type": "note",
+      "what": "Leitura congelada showcase-09-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-09-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-09-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 6.07,
-      "tEnd": 6.212,
-      "waitedS": 0.142,
-      "frame": 2575,
-      "frameAfter": 2577,
+      "t": 21.633438,
+      "tEnd": 21.802175,
+      "waitedS": 0.168737,
+      "frame": 1010,
+      "frameAfter": 1011,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 6.212,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 22.670302,
+      "type": "note",
+      "what": "Leitura congelada showcase-10-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-10-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-10-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 6.212,
-      "tEnd": 6.58,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 23.828702,
+      "type": "note",
+      "what": "Leitura congelada showcase-10-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-10-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-10-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 6.58,
-      "tEnd": 6.719,
-      "waitedS": 0.139,
-      "frame": 2577,
-      "frameAfter": 2579,
+      "t": 23.841478,
+      "tEnd": 24.011063,
+      "waitedS": 0.169585,
+      "frame": 1011,
+      "frameAfter": 1012,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 6.719,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 24.896929,
+      "type": "note",
+      "what": "Leitura congelada showcase-11-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-11-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-11-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 6.719,
-      "tEnd": 7.088,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 26.059241,
+      "type": "note",
+      "what": "Leitura congelada showcase-11-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-11-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-11-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 7.088,
-      "tEnd": 7.23,
-      "waitedS": 0.142,
-      "frame": 2579,
-      "frameAfter": 2581,
+      "t": 26.068432,
+      "tEnd": 26.238043,
+      "waitedS": 0.169611,
+      "frame": 1012,
+      "frameAfter": 1013,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 7.23,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 27.120745,
+      "type": "note",
+      "what": "Leitura congelada showcase-12-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-12-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-12-a: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 7.23,
-      "tEnd": 7.596,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 28.310854,
+      "type": "note",
+      "what": "Leitura congelada showcase-12-b: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-12-b: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-12-b: 8 MiB de RDRAM y 35 registros"
     },
     {
-      "t": 7.596,
-      "tEnd": 8.503,
-      "waitedS": 0.907,
-      "frame": 2581,
-      "frameAfter": 2611,
+      "t": 28.319921,
+      "tEnd": 29.490212,
+      "waitedS": 1.170291,
+      "frame": 1013,
+      "frameAfter": 1043,
       "type": "step",
       "frames": 30,
       "buttons": []
     },
     {
-      "t": 8.503,
-      "tEnd": 9.104,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 8.503,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 8.503,
-      "tEnd": 9.133,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
+      "t": 30.398478,
+      "type": "note",
+      "what": "Leitura congelada showcase-13-a: 8 MiB de RDRAM e 35 registradores",
+      "whatEn": "Frozen read showcase-13-a: 8 MiB RDRAM and 35 registers",
+      "whatEs": "Lectura congelada showcase-13-a: 8 MiB de RDRAM y 35 registros"
     }
-  ]
+  ],
+  "completenessNote": "Every command in this continuous excerpt is retained; step frame numbers are presented frames taken from the same logged terminal acknowledgment. The full 84-check qualification, identity and input evidence remain privately preserved."
 }

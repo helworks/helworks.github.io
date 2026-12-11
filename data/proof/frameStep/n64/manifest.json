@@ -1,511 +1,101 @@
 {
- "feature": "frameStep",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T21:02:54.200Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 1.501,
-   "state": "frozen"
-  },
-  {
-   "t0": 1.501,
-   "t1": 8.503,
-   "state": "stepping"
-  },
-  {
-   "t0": 8.503,
-   "t1": 9.104,
-   "state": "frozen"
-  }
- ],
- "steps": [
-  {
-   "t": 1.616,
-   "frames": 2,
-   "guestFrameBefore": 2557,
-   "guestFrameAfter": 2559,
-   "requestUtc": "2026-12-07T21:02:55.701Z",
-   "ackUtc": "2026-12-07T21:02:55.816Z"
-  },
-  {
-   "t": 2.152,
-   "frames": 2,
-   "guestFrameBefore": 2559,
-   "guestFrameAfter": 2561,
-   "requestUtc": "2026-12-07T21:02:56.209Z",
-   "ackUtc": "2026-12-07T21:02:56.352Z"
-  },
-  {
-   "t": 2.657,
-   "frames": 2,
-   "guestFrameBefore": 2561,
-   "guestFrameAfter": 2563,
-   "requestUtc": "2026-12-07T21:02:56.717Z",
-   "ackUtc": "2026-12-07T21:02:56.857Z"
-  },
-  {
-   "t": 3.166,
-   "frames": 2,
-   "guestFrameBefore": 2563,
-   "guestFrameAfter": 2565,
-   "requestUtc": "2026-12-07T21:02:57.225Z",
-   "ackUtc": "2026-12-07T21:02:57.366Z"
-  },
-  {
-   "t": 3.673,
-   "frames": 2,
-   "guestFrameBefore": 2565,
-   "guestFrameAfter": 2567,
-   "requestUtc": "2026-12-07T21:02:57.733Z",
-   "ackUtc": "2026-12-07T21:02:57.873Z"
-  },
-  {
-   "t": 4.181,
-   "frames": 2,
-   "guestFrameBefore": 2567,
-   "guestFrameAfter": 2569,
-   "requestUtc": "2026-12-07T21:02:58.241Z",
-   "ackUtc": "2026-12-07T21:02:58.381Z"
-  },
-  {
-   "t": 4.69,
-   "frames": 2,
-   "guestFrameBefore": 2569,
-   "guestFrameAfter": 2571,
-   "requestUtc": "2026-12-07T21:02:58.748Z",
-   "ackUtc": "2026-12-07T21:02:58.890Z"
-  },
-  {
-   "t": 5.196,
-   "frames": 2,
-   "guestFrameBefore": 2571,
-   "guestFrameAfter": 2573,
-   "requestUtc": "2026-12-07T21:02:59.255Z",
-   "ackUtc": "2026-12-07T21:02:59.396Z"
-  },
-  {
-   "t": 5.704,
-   "frames": 2,
-   "guestFrameBefore": 2573,
-   "guestFrameAfter": 2575,
-   "requestUtc": "2026-12-07T21:02:59.763Z",
-   "ackUtc": "2026-12-07T21:02:59.904Z"
-  },
-  {
-   "t": 6.212,
-   "frames": 2,
-   "guestFrameBefore": 2575,
-   "guestFrameAfter": 2577,
-   "requestUtc": "2026-12-07T21:03:00.270Z",
-   "ackUtc": "2026-12-07T21:03:00.412Z"
-  },
-  {
-   "t": 6.719,
-   "frames": 2,
-   "guestFrameBefore": 2577,
-   "guestFrameAfter": 2579,
-   "requestUtc": "2026-12-07T21:03:00.780Z",
-   "ackUtc": "2026-12-07T21:03:00.919Z"
-  },
-  {
-   "t": 7.23,
-   "frames": 2,
-   "guestFrameBefore": 2579,
-   "guestFrameAfter": 2581,
-   "requestUtc": "2026-12-07T21:03:01.288Z",
-   "ackUtc": "2026-12-07T21:03:01.430Z"
-  },
-  {
-   "t": 8.503,
-   "frames": 30,
-   "guestFrameBefore": 2581,
-   "guestFrameAfter": 2611,
-   "requestUtc": "2026-12-07T21:03:01.796Z",
-   "ackUtc": "2026-12-07T21:03:02.703Z"
-  }
- ],
- "frames": [
-  {
-   "t": -0.053,
-   "guestFrame": 2557
-  },
-  {
-   "t": 0.204,
-   "guestFrame": 2557
-  },
-  {
-   "t": 0.462,
-   "guestFrame": 2557
-  },
-  {
-   "t": 0.72,
-   "guestFrame": 2557
-  },
-  {
-   "t": 0.979,
-   "guestFrame": 2557
-  },
-  {
-   "t": 1.238,
-   "guestFrame": 2557
-  },
-  {
-   "t": 1.62,
-   "guestFrame": 2559
-  },
-  {
-   "t": 1.817,
-   "guestFrame": 2559
-  },
-  {
-   "t": 2.155,
-   "guestFrame": 2561
-  },
-  {
-   "t": 2.338,
-   "guestFrame": 2561
-  },
-  {
-   "t": 2.66,
-   "guestFrame": 2563
-  },
-  {
-   "t": 2.845,
-   "guestFrame": 2563
-  },
-  {
-   "t": 3.17,
-   "guestFrame": 2565
-  },
-  {
-   "t": 3.353,
-   "guestFrame": 2565
-  },
-  {
-   "t": 3.676,
-   "guestFrame": 2567
-  },
-  {
-   "t": 3.86,
-   "guestFrame": 2567
-  },
-  {
-   "t": 4.185,
-   "guestFrame": 2569
-  },
-  {
-   "t": 4.369,
-   "guestFrame": 2569
-  },
-  {
-   "t": 4.694,
-   "guestFrame": 2571
-  },
-  {
-   "t": 4.878,
-   "guestFrame": 2571
-  },
-  {
-   "t": 5.199,
-   "guestFrame": 2573
-  },
-  {
-   "t": 5.383,
-   "guestFrame": 2573
-  },
-  {
-   "t": 5.708,
-   "guestFrame": 2575
-  },
-  {
-   "t": 5.893,
-   "guestFrame": 2575
-  },
-  {
-   "t": 6.215,
-   "guestFrame": 2577
-  },
-  {
-   "t": 6.398,
-   "guestFrame": 2577
-  },
-  {
-   "t": 6.723,
-   "guestFrame": 2579
-  },
-  {
-   "t": 6.907,
-   "guestFrame": 2579
-  },
-  {
-   "t": 7.234,
-   "guestFrame": 2581
-  },
-  {
-   "t": 7.417,
-   "guestFrame": 2581
-  },
-  {
-   "t": 8.507,
-   "guestFrame": 2611
-  },
-  {
-   "t": 8.806,
-   "guestFrame": 2611
-  },
-  {
-   "t": 9.101,
-   "guestFrame": 2611
-  }
- ],
- "framesSource": "guest frame counter read through emucap status during the recording (real samples only)",
- "caption": "Gravação real e contínua da janela do mupen64plus rodando o Demo Disc, com o jogo congelado. Cada salto é um step real do emucap: 12 steps de 2 quadros do console, um a cada ~0,5 s, depois um step de 30 quadros. O Demo Disc desenha uma imagem nova a cada 2 quadros do console no N64 (~29 quadros/s), por isso cada step é de 2 quadros; a imagem mudou em 12 dos 12 steps e ficou idêntica entre eles.",
- "captionEn": "Real continuous recording of the mupen64plus window running the Demo Disc with the game frozen. Each jump is a real emucap step: 12 steps of 2 console frames, one about every 0.5 s, then one step of 30 frames. The Demo Disc draws a new image every 2 console frames on N64 (~29 frames/s), so each step is 2 frames; the picture changed at 12 of the 12 steps and stayed identical between them.",
- "captionEs": "Grabación real y continua de la ventana de mupen64plus ejecutando el Demo Disc con el juego congelado. Cada salto es un step real de emucap: 12 steps de 2 cuadros de la consola, uno cada ~0,5 s, y luego un step de 30 cuadros. El Demo Disc dibuja una imagen nueva cada 2 cuadros de la consola en N64 (~29 cuadros/s), por eso cada step es de 2 cuadros; la imagen cambió en 12 de los 12 steps y quedó idéntica entre ellos.",
- "videoStepCheck": {
-  "stepsIssued": 13,
-  "singleStepSize": 2,
-  "imageChangesAtSingleSteps": 12,
-  "singleSteps": 12,
-  "identicalBetweenSteps": true,
-  "settleMs": 100.0,
-  "perStep": [
-   {
-    "i": 0,
-    "frames": 2,
-    "guestFrameBefore": 2557,
-    "guestFrameAfter": 2559,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 18,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 1,
-    "frames": 2,
-    "guestFrameBefore": 2559,
-    "guestFrameAfter": 2561,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 2,
-    "frames": 2,
-    "guestFrameBefore": 2561,
-    "guestFrameAfter": 2563,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 3,
-    "frames": 2,
-    "guestFrameBefore": 2563,
-    "guestFrameAfter": 2565,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 4,
-    "frames": 2,
-    "guestFrameBefore": 2565,
-    "guestFrameAfter": 2567,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 5,
-    "frames": 2,
-    "guestFrameBefore": 2567,
-    "guestFrameAfter": 2569,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 6,
-    "frames": 2,
-    "guestFrameBefore": 2569,
-    "guestFrameAfter": 2571,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 7,
-    "frames": 2,
-    "guestFrameBefore": 2571,
-    "guestFrameAfter": 2573,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 8,
-    "frames": 2,
-    "guestFrameBefore": 2573,
-    "guestFrameAfter": 2575,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 9,
-    "frames": 2,
-    "guestFrameBefore": 2575,
-    "guestFrameAfter": 2577,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 10,
-    "frames": 2,
-    "guestFrameBefore": 2577,
-    "guestFrameAfter": 2579,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 11,
-    "frames": 2,
-    "guestFrameBefore": 2579,
-    "guestFrameAfter": 2581,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 16,
-    "imageChanged": true,
-    "changesDuringStep": 1
-   },
-   {
-    "i": 12,
-    "frames": 30,
-    "guestFrameBefore": 2581,
-    "guestFrameAfter": 2611,
-    "identicalBefore": true,
-    "identicalAfter": true,
-    "recordedFramesAfter": 30,
-    "imageChanged": true,
-    "changesDuringStep": 15
-   }
+  "platform": "n64",
+  "feature": "frameStep",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "0aa89e38da1b615346a7545f3c03b8aeb7e2b60a27e89073dbb4805eaae31020",
+      "durationS": 31.518,
+      "fps": 59.997461767878676
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "c0959d14eb207ff1d2fec7c8ff169b0aefd9f601f4b300703c3de7be9d4c4b4a",
+      "durationS": 31.518,
+      "fps": 59.997461767878676
+    }
   ],
-  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0"
- },
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x200175 (has no name): ()  642x507+640+360  +640+360",
-   "frame": "0x200175 (has no name): ()  642x507+640+360  +640+360",
-   "decorated": true,
-   "x": 640,
-   "y": 360,
-   "w": 642,
-   "h": 506,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 642,
-    "h": 507
-   }
+  "recordedUtc": "2026-12-11T01:07:06.352000+00:00",
+  "bytes": 330766,
+  "fallbackBytes": 282346,
+  "sha256": "0aa89e38da1b615346a7545f3c03b8aeb7e2b60a27e89073dbb4805eaae31020",
+  "fallbackSha256": "c0959d14eb207ff1d2fec7c8ff169b0aefd9f601f4b300703c3de7be9d4c4b4a",
+  "subject": {
+    "emulatorSha256": "b167ed2e342fb6e874e22fa45debd0988a58922655e8fb55517f2b8a21b3bcaf",
+    "contentSha256": "7103e80cb8ccfaf8c97c1f57db29bb8471a6ecb19a36f0cf53f3dfcf899dcee2",
+    "renderer": "angrylion-plus LLE, private candidate plugin; frame domain n64.rdp_completed_color_target_present",
+    "serverSha256": "bb48f9356051053ed62dfbd3e130f15ef10da59c7774f4b97d544cfbcb9d6465",
+    "pluginSha256": "67c8f2138bf0792a15cb0f0d2123d6eff18766d130c5ba6a386a89adf891c8c4",
+    "adapter": "mupen64plus",
+    "contentName": "Demo Disc N64 - Frames",
+    "scene": "harness-frames (Scenario 2)"
   },
-  "display": ":2"
- },
- "platform": "n64",
- "adapter": "mupen64plus (emucap, angrylion RDP + cxd4 RSP, LLE)",
- "emulatorSha256": "2b7bb59254c31cb9de7c460c2814b0db95e0e6efb71ca59d48b7210eab72fd40",
- "discSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
- "scene": "1. Cube Test (rotating cube), reached with the menu path A, A, Down, A",
- "notes": [
-  "mupen64plus window (angrylion's RDP Plus, display:true) with openbox decorations on a private Xvfb display; emucap-mcp and the emulator run in the emucap-consoles:v1 container.",
-  "No screenshot is taken in the recorded window (a frozen N64 screenshot advances the guest by design).",
-  "Host binary emucap-mupen64plus sha256 2b7bb592..., the build qualified for Frames (84/84), Save/load and pause (50/50) in this round. It differs from the build used for the pause clip (5f636464...): it adds live-PC step replies and the declared save boundary."
- ],
- "contentName": "helengine_n64.z64",
- "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-frames-20261207\\n64\\receipt.json (84/84)",
- "clipSha256": "645bf3bf96306b2dbbea005ee82244a1b11a50d271e053b2fd5ac1a11d397bd6",
- "clipH264Sha256": "eeed4562440099682cecdb8dfddf0efa17b98ffe1576b75b4f11564dccae77ae",
- "bytes": 83418,
- "fallbackBytes": 74363,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "548"
-    }
-   ],
-   "format": {
-    "duration": "9.133333",
-    "size": "83418"
-   }
+  "qualification": {
+    "runId": "n64-frames-full-present-20261210-r2",
+    "singleRun": true,
+    "passed": 84,
+    "total": 84,
+    "policyId": "n64-harness-frames-rdp-present-single-run-v2",
+    "clipWindow": {
+      "startS": 124.46600008010864,
+      "endS": 155.98399996757507
+    },
+    "fullReceiptSha256": "867a87692fc496c9b58862cdbab56f0dcf3387ccd93866421317d85e4fb28489",
+    "runTimelineSha256": "59b5f9fe07c078ce9581590c76429e32e099518b4ea129d13bc4a9658bcfdf0c",
+    "masterSha256": "2ff06890b37ca168a510477852e60b7735227bd62e54c7db5a4a29ae4eb2a3d0",
+    "logsSha256": [
+      "2656873a520455299526d86307d5a9b82d98d4906d40a8cb5c65ee30cb66bf5f"
+    ],
+    "policySha256": "a0afff0a7e90ff5ad2d3665933b5b594edc03118dbbf053c5d3474f91073358c",
+    "scope": "Frame unit is n64.rdp_completed_color_target_present: a completed RDP draw generation presented by a successful swap; progressive, exact-origin color target, matching width/format; interlace, overflow and lost sequences fail closed. Private candidate host b167ed2e342fb6e874e22fa45debd0988a58922655e8fb55517f2b8a21b3bcaf and plugin 67c8f2138bf0792a15cb0f0d2123d6eff18766d130c5ba6a386a89adf891c8c4, not in the official emucap build; core c23c362081ab9bda9b6ea81932c8a2cb71bb46137822fd530536da491d3c5bd4 unchanged. Identity per phase: ELF code witnesses vs RDRAM, exec-breakpoint PC in [0x800bbb40,0x800bbd54), game HarnessState.Tick advancing. Coverage: 8 MiB RDRAM and 35 main CPU registers; no RSP/RDP internal state or VRAM claim.",
+    "preservation": "Full master, raw observations and canonical timeline preserved privately; publication contains one continuous excerpt and a sanitized presentation timeline."
   },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "548"
-    }
-   ],
-   "format": {
-    "duration": "9.133333",
-    "size": "74363"
-   }
-  },
-  "filter": "trim=start=0.000000:end=9.120667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     83418
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     74363
-    ]
-   ]
-  }
- }
+  "sourceEvents": [
+    "e000238",
+    "e000239",
+    "e000240",
+    "e000241",
+    "e000242",
+    "e000243",
+    "e000244",
+    "e000245",
+    "e000246",
+    "e000247",
+    "e000248",
+    "e000249",
+    "e000250",
+    "e000251",
+    "e000252",
+    "e000253",
+    "e000254",
+    "e000255",
+    "e000256",
+    "e000257",
+    "e000258",
+    "e000259",
+    "e000260",
+    "e000261",
+    "e000262",
+    "e000263",
+    "e000264",
+    "e000265",
+    "e000266",
+    "e000267",
+    "e000268",
+    "e000269",
+    "e000270",
+    "e000271",
+    "e000272",
+    "e000273",
+    "e000274",
+    "e000275",
+    "e000276",
+    "e000277"
+  ],
+  "caption": "Frames N64: 84/84 verificações da política N64 v2 em uma execução gravada. Trecho contínuo de 640×480 sem redimensionar: doze passos de um quadro, cada um com mudança visível, e um passo de trinta. Aqui \"quadro\" é quadro apresentado: um desenho RDP concluído e efetivamente apresentado na tela, não um VI. Neste trecho cada quadro apresentado ocupou 2 VI, mas isso não é regra. Rodou em host e plugin candidatos privados, fora do build oficial do emucap; o adaptador N64 instalado continua contando VI. O HUD GAME UPDATES apresentado mostra uma atualização a menos que a RAM congelada; o overlay DEBUG cobre parte do título.",
+  "captionEn": "N64 Frames: 84/84 N64 policy-v2 checks in one recorded run. Unscaled 640×480 continuous excerpt: twelve single-frame steps, each visibly changing the image, and one thirty-frame step. Here a \"frame\" is a presented frame: a completed RDP drawing actually shown on screen, not a VI. In this excerpt each presented frame took 2 VI, but that is not a rule. It ran on a private candidate host and plugin outside the official emucap build; the installed N64 adapter still counts VI. The presented GAME UPDATES HUD shows one update less than the frozen RAM; the DEBUG overlay partly covers the title.",
+  "captionEs": "Frames N64: 84/84 comprobaciones de la política N64 v2 en una ejecución grabada. Fragmento continuo de 640×480 sin redimensionar: doce pasos de un cuadro, cada uno con cambio visible, y uno de treinta. Aquí \"cuadro\" es cuadro presentado: un dibujo RDP terminado y realmente mostrado en pantalla, no un VI. En este fragmento cada cuadro presentado ocupó 2 VI, pero no es una regla. Corrió en un host y un plugin candidatos privados, fuera del build oficial de emucap; el adaptador N64 instalado sigue contando VI. El HUD GAME UPDATES presentado muestra una actualización menos que la RAM congelada; DEBUG tapa parte del título."
 }
