@@ -94,6 +94,10 @@ for (const entry of data.platforms) {
       changes.push(`${WORD[target]} ${entry.platform} ${column} (${r.passed}/${r.total})`);
     } else if (target && cell.status !== target) {
       cell.status = target;
+      // A new receipt replaced the old proof (for example old format -> single run): take its wording too.
+      const r = material.receipt;
+      if (r.summary) { cell.scope = r.summary; if (r.summaryEn) cell.scopeEn = r.summaryEn; if (r.summaryEs) cell.scopeEs = r.summaryEs; }
+      cell.source = `data/proof/${column}/${entry.platform}/receipt.json`;
       changes.push(`${WORD[target]} ${entry.platform} ${column}`);
     } else if (target && material.receipt.summary && (cell.scope !== material.receipt.summary || cell.scopeEn !== (material.receipt.summaryEn || cell.scopeEn) || cell.scopeEs !== (material.receipt.summaryEs || cell.scopeEs))) {
       // The receipt's wording changed (for example a correction): keep the cell text in step with it.
