@@ -5,167 +5,811 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.8,
+    "durationS": 73.866667,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T21:11:02.800Z",
-  "subject": {
-    "adapter": "dolphin (emucap, single-core controlled start)",
-    "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
-    "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
-    "scene": "1. Cube Test (rotating cube)"
-  },
+  "recordedUtc": "2026-12-11T04:30:13.333000+00:00",
   "start": {
-    "frame": 1073,
+    "frame": 486,
     "state": "frozen"
   },
   "completeness": "full",
-  "completenessNote": null,
-  "source": "manifest.json",
+  "completenessNote": "Every recorded event inside the excerpt is shown; the other checks of the same run are in the preserved full timeline.",
+  "source": "recording",
+  "subject": {
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "contentSha256": "0f82f34bac7c85765ec86a39b97ff38c9a3f6b14b6a7eb1a431a3d04f3ae6b30",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Dolphin native X11 on private Xvfb, software GL, no window manager or decorations",
+    "adapter": "dolphin",
+    "contentName": "Demo Disc Wii - dedicated Save/Load scene",
+    "scene": "harness-save-load (Scenario 3)",
+    "serverProvenance": "candidate emucap server, local commit 3404292 (not pushed or official): binds saves to their content; refuses a save when the guest last stopped by itself at a breakpoint rather than after a completed frame step; a save after a plain pause is accepted and marked unverified",
+    "emulatorProvenance": "candidate Dolphin ea724c5a (Dolphin 409881c with emucap patches and a private patch): memory windows from real backing (MEM1 and MEM2), IOS descriptors opened after a save reset on load, JIT block cache emptied before every stepped frame and when a breakpoint is armed or removed",
+    "boot": "Dolphin's emulated Wii boot with IOS emulated at high level; no System Menu, boot2 or real IOS",
+    "input": "emulated Wii Remote 1"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.143,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.983829,
+      "frame": 486,
+      "type": "note",
+      "what": "Frozen observation scene-saved-point: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEn": "Frozen observation scene-saved-point: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEs": "Frozen observation scene-saved-point: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2"
     },
     {
-      "t": 0,
-      "tEnd": 1.017,
+      "t": 0.984208,
+      "frame": 486,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do save",
-      "whatEn": "In the recording, the picture stays still before the save",
-      "whatEs": "En la grabación, la imagen queda quieta antes del save"
+      "what": "scene.reached_after_input",
+      "whatEn": "scene.reached_after_input",
+      "whatEs": "scene.reached_after_input"
     },
     {
-      "t": 1.017,
-      "tEnd": 1.143,
-      "waitedS": 0.126,
-      "frame": 1073,
-      "frameAfter": 1073,
+      "t": 0.98439,
+      "tEnd": 1.101228,
+      "waitedS": 0.116838,
+      "frame": 486,
       "type": "save"
     },
     {
-      "t": 1.143,
-      "tEnd": 2.23,
-      "type": "state",
-      "state": "frozen"
+      "t": 1.103367,
+      "frame": 486,
+      "type": "check",
+      "ok": true,
+      "what": "scene.save.terminal_success",
+      "whatEn": "scene.save.terminal_success",
+      "whatEs": "scene.save.terminal_success"
     },
     {
-      "t": 2.217,
-      "tEnd": 2.23,
-      "waitedS": 0.013,
-      "frame": 1073,
-      "frameAfter": 1073,
+      "t": 10.576756,
+      "frame": 486,
+      "type": "note",
+      "what": "Frozen observation scene-after-save: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEn": "Frozen observation scene-after-save: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEs": "Frozen observation scene-after-save: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2"
+    },
+    {
+      "t": 10.577111,
+      "frame": 486,
+      "type": "check",
+      "ok": true,
+      "what": "scene.save.guest_unchanged_and_frozen",
+      "whatEn": "scene.save.guest_unchanged_and_frozen",
+      "whatEs": "scene.save.guest_unchanged_and_frozen"
+    },
+    {
+      "t": 12.577441,
+      "tEnd": 12.579993,
+      "waitedS": 0.002552,
+      "frame": 486,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.580586,
+      "tEnd": 16.304394,
+      "waitedS": 3.723808,
+      "frame": 486,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 16.305051,
+      "tEnd": 16.314531,
+      "waitedS": 0.00948,
+      "frame": 486,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 25.418055,
+      "frame": 546,
+      "type": "note",
+      "what": "Frozen observation scene-continuation-60: 1408 reads, MEM1 c512850d86e4 MEM2 8ca95928658e",
+      "whatEn": "Frozen observation scene-continuation-60: 1408 reads, MEM1 c512850d86e4 MEM2 8ca95928658e",
+      "whatEs": "Frozen observation scene-continuation-60: 1408 reads, MEM1 c512850d86e4 MEM2 8ca95928658e"
+    },
+    {
+      "t": 25.418351,
+      "tEnd": 25.538445,
+      "waitedS": 0.120094,
+      "frame": 546,
+      "type": "save"
+    },
+    {
+      "t": 25.540444,
+      "tEnd": 25.543057,
+      "waitedS": 0.002613,
+      "frame": 546,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 25.54366,
+      "tEnd": 25.545434,
+      "waitedS": 0.001774,
+      "frame": 546,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 25.545694,
+      "tEnd": 25.563449,
+      "waitedS": 0.017755,
+      "frame": 546,
+      "type": "note",
+      "what": "MCP set_breakpoint",
+      "whatEn": "MCP set_breakpoint",
+      "whatEs": "MCP set_breakpoint"
+    },
+    {
+      "t": 25.563929,
+      "tEnd": 25.566128,
+      "waitedS": 0.002199,
+      "frame": 546,
       "type": "resume"
     },
     {
-      "t": 2.23,
-      "tEnd": 4.834,
-      "type": "state",
-      "state": "running"
+      "t": 25.581853,
+      "frame": 546,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 1 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 1 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 1 of 30 at HarnessState::Advance"
     },
     {
-      "t": 4.821,
-      "tEnd": 4.834,
-      "waitedS": 0.013,
-      "frame": 1228,
-      "frameAfter": 1229,
-      "type": "pause"
+      "t": 25.581996,
+      "tEnd": 25.583844,
+      "waitedS": 0.001848,
+      "frame": 546,
+      "type": "resume"
     },
     {
-      "t": 4.834,
-      "tEnd": 6.261,
-      "type": "state",
-      "state": "frozen"
+      "t": 25.66641,
+      "frame": 547,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 2 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 2 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 2 of 30 at HarnessState::Advance"
     },
     {
-      "t": 4.834,
-      "tEnd": 5.914,
+      "t": 25.66659,
+      "tEnd": 25.668254,
+      "waitedS": 0.001664,
+      "frame": 547,
+      "type": "resume"
+    },
+    {
+      "t": 25.71648,
+      "frame": 548,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 3 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 3 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 3 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 25.716632,
+      "tEnd": 25.718505,
+      "waitedS": 0.001873,
+      "frame": 548,
+      "type": "resume"
+    },
+    {
+      "t": 25.771579,
+      "frame": 549,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 4 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 4 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 4 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 25.771829,
+      "tEnd": 25.774412,
+      "waitedS": 0.002583,
+      "frame": 549,
+      "type": "resume"
+    },
+    {
+      "t": 25.821097,
+      "frame": 550,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 5 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 5 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 5 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 25.821287,
+      "tEnd": 25.823099,
+      "waitedS": 0.001812,
+      "frame": 550,
+      "type": "resume"
+    },
+    {
+      "t": 25.87294,
+      "frame": 551,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 6 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 6 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 6 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 25.873118,
+      "tEnd": 25.874897,
+      "waitedS": 0.001779,
+      "frame": 551,
+      "type": "resume"
+    },
+    {
+      "t": 25.924778,
+      "frame": 552,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 7 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 7 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 7 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 25.925038,
+      "tEnd": 25.927239,
+      "waitedS": 0.002201,
+      "frame": 552,
+      "type": "resume"
+    },
+    {
+      "t": 25.976242,
+      "frame": 553,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 8 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 8 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 8 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 25.976387,
+      "tEnd": 25.978666,
+      "waitedS": 0.002279,
+      "frame": 553,
+      "type": "resume"
+    },
+    {
+      "t": 26.027883,
+      "frame": 554,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 9 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 9 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 9 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.028049,
+      "tEnd": 26.030011,
+      "waitedS": 0.001962,
+      "frame": 554,
+      "type": "resume"
+    },
+    {
+      "t": 26.092026,
+      "frame": 555,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 10 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 10 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 10 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.092199,
+      "tEnd": 26.094977,
+      "waitedS": 0.002778,
+      "frame": 555,
+      "type": "resume"
+    },
+    {
+      "t": 26.14288,
+      "frame": 556,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 11 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 11 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 11 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.143009,
+      "tEnd": 26.144792,
+      "waitedS": 0.001783,
+      "frame": 556,
+      "type": "resume"
+    },
+    {
+      "t": 26.193211,
+      "frame": 557,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 12 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 12 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 12 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.193383,
+      "tEnd": 26.195533,
+      "waitedS": 0.00215,
+      "frame": 557,
+      "type": "resume"
+    },
+    {
+      "t": 26.249392,
+      "frame": 558,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 13 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 13 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 13 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.24958,
+      "tEnd": 26.252026,
+      "waitedS": 0.002446,
+      "frame": 558,
+      "type": "resume"
+    },
+    {
+      "t": 26.300399,
+      "frame": 559,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 14 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 14 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 14 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.300565,
+      "tEnd": 26.302859,
+      "waitedS": 0.002294,
+      "frame": 559,
+      "type": "resume"
+    },
+    {
+      "t": 26.354931,
+      "frame": 560,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 15 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 15 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 15 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.355143,
+      "tEnd": 26.357531,
+      "waitedS": 0.002388,
+      "frame": 560,
+      "type": "resume"
+    },
+    {
+      "t": 26.406312,
+      "frame": 561,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 16 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 16 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 16 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.406572,
+      "tEnd": 26.409235,
+      "waitedS": 0.002663,
+      "frame": 561,
+      "type": "resume"
+    },
+    {
+      "t": 26.461452,
+      "frame": 562,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 17 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 17 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 17 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.461612,
+      "tEnd": 26.463756,
+      "waitedS": 0.002144,
+      "frame": 562,
+      "type": "resume"
+    },
+    {
+      "t": 26.514689,
+      "frame": 563,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 18 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 18 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 18 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.514931,
+      "tEnd": 26.517064,
+      "waitedS": 0.002133,
+      "frame": 563,
+      "type": "resume"
+    },
+    {
+      "t": 26.565528,
+      "frame": 564,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 19 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 19 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 19 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.565758,
+      "tEnd": 26.568143,
+      "waitedS": 0.002385,
+      "frame": 564,
+      "type": "resume"
+    },
+    {
+      "t": 26.622624,
+      "frame": 565,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 20 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 20 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 20 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.62281,
+      "tEnd": 26.624928,
+      "waitedS": 0.002118,
+      "frame": 565,
+      "type": "resume"
+    },
+    {
+      "t": 26.684146,
+      "frame": 566,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 21 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 21 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 21 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.684317,
+      "tEnd": 26.686916,
+      "waitedS": 0.002599,
+      "frame": 566,
+      "type": "resume"
+    },
+    {
+      "t": 26.739613,
+      "frame": 567,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 22 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 22 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 22 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.739809,
+      "tEnd": 26.742072,
+      "waitedS": 0.002263,
+      "frame": 567,
+      "type": "resume"
+    },
+    {
+      "t": 26.790026,
+      "frame": 568,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 23 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 23 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 23 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.790254,
+      "tEnd": 26.792087,
+      "waitedS": 0.001833,
+      "frame": 568,
+      "type": "resume"
+    },
+    {
+      "t": 26.844749,
+      "frame": 569,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 24 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 24 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 24 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.844917,
+      "tEnd": 26.846915,
+      "waitedS": 0.001998,
+      "frame": 569,
+      "type": "resume"
+    },
+    {
+      "t": 26.895164,
+      "frame": 570,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 25 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 25 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 25 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.895328,
+      "tEnd": 26.896931,
+      "waitedS": 0.001603,
+      "frame": 570,
+      "type": "resume"
+    },
+    {
+      "t": 26.949396,
+      "frame": 571,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 26 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 26 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 26 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.949568,
+      "tEnd": 26.951948,
+      "waitedS": 0.00238,
+      "frame": 571,
+      "type": "resume"
+    },
+    {
+      "t": 26.999815,
+      "frame": 572,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 27 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 27 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 27 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 26.999981,
+      "tEnd": 27.001844,
+      "waitedS": 0.001863,
+      "frame": 572,
+      "type": "resume"
+    },
+    {
+      "t": 27.050808,
+      "frame": 573,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 28 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 28 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 28 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 27.050993,
+      "tEnd": 27.053657,
+      "waitedS": 0.002664,
+      "frame": 573,
+      "type": "resume"
+    },
+    {
+      "t": 27.104404,
+      "frame": 574,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 29 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 29 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 29 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 27.104589,
+      "tEnd": 27.106892,
+      "waitedS": 0.002303,
+      "frame": 574,
+      "type": "resume"
+    },
+    {
+      "t": 27.156044,
+      "frame": 575,
+      "type": "note",
+      "what": "Free run scene-free-never-loaded: hit 30 of 30 at HarnessState::Advance",
+      "whatEn": "Free run scene-free-never-loaded: hit 30 of 30 at HarnessState::Advance",
+      "whatEs": "Free run scene-free-never-loaded: hit 30 of 30 at HarnessState::Advance"
+    },
+    {
+      "t": 27.156224,
+      "tEnd": 27.179434,
+      "waitedS": 0.02321,
+      "frame": 575,
+      "type": "note",
+      "what": "MCP clear_breakpoint",
+      "whatEn": "MCP clear_breakpoint",
+      "whatEs": "MCP clear_breakpoint"
+    },
+    {
+      "t": 27.17978,
+      "tEnd": 27.181436,
+      "waitedS": 0.001656,
+      "frame": 575,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 27.181705,
+      "tEnd": 27.183125,
+      "waitedS": 0.00142,
+      "frame": 575,
+      "type": "note",
+      "what": "MCP read_memory_batch",
+      "whatEn": "MCP read_memory_batch",
+      "whatEs": "MCP read_memory_batch"
+    },
+    {
+      "t": 36.537377,
+      "frame": 575,
+      "type": "note",
+      "what": "Frozen observation scene-free-never-loaded: 1408 reads, MEM1 181a7fc17e20 MEM2 ead5b457a1f2",
+      "whatEn": "Frozen observation scene-free-never-loaded: 1408 reads, MEM1 181a7fc17e20 MEM2 ead5b457a1f2",
+      "whatEs": "Frozen observation scene-free-never-loaded: 1408 reads, MEM1 181a7fc17e20 MEM2 ead5b457a1f2"
+    },
+    {
+      "t": 36.537914,
+      "frame": 575,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
-      "whatEn": "In the recording, the picture stays still between the pause and the load",
-      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+      "what": "scene.run_on.state_differs",
+      "whatEn": "scene.run_on.state_differs",
+      "whatEs": "scene.run_on.state_differs"
     },
     {
-      "t": 5.914,
-      "tEnd": 6.261,
-      "waitedS": 0.347,
-      "frame": 1229,
-      "frameAfter": 1073,
+      "t": 36.538005,
+      "frame": 575,
+      "type": "check",
+      "ok": true,
+      "what": "scene.identity.code",
+      "whatEn": "scene.identity.code",
+      "whatEs": "scene.identity.code"
+    },
+    {
+      "t": 36.538081,
+      "frame": 575,
+      "type": "check",
+      "ok": true,
+      "what": "scene.identity.pc",
+      "whatEn": "scene.identity.pc",
+      "whatEs": "scene.identity.pc"
+    },
+    {
+      "t": 36.538157,
+      "frame": 575,
+      "type": "check",
+      "ok": true,
+      "what": "scene.identity.counter",
+      "whatEn": "scene.identity.counter",
+      "whatEs": "scene.identity.counter"
+    },
+    {
+      "t": 36.538275,
+      "tEnd": 36.539704,
+      "waitedS": 0.001429,
+      "frame": 575,
+      "type": "note",
+      "what": "MCP save_state (refused)",
+      "whatEn": "MCP save_state (refused)",
+      "whatEs": "MCP save_state (refused)"
+    },
+    {
+      "t": 45.826859,
+      "frame": 575,
+      "type": "note",
+      "what": "Frozen observation scene-pc-after-refused-save: 1408 reads, MEM1 181a7fc17e20 MEM2 ead5b457a1f2",
+      "whatEn": "Frozen observation scene-pc-after-refused-save: 1408 reads, MEM1 181a7fc17e20 MEM2 ead5b457a1f2",
+      "whatEs": "Frozen observation scene-pc-after-refused-save: 1408 reads, MEM1 181a7fc17e20 MEM2 ead5b457a1f2"
+    },
+    {
+      "t": 45.8271,
+      "frame": 575,
+      "type": "check",
+      "ok": true,
+      "what": "scene.reject.save_at_breakpoint_stop_refused",
+      "whatEn": "scene.reject.save_at_breakpoint_stop_refused",
+      "whatEs": "scene.reject.save_at_breakpoint_stop_refused"
+    },
+    {
+      "t": 47.827371,
+      "tEnd": 48.042763,
+      "waitedS": 0.215392,
+      "frame": 575,
       "type": "load"
     },
     {
-      "t": 6.261,
-      "tEnd": 7.354,
-      "type": "state",
-      "state": "frozen"
+      "t": 57.649429,
+      "frame": 486,
+      "type": "note",
+      "what": "Frozen observation scene-loaded-0: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEn": "Frozen observation scene-loaded-0: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEs": "Frozen observation scene-loaded-0: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2"
     },
     {
-      "t": 6.261,
-      "tEnd": 7.342,
+      "t": 57.649706,
+      "frame": 486,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
-      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
-      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
+      "what": "scene.load.terminal_success_frozen",
+      "whatEn": "scene.load.terminal_success_frozen",
+      "whatEs": "scene.load.terminal_success_frozen"
     },
     {
-      "t": 7.342,
-      "tEnd": 7.354,
-      "waitedS": 0.012,
-      "frame": 1073,
-      "frameAfter": 1073,
-      "type": "resume"
-    },
-    {
-      "t": 7.342,
-      "tEnd": 9.951,
+      "t": 57.649773,
+      "frame": 486,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem volta para a do momento salvo",
-      "whatEn": "In the recording, the picture goes back to the saved moment",
-      "whatEs": "En la grabación, la imagen vuelve a la del momento guardado"
+      "what": "scene.load.registers_equal_saved_point",
+      "whatEn": "scene.load.registers_equal_saved_point",
+      "whatEs": "scene.load.registers_equal_saved_point"
     },
     {
-      "t": 7.342,
-      "tEnd": 9.951,
+      "t": 57.649848,
+      "frame": 486,
       "type": "check",
       "ok": true,
-      "what": "Depois do load o jogo repete, na mesma ordem e a partir do ponto salvo, as imagens que mostrou depois do save",
-      "whatEn": "After the load the game repeats, in the same order and from the saved point, the pictures it showed after the save",
-      "whatEs": "Después del load el juego repite, en el mismo orden y desde el punto guardado, las imágenes que mostró después del save"
+      "what": "scene.load.memory_equal_saved_point",
+      "whatEn": "scene.load.memory_equal_saved_point",
+      "whatEs": "scene.load.memory_equal_saved_point"
     },
     {
-      "t": 7.354,
-      "tEnd": 9.951,
-      "type": "state",
-      "state": "running"
-    },
-    {
-      "t": 9.938,
-      "tEnd": 9.951,
-      "waitedS": 0.013,
-      "frame": 1227,
-      "frameAfter": 1228,
-      "type": "pause"
-    },
-    {
-      "t": 9.951,
-      "tEnd": 10.767,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 9.951,
-      "tEnd": 10.8,
+      "t": 57.649927,
+      "frame": 486,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois da última pausa",
-      "whatEn": "In the recording, the picture stays still after the last pause",
-      "whatEs": "En la grabación, la imagen queda quieta después de la última pausa"
+      "what": "scene.load.game_counter_restored",
+      "whatEn": "scene.load.game_counter_restored",
+      "whatEs": "scene.load.game_counter_restored"
+    },
+    {
+      "t": 57.649996,
+      "frame": 486,
+      "type": "check",
+      "ok": true,
+      "what": "scene.load.frame_counter_restored_exactly",
+      "whatEn": "scene.load.frame_counter_restored_exactly",
+      "whatEs": "scene.load.frame_counter_restored_exactly"
+    },
+    {
+      "t": 69.122969,
+      "frame": 486,
+      "type": "note",
+      "what": "Frozen observation scene-loaded-1: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEn": "Frozen observation scene-loaded-1: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2",
+      "whatEs": "Frozen observation scene-loaded-1: 1408 reads, MEM1 f075143e0bcf MEM2 ead5b457a1f2"
+    },
+    {
+      "t": 69.123252,
+      "frame": 486,
+      "type": "check",
+      "ok": true,
+      "what": "scene.load.frozen_after_and_stable",
+      "whatEn": "scene.load.frozen_after_and_stable",
+      "whatEs": "scene.load.frozen_after_and_stable"
+    },
+    {
+      "t": 69.123386,
+      "tEnd": 69.125728,
+      "waitedS": 0.002342,
+      "frame": 486,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 69.1264,
+      "tEnd": 72.862415,
+      "waitedS": 3.736015,
+      "frame": 486,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 72.862832,
+      "tEnd": 72.872981,
+      "waitedS": 0.010149,
+      "frame": 486,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     }
   ]
 }

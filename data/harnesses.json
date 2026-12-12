@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:21:39.886Z",
+  "updatedAt": "2026-12-12T13:36:38.095Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1373,7 +1373,7 @@
           "scopeEs": "Direcciones efectivas PowerPC en main; solo regiones anunciadas por la sesión. Escrituras solo en los espacios escribibles anunciados por la sesión; no es hot reload de código."
         },
         "saveLoad": {
-          "status": "legacy",
+          "status": "verified",
           "scope": "Salvar e carregar no Demo Disc real (Wii, Dolphin), no boot, no menu e numa cena: carregar volta exatamente ao ponto salvo (registradores, as duas regiões de RAM e o contador de quadros), o jogo fica congelado, seguir a partir do estado carregado duas vezes dá o mesmo resultado, e um save de uma execução carrega numa execução nova. Saves inexistentes, corrompidos, truncados ou de outro console são recusados sem mexer no jogo; salvar/carregar com o jogo rodando é recusado. Corrigido nesta rodada: carregar um arquivo corrompido derrubava o Dolphin; agora ele é recusado antes. Corrigido também: no Wii, um save feito no boot não se repetia igual depois de carregar (descritores do IOS abertos depois do save continuavam abertos); agora carregar fecha esses descritores. Observação: Dolphin em single-core.",
           "scopeEn": "Save and load on the real Demo Disc (Wii, Dolphin) at boot, in the menu and in a scene: loading returns exactly to the saved point (registers, both RAM regions and the frame counter), the game stays frozen, running on from the loaded state twice gives the same result, and a save from one run loads in a fresh run. Missing, corrupted, truncated or other-console saves are rejected without touching the game; save/load while the game runs is rejected. Fixed in this round: loading a corrupted file crashed Dolphin; it is now rejected first. Also fixed: on Wii, a save made at boot did not replay identically after loading (IOS descriptors opened after the save stayed open); loading now closes them. Note: Dolphin single-core.",
           "source": "data/proof/saveLoad/wii/receipt.json",
