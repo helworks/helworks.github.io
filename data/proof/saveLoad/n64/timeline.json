@@ -5,167 +5,498 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.633,
+    "durationS": 19.683333,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T21:09:35.457Z",
-  "subject": {
-    "adapter": "mupen64plus (emucap, angrylion RDP + cxd4 RSP, LLE)",
-    "emulatorSha256": "2b7bb59254c31cb9de7c460c2814b0db95e0e6efb71ca59d48b7210eab72fd40",
-    "discSha256": "75b71176f04dcb7e86be29e6099734a0568def62b50083ae40515bcfc8affb1a",
-    "scene": "1. Cube Test (rotating cube)"
-  },
+  "recordedUtc": "2026-12-12T14:25:20.611000+00:00",
   "start": {
-    "frame": 2558,
+    "frame": 491,
     "state": "frozen"
   },
   "completeness": "full",
-  "completenessNote": null,
-  "source": "manifest.json",
+  "completenessNote": "Every recorded event inside the excerpt is shown; the other checks of the same run are in the preserved full timeline.",
+  "source": "recording",
+  "subject": {
+    "emulatorSha256": "b167ed2e342fb6e874e22fa45debd0988a58922655e8fb55517f2b8a21b3bcaf",
+    "contentSha256": "ae6def5b7b3c4d74e248e4ad9a003c21674343861dccb6cfe4586a2a318cca36",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "angrylion-plus LLE + cxd4 RSP, pure interpreter",
+    "adapter": "mupen64plus",
+    "contentName": "Demo Disc N64 - dedicated Save/Load scene",
+    "scene": "harness-save-load (Scenario 3)",
+    "serverProvenance": "candidate emucap server, local commit 3404292 (not pushed, not official): binds each save to its content and refuses a save when the game last stopped by itself at a breakpoint",
+    "emulatorProvenance": "candidate Mupen64Plus host and angrylion-plus plugin (emucap 945cb43 with the native save 2.0 that includes the renderer state, plus a presentation-counter patch), LLE renderer, pure interpreter; not official",
+    "frameDomain": "n64.rdp_completed_color_target_present",
+    "input": "controller 1"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.172,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.925696,
+      "frame": 491,
+      "type": "note",
+      "what": "Frozen observation scene-saved: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEn": "Frozen observation scene-saved: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEs": "Frozen observation scene-saved: 128 batches, RDRAM 104e7113a6be, Tick 342"
     },
     {
-      "t": 0,
-      "tEnd": 0.977,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do save",
-      "whatEn": "In the recording, the picture stays still before the save",
-      "whatEs": "En la grabación, la imagen queda quieta antes del save"
-    },
-    {
-      "t": 0.977,
-      "tEnd": 1.173,
-      "waitedS": 0.196,
-      "frame": 2558,
-      "frameAfter": 2558,
+      "t": 0.928714,
+      "tEnd": 1.12553,
+      "waitedS": 0.196816,
+      "frame": 491,
       "type": "save"
     },
     {
-      "t": 1.172,
-      "tEnd": 2.219,
-      "type": "state",
-      "state": "frozen"
+      "t": 2.02222,
+      "frame": 491,
+      "type": "note",
+      "what": "Frozen observation scene-after-save: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEn": "Frozen observation scene-after-save: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEs": "Frozen observation scene-after-save: 128 batches, RDRAM 104e7113a6be, Tick 342"
     },
     {
-      "t": 2.218,
-      "tEnd": 2.22,
-      "waitedS": 0.002,
-      "frame": 2558,
-      "frameAfter": 2558,
+      "t": 2.026069,
+      "tEnd": 2.037196,
+      "waitedS": 0.011127,
+      "frame": 491,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.038073,
+      "tEnd": 2.208405,
+      "waitedS": 0.170332,
+      "frame": 491,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 2.208745,
+      "tEnd": 2.227212,
+      "waitedS": 0.018467,
+      "frame": 492,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.227797,
+      "tEnd": 2.236219,
+      "waitedS": 0.008422,
+      "frame": 492,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.408511,
+      "tEnd": 5.564944,
+      "waitedS": 2.156433,
+      "frame": 492,
+      "type": "step",
+      "frames": 59,
+      "buttons": []
+    },
+    {
+      "t": 5.565376,
+      "tEnd": 5.581872,
+      "waitedS": 0.016496,
+      "frame": 551,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.497517,
+      "frame": 551,
+      "type": "note",
+      "what": "Frozen observation scene-c60: 128 batches, RDRAM 239ae51534a3, Tick 402",
+      "whatEn": "Frozen observation scene-c60: 128 batches, RDRAM 239ae51534a3, Tick 402",
+      "whatEs": "Frozen observation scene-c60: 128 batches, RDRAM 239ae51534a3, Tick 402"
+    },
+    {
+      "t": 6.501719,
+      "tEnd": 6.719605,
+      "waitedS": 0.217886,
+      "frame": 551,
+      "type": "save"
+    },
+    {
+      "t": 7.671627,
+      "frame": 551,
+      "type": "note",
+      "what": "Frozen observation scene-after-save-b: 128 batches, RDRAM 239ae51534a3, Tick 402",
+      "whatEn": "Frozen observation scene-after-save-b: 128 batches, RDRAM 239ae51534a3, Tick 402",
+      "whatEs": "Frozen observation scene-after-save-b: 128 batches, RDRAM 239ae51534a3, Tick 402"
+    },
+    {
+      "t": 7.674732,
+      "tEnd": 7.677336,
+      "waitedS": 0.002604,
+      "frame": 551,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 7.67774,
+      "tEnd": 7.680624,
+      "waitedS": 0.002884,
+      "frame": 551,
+      "type": "note",
+      "what": "MCP set_breakpoint",
+      "whatEn": "MCP set_breakpoint",
+      "whatEs": "MCP set_breakpoint"
+    },
+    {
+      "t": 7.681097,
+      "tEnd": 7.685303,
+      "waitedS": 0.004206,
+      "frame": 551,
       "type": "resume"
     },
     {
-      "t": 2.219,
-      "tEnd": 4.942,
-      "type": "state",
-      "state": "running"
+      "t": 7.756415,
+      "tEnd": 7.759401,
+      "waitedS": 0.002986,
+      "frame": 551,
+      "type": "resume"
     },
     {
-      "t": 4.936,
-      "tEnd": 4.943,
-      "waitedS": 0.007,
-      "frame": 2720,
-      "frameAfter": 2721,
-      "type": "pause"
+      "t": 7.832871,
+      "tEnd": 7.835241,
+      "waitedS": 0.00237,
+      "frame": 552,
+      "type": "resume"
     },
     {
-      "t": 4.942,
-      "tEnd": 6.047,
-      "type": "state",
-      "state": "frozen"
+      "t": 7.908129,
+      "tEnd": 7.910002,
+      "waitedS": 0.001873,
+      "frame": 553,
+      "type": "resume"
     },
     {
-      "t": 4.943,
-      "tEnd": 5.988,
+      "t": 7.978207,
+      "tEnd": 7.981632,
+      "waitedS": 0.003425,
+      "frame": 554,
+      "type": "resume"
+    },
+    {
+      "t": 8.053008,
+      "tEnd": 8.05655,
+      "waitedS": 0.003542,
+      "frame": 555,
+      "type": "resume"
+    },
+    {
+      "t": 8.125278,
+      "tEnd": 8.127988,
+      "waitedS": 0.00271,
+      "frame": 556,
+      "type": "resume"
+    },
+    {
+      "t": 8.193208,
+      "tEnd": 8.195054,
+      "waitedS": 0.001846,
+      "frame": 557,
+      "type": "resume"
+    },
+    {
+      "t": 8.258607,
+      "tEnd": 8.260789,
+      "waitedS": 0.002182,
+      "frame": 558,
+      "type": "resume"
+    },
+    {
+      "t": 8.324186,
+      "tEnd": 8.326861,
+      "waitedS": 0.002675,
+      "frame": 559,
+      "type": "resume"
+    },
+    {
+      "t": 8.401405,
+      "tEnd": 8.403484,
+      "waitedS": 0.002079,
+      "frame": 560,
+      "type": "resume"
+    },
+    {
+      "t": 8.470884,
+      "tEnd": 8.473541,
+      "waitedS": 0.002657,
+      "frame": 561,
+      "type": "resume"
+    },
+    {
+      "t": 8.53952,
+      "tEnd": 8.541858,
+      "waitedS": 0.002338,
+      "frame": 562,
+      "type": "resume"
+    },
+    {
+      "t": 8.607957,
+      "tEnd": 8.60964,
+      "waitedS": 0.001683,
+      "frame": 563,
+      "type": "resume"
+    },
+    {
+      "t": 8.673175,
+      "tEnd": 8.674992,
+      "waitedS": 0.001817,
+      "frame": 564,
+      "type": "resume"
+    },
+    {
+      "t": 8.743059,
+      "tEnd": 8.744881,
+      "waitedS": 0.001822,
+      "frame": 565,
+      "type": "resume"
+    },
+    {
+      "t": 8.814192,
+      "tEnd": 8.816683,
+      "waitedS": 0.002491,
+      "frame": 566,
+      "type": "resume"
+    },
+    {
+      "t": 8.879353,
+      "tEnd": 8.882068,
+      "waitedS": 0.002715,
+      "frame": 567,
+      "type": "resume"
+    },
+    {
+      "t": 8.949019,
+      "tEnd": 8.951107,
+      "waitedS": 0.002088,
+      "frame": 568,
+      "type": "resume"
+    },
+    {
+      "t": 9.014991,
+      "tEnd": 9.017928,
+      "waitedS": 0.002937,
+      "frame": 569,
+      "type": "resume"
+    },
+    {
+      "t": 9.089466,
+      "tEnd": 9.092178,
+      "waitedS": 0.002712,
+      "frame": 570,
+      "type": "resume"
+    },
+    {
+      "t": 9.159028,
+      "tEnd": 9.161079,
+      "waitedS": 0.002051,
+      "frame": 571,
+      "type": "resume"
+    },
+    {
+      "t": 9.223333,
+      "tEnd": 9.225917,
+      "waitedS": 0.002584,
+      "frame": 572,
+      "type": "resume"
+    },
+    {
+      "t": 9.289701,
+      "tEnd": 9.292433,
+      "waitedS": 0.002732,
+      "frame": 573,
+      "type": "resume"
+    },
+    {
+      "t": 9.368487,
+      "tEnd": 9.370636,
+      "waitedS": 0.002149,
+      "frame": 574,
+      "type": "resume"
+    },
+    {
+      "t": 9.435949,
+      "tEnd": 9.438325,
+      "waitedS": 0.002376,
+      "frame": 575,
+      "type": "resume"
+    },
+    {
+      "t": 9.505325,
+      "tEnd": 9.508238,
+      "waitedS": 0.002913,
+      "frame": 576,
+      "type": "resume"
+    },
+    {
+      "t": 9.570796,
+      "tEnd": 9.573963,
+      "waitedS": 0.003167,
+      "frame": 577,
+      "type": "resume"
+    },
+    {
+      "t": 9.640154,
+      "tEnd": 9.641925,
+      "waitedS": 0.001771,
+      "frame": 578,
+      "type": "resume"
+    },
+    {
+      "t": 9.706606,
+      "tEnd": 9.708455,
+      "waitedS": 0.001849,
+      "frame": 579,
+      "type": "resume"
+    },
+    {
+      "t": 9.770784,
+      "tEnd": 9.772998,
+      "waitedS": 0.002214,
+      "frame": 580,
+      "type": "note",
+      "what": "MCP clear_breakpoint",
+      "whatEn": "MCP clear_breakpoint",
+      "whatEs": "MCP clear_breakpoint"
+    },
+    {
+      "t": 10.675917,
+      "frame": 580,
+      "type": "note",
+      "what": "Frozen observation scene-free-no-load: 128 batches, RDRAM 9b7f6d19e4b4, Tick 431",
+      "whatEn": "Frozen observation scene-free-no-load: 128 batches, RDRAM 9b7f6d19e4b4, Tick 431",
+      "whatEs": "Frozen observation scene-free-no-load: 128 batches, RDRAM 9b7f6d19e4b4, Tick 431"
+    },
+    {
+      "t": 10.67939,
+      "tEnd": 10.679791,
+      "waitedS": 0.000401,
+      "frame": 580,
+      "type": "note",
+      "what": "MCP save_state (refused)",
+      "whatEn": "MCP save_state (refused)",
+      "whatEs": "MCP save_state (refused)"
+    },
+    {
+      "t": 11.5998,
+      "frame": 580,
+      "type": "note",
+      "what": "Frozen observation scene-after-refused-save: 128 batches, RDRAM 9b7f6d19e4b4, Tick 431",
+      "whatEn": "Frozen observation scene-after-refused-save: 128 batches, RDRAM 9b7f6d19e4b4, Tick 431",
+      "whatEs": "Frozen observation scene-after-refused-save: 128 batches, RDRAM 9b7f6d19e4b4, Tick 431"
+    },
+    {
+      "t": 11.6025,
+      "frame": 580,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
-      "whatEn": "In the recording, the picture stays still between the pause and the load",
-      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+      "what": "scene.reject.save_at_breakpoint_stop_refused",
+      "whatEn": "scene.reject.save_at_breakpoint_stop_refused",
+      "whatEs": "scene.reject.save_at_breakpoint_stop_refused"
     },
     {
-      "t": 5.988,
-      "tEnd": 6.048,
-      "waitedS": 0.06,
-      "frame": 2721,
-      "frameAfter": 2721,
+      "t": 11.602596,
+      "tEnd": 11.669789,
+      "waitedS": 0.067193,
+      "frame": 580,
       "type": "load"
     },
     {
-      "t": 6.047,
-      "tEnd": 7.096,
-      "type": "state",
-      "state": "frozen"
+      "t": 12.624025,
+      "frame": 580,
+      "type": "note",
+      "what": "Frozen observation scene-loaded-a: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEn": "Frozen observation scene-loaded-a: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEs": "Frozen observation scene-loaded-a: 128 batches, RDRAM 104e7113a6be, Tick 342"
     },
     {
-      "t": 6.048,
-      "tEnd": 7.095,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
-      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
-      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
+      "t": 15.1284,
+      "frame": 580,
+      "type": "note",
+      "what": "Frozen observation scene-loaded-a-stable: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEn": "Frozen observation scene-loaded-a-stable: 128 batches, RDRAM 104e7113a6be, Tick 342",
+      "whatEs": "Frozen observation scene-loaded-a-stable: 128 batches, RDRAM 104e7113a6be, Tick 342"
     },
     {
-      "t": 7.095,
-      "tEnd": 7.097,
-      "waitedS": 0.002,
-      "frame": 2721,
-      "frameAfter": 2721,
-      "type": "resume"
+      "t": 15.131134,
+      "tEnd": 15.14156,
+      "waitedS": 0.010426,
+      "frame": 580,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 7.095,
-      "tEnd": 9.814,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem volta para a do momento salvo",
-      "whatEn": "In the recording, the picture goes back to the saved moment",
-      "whatEs": "En la grabación, la imagen vuelve a la del momento guardado"
+      "t": 15.142085,
+      "tEnd": 15.316648,
+      "waitedS": 0.174563,
+      "frame": 580,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
     },
     {
-      "t": 7.095,
-      "tEnd": 9.814,
-      "type": "check",
-      "ok": true,
-      "what": "Depois do load o jogo repete, na mesma ordem e a partir do ponto salvo, as imagens que mostrou depois do save",
-      "whatEn": "After the load the game repeats, in the same order and from the saved point, the pictures it showed after the save",
-      "whatEs": "Después del load el juego repite, en el mismo orden y desde el punto guardado, las imágenes que mostró después del save"
+      "t": 15.317172,
+      "tEnd": 15.334788,
+      "waitedS": 0.017616,
+      "frame": 581,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 7.096,
-      "tEnd": 9.813,
-      "type": "state",
-      "state": "running"
+      "t": 15.335469,
+      "tEnd": 15.343774,
+      "waitedS": 0.008305,
+      "frame": 581,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 9.811,
-      "tEnd": 9.814,
-      "waitedS": 0.003,
-      "frame": 2883,
-      "frameAfter": 2883,
-      "type": "pause"
+      "t": 16.516772,
+      "tEnd": 18.669298,
+      "waitedS": 2.152526,
+      "frame": 581,
+      "type": "step",
+      "frames": 59,
+      "buttons": []
     },
     {
-      "t": 9.813,
-      "tEnd": 10.601,
-      "type": "state",
-      "state": "frozen"
+      "t": 18.669723,
+      "tEnd": 18.686543,
+      "waitedS": 0.01682,
+      "frame": 640,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 9.814,
-      "tEnd": 10.633,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois da última pausa",
-      "whatEn": "In the recording, the picture stays still after the last pause",
-      "whatEs": "En la grabación, la imagen queda quieta después de la última pausa"
+      "t": 19.592925,
+      "frame": 640,
+      "type": "note",
+      "what": "Frozen observation scene-d1: 128 batches, RDRAM 239ae51534a3, Tick 402",
+      "whatEn": "Frozen observation scene-d1: 128 batches, RDRAM 239ae51534a3, Tick 402",
+      "whatEs": "Frozen observation scene-d1: 128 batches, RDRAM 239ae51534a3, Tick 402"
     }
   ]
 }
