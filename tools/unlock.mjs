@@ -9,6 +9,8 @@
 //   2. if a clip manifest exists, every video it names exists and is at most 2,000,000 bytes;
 //      the clip counts only with a valid timeline.json beside it (see tools/proof-timeline.md);
 //   3. the same platform is already unlocked in the previous column (sprint order).
+// A proven cell whose receipt does not say singleRun: true is shown as "legacy" (old-format proof): its
+// evidence was put together from several runs, which the single-run rule no longer accepts as 100%.
 // A cell that is "verified" without meeting them goes back to the status and text it had before.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -20,7 +22,9 @@ const PROOF = path.join(ROOT, 'data', 'proof');
 const ORDER = ['pause', 'frameStep', 'saveLoad', 'restartReplay', 'timelineSeek', 'codeRerun'];
 const MAX_CLIP_BYTES = 2_000_000;
 // 'verified' = proven with a clip; 'footage' = proven, clip still missing (shown as MISSING FOOTAGE).
-const MANAGED = ['verified', 'footage'];
+// 'legacy' = proven under the old format (not one single run); it still unlocks the next column.
+const MANAGED = ['verified', 'footage', 'legacy'];
+const WORD = { verified: 'unlocked', footage: 'missing footage', legacy: 'old format' };
 const checkOnly = process.argv.includes('--check');
 
 const readJson = file => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^﻿/, ''));
@@ -76,7 +80,7 @@ for (const entry of data.platforms) {
     const material = inspect(column, entry.platform);
     const reasons = [...material.reasons];
     if (material.ok && !previousUnlocked) reasons.push('previous column is not unlocked');
-    const target = material.ok && previousUnlocked ? (material.footage ? 'verified' : 'footage') : null;
+    const target = material.ok && previousUnlocked ? (material.receipt.singleRun !== true ? 'legacy' : material.footage ? 'verified' : 'footage') : null;
     const managed = MANAGED.includes(cell.status);
     if (target && !managed) {
       cell.before = { status: cell.status, scope: cell.scope, scopeEn: cell.scopeEn, scopeEs: cell.scopeEs, source: cell.source };
@@ -87,10 +91,10 @@ for (const entry of data.platforms) {
       cell.scopeEn = r.summaryEn || `Run on ${date} on the Demo Disc: ${r.passed}/${r.total} checks.`;
       cell.scopeEs = r.summaryEs || `Ejecutado el ${date} en el Demo Disc: ${r.passed}/${r.total} comprobaciones.`;
       cell.source = `data/proof/${column}/${entry.platform}/receipt.json`;
-      changes.push(`${target === 'verified' ? 'unlocked' : 'missing footage'} ${entry.platform} ${column} (${r.passed}/${r.total})`);
+      changes.push(`${WORD[target]} ${entry.platform} ${column} (${r.passed}/${r.total})`);
     } else if (target && cell.status !== target) {
       cell.status = target;
-      changes.push(`${target === 'verified' ? 'unlocked' : 'missing footage'} ${entry.platform} ${column}`);
+      changes.push(`${WORD[target]} ${entry.platform} ${column}`);
     } else if (target && material.receipt.summary && (cell.scope !== material.receipt.summary || cell.scopeEn !== (material.receipt.summaryEn || cell.scopeEn) || cell.scopeEs !== (material.receipt.summaryEs || cell.scopeEs))) {
       // The receipt's wording changed (for example a correction): keep the cell text in step with it.
       cell.scope = material.receipt.summary;
