@@ -1,488 +1,343 @@
 {
- "feature": "restartReplay",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-08T19:06:02.200Z",
- "timelineSource": "recording",
- "timeline": "timeline.json",
- "clipZero": {
-  "utc": "2026-12-08T19:06:02.200Z",
-  "method": "host-clock capture time of the first recorded frame kept by the trim (ffmpeg x11grab -use_wallclock_as_timestamps 1 -copyts; read back with framemd5 -copyts); all clip times = host time - this instant"
- },
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 11.832,
-   "state": "record run"
+  "platform": "wii",
+  "feature": "restartReplay",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "6b6e0fa4d8c50f80854d87b18a2a6bc5714d3cde25f03a85ded0c978f85d24c4",
+      "durationS": 390.9249999523163,
+      "fps": 59.998567503824255
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "7aca480995ac6b12c72b75a28864a054e84d852a859b7a95ed2e561c1ab06be0",
+      "durationS": 390.9249999523163,
+      "fps": 59.998567503824255
+    }
+  ],
+  "recordedUtc": "2026-12-13T18:01:00.041000+00:00",
+  "bytes": 1693045,
+  "fallbackBytes": 1126889,
+  "sha256": "6b6e0fa4d8c50f80854d87b18a2a6bc5714d3cde25f03a85ded0c978f85d24c4",
+  "fallbackSha256": "7aca480995ac6b12c72b75a28864a054e84d852a859b7a95ed2e561c1ab06be0",
+  "caption": "Trecho contínuo de 390,9 s da mesma execução (o master tem 3.558,2 s), a janela de 640×480 do Dolphin sem escala; cada quadro do vídeo é uma captura do master, no instante em que foi feita (sem conversão de taxa; 59,998 por segundo em média). O emulador fica parado e o driver desta prova o avança quadro a quadro; em cada ponto de controle ele lê toda a MEM1 e a MEM2 (cerca de 10 s cada), por isso a imagem fica parada entre os passos. HELD mostra o que está apertado, SEEN e RELEASED acumulam o histórico do jogo e HASH muda a cada atualização do jogo; a imagem está uma atualização do jogo atrás da memória verificada (num quadro parado, GAME UPDATES mostra o contador menos 1), do mesmo jeito nos dois passes. Passe gravado (lançamento 1): a combinação 2+Menos+HOME+Esquerda+Direita, apertada no quadro 392 logo antes do trecho, segue segurada e é solta no quadro 400; às 1:01.9 o jogo roda até um breakpoint no começo da sua atualização seguinte. Às 1:11.4 o emulador é encerrado e às 1:11.5 aberto de novo: novo processo, o mesmo disco, parado no quadro 1 e ainda sem imagem. De 1:22.3 a 2:09.2 o replayer desta prova recusa cinco registros inválidos sem mandar nenhum comando, e a MEM1, a MEM2 e os registradores são observados sem mudança depois de cada um (ainda no quadro 1). Às 2:09.2 ele aceita o registro; o passe reproduzido (lançamento 2) roda só a partir do registro: o boot no quadro 150, a cena no 200 e as mesmas entradas nos mesmos quadros (A no 200, B no 216, 1 no 232, 2 no 248). O painel de cobertura do site lê só os eventos dentro deste trecho, então mostra 1 de 4 requisitos: RESTART, às 1:13.0. Os outros três estão na mesma gravação e no mesmo recibo, fora do trecho: as 84 comparações de ponto de controle (MATCH STATE) aos 1.708,2 s da gravação, os 11 botões e as duas combinações (ALL KEYS) aos 1.708,2 s, o controle com A trocado por B (DETECT DIFF) aos 2.660,3 s e o aperto atrasado um quadro aos 3.557,4 s; este trecho cobre de 749,5 s a 1.140,5 s.",
+  "captionEn": "A continuous 390.9 s excerpt of the same run (the master is 3,558.2 s), Dolphin's 640×480 window with no scaling; each video frame is one master grab, at the time it was captured (no rate conversion; 59.998 per second on average). The emulator is halted and this proof's driver advances it frame by frame; at each checkpoint it reads all of MEM1 and MEM2 (about 10 s each), so the picture stands still between steps. HELD shows what is held, SEEN and RELEASED accumulate the game's history and HASH changes with every game update; the picture lags the checked memory by one game update (at a halted frame GAME UPDATES shows the counter minus 1), the same way in both passes. Recorded pass (launch 1): the combination 2+Minus+HOME+Left+Right, pressed at frame 392 just before the excerpt, stays held and is released at frame 400; at 1:01.9 the game runs to a breakpoint at the start of its next update. At 1:11.4 the emulator is stopped and at 1:11.5 launched again: a new process, the same disc, halted at frame 1 with no picture yet. From 1:22.3 to 2:09.2 this proof's replayer refuses five invalid records without sending any command, and MEM1, MEM2 and the registers are observed unchanged after each (still frame 1). At 2:09.2 it accepts the record; the replayed pass (launch 2) runs from the record alone: the boot at frame 150, the scene at 200 and the same inputs on the same frames (A at 200, B at 216, 1 at 232, 2 at 248). The site's coverage panel reads only the events inside this excerpt, so it shows 1 of 4 requirements: RESTART, at 1:13.0. The other three are in the same recording and the same receipt, outside the excerpt: the 84 checkpoint comparisons (MATCH STATE) at 1,708.2 s of the recording, the 11 buttons and both combinations (ALL KEYS) at 1,708.2 s, the control with A replaced by B (DETECT DIFF) at 2,660.3 s and the press one frame late at 3,557.4 s; this excerpt covers 749.5 s to 1,140.5 s.",
+  "captionEs": "Fragmento continuo de 390,9 s de la misma ejecución (el master tiene 3.558,2 s), la ventana de 640×480 de Dolphin sin escalar; cada cuadro del vídeo es una captura del master, en el instante en que se hizo (sin conversión de tasa; 59,998 por segundo de media). El emulador está detenido y el driver de esta prueba lo avanza cuadro a cuadro; en cada punto de control lee toda la MEM1 y la MEM2 (unos 10 s cada uno), por eso la imagen queda quieta entre los pasos. HELD muestra lo que está pulsado, SEEN y RELEASED acumulan el historial del juego y HASH cambia con cada actualización del juego; la imagen va una actualización del juego por detrás de la memoria comprobada (en un cuadro detenido GAME UPDATES muestra el contador menos 1), del mismo modo en las dos pasadas. Pasada grabada (lanzamiento 1): la combinación 2+Menos+HOME+Izquierda+Derecha, pulsada en el cuadro 392 justo antes del fragmento, sigue mantenida y se suelta en el cuadro 400; a las 1:01.9 el juego corre hasta un breakpoint al principio de su actualización siguiente. A las 1:11.4 el emulador se cierra y a las 1:11.5 se abre de nuevo: un proceso nuevo, el mismo disco, detenido en el cuadro 1 y aún sin imagen. De 1:22.3 a 2:09.2 el replayer de esta prueba rechaza cinco registros inválidos sin enviar ningún comando, y la MEM1, la MEM2 y los registros se observan sin cambios después de cada uno (aún en el cuadro 1). A las 2:09.2 acepta el registro; la pasada reproducida (lanzamiento 2) corre solo a partir del registro: el arranque en el cuadro 150, la escena en el 200 y las mismas entradas en los mismos cuadros (A en el 200, B en el 216, 1 en el 232, 2 en el 248). El panel de cobertura del sitio lee solo los eventos dentro de este fragmento, así que muestra 1 de 4 requisitos: RESTART, a las 1:13.0. Los otros tres están en la misma grabación y el mismo recibo, fuera del fragmento: las 84 comparaciones de punto de control (MATCH STATE) a los 1.708,2 s de la grabación, los 11 botones y las dos combinaciones (ALL KEYS) a los 1.708,2 s, el control con A cambiada por B (DETECT DIFF) a los 2.660,3 s y la pulsación un cuadro tarde a los 3.557,4 s; este fragmento cubre de 749,5 s a 1.140,5 s.",
+  "captions": [
+    {
+      "t": 0.0,
+      "tEnd": 49.062,
+      "pt": "Passe gravado (lançamento 1): a combinação 2+Menos+HOME+Esquerda+Direita, apertada no quadro 392 logo antes do trecho, é segurada até o quadro 400 e solta; o driver avança o emulador parado quadro a quadro e lê toda a MEM1 e a MEM2 em cada ponto de controle.",
+      "en": "Recorded pass (launch 1): the combination 2+Minus+HOME+Left+Right, pressed at frame 392 just before the excerpt, is held to frame 400 and released; the driver advances the halted emulator frame by frame and reads all of MEM1 and MEM2 at each checkpoint.",
+      "es": "Pasada grabada (lanzamiento 1): la combinación 2+Menos+HOME+Izquierda+Derecha, pulsada en el cuadro 392 justo antes del fragmento, se mantiene hasta el cuadro 400 y se suelta; el driver avanza el emulador detenido cuadro a cuadro y lee toda la MEM1 y la MEM2 en cada punto de control."
+    },
+    {
+      "t": 49.062,
+      "tEnd": 61.975,
+      "pt": "Nada apertado: 60 quadros até o quadro 468, o fim gravado; SEEN e RELEASED já têm os 11 botões.",
+      "en": "Nothing held: 60 frames to frame 468, the recorded end; SEEN and RELEASED already hold all 11 buttons.",
+      "es": "Nada pulsado: 60 cuadros hasta el cuadro 468, el final grabado; SEEN y RELEASED ya tienen los 11 botones."
+    },
+    {
+      "t": 61.975,
+      "tEnd": 71.474,
+      "pt": "Às 1:01.9 o jogo roda até um breakpoint no começo da sua atualização seguinte (HarnessState::Advance), onde o código, o PC e o contador são lidos.",
+      "en": "At 1:01.9 the game runs to a breakpoint at the start of its next update (HarnessState::Advance), where the code, the PC and the counter are read.",
+      "es": "A las 1:01.9 el juego corre hasta un breakpoint al principio de su actualización siguiente (HarnessState::Advance), donde se leen el código, el PC y el contador."
+    },
+    {
+      "t": 71.474,
+      "tEnd": 82.312,
+      "pt": "Às 1:11.4 o emulador é encerrado (o processo termina) e às 1:11.5 aberto de novo: novo processo, o mesmo disco, parado no quadro 1, ainda sem imagem.",
+      "en": "At 1:11.4 the emulator is stopped (the process exits) and at 1:11.5 launched again: a new process, the same disc, halted at frame 1, no picture yet.",
+      "es": "A las 1:11.4 el emulador se cierra (el proceso termina) y a las 1:11.5 se abre de nuevo: un proceso nuevo, el mismo disco, detenido en el cuadro 1, aún sin imagen."
+    },
+    {
+      "t": 82.312,
+      "tEnd": 129.249,
+      "pt": "Ainda sem imagem: de 1:22.3 a 2:09.2 o replayer desta prova recusa cinco registros inválidos (vazio, que não é um registro, truncado, adulterado, de outro conteúdo) sem mandar nenhum comando; a MEM1, a MEM2 e os registradores são observados sem mudança depois de cada um (ainda no quadro 1).",
+      "en": "Still no picture: from 1:22.3 to 2:09.2 this proof's replayer refuses five invalid records (empty, not a record, truncated, tampered, for other content) without sending any command; MEM1, MEM2 and the registers are observed unchanged after each (still frame 1).",
+      "es": "Aún sin imagen: de 1:22.3 a 2:09.2 el replayer de esta prueba rechaza cinco registros inválidos (vacío, que no es un registro, truncado, manipulado, de otro contenido) sin enviar ningún comando; la MEM1, la MEM2 y los registros se observan sin cambios después de cada uno (aún en el cuadro 1)."
+    },
+    {
+      "t": 129.249,
+      "tEnd": 164.694,
+      "pt": "Às 2:09.2 o registro é aceito: o passe reproduzido (lançamento 2) roda só a partir dele; boot no quadro 150 (imagem de volta a partir de 2:21.2) e a cena no quadro 200.",
+      "en": "At 2:09.2 the record is accepted: the replayed pass (launch 2) runs from it alone; boot at frame 150 (picture back from 2:21.2) and the scene at frame 200.",
+      "es": "A las 2:09.2 se acepta el registro: la pasada reproducida (lanzamiento 2) corre solo a partir de él; arranque en el cuadro 150 (imagen de vuelta desde 2:21.2) y la escena en el cuadro 200."
+    },
+    {
+      "t": 164.694,
+      "tEnd": 390.925,
+      "pt": "As mesmas entradas nos mesmos quadros, lidas do registro: A, B, 1 e 2, cada um segurado 8 quadros. As comparações vêm depois, na mesma gravação, fora deste trecho: 84 de 84 pontos idênticos e cada botão visto e solto nos mesmos quadros nos dois passes.",
+      "en": "The same inputs on the same frames, read from the record: A, B, 1 and 2, each held for 8 frames. The comparisons come later in the same recording, outside this excerpt: 84 of 84 checkpoints identical and every button seen and released on the same frames in both passes.",
+      "es": "Las mismas entradas en los mismos cuadros, leídas del registro: A, B, 1 y 2, cada uno mantenido 8 cuadros. Las comparaciones vienen después, en la misma grabación, fuera de este fragmento: 84 de 84 puntos idénticos y cada botón visto y soltado en los mismos cuadros en las dos pasadas."
+    }
+  ],
+  "subject": {
+    "adapter": "dolphin",
+    "system": "wii",
+    "contentName": "dedicated Wii disc holding only the Demo Disc Replay test scene (harness-replay, module Harness)",
+    "contentSha256": "acbe3c569d0bc816cffa99453dbc8a8f0ef0748741ab3a569f0cd3e1866195ac",
+    "dolSha256": "f9c7592397d56a94a7fa3e608eb2d0fa4b63a12f4bb6023243013bc293036d3a",
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "emulatorProvenance": "private candidate Dolphin ea724c5a (upstream 409881c3 + emucap patchset, private patch 05137f61 \"backed memory\"), identified by its SHA-256; it boots the disc with Dolphin's emulated Wii boot (no System Menu, IOS emulated at high level, fresh per-launch NAND). Configuration as documented for the candidate, not checked by any rule of this run: a start_frozen launch selects single-core and a custom RTC advanced by emulated time only, and the candidate empties the JIT block cache before every stepped frame and when an exec breakpoint is armed or removed",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "serverProvenance": "emucap main, local commit 3404292 (state content binding + frame-boundary saves; on top of e660063 and the 945cb43 step-rejection fix), not pushed, not official; built with cargo --locked --release; its embedded build string reads 3404292-dirty because the checkout had uncommitted changes when it was built; the binary is identified by its SHA-256 (serverSha256), not by a source comparison",
+    "renderer": "Dolphin native X11 on private Xvfb, software GL, no window manager or decorations",
+    "boot": "Dolphin's emulated Wii boot of the disc (no System Menu; IOS emulated at high level); start_frozen stop before the first instruction",
+    "input": "Dolphin's emulated Wii Remote 1 (no extension) through debug set_input (adapter-local override of its core buttons), reaching the game over Dolphin's emulated Bluetooth; the 11 core buttons only",
+    "replay": "this proof's driver: it records every acknowledged set_input with its frame, and replays only from that record with set_input + exact step; emucap has no input recording or replay tool"
   },
-  {
-   "t0": 11.832,
-   "t1": 13.908,
-   "state": "restart (emulator closed, new process)"
+  "qualification": {
+    "runId": "wii-replay-full-20261213-r1",
+    "singleRun": true,
+    "passed": 193,
+    "total": 193,
+    "clipWindow": {
+      "startS": 749.5800001621246,
+      "endS": 1140.505000114441
+    },
+    "fullReceiptSha256": "b1b8d77f8ac968fac8f113749682b27779eb54343aa7b0faddf56e82d6d9509a",
+    "runTimelineSha256": "bd0d777d9298e46b83d66642fd55ea1d8e42a0897f21c45e33f0a69bdcc3201c",
+    "masterSha256": "c2a5a811daf2603f60c30f1c7f487d479c001b30cb0d424e7b71ca2290379212",
+    "logsSha256": [
+      "20ab2dca00803dcce1e13d46c410cde5891d75f610fcd3ae76592bfedbc527e6"
+    ],
+    "policyId": "wii-harness-replay-single-run-v1",
+    "policySha256": "ef7c5bd6a28e8f8ba28b69888ff1b8eb0d012e857c31f642950eb333094ffaa1",
+    "producerPinsSha256": "9062b2e846b42d45e694b546f639c88b9825b5d183303853b213abbb9292354f",
+    "capture": {
+      "rule": "B with declared allowance stretches and the 25 ms gap term",
+      "grabs": 213489,
+      "slots": 213489,
+      "maxLatenessOutsideStretchesS": 0.007163,
+      "maxLatenessInsideStretchesS": 0.003061,
+      "stretchesS": [
+        [
+          0.0,
+          2.403004
+        ],
+        [
+          821.054105,
+          822.644395
+        ],
+        [
+          1709.819137,
+          1711.415429
+        ],
+        [
+          2660.309545,
+          2662.115966
+        ]
+      ],
+      "maxGrabGapS": 0.022504,
+      "gapsAtOrOver25ms": 0,
+      "masterSpanS": 3558.20296,
+      "meanGrabsPerSecond": 59.9988259241963,
+      "declaredMasterFps": 59.94006309148265,
+      "declaredMasterFpsIs": "ffprobe's avg_frame_rate estimate, not a measurement",
+      "clipFramesEqualMasterGrabs": [
+        23455,
+        23455,
+        23455
+      ]
+    },
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
   },
-  {
-   "t0": 13.908,
-   "t1": 24.414,
-   "state": "replay run"
-  }
- ],
- "script": [
-  [
-   "step",
-   50
-  ],
-  [
-   "step",
-   50
-  ],
-  [
-   "step",
-   50
-  ],
-  [
-   "step",
-   50
-  ],
-  [
-   "step",
-   50
-  ],
-  [
-   "step",
-   50
-  ],
-  [
-   "tap",
-   [
-    "down"
-   ],
-   3,
-   20
-  ],
-  [
-   "tap",
-   [
-    "down"
-   ],
-   3,
-   20
-  ],
-  [
-   "tap",
-   [
-    "down"
-   ],
-   3,
-   20
-  ],
-  [
-   "step",
-   30
+  "sourceEvents": [
+    "e000345",
+    "e000346",
+    "e000347",
+    "e000348",
+    "e000349",
+    "e000350",
+    "e000351",
+    "e000352",
+    "e000353",
+    "e000354",
+    "e000355",
+    "e000356",
+    "e000357",
+    "e000358",
+    "e000359",
+    "e000360",
+    "e000361",
+    "e000362",
+    "e000363",
+    "e000364",
+    "e000365",
+    "e000366",
+    "e000367",
+    "e000368",
+    "e000369",
+    "e000370",
+    "e000371",
+    "e000372",
+    "e000373",
+    "e000374",
+    "e000375",
+    "e000376",
+    "e000377",
+    "e000378",
+    "e000379",
+    "e000380",
+    "e000381",
+    "e000382",
+    "e000383",
+    "e000384",
+    "e000385",
+    "e000386",
+    "e000387",
+    "e000388",
+    "e000389",
+    "e000390",
+    "e000391",
+    "e000392",
+    "e000393",
+    "e000394",
+    "e000395",
+    "e000396",
+    "e000397",
+    "e000398",
+    "e000399",
+    "e000400",
+    "e000401",
+    "e000402",
+    "e000403",
+    "e000404",
+    "e000405",
+    "e000406",
+    "e000407",
+    "e000408",
+    "e000409",
+    "e000410",
+    "e000411",
+    "e000412",
+    "e000413",
+    "e000414",
+    "e000415",
+    "e000416",
+    "e000417",
+    "e000418",
+    "e000419",
+    "e000420",
+    "e000421",
+    "e000422",
+    "e000423",
+    "e000424",
+    "e000425",
+    "e000426",
+    "e000427",
+    "e000428",
+    "e000429",
+    "e000430",
+    "e000431",
+    "e000432",
+    "e000433",
+    "e000434",
+    "e000435",
+    "e000436",
+    "e000437",
+    "e000438",
+    "e000439",
+    "e000440",
+    "e000441",
+    "e000442",
+    "e000443",
+    "e000444",
+    "e000445",
+    "e000446",
+    "e000447",
+    "e000448",
+    "e000449",
+    "e000450",
+    "e000451",
+    "e000452",
+    "e000453",
+    "e000454",
+    "e000455",
+    "e000456",
+    "e000457",
+    "e000458",
+    "e000459",
+    "e000460",
+    "e000461",
+    "e000462",
+    "e000463",
+    "e000464",
+    "e000465",
+    "e000466",
+    "e000467",
+    "e000468",
+    "e000469",
+    "e000470",
+    "e000471",
+    "e000472",
+    "e000473",
+    "e000474",
+    "e000475",
+    "e000476",
+    "e000477",
+    "e000478",
+    "e000479",
+    "e000480",
+    "e000481",
+    "e000482",
+    "e000483",
+    "e000484",
+    "e000485",
+    "e000486",
+    "e000487",
+    "e000488",
+    "e000489",
+    "e000490",
+    "e000491",
+    "e000492",
+    "e000493",
+    "e000494",
+    "e000495",
+    "e000496",
+    "e000497",
+    "e000498",
+    "e000499",
+    "e000500",
+    "e000501",
+    "e000502",
+    "e000503",
+    "e000504",
+    "e000505",
+    "e000506",
+    "e000507",
+    "e000508",
+    "e000509",
+    "e000510",
+    "e000511",
+    "e000512",
+    "e000513",
+    "e000514",
+    "e000515",
+    "e000516",
+    "e000517",
+    "e000518",
+    "e000519",
+    "e000520",
+    "e000521",
+    "e000522",
+    "e000523",
+    "e000524",
+    "e000525",
+    "e000526",
+    "e000527",
+    "e000528",
+    "e000529",
+    "e000530",
+    "e000531",
+    "e000532",
+    "e000533",
+    "e000534"
   ]
- ],
- "runs": [
-  {
-   "tag": "record",
-   "launchId": "launch-01m9bgrt6k83afm72dg3va3dxs",
-   "pid": 14,
-   "launchRequestUtc": "2026-12-08T19:06:00.536Z",
-   "launchAckUtc": "2026-12-08T19:06:01.825Z",
-   "startFrame": 1,
-   "items": [
-    {
-     "t": 1.823,
-     "tSent": 0.998,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 1,
-     "guestFrameAfter": 51,
-     "requestUtc": "2026-12-08T19:06:03.198Z",
-     "ackUtc": "2026-12-08T19:06:04.023Z"
-    },
-    {
-     "t": 2.95,
-     "tSent": 1.986,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 51,
-     "guestFrameAfter": 101,
-     "requestUtc": "2026-12-08T19:06:04.186Z",
-     "ackUtc": "2026-12-08T19:06:05.150Z"
-    },
-    {
-     "t": 3.976,
-     "tSent": 3.113,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 101,
-     "guestFrameAfter": 151,
-     "requestUtc": "2026-12-08T19:06:05.313Z",
-     "ackUtc": "2026-12-08T19:06:06.176Z"
-    },
-    {
-     "t": 5.163,
-     "tSent": 4.14,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 151,
-     "guestFrameAfter": 201,
-     "requestUtc": "2026-12-08T19:06:06.340Z",
-     "ackUtc": "2026-12-08T19:06:07.363Z"
-    },
-    {
-     "t": 6.404,
-     "tSent": 5.326,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 201,
-     "guestFrameAfter": 251,
-     "requestUtc": "2026-12-08T19:06:07.526Z",
-     "ackUtc": "2026-12-08T19:06:08.604Z"
-    },
-    {
-     "t": 7.657,
-     "tSent": 6.567,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 251,
-     "guestFrameAfter": 301,
-     "requestUtc": "2026-12-08T19:06:08.767Z",
-     "ackUtc": "2026-12-08T19:06:09.857Z"
-    },
-    {
-     "t": 8.363,
-     "tSent": 7.821,
-     "item": [
-      "tap",
-      [
-       "down"
-      ],
-      3,
-      20
-     ],
-     "guestFrameBefore": 301,
-     "guestFrameAfter": 324,
-     "requestUtc": "2026-12-08T19:06:10.021Z",
-     "ackUtc": "2026-12-08T19:06:10.563Z"
-    },
-    {
-     "t": 9.074,
-     "tSent": 8.526,
-     "item": [
-      "tap",
-      [
-       "down"
-      ],
-      3,
-      20
-     ],
-     "guestFrameBefore": 324,
-     "guestFrameAfter": 347,
-     "requestUtc": "2026-12-08T19:06:10.726Z",
-     "ackUtc": "2026-12-08T19:06:11.274Z"
-    },
-    {
-     "t": 9.773,
-     "tSent": 9.237,
-     "item": [
-      "tap",
-      [
-       "down"
-      ],
-      3,
-      20
-     ],
-     "guestFrameBefore": 347,
-     "guestFrameAfter": 370,
-     "requestUtc": "2026-12-08T19:06:11.437Z",
-     "ackUtc": "2026-12-08T19:06:11.973Z"
-    },
-    {
-     "t": 10.573,
-     "tSent": 9.936,
-     "item": [
-      "step",
-      30
-     ],
-     "guestFrameBefore": 370,
-     "guestFrameAfter": 400,
-     "requestUtc": "2026-12-08T19:06:12.136Z",
-     "ackUtc": "2026-12-08T19:06:12.773Z"
-    }
-   ],
-   "stopRequestUtc": "2026-12-08T19:06:13.937Z",
-   "stopUtc": "2026-12-08T19:06:14.032Z"
-  },
-  {
-   "tag": "replay",
-   "launchId": "launch-01m9bgs83vhjnsaztvdn53c12n",
-   "pid": 201,
-   "launchRequestUtc": "2026-12-08T19:06:15.033Z",
-   "launchAckUtc": "2026-12-08T19:06:16.091Z",
-   "startFrame": 1,
-   "items": [
-    {
-     "t": 14.714,
-     "tSent": 13.908,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 1,
-     "guestFrameAfter": 51,
-     "requestUtc": "2026-12-08T19:06:16.108Z",
-     "ackUtc": "2026-12-08T19:06:16.914Z"
-    },
-    {
-     "t": 15.742,
-     "tSent": 14.877,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 51,
-     "guestFrameAfter": 101,
-     "requestUtc": "2026-12-08T19:06:17.077Z",
-     "ackUtc": "2026-12-08T19:06:17.942Z"
-    },
-    {
-     "t": 16.77,
-     "tSent": 15.905,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 101,
-     "guestFrameAfter": 151,
-     "requestUtc": "2026-12-08T19:06:18.105Z",
-     "ackUtc": "2026-12-08T19:06:18.970Z"
-    },
-    {
-     "t": 17.863,
-     "tSent": 16.933,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 151,
-     "guestFrameAfter": 201,
-     "requestUtc": "2026-12-08T19:06:19.133Z",
-     "ackUtc": "2026-12-08T19:06:20.063Z"
-    },
-    {
-     "t": 19.096,
-     "tSent": 18.026,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 201,
-     "guestFrameAfter": 251,
-     "requestUtc": "2026-12-08T19:06:20.226Z",
-     "ackUtc": "2026-12-08T19:06:21.296Z"
-    },
-    {
-     "t": 20.285,
-     "tSent": 19.259,
-     "item": [
-      "step",
-      50
-     ],
-     "guestFrameBefore": 251,
-     "guestFrameAfter": 301,
-     "requestUtc": "2026-12-08T19:06:21.459Z",
-     "ackUtc": "2026-12-08T19:06:22.485Z"
-    },
-    {
-     "t": 20.973,
-     "tSent": 20.448,
-     "item": [
-      "tap",
-      [
-       "down"
-      ],
-      3,
-      20
-     ],
-     "guestFrameBefore": 301,
-     "guestFrameAfter": 324,
-     "requestUtc": "2026-12-08T19:06:22.648Z",
-     "ackUtc": "2026-12-08T19:06:23.173Z"
-    },
-    {
-     "t": 21.662,
-     "tSent": 21.135,
-     "item": [
-      "tap",
-      [
-       "down"
-      ],
-      3,
-      20
-     ],
-     "guestFrameBefore": 324,
-     "guestFrameAfter": 347,
-     "requestUtc": "2026-12-08T19:06:23.335Z",
-     "ackUtc": "2026-12-08T19:06:23.862Z"
-    },
-    {
-     "t": 22.363,
-     "tSent": 21.825,
-     "item": [
-      "tap",
-      [
-       "down"
-      ],
-      3,
-      20
-     ],
-     "guestFrameBefore": 347,
-     "guestFrameAfter": 370,
-     "requestUtc": "2026-12-08T19:06:24.025Z",
-     "ackUtc": "2026-12-08T19:06:24.563Z"
-    },
-    {
-     "t": 23.174,
-     "tSent": 22.525,
-     "item": [
-      "step",
-      30
-     ],
-     "guestFrameBefore": 370,
-     "guestFrameAfter": 400,
-     "requestUtc": "2026-12-08T19:06:24.725Z",
-     "ackUtc": "2026-12-08T19:06:25.374Z"
-    }
-   ],
-   "stopRequestUtc": "2026-12-08T19:06:26.537Z",
-   "stopUtc": "2026-12-08T19:06:26.614Z"
-  }
- ],
- "caption": "Uma gravação contínua da tela: o Dolphin parte congelado do início do Demo Disc e uma sequência de entradas roda em steps (boot até o menu, depois três toques para baixo no menu). Aos 11,8 s o emulador é fechado; um processo novo abre na mesma tela e aos 13,9 s repete a mesma sequência. As 10 imagens mostradas com o jogo congelado depois de cada passo são as mesmas, na mesma ordem, nas duas metades, e a imagem final é a mesma. O jogo avança em saltos porque cada passo é um step do emucap.",
- "captionEn": "One continuous recording of the display: Dolphin starts frozen at the beginning of the Demo Disc and an input sequence runs in steps (boot to the menu, then three Down presses in the menu). At 11.8 s the emulator is closed; a new process opens on the same display and at 13.9 s repeats the same sequence. The 10 pictures shown while frozen after each item are the same, in the same order, in both halves, and the final picture is the same. The game moves in jumps because each item is an emucap step.",
- "captionEs": "Una grabación continua de la pantalla: Dolphin arranca congelado al inicio del Demo Disc y una secuencia de entradas corre en steps (arranque hasta el menú, luego tres pulsaciones hacia abajo en el menú). A los 11,8 s se cierra el emulador; un proceso nuevo se abre en la misma pantalla y a los 13,9 s repite la misma secuencia. Las 10 imágenes mostradas con el juego congelado después de cada paso son las mismas, en el mismo orden, en las dos mitades, y la imagen final es la misma. El juego avanza a saltos porque cada paso es un step de emucap.",
- "videoReplayCheck": {
-  "frozenPicturesCompared": 10,
-  "distinctImagesSeenRecord": 149,
-  "distinctImagesSeenReplay": 148,
-  "sameImagesSameOrder": true,
-  "sameFinalPicture": true,
-  "sameWindowGeometry": true,
-  "frameCountersAfterEachScriptItemEqual": true,
-  "distinctFrozenPictures": 10,
-  "perItemPictureEqual": [
-   true,
-   true,
-   true,
-   true,
-   true,
-   true,
-   true,
-   true,
-   true,
-   true
-  ],
-  "method": "framemd5 of one continuous lossless x11grab recording of the display region of the emulator window; for every script item the picture held while frozen after its acknowledgement is taken, and the two halves' lists are compared in order (images shown while a multi-frame step renders are sampled by the capture and are not compared)"
- },
- "capture": {
-  "method": "one continuous ffmpeg x11grab (60 fps request) of the display region of the emulator window on a private Xvfb display across the restart; lossless intermediate",
-  "window": {
-   "client": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "frame": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "decorated": true,
-   "x": 639,
-   "y": 346,
-   "w": 642,
-   "h": 506,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 642,
-    "h": 507
-   }
-  },
-  "display": ":2"
- },
- "platform": "wii",
- "adapter": "dolphin (emucap, single-core controlled start)",
- "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
- "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
- "notes": [
-  "No screenshot is taken in the recorded window.",
-  "Dolphin's on-screen messages switched off in the clip wrapper (no guest effect).",
-  "Re-recorded on 2026-12-08 with the same binaries, disc and script as the 2026-12-07 clip, so that timeline.json is written by the recording run itself (every request with send and acknowledgement time). Changes to the run: one status read right after each launch, and the first command now waits until the recorder has its first frame plus a 1.2 s frozen lead (in the 2026-12-07 clip the first step was sent before the recording's first frame)."
- ],
- "qualification": "C:\\dev\\helworks\\docs\\cpu-tracing-replay-20261207\\wii\receipt.json",
- "scene": "boot and main menu (cursor moved down three times)",
- "clipSha256": "a3c54dd22d4430f1fb04835262e5cf4e913f46262f39d265f94afaca29f3cf2d",
- "clipH264Sha256": "dd21738b23b2fdab9c160cd10e9b2dce7d8202de3667e1ea159e638b8940163b",
- "bytes": 878626,
- "fallbackBytes": 991871,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "1483"
-    }
-   ],
-   "format": {
-    "duration": "24.716667",
-    "size": "878626"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "1483"
-    }
-   ],
-   "format": {
-    "duration": "24.716667",
-    "size": "991871"
-   }
-  },
-  "filter": "trim=start=0.298000:end=25.014000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     24,
-     878626
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     22,
-     991871
-    ]
-   ]
-  }
- }
 }

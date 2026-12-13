@@ -5,860 +5,1828 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 24.717,
-    "fps": 60
+    "durationS": 390.924999952,
+    "fps": 59.998567503824255
   },
-  "recordedUtc": "2026-12-08T19:06:02.200Z",
-  "subject": {
-    "adapter": "dolphin (emucap, single-core controlled start)",
-    "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
-    "contentName": "game.iso",
-    "contentSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
-    "scene": "boot and main menu (cursor moved down three times)",
-    "emucapServerBuild": "e89eec6-dirty",
-    "emucapMcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae"
-  },
+  "recordedUtc": "2026-12-13T18:01:00.041000+00:00",
   "start": {
-    "frame": 1,
-    "state": "frozen"
+    "frame": null,
+    "state": null
   },
   "completeness": "full",
   "completenessNote": null,
   "source": "recording",
+  "subject": {
+    "adapter": "dolphin",
+    "system": "wii",
+    "contentName": "dedicated Wii disc holding only the Demo Disc Replay test scene (harness-replay, module Harness)",
+    "contentSha256": "acbe3c569d0bc816cffa99453dbc8a8f0ef0748741ab3a569f0cd3e1866195ac",
+    "dolSha256": "f9c7592397d56a94a7fa3e608eb2d0fa4b63a12f4bb6023243013bc293036d3a",
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "emulatorProvenance": "private candidate Dolphin ea724c5a (upstream 409881c3 + emucap patchset, private patch 05137f61 \"backed memory\"), identified by its SHA-256; it boots the disc with Dolphin's emulated Wii boot (no System Menu, IOS emulated at high level, fresh per-launch NAND). Configuration as documented for the candidate, not checked by any rule of this run: a start_frozen launch selects single-core and a custom RTC advanced by emulated time only, and the candidate empties the JIT block cache before every stepped frame and when an exec breakpoint is armed or removed",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "serverProvenance": "emucap main, local commit 3404292 (state content binding + frame-boundary saves; on top of e660063 and the 945cb43 step-rejection fix), not pushed, not official; built with cargo --locked --release; its embedded build string reads 3404292-dirty because the checkout had uncommitted changes when it was built; the binary is identified by its SHA-256 (serverSha256), not by a source comparison",
+    "renderer": "Dolphin native X11 on private Xvfb, software GL, no window manager or decorations",
+    "boot": "Dolphin's emulated Wii boot of the disc (no System Menu; IOS emulated at high level); start_frozen stop before the first instruction",
+    "input": "Dolphin's emulated Wii Remote 1 (no extension) through debug set_input (adapter-local override of its core buttons), reaching the game over Dolphin's emulated Bluetooth; the 11 core buttons only",
+    "replay": "this proof's driver: it records every acknowledged set_input with its frame, and replays only from that record with set_input + exact step; emucap has no input recording or replay tool"
+  },
   "events": [
     {
-      "t": 0.0,
-      "tEnd": 0.998,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 0.0,
-      "frame": null,
+      "t": 0.504010838,
+      "frame": 393,
       "type": "note",
-      "what": "Relógio deste registro: o tempo 0 do vídeo é 2026-12-08T19:06:02.200Z (UTC, relógio do computador que gravou; horário de captura do primeiro quadro do vídeo). Todos os tempos abaixo são o horário de envio de cada comando menos esse instante.",
-      "whatEn": "Clock of this log: video time 0 is 2026-12-08T19:06:02.200Z (UTC, clock of the recording computer; capture time of the video's first frame). Every time below is the moment each command was sent minus that instant.",
-      "whatEs": "Reloj de este registro: el tiempo 0 del vídeo es 2026-12-08T19:06:02.200Z (UTC, reloj del ordenador que grabó; hora de captura del primer cuadro del vídeo). Todos los tiempos de abajo son la hora de envío de cada comando menos ese instante."
+      "what": "Observação completa recorded/combo2-press+1: quadro 393, MEM1 9eb4c2d7e05b, MEM2 de645d429eb1, Tick 252, Held 0",
+      "whatEn": "Full observation recorded/combo2-press+1: frame 393, MEM1 9eb4c2d7e05b, MEM2 de645d429eb1, Tick 252, Held 0",
+      "whatEs": "Observación completa recorded/combo2-press+1: cuadro 393, MEM1 9eb4c2d7e05b, MEM2 de645d429eb1, Tick 252, Held 0"
     },
     {
-      "t": 0.998,
-      "tEnd": 1.823,
-      "waitedS": 0.825,
-      "frame": 1,
-      "frameAfter": 51,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 1.823,
-      "tEnd": 1.986,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 1.823,
-      "tEnd": 1.836,
-      "waitedS": 0.013,
-      "frame": 51,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 51 (esperado 51)",
-      "whatEn": "State read after the step: frozen at frame 51 (expected 51)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 51 (esperado 51)"
-    },
-    {
-      "t": 1.986,
-      "tEnd": 2.95,
-      "waitedS": 0.964,
-      "frame": 51,
-      "frameAfter": 101,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 2.95,
-      "tEnd": 3.113,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 2.95,
-      "tEnd": 2.962,
-      "waitedS": 0.012,
-      "frame": 101,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 101 (esperado 101)",
-      "whatEn": "State read after the step: frozen at frame 101 (expected 101)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 101 (esperado 101)"
-    },
-    {
-      "t": 3.113,
-      "tEnd": 3.976,
-      "waitedS": 0.863,
-      "frame": 101,
-      "frameAfter": 151,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 3.976,
-      "tEnd": 4.14,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 3.976,
-      "tEnd": 3.989,
-      "waitedS": 0.013,
-      "frame": 151,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 151 (esperado 151)",
-      "whatEn": "State read after the step: frozen at frame 151 (expected 151)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 151 (esperado 151)"
-    },
-    {
-      "t": 4.14,
-      "tEnd": 5.163,
-      "waitedS": 1.023,
-      "frame": 151,
-      "frameAfter": 201,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 5.163,
-      "tEnd": 5.326,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 5.163,
-      "tEnd": 5.175,
-      "waitedS": 0.012,
-      "frame": 201,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 201 (esperado 201)",
-      "whatEn": "State read after the step: frozen at frame 201 (expected 201)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 201 (esperado 201)"
-    },
-    {
-      "t": 5.326,
-      "tEnd": 6.404,
-      "waitedS": 1.078,
-      "frame": 201,
-      "frameAfter": 251,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 6.404,
-      "tEnd": 6.567,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 6.404,
-      "tEnd": 6.417,
-      "waitedS": 0.013,
-      "frame": 251,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 251 (esperado 251)",
-      "whatEn": "State read after the step: frozen at frame 251 (expected 251)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 251 (esperado 251)"
-    },
-    {
-      "t": 6.567,
-      "tEnd": 7.657,
-      "waitedS": 1.09,
-      "frame": 251,
-      "frameAfter": 301,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 7.657,
-      "tEnd": 7.821,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 7.658,
-      "tEnd": 7.67,
-      "waitedS": 0.012,
-      "frame": 301,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 301 (esperado 301)",
-      "whatEn": "State read after the step: frozen at frame 301 (expected 301)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 301 (esperado 301)"
-    },
-    {
-      "t": 7.821,
+      "t": 0.519617838,
+      "tEnd": 0.521884838,
+      "waitedS": 0.002267,
+      "frame": 393,
       "type": "note",
-      "what": "Cada toque é UM comando tap do emucap: aperta o botão down por 3 quadros, solta e avança mais 20 quadros, tudo dentro do mesmo comando. Por isso aperto e soltura têm o mesmo horário de envio; o quadro de cada um vem da resposta do comando.",
-      "whatEn": "Each press is ONE emucap tap command: it holds the down button for 3 frames, releases it and advances 20 more frames, all inside the same command. So press and release share one send time; the frame of each comes from the command's reply.",
-      "whatEs": "Cada pulsación es UN comando tap de emucap: mantiene el botón down durante 3 cuadros, lo suelta y avanza 20 cuadros más, todo dentro del mismo comando. Por eso pulsación y liberación comparten la hora de envío; el cuadro de cada una viene de la respuesta del comando."
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 7.821,
-      "tEnd": 8.363,
-      "waitedS": 0.542,
-      "frame": 301,
-      "frameAfter": 304,
-      "type": "input",
-      "action": "press",
-      "buttons": [
-        "down"
-      ],
-      "frames": 3
-    },
-    {
-      "t": 7.821,
-      "tEnd": 8.363,
-      "waitedS": 0.542,
-      "frame": 304,
-      "frameAfter": 324,
-      "type": "input",
-      "action": "release",
-      "buttons": [
-        "down"
-      ]
-    },
-    {
-      "t": 8.363,
-      "tEnd": 8.526,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 8.363,
-      "tEnd": 8.376,
-      "waitedS": 0.013,
-      "frame": 324,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do toque: congelado no quadro 324 (esperado 324)",
-      "whatEn": "State read after the press: frozen at frame 324 (expected 324)",
-      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 324 (esperado 324)"
-    },
-    {
-      "t": 8.526,
-      "tEnd": 9.074,
-      "waitedS": 0.548,
-      "frame": 324,
-      "frameAfter": 327,
-      "type": "input",
-      "action": "press",
-      "buttons": [
-        "down"
-      ],
-      "frames": 3
-    },
-    {
-      "t": 8.526,
-      "tEnd": 9.074,
-      "waitedS": 0.548,
-      "frame": 327,
-      "frameAfter": 347,
-      "type": "input",
-      "action": "release",
-      "buttons": [
-        "down"
-      ]
-    },
-    {
-      "t": 9.074,
-      "tEnd": 9.237,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 9.074,
-      "tEnd": 9.087,
-      "waitedS": 0.013,
-      "frame": 347,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do toque: congelado no quadro 347 (esperado 347)",
-      "whatEn": "State read after the press: frozen at frame 347 (expected 347)",
-      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 347 (esperado 347)"
-    },
-    {
-      "t": 9.237,
-      "tEnd": 9.773,
-      "waitedS": 0.536,
-      "frame": 347,
-      "frameAfter": 350,
-      "type": "input",
-      "action": "press",
-      "buttons": [
-        "down"
-      ],
-      "frames": 3
-    },
-    {
-      "t": 9.237,
-      "tEnd": 9.773,
-      "waitedS": 0.536,
-      "frame": 350,
-      "frameAfter": 370,
-      "type": "input",
-      "action": "release",
-      "buttons": [
-        "down"
-      ]
-    },
-    {
-      "t": 9.773,
-      "tEnd": 9.936,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 9.773,
-      "tEnd": 9.786,
-      "waitedS": 0.013,
-      "frame": 370,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do toque: congelado no quadro 370 (esperado 370)",
-      "whatEn": "State read after the press: frozen at frame 370 (expected 370)",
-      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 370 (esperado 370)"
-    },
-    {
-      "t": 9.936,
-      "tEnd": 10.573,
-      "waitedS": 0.637,
-      "frame": 370,
-      "frameAfter": 400,
+      "t": 0.522306838,
+      "tEnd": 0.611752838,
+      "waitedS": 0.089446,
+      "frame": 393,
       "type": "step",
-      "frames": 30,
-      "buttons": []
+      "frames": 1,
+      "buttons": [
+        "two",
+        "minus",
+        "home",
+        "left",
+        "right"
+      ]
     },
     {
-      "t": 10.573,
-      "tEnd": 11.737,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.612162838,
+      "tEnd": 0.623313838,
+      "waitedS": 0.011151,
+      "frame": 393,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     },
     {
-      "t": 10.573,
-      "tEnd": 10.586,
-      "waitedS": 0.013,
+      "t": 10.226699838,
+      "frame": 394,
+      "type": "note",
+      "what": "Observação completa recorded/combo2-press+2: quadro 394, MEM1 fb6443572799, MEM2 5b57b3b48171, Tick 253, Held 1b008",
+      "whatEn": "Full observation recorded/combo2-press+2: frame 394, MEM1 fb6443572799, MEM2 5b57b3b48171, Tick 253, Held 1b008",
+      "whatEs": "Observación completa recorded/combo2-press+2: cuadro 394, MEM1 fb6443572799, MEM2 5b57b3b48171, Tick 253, Held 1b008"
+    },
+    {
+      "t": 10.241389838,
+      "tEnd": 10.244299838,
+      "waitedS": 0.00291,
+      "frame": 394,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 10.244752838,
+      "tEnd": 10.648533838,
+      "waitedS": 0.403781,
+      "frame": 394,
+      "type": "step",
+      "frames": 6,
+      "buttons": [
+        "two",
+        "minus",
+        "home",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "t": 10.648930838,
+      "tEnd": 10.659798838,
+      "waitedS": 0.010868,
+      "frame": 394,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 20.297430838,
       "frame": 400,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 400 (esperado 400)",
-      "whatEn": "State read after the step: frozen at frame 400 (expected 400)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 400 (esperado 400)"
-    },
-    {
-      "t": 11.737,
-      "tEnd": 13.891,
-      "type": "state",
-      "state": "restarting"
-    },
-    {
-      "t": 11.737,
-      "tEnd": 11.832,
-      "waitedS": 0.095,
       "type": "note",
-      "what": "Comando stop: o emulador é fechado (o processo Dolphin termina)",
-      "whatEn": "stop command: the emulator is closed (the Dolphin process ends)",
-      "whatEs": "Comando stop: se cierra el emulador (el proceso de Dolphin termina)"
+      "what": "Observação completa recorded/combo2-held: quadro 400, MEM1 a25d162d2eb2, MEM2 de645d429eb1, Tick 259, Held 1b008",
+      "whatEn": "Full observation recorded/combo2-held: frame 400, MEM1 a25d162d2eb2, MEM2 de645d429eb1, Tick 259, Held 1b008",
+      "whatEs": "Observación completa recorded/combo2-held: cuadro 400, MEM1 a25d162d2eb2, MEM2 de645d429eb1, Tick 259, Held 1b008"
     },
     {
-      "t": 12.833,
-      "tEnd": 13.891,
-      "waitedS": 1.058,
-      "frame": null,
-      "frameAfter": 1,
-      "type": "note",
-      "what": "Comando launch: abre um processo novo do Dolphin (pid 201), congelado no início do disco",
-      "whatEn": "launch command: opens a new Dolphin process (pid 201), frozen at the start of the disc",
-      "whatEs": "Comando launch: abre un proceso nuevo de Dolphin (pid 201), congelado al inicio del disco"
-    },
-    {
-      "t": 13.891,
-      "tEnd": 13.904,
-      "waitedS": 0.013,
-      "frame": 1,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido logo depois: congelado no quadro 1 — o mesmo quadro inicial da primeira execução (1)",
-      "whatEn": "State read right after: frozen at frame 1 — the same starting frame as the first run (1)",
-      "whatEs": "Estado leído justo después: congelado en el cuadro 1 — el mismo cuadro inicial de la primera ejecución (1)"
-    },
-    {
-      "t": 13.904,
-      "tEnd": 13.908,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 13.907,
-      "type": "note",
-      "what": "A janela do processo novo aparece na tela (vista pelo gravador, não é um comando)",
-      "whatEn": "The new process's window appears on the display (seen by the recorder, not a command)",
-      "whatEs": "La ventana del proceso nuevo aparece en la pantalla (vista por el grabador, no es un comando)"
-    },
-    {
-      "t": 13.907,
-      "type": "check",
-      "ok": true,
-      "what": "A janela nova tem o mesmo lugar e tamanho da anterior",
-      "whatEn": "The new window has the same place and size as the previous one",
-      "whatEs": "La ventana nueva tiene el mismo lugar y tamaño que la anterior"
-    },
-    {
-      "t": 13.908,
-      "tEnd": 14.714,
-      "waitedS": 0.806,
-      "frame": 1,
-      "frameAfter": 51,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 14.714,
-      "tEnd": 14.877,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 14.714,
-      "tEnd": 14.727,
-      "waitedS": 0.013,
-      "frame": 51,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 51 (esperado 51; na primeira execução: 51)",
-      "whatEn": "State read after the step: frozen at frame 51 (expected 51; in the first run: 51)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 51 (esperado 51; en la primera ejecución: 51)"
-    },
-    {
-      "t": 14.714,
-      "tEnd": 14.877,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 1 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 1 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 1 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 14.877,
-      "tEnd": 15.742,
-      "waitedS": 0.865,
-      "frame": 51,
-      "frameAfter": 101,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 15.742,
-      "tEnd": 15.905,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 15.742,
-      "tEnd": 15.905,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 2 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 2 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 2 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 15.743,
-      "tEnd": 15.755,
-      "waitedS": 0.012,
-      "frame": 101,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 101 (esperado 101; na primeira execução: 101)",
-      "whatEn": "State read after the step: frozen at frame 101 (expected 101; in the first run: 101)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 101 (esperado 101; en la primera ejecución: 101)"
-    },
-    {
-      "t": 15.905,
-      "tEnd": 16.77,
-      "waitedS": 0.865,
-      "frame": 101,
-      "frameAfter": 151,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 16.77,
-      "tEnd": 16.933,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 16.77,
-      "tEnd": 16.783,
-      "waitedS": 0.013,
-      "frame": 151,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 151 (esperado 151; na primeira execução: 151)",
-      "whatEn": "State read after the step: frozen at frame 151 (expected 151; in the first run: 151)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 151 (esperado 151; en la primera ejecución: 151)"
-    },
-    {
-      "t": 16.77,
-      "tEnd": 16.933,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 3 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 3 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 3 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 16.933,
-      "tEnd": 17.863,
-      "waitedS": 0.93,
-      "frame": 151,
-      "frameAfter": 201,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 17.863,
-      "tEnd": 18.026,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 17.863,
-      "tEnd": 17.875,
-      "waitedS": 0.012,
-      "frame": 201,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 201 (esperado 201; na primeira execução: 201)",
-      "whatEn": "State read after the step: frozen at frame 201 (expected 201; in the first run: 201)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 201 (esperado 201; en la primera ejecución: 201)"
-    },
-    {
-      "t": 17.863,
-      "tEnd": 18.026,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 4 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 4 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 4 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 18.026,
-      "tEnd": 19.096,
-      "waitedS": 1.07,
-      "frame": 201,
-      "frameAfter": 251,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 19.096,
-      "tEnd": 19.259,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 19.096,
-      "tEnd": 19.109,
-      "waitedS": 0.013,
-      "frame": 251,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 251 (esperado 251; na primeira execução: 251)",
-      "whatEn": "State read after the step: frozen at frame 251 (expected 251; in the first run: 251)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 251 (esperado 251; en la primera ejecución: 251)"
-    },
-    {
-      "t": 19.096,
-      "tEnd": 19.259,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 5 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 5 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 5 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 19.259,
-      "tEnd": 20.285,
-      "waitedS": 1.026,
-      "frame": 251,
-      "frameAfter": 301,
-      "type": "step",
-      "frames": 50,
-      "buttons": []
-    },
-    {
-      "t": 20.285,
-      "tEnd": 20.448,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 20.285,
-      "tEnd": 20.298,
-      "waitedS": 0.013,
-      "frame": 301,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 301 (esperado 301; na primeira execução: 301)",
-      "whatEn": "State read after the step: frozen at frame 301 (expected 301; in the first run: 301)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 301 (esperado 301; en la primera ejecución: 301)"
-    },
-    {
-      "t": 20.285,
-      "tEnd": 20.448,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 6 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 6 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 6 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 20.448,
-      "tEnd": 20.973,
-      "waitedS": 0.525,
-      "frame": 301,
-      "frameAfter": 304,
-      "type": "input",
-      "action": "press",
-      "buttons": [
-        "down"
-      ],
-      "frames": 3
-    },
-    {
-      "t": 20.448,
-      "tEnd": 20.973,
-      "waitedS": 0.525,
-      "frame": 304,
-      "frameAfter": 324,
-      "type": "input",
-      "action": "release",
-      "buttons": [
-        "down"
-      ]
-    },
-    {
-      "t": 20.973,
-      "tEnd": 21.135,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 20.973,
-      "tEnd": 20.985,
-      "waitedS": 0.012,
-      "frame": 324,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do toque: congelado no quadro 324 (esperado 324; na primeira execução: 324)",
-      "whatEn": "State read after the press: frozen at frame 324 (expected 324; in the first run: 324)",
-      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 324 (esperado 324; en la primera ejecución: 324)"
-    },
-    {
-      "t": 20.973,
-      "tEnd": 21.135,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 7 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 7 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 7 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 21.135,
-      "tEnd": 21.662,
-      "waitedS": 0.527,
-      "frame": 324,
-      "frameAfter": 327,
-      "type": "input",
-      "action": "press",
-      "buttons": [
-        "down"
-      ],
-      "frames": 3
-    },
-    {
-      "t": 21.135,
-      "tEnd": 21.662,
-      "waitedS": 0.527,
-      "frame": 327,
-      "frameAfter": 347,
-      "type": "input",
-      "action": "release",
-      "buttons": [
-        "down"
-      ]
-    },
-    {
-      "t": 21.662,
-      "tEnd": 21.825,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 21.662,
-      "tEnd": 21.825,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 8 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 8 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 8 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 21.663,
-      "tEnd": 21.675,
-      "waitedS": 0.012,
-      "frame": 347,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do toque: congelado no quadro 347 (esperado 347; na primeira execução: 347)",
-      "whatEn": "State read after the press: frozen at frame 347 (expected 347; in the first run: 347)",
-      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 347 (esperado 347; en la primera ejecución: 347)"
-    },
-    {
-      "t": 21.825,
-      "tEnd": 22.363,
-      "waitedS": 0.538,
-      "frame": 347,
-      "frameAfter": 350,
-      "type": "input",
-      "action": "press",
-      "buttons": [
-        "down"
-      ],
-      "frames": 3
-    },
-    {
-      "t": 21.825,
-      "tEnd": 22.363,
-      "waitedS": 0.538,
-      "frame": 350,
-      "frameAfter": 370,
-      "type": "input",
-      "action": "release",
-      "buttons": [
-        "down"
-      ]
-    },
-    {
-      "t": 22.363,
-      "tEnd": 22.525,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 22.363,
-      "tEnd": 22.375,
-      "waitedS": 0.012,
-      "frame": 370,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do toque: congelado no quadro 370 (esperado 370; na primeira execução: 370)",
-      "whatEn": "State read after the press: frozen at frame 370 (expected 370; in the first run: 370)",
-      "whatEs": "Estado leído después de la pulsación: congelado en el cuadro 370 (esperado 370; en la primera ejecución: 370)"
-    },
-    {
-      "t": 22.363,
-      "tEnd": 22.525,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 9 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 9 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 9 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 22.525,
-      "tEnd": 23.174,
-      "waitedS": 0.649,
-      "frame": 370,
-      "frameAfter": 400,
-      "type": "step",
-      "frames": 30,
-      "buttons": []
-    },
-    {
-      "t": 23.174,
-      "tEnd": 24.337,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 23.174,
-      "tEnd": 23.187,
-      "waitedS": 0.013,
+      "t": 20.312165838,
+      "tEnd": 20.316017838,
+      "waitedS": 0.003852,
       "frame": 400,
-      "type": "check",
-      "ok": true,
-      "what": "Estado lido depois do passo: congelado no quadro 400 (esperado 400; na primeira execução: 400)",
-      "whatEn": "State read after the step: frozen at frame 400 (expected 400; in the first run: 400)",
-      "whatEs": "Estado leído después del paso: congelado en el cuadro 400 (esperado 400; en la primera ejecución: 400)"
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "two",
+        "minus",
+        "home",
+        "left",
+        "right"
+      ]
     },
     {
-      "t": 23.174,
-      "tEnd": 24.337,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem parada depois deste item 10 é igual à imagem parada depois do mesmo item na primeira execução",
-      "whatEn": "Video: the still picture after this item 10 is the same as the still picture after the same item in the first run",
-      "whatEs": "Vídeo: la imagen fija después de este paso 10 es igual a la imagen fija después del mismo paso en la primera ejecución"
-    },
-    {
-      "t": 23.174,
-      "tEnd": 24.337,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: as 10 imagens paradas depois de cada item são as mesmas, na mesma ordem, nas duas execuções (10 imagens diferentes entre si)",
-      "whatEn": "Video: the 10 still pictures after each item are the same, in the same order, in both runs (10 different pictures among them)",
-      "whatEs": "Vídeo: las 10 imágenes fijas después de cada paso son las mismas, en el mismo orden, en las dos ejecuciones (10 imágenes distintas entre sí)"
-    },
-    {
-      "t": 23.174,
-      "tEnd": 24.337,
-      "type": "check",
-      "ok": true,
-      "what": "Vídeo: a imagem final é a mesma nas duas execuções",
-      "whatEn": "Video: the final picture is the same in both runs",
-      "whatEs": "Vídeo: la imagen final es la misma en las dos ejecuciones"
-    },
-    {
-      "t": 23.187,
-      "type": "check",
-      "ok": true,
-      "what": "O contador de quadros lido depois de cada item é o mesmo nas duas execuções",
-      "whatEn": "The frame counter read after each item is the same in both runs",
-      "whatEs": "El contador de cuadros leído después de cada paso es el mismo en las dos ejecuciones"
-    },
-    {
-      "t": 24.337,
-      "tEnd": 24.414,
-      "waitedS": 0.077,
+      "t": 20.316485838,
+      "tEnd": 20.327674838,
+      "waitedS": 0.011189,
+      "frame": 400,
       "type": "note",
-      "what": "Comando stop: o emulador é fechado (o processo Dolphin termina)",
-      "whatEn": "stop command: the emulator is closed (the Dolphin process ends)",
-      "whatEs": "Comando stop: se cierra el emulador (el proceso de Dolphin termina)"
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 20.328280838,
+      "tEnd": 20.439283838,
+      "waitedS": 0.111003,
+      "frame": 400,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 20.439700838,
+      "tEnd": 20.451395838,
+      "waitedS": 0.011695,
+      "frame": 400,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.893690838,
+      "frame": 401,
+      "type": "note",
+      "what": "Observação completa recorded/combo2-release+1: quadro 401, MEM1 1276e0712511, MEM2 abcf15066707, Tick 260, Held 1b008",
+      "whatEn": "Full observation recorded/combo2-release+1: frame 401, MEM1 1276e0712511, MEM2 abcf15066707, Tick 260, Held 1b008",
+      "whatEs": "Observación completa recorded/combo2-release+1: cuadro 401, MEM1 1276e0712511, MEM2 abcf15066707, Tick 260, Held 1b008"
+    },
+    {
+      "t": 29.908157838,
+      "tEnd": 29.910983838,
+      "waitedS": 0.002826,
+      "frame": 401,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.911735838,
+      "tEnd": 30.009601838,
+      "waitedS": 0.097866,
+      "frame": 401,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 30.010033838,
+      "tEnd": 30.020021838,
+      "waitedS": 0.009988,
+      "frame": 401,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 39.375434838,
+      "frame": 402,
+      "type": "note",
+      "what": "Observação completa recorded/combo2-release+2: quadro 402, MEM1 dcac21ed0183, MEM2 eafedbda25bb, Tick 261, Held 0",
+      "whatEn": "Full observation recorded/combo2-release+2: frame 402, MEM1 dcac21ed0183, MEM2 eafedbda25bb, Tick 261, Held 0",
+      "whatEs": "Observación completa recorded/combo2-release+2: cuadro 402, MEM1 dcac21ed0183, MEM2 eafedbda25bb, Tick 261, Held 0"
+    },
+    {
+      "t": 39.394450838,
+      "tEnd": 39.397416838,
+      "waitedS": 0.002966,
+      "frame": 402,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 39.397869838,
+      "tEnd": 39.779977838,
+      "waitedS": 0.382108,
+      "frame": 402,
+      "type": "step",
+      "frames": 6,
+      "buttons": []
+    },
+    {
+      "t": 39.780363838,
+      "tEnd": 39.790320838,
+      "waitedS": 0.009957,
+      "frame": 402,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 49.062462838,
+      "frame": 408,
+      "type": "note",
+      "what": "Observação completa recorded/combo2-released: quadro 408, MEM1 b4717e13774a, MEM2 abcf15066707, Tick 267, Held 0",
+      "whatEn": "Full observation recorded/combo2-released: frame 408, MEM1 b4717e13774a, MEM2 abcf15066707, Tick 267, Held 0",
+      "whatEs": "Observación completa recorded/combo2-released: cuadro 408, MEM1 b4717e13774a, MEM2 abcf15066707, Tick 267, Held 0"
+    },
+    {
+      "t": 49.082127838,
+      "tEnd": 49.084786838,
+      "waitedS": 0.002659,
+      "frame": 408,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 49.085338838,
+      "tEnd": 52.704874838,
+      "waitedS": 3.619536,
+      "frame": 408,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 52.705211838,
+      "tEnd": 52.719609838,
+      "waitedS": 0.014398,
+      "frame": 408,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 61.934572838,
+      "frame": 468,
+      "type": "note",
+      "what": "Observação completa recorded/end: quadro 468, MEM1 305d85efc837, MEM2 eafedbda25bb, Tick 327, Held 0",
+      "whatEn": "Full observation recorded/end: frame 468, MEM1 305d85efc837, MEM2 eafedbda25bb, Tick 327, Held 0",
+      "whatEs": "Observación completa recorded/end: cuadro 468, MEM1 305d85efc837, MEM2 eafedbda25bb, Tick 327, Held 0"
+    },
+    {
+      "t": 61.950709838,
+      "tEnd": 61.953337838,
+      "waitedS": 0.002628,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 61.953849838,
+      "tEnd": 61.955734838,
+      "waitedS": 0.001885,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 61.956029838,
+      "tEnd": 61.974359838,
+      "waitedS": 0.01833,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP set_breakpoint",
+      "whatEn": "MCP set_breakpoint",
+      "whatEs": "MCP set_breakpoint"
+    },
+    {
+      "t": 61.974939838,
+      "tEnd": 61.977429838,
+      "waitedS": 0.00249,
+      "frame": 468,
+      "type": "resume"
+    },
+    {
+      "t": 61.995962838,
+      "frame": 468,
+      "type": "note",
+      "what": "Espera pelo breakpoint em HarnessState::Advance",
+      "whatEn": "Waiting for the HarnessState::Advance breakpoint",
+      "whatEs": "Espera del breakpoint en HarnessState::Advance"
+    },
+    {
+      "t": 61.996200838,
+      "tEnd": 62.011223838,
+      "waitedS": 0.015023,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP clear_breakpoint",
+      "whatEn": "MCP clear_breakpoint",
+      "whatEs": "MCP clear_breakpoint"
+    },
+    {
+      "t": 62.011606838,
+      "tEnd": 62.012923838,
+      "waitedS": 0.001317,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 71.452563838,
+      "frame": 468,
+      "type": "note",
+      "what": "Observação completa recorded/end-breakpoint: quadro 468, MEM1 88956b87c8b2, MEM2 eafedbda25bb, Tick 327, Held 0",
+      "whatEn": "Full observation recorded/end-breakpoint: frame 468, MEM1 88956b87c8b2, MEM2 eafedbda25bb, Tick 327, Held 0",
+      "whatEs": "Observación completa recorded/end-breakpoint: cuadro 468, MEM1 88956b87c8b2, MEM2 eafedbda25bb, Tick 327, Held 0"
+    },
+    {
+      "t": 71.469432838,
+      "frame": 468,
+      "type": "note",
+      "what": "Registro de entradas escrito",
+      "whatEn": "Input record written",
+      "whatEs": "Registro de entradas escrito"
+    },
+    {
+      "t": 71.471180838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "as entradas da passada gravada foram salvas num registro com hash",
+      "whatEn": "the recorded pass inputs were written to a hashed record",
+      "whatEs": "las entradas de la pasada grabada se guardaron en un registro con hash"
+    },
+    {
+      "t": 71.471581838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "cada entrada gravada foi aceita pelo emucap no quadro registrado",
+      "whatEn": "every recorded input was acknowledged by emucap at the recorded frame",
+      "whatEs": "cada entrada grabada fue aceptada por emucap en el cuadro registrado"
+    },
+    {
+      "t": 71.471777838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: lançamento parado antes da primeira instrução, quadro 1",
+      "whatEn": "recorded pass: launch halted before the first instruction, frame 1",
+      "whatEs": "pasada grabada: lanzamiento detenido antes de la primera instrucción, cuadro 1"
+    },
+    {
+      "t": 71.471918838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: no lançamento (quadro 1) o código e os dados do DOL na memória são os do DOL construído, o PC está na entrada do DOL (boot emulado do Wii, sem System Menu) e o jogo ainda não criou sua cena",
+      "whatEn": "recorded pass: at launch (frame 1) the DOL code and data in memory equal the built DOL, the PC is at the DOL entry (emulated Wii boot, no System Menu) and the game has not created its scene yet",
+      "whatEs": "pasada grabada: al lanzar (cuadro 1) el código y los datos del DOL en memoria son los del DOL construido, el PC está en la entrada del DOL (arranque emulado de Wii, sin System Menu) y el juego aún no creó su escena"
+    },
+    {
+      "t": 71.472033838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: no quadro 150 o código do jogo está na memória, existe um único componente vivo da cena de replay e o contador do jogo é maior que zero",
+      "whatEn": "recorded pass: at frame 150 the game code is in memory, exactly one live replay-scene component exists and the game counter is above zero",
+      "whatEs": "pasada grabada: en el cuadro 150 el código del juego está en memoria, existe un único componente vivo de la escena de replay y el contador del juego es mayor que cero"
+    },
+    {
+      "t": 71.472185838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: no quadro 200 a cena de replay roda sem nenhuma entrada vista",
+      "whatEn": "recorded pass: at frame 200 the replay scene runs with no input seen yet",
+      "whatEs": "pasada grabada: en el cuadro 200 la escena de replay corre sin ninguna entrada vista"
+    },
+    {
+      "t": 71.472291838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: a seção de código (text) do DOL lida da memória é igual à do DOL construído",
+      "whatEn": "recorded pass: the DOL text (code) section read back from memory equals the built DOL text",
+      "whatEs": "pasada grabada: la sección de código (text) del DOL leída de la memoria es igual a la del DOL construido"
+    },
+    {
+      "t": 71.472401838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: a CPU parou na entrada de uma função do jogo",
+      "whatEn": "recorded pass: the CPU stopped at the entry of a game function",
+      "whatEs": "pasada grabada: la CPU se detuvo en la entrada de una función del juego"
+    },
+    {
+      "t": 71.472492838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: o contador do próprio jogo avançou",
+      "whatEn": "recorded pass: the game's own counter advanced",
+      "whatEs": "pasada grabada: el contador del propio juego avanzó"
+    },
+    {
+      "t": 71.472921838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: cada avanço de quadros foi exato e cada ponto de controle caiu no quadro previsto",
+      "whatEn": "recorded pass: every frame step was exact and every checkpoint fell on its frame",
+      "whatEs": "pasada grabada: cada avance de cuadros fue exacto y cada punto de control cayó en su cuadro"
+    },
+    {
+      "t": 71.473109838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: do quadro 200 em diante, em todo ponto de controle, o contador do jogo andou um por quadro avançado",
+      "whatEn": "recorded pass: from frame 200 on, at every checkpoint, the game counter moved one per stepped frame",
+      "whatEs": "pasada grabada: desde el cuadro 200, en todo punto de control, el contador del juego avanzó uno por cuadro"
+    },
+    {
+      "t": 71.473904838,
+      "frame": 468,
+      "type": "check",
+      "ok": true,
+      "what": "passada gravada: todas as observações cobrem os 38 registradores, os 24 MiB da MEM1 e os 64 MiB da MEM2",
+      "whatEn": "recorded pass: every observation covers the 38 registers, all 24 MiB of MEM1 and all 64 MiB of MEM2",
+      "whatEs": "pasada grabada: todas las observaciones cubren los 38 registros, los 24 MiB de MEM1 y los 64 MiB de MEM2"
+    },
+    {
+      "t": 71.474046838,
+      "tEnd": 71.574179838,
+      "waitedS": 0.100133,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP stop",
+      "whatEn": "MCP stop",
+      "whatEs": "MCP stop"
+    },
+    {
+      "t": 71.574638838,
+      "frame": 468,
+      "type": "note",
+      "what": "Processo do emulador depois do stop",
+      "whatEn": "Emulator process check after stop",
+      "whatEs": "Proceso del emulador tras el stop"
+    },
+    {
+      "t": 71.574792838,
+      "tEnd": 71.576291838,
+      "waitedS": 0.001499,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP launch_plan",
+      "whatEn": "MCP launch_plan",
+      "whatEs": "MCP launch_plan"
+    },
+    {
+      "t": 71.576973838,
+      "tEnd": 72.826801838,
+      "waitedS": 1.249828,
+      "frame": 468,
+      "type": "restart"
+    },
+    {
+      "t": 72.827206838,
+      "tEnd": 72.849201838,
+      "waitedS": 0.021995,
+      "frame": 468,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 73.050365838,
+      "tEnd": 73.051074838,
+      "waitedS": 0.000709,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP debug describe",
+      "whatEn": "MCP debug describe",
+      "whatEs": "MCP debug describe"
+    },
+    {
+      "t": 73.051716838,
+      "tEnd": 73.054254838,
+      "waitedS": 0.002538,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 73.054735838,
+      "tEnd": 73.056056838,
+      "waitedS": 0.001321,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 73.058179838,
+      "tEnd": 73.060678838,
+      "waitedS": 0.002499,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP get_state",
+      "whatEn": "MCP get_state",
+      "whatEs": "MCP get_state"
+    },
+    {
+      "t": 73.061002838,
+      "tEnd": 73.063955838,
+      "waitedS": 0.002953,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 73.064336838,
+      "frame": 1,
+      "type": "note",
+      "what": "Janela nativa posicionada antes das verificações",
+      "whatEn": "Positioned the admitted native window before qualification",
+      "whatEs": "Ventana nativa posicionada antes de las verificaciones"
+    },
+    {
+      "t": 73.064407838,
+      "frame": 1,
+      "type": "check",
+      "ok": true,
+      "what": "o emulador da passada gravada foi encerrado (processo terminou)",
+      "whatEn": "the recorded pass emulator was stopped (process exited)",
+      "whatEs": "el emulador de la pasada grabada se cerró (el proceso terminó)",
+      "requirement": "restart"
+    },
+    {
+      "t": 73.064542838,
+      "frame": 1,
+      "type": "check",
+      "ok": true,
+      "what": "reinício: novo processo, mesmo disco, parado antes da primeira instrução",
+      "whatEn": "restart: new process, same disc, halted before the first instruction",
+      "whatEs": "reinicio: nuevo proceso, mismo disco, detenido antes de la primera instrucción",
+      "requirement": "restart"
+    },
+    {
+      "t": 82.297168838,
+      "frame": 1,
+      "type": "note",
+      "what": "Observação completa replayed/refusal-base: quadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEn": "Full observation replayed/refusal-base: frame 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEs": "Observación completa replayed/refusal-base: cuadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None"
+    },
+    {
+      "t": 82.312194838,
+      "frame": 1,
+      "type": "note",
+      "what": "O reprodutor desta prova recusou o registro reject-empty.json",
+      "whatEn": "This proof's replayer refused record reject-empty.json",
+      "whatEs": "El reproductor de esta prueba rechazó el registro reject-empty.json"
+    },
+    {
+      "t": 91.478056838,
+      "frame": 1,
+      "type": "note",
+      "what": "Observação completa replayed/refusal-empty: quadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEn": "Full observation replayed/refusal-empty: frame 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEs": "Observación completa replayed/refusal-empty: cuadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None"
+    },
+    {
+      "t": 91.493886838,
+      "frame": 1,
+      "type": "check",
+      "ok": true,
+      "what": "autoteste: o reprodutor desta prova (não o emucap) recusou um registro vazio do seu próprio formato antes de enviar qualquer comando",
+      "whatEn": "self-check: this proof's replayer (not emucap) refused an empty record in its own format before sending any command",
+      "whatEs": "autocomprobación: el reproductor de esta prueba (no emucap) rechazó un registro vacío de su propio formato antes de enviar ningún comando"
+    },
+    {
+      "t": 91.494289838,
+      "frame": 1,
+      "type": "note",
+      "what": "O reprodutor desta prova recusou o registro reject-garbage.json",
+      "whatEn": "This proof's replayer refused record reject-garbage.json",
+      "whatEs": "El reproductor de esta prueba rechazó el registro reject-garbage.json"
+    },
+    {
+      "t": 100.766454838,
+      "frame": 1,
+      "type": "note",
+      "what": "Observação completa replayed/refusal-garbage: quadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEn": "Full observation replayed/refusal-garbage: frame 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEs": "Observación completa replayed/refusal-garbage: cuadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None"
+    },
+    {
+      "t": 100.784158838,
+      "frame": 1,
+      "type": "check",
+      "ok": true,
+      "what": "autoteste: o reprodutor desta prova (não o emucap) recusou um registro ilegível do seu próprio formato antes de enviar qualquer comando",
+      "whatEn": "self-check: this proof's replayer (not emucap) refused an unreadable record in its own format before sending any command",
+      "whatEs": "autocomprobación: el reproductor de esta prueba (no emucap) rechazó un registro ilegible de su propio formato antes de enviar ningún comando"
+    },
+    {
+      "t": 100.784557838,
+      "frame": 1,
+      "type": "note",
+      "what": "O reprodutor desta prova recusou o registro reject-truncated.json",
+      "whatEn": "This proof's replayer refused record reject-truncated.json",
+      "whatEs": "El reproductor de esta prueba rechazó el registro reject-truncated.json"
+    },
+    {
+      "t": 110.159126838,
+      "frame": 1,
+      "type": "note",
+      "what": "Observação completa replayed/refusal-truncated: quadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEn": "Full observation replayed/refusal-truncated: frame 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEs": "Observación completa replayed/refusal-truncated: cuadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None"
+    },
+    {
+      "t": 110.176952838,
+      "frame": 1,
+      "type": "check",
+      "ok": true,
+      "what": "autoteste: o reprodutor desta prova (não o emucap) recusou um registro truncado do seu próprio formato antes de enviar qualquer comando",
+      "whatEn": "self-check: this proof's replayer (not emucap) refused a truncated record in its own format before sending any command",
+      "whatEs": "autocomprobación: el reproductor de esta prueba (no emucap) rechazó un registro truncado de su propio formato antes de enviar ningún comando"
+    },
+    {
+      "t": 110.177998838,
+      "frame": 1,
+      "type": "note",
+      "what": "O reprodutor desta prova recusou o registro reject-tampered.json",
+      "whatEn": "This proof's replayer refused record reject-tampered.json",
+      "whatEs": "El reproductor de esta prueba rechazó el registro reject-tampered.json"
+    },
+    {
+      "t": 119.687223838,
+      "frame": 1,
+      "type": "note",
+      "what": "Observação completa replayed/refusal-tampered: quadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEn": "Full observation replayed/refusal-tampered: frame 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEs": "Observación completa replayed/refusal-tampered: cuadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None"
+    },
+    {
+      "t": 119.703052838,
+      "frame": 1,
+      "type": "check",
+      "ok": true,
+      "what": "autoteste: o reprodutor desta prova (não o emucap) recusou um registro adulterado do seu próprio formato antes de enviar qualquer comando",
+      "whatEn": "self-check: this proof's replayer (not emucap) refused a tampered record in its own format before sending any command",
+      "whatEs": "autocomprobación: el reproductor de esta prueba (no emucap) rechazó un registro alterado de su propio formato antes de enviar ningún comando"
+    },
+    {
+      "t": 119.703542838,
+      "frame": 1,
+      "type": "note",
+      "what": "O reprodutor desta prova recusou o registro reject-other_content.json",
+      "whatEn": "This proof's replayer refused record reject-other_content.json",
+      "whatEs": "El reproductor de esta prueba rechazó el registro reject-other_content.json"
+    },
+    {
+      "t": 129.232100838,
+      "frame": 1,
+      "type": "note",
+      "what": "Observação completa replayed/refusal-other_content: quadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEn": "Full observation replayed/refusal-other_content: frame 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEs": "Observación completa replayed/refusal-other_content: cuadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None"
+    },
+    {
+      "t": 129.247871838,
+      "frame": 1,
+      "type": "check",
+      "ok": true,
+      "what": "autoteste: o reprodutor desta prova (não o emucap) recusou um registro de outro conteúdo do seu próprio formato antes de enviar qualquer comando",
+      "whatEn": "self-check: this proof's replayer (not emucap) refused a record for other content in its own format before sending any command",
+      "whatEs": "autocomprobación: el reproductor de esta prueba (no emucap) rechazó un registro de otro contenido de su propio formato antes de enviar ningún comando"
+    },
+    {
+      "t": 129.248552838,
+      "frame": 1,
+      "type": "note",
+      "what": "O reprodutor aceitou o registro recorded.json",
+      "whatEn": "Replayer accepted record recorded.json",
+      "whatEs": "El reproductor aceptó el registro recorded.json"
+    },
+    {
+      "t": 129.248716838,
+      "tEnd": 129.251288838,
+      "waitedS": 0.002572,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 138.808406838,
+      "frame": 1,
+      "type": "note",
+      "what": "Observação completa replayed/launch: quadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEn": "Full observation replayed/launch: frame 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None",
+      "whatEs": "Observación completa replayed/launch: cuadro 1, MEM1 bce500f6999c, MEM2 3b6a07d0d404, Tick None, Held None"
+    },
+    {
+      "t": 138.825045838,
+      "tEnd": 138.827448838,
+      "waitedS": 0.002403,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 138.827963838,
+      "tEnd": 142.711527838,
+      "waitedS": 3.883564,
+      "frame": 1,
+      "type": "step",
+      "frames": 149,
+      "buttons": []
+    },
+    {
+      "t": 142.711965838,
+      "tEnd": 142.722215838,
+      "waitedS": 0.01025,
+      "frame": 1,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 152.232667838,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa replayed/boot: quadro 150, MEM1 46c0a2250113, MEM2 eafedbda25bb, Tick 9, Held 0",
+      "whatEn": "Full observation replayed/boot: frame 150, MEM1 46c0a2250113, MEM2 eafedbda25bb, Tick 9, Held 0",
+      "whatEs": "Observación completa replayed/boot: cuadro 150, MEM1 46c0a2250113, MEM2 eafedbda25bb, Tick 9, Held 0"
+    },
+    {
+      "t": 152.246913838,
+      "tEnd": 152.249239838,
+      "waitedS": 0.002326,
+      "frame": 150,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 152.249646838,
+      "tEnd": 155.357992838,
+      "waitedS": 3.108346,
+      "frame": 150,
+      "type": "step",
+      "frames": 50,
+      "buttons": []
+    },
+    {
+      "t": 155.358408838,
+      "tEnd": 155.367669838,
+      "waitedS": 0.009261,
+      "frame": 150,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 164.694139838,
+      "frame": 200,
+      "type": "note",
+      "what": "Observação completa replayed/scene: quadro 200, MEM1 97fd8689b288, MEM2 eafedbda25bb, Tick 59, Held 0",
+      "whatEn": "Full observation replayed/scene: frame 200, MEM1 97fd8689b288, MEM2 eafedbda25bb, Tick 59, Held 0",
+      "whatEs": "Observación completa replayed/scene: cuadro 200, MEM1 97fd8689b288, MEM2 eafedbda25bb, Tick 59, Held 0"
+    },
+    {
+      "t": 164.710989838,
+      "tEnd": 164.715227838,
+      "waitedS": 0.004238,
+      "frame": 200,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 164.715654838,
+      "tEnd": 164.727227838,
+      "waitedS": 0.011573,
+      "frame": 200,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 164.727731838,
+      "tEnd": 164.813006838,
+      "waitedS": 0.085275,
+      "frame": 200,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 164.813318838,
+      "tEnd": 164.825287838,
+      "waitedS": 0.011969,
+      "frame": 200,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 174.100666838,
+      "frame": 201,
+      "type": "note",
+      "what": "Observação completa replayed/a-press+1: quadro 201, MEM1 cd8eda37ffaf, MEM2 d2d35e36044f, Tick 60, Held 0",
+      "whatEn": "Full observation replayed/a-press+1: frame 201, MEM1 cd8eda37ffaf, MEM2 d2d35e36044f, Tick 60, Held 0",
+      "whatEs": "Observación completa replayed/a-press+1: cuadro 201, MEM1 cd8eda37ffaf, MEM2 d2d35e36044f, Tick 60, Held 0"
+    },
+    {
+      "t": 174.115562838,
+      "tEnd": 174.118217838,
+      "waitedS": 0.002655,
+      "frame": 201,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 174.118647838,
+      "tEnd": 174.212289838,
+      "waitedS": 0.093642,
+      "frame": 201,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 174.212599838,
+      "tEnd": 174.222931838,
+      "waitedS": 0.010332,
+      "frame": 201,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 183.395051838,
+      "frame": 202,
+      "type": "note",
+      "what": "Observação completa replayed/a-press+2: quadro 202, MEM1 ba9e27a94a6b, MEM2 9b2f29d7e6d1, Tick 61, Held 1",
+      "whatEn": "Full observation replayed/a-press+2: frame 202, MEM1 ba9e27a94a6b, MEM2 9b2f29d7e6d1, Tick 61, Held 1",
+      "whatEs": "Observación completa replayed/a-press+2: cuadro 202, MEM1 ba9e27a94a6b, MEM2 9b2f29d7e6d1, Tick 61, Held 1"
+    },
+    {
+      "t": 183.408987838,
+      "tEnd": 183.411401838,
+      "waitedS": 0.002414,
+      "frame": 202,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 183.411815838,
+      "tEnd": 183.809059838,
+      "waitedS": 0.397244,
+      "frame": 202,
+      "type": "step",
+      "frames": 6,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 183.809569838,
+      "tEnd": 183.819612838,
+      "waitedS": 0.010043,
+      "frame": 202,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 193.234034838,
+      "frame": 208,
+      "type": "note",
+      "what": "Observação completa replayed/a-held: quadro 208, MEM1 f4ac315b2a7c, MEM2 d2d35e36044f, Tick 67, Held 1",
+      "whatEn": "Full observation replayed/a-held: frame 208, MEM1 f4ac315b2a7c, MEM2 d2d35e36044f, Tick 67, Held 1",
+      "whatEs": "Observación completa replayed/a-held: cuadro 208, MEM1 f4ac315b2a7c, MEM2 d2d35e36044f, Tick 67, Held 1"
+    },
+    {
+      "t": 193.249692838,
+      "tEnd": 193.253692838,
+      "waitedS": 0.004,
+      "frame": 208,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 193.253996838,
+      "tEnd": 193.263744838,
+      "waitedS": 0.009748,
+      "frame": 208,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 193.264225838,
+      "tEnd": 193.362688838,
+      "waitedS": 0.098463,
+      "frame": 208,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 193.363071838,
+      "tEnd": 193.377669838,
+      "waitedS": 0.014598,
+      "frame": 208,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 202.938980838,
+      "frame": 209,
+      "type": "note",
+      "what": "Observação completa replayed/a-release+1: quadro 209, MEM1 9879e0565e1b, MEM2 eafedbda25bb, Tick 68, Held 1",
+      "whatEn": "Full observation replayed/a-release+1: frame 209, MEM1 9879e0565e1b, MEM2 eafedbda25bb, Tick 68, Held 1",
+      "whatEs": "Observación completa replayed/a-release+1: cuadro 209, MEM1 9879e0565e1b, MEM2 eafedbda25bb, Tick 68, Held 1"
+    },
+    {
+      "t": 202.954722838,
+      "tEnd": 202.957885838,
+      "waitedS": 0.003163,
+      "frame": 209,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 202.958454838,
+      "tEnd": 203.057319838,
+      "waitedS": 0.098865,
+      "frame": 209,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 203.057643838,
+      "tEnd": 203.069336838,
+      "waitedS": 0.011693,
+      "frame": 209,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 212.531714838,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa replayed/a-release+2: quadro 210, MEM1 0cffe20c3274, MEM2 abcf15066707, Tick 69, Held 0",
+      "whatEn": "Full observation replayed/a-release+2: frame 210, MEM1 0cffe20c3274, MEM2 abcf15066707, Tick 69, Held 0",
+      "whatEs": "Observación completa replayed/a-release+2: cuadro 210, MEM1 0cffe20c3274, MEM2 abcf15066707, Tick 69, Held 0"
+    },
+    {
+      "t": 212.548107838,
+      "tEnd": 212.550955838,
+      "waitedS": 0.002848,
+      "frame": 210,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 212.551474838,
+      "tEnd": 212.966348838,
+      "waitedS": 0.414874,
+      "frame": 210,
+      "type": "step",
+      "frames": 6,
+      "buttons": []
+    },
+    {
+      "t": 212.966760838,
+      "tEnd": 212.977411838,
+      "waitedS": 0.010651,
+      "frame": 210,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 222.421234838,
+      "frame": 216,
+      "type": "note",
+      "what": "Observação completa replayed/a-released: quadro 216, MEM1 4a8657c177fa, MEM2 eafedbda25bb, Tick 75, Held 0",
+      "whatEn": "Full observation replayed/a-released: frame 216, MEM1 4a8657c177fa, MEM2 eafedbda25bb, Tick 75, Held 0",
+      "whatEs": "Observación completa replayed/a-released: cuadro 216, MEM1 4a8657c177fa, MEM2 eafedbda25bb, Tick 75, Held 0"
+    },
+    {
+      "t": 222.435272838,
+      "tEnd": 222.439296838,
+      "waitedS": 0.004024,
+      "frame": 216,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 222.439803838,
+      "tEnd": 222.450764838,
+      "waitedS": 0.010961,
+      "frame": 216,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 222.451305838,
+      "tEnd": 222.538651838,
+      "waitedS": 0.087346,
+      "frame": 216,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 222.539045838,
+      "tEnd": 222.549367838,
+      "waitedS": 0.010322,
+      "frame": 216,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 231.900111838,
+      "frame": 217,
+      "type": "note",
+      "what": "Observação completa replayed/b-press+1: quadro 217, MEM1 d92dddf041ba, MEM2 0c0b279e62c3, Tick 76, Held 0",
+      "whatEn": "Full observation replayed/b-press+1: frame 217, MEM1 d92dddf041ba, MEM2 0c0b279e62c3, Tick 76, Held 0",
+      "whatEs": "Observación completa replayed/b-press+1: cuadro 217, MEM1 d92dddf041ba, MEM2 0c0b279e62c3, Tick 76, Held 0"
+    },
+    {
+      "t": 231.915827838,
+      "tEnd": 231.919266838,
+      "waitedS": 0.003439,
+      "frame": 217,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 231.919876838,
+      "tEnd": 232.009940838,
+      "waitedS": 0.090064,
+      "frame": 217,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 232.010304838,
+      "tEnd": 232.025351838,
+      "waitedS": 0.015047,
+      "frame": 217,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 241.303070838,
+      "frame": 218,
+      "type": "note",
+      "what": "Observação completa replayed/b-press+2: quadro 218, MEM1 e919dbf20165, MEM2 46224f0fbfbc, Tick 77, Held 2",
+      "whatEn": "Full observation replayed/b-press+2: frame 218, MEM1 e919dbf20165, MEM2 46224f0fbfbc, Tick 77, Held 2",
+      "whatEs": "Observación completa replayed/b-press+2: cuadro 218, MEM1 e919dbf20165, MEM2 46224f0fbfbc, Tick 77, Held 2"
+    },
+    {
+      "t": 241.318828838,
+      "tEnd": 241.321082838,
+      "waitedS": 0.002254,
+      "frame": 218,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 241.321539838,
+      "tEnd": 241.700810838,
+      "waitedS": 0.379271,
+      "frame": 218,
+      "type": "step",
+      "frames": 6,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 241.701205838,
+      "tEnd": 241.712482838,
+      "waitedS": 0.011277,
+      "frame": 218,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 251.501948838,
+      "frame": 224,
+      "type": "note",
+      "what": "Observação completa replayed/b-held: quadro 224, MEM1 57a5feb492fa, MEM2 0c0b279e62c3, Tick 83, Held 2",
+      "whatEn": "Full observation replayed/b-held: frame 224, MEM1 57a5feb492fa, MEM2 0c0b279e62c3, Tick 83, Held 2",
+      "whatEs": "Observación completa replayed/b-held: cuadro 224, MEM1 57a5feb492fa, MEM2 0c0b279e62c3, Tick 83, Held 2"
+    },
+    {
+      "t": 251.517178838,
+      "tEnd": 251.521038838,
+      "waitedS": 0.00386,
+      "frame": 224,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 251.521360838,
+      "tEnd": 251.531730838,
+      "waitedS": 0.01037,
+      "frame": 224,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 251.532385838,
+      "tEnd": 251.622316838,
+      "waitedS": 0.089931,
+      "frame": 224,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 251.622697838,
+      "tEnd": 251.632882838,
+      "waitedS": 0.010185,
+      "frame": 224,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 261.111134838,
+      "frame": 225,
+      "type": "note",
+      "what": "Observação completa replayed/b-release+1: quadro 225, MEM1 c4f5ea5d8970, MEM2 eafedbda25bb, Tick 84, Held 2",
+      "whatEn": "Full observation replayed/b-release+1: frame 225, MEM1 c4f5ea5d8970, MEM2 eafedbda25bb, Tick 84, Held 2",
+      "whatEs": "Observación completa replayed/b-release+1: cuadro 225, MEM1 c4f5ea5d8970, MEM2 eafedbda25bb, Tick 84, Held 2"
+    },
+    {
+      "t": 261.126681838,
+      "tEnd": 261.129070838,
+      "waitedS": 0.002389,
+      "frame": 225,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 261.129605838,
+      "tEnd": 261.218626838,
+      "waitedS": 0.089021,
+      "frame": 225,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 261.219046838,
+      "tEnd": 261.230358838,
+      "waitedS": 0.011312,
+      "frame": 225,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 270.626759838,
+      "frame": 226,
+      "type": "note",
+      "what": "Observação completa replayed/b-release+2: quadro 226, MEM1 34e26783556c, MEM2 abcf15066707, Tick 85, Held 0",
+      "whatEn": "Full observation replayed/b-release+2: frame 226, MEM1 34e26783556c, MEM2 abcf15066707, Tick 85, Held 0",
+      "whatEs": "Observación completa replayed/b-release+2: cuadro 226, MEM1 34e26783556c, MEM2 abcf15066707, Tick 85, Held 0"
+    },
+    {
+      "t": 270.641129838,
+      "tEnd": 270.643988838,
+      "waitedS": 0.002859,
+      "frame": 226,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 270.644448838,
+      "tEnd": 271.025157838,
+      "waitedS": 0.380709,
+      "frame": 226,
+      "type": "step",
+      "frames": 6,
+      "buttons": []
+    },
+    {
+      "t": 271.025551838,
+      "tEnd": 271.035354838,
+      "waitedS": 0.009803,
+      "frame": 226,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 281.248350838,
+      "frame": 232,
+      "type": "note",
+      "what": "Observação completa replayed/b-released: quadro 232, MEM1 6c0ac4a8aa11, MEM2 eafedbda25bb, Tick 91, Held 0",
+      "whatEn": "Full observation replayed/b-released: frame 232, MEM1 6c0ac4a8aa11, MEM2 eafedbda25bb, Tick 91, Held 0",
+      "whatEs": "Observación completa replayed/b-released: cuadro 232, MEM1 6c0ac4a8aa11, MEM2 eafedbda25bb, Tick 91, Held 0"
+    },
+    {
+      "t": 281.263316838,
+      "tEnd": 281.267469838,
+      "waitedS": 0.004153,
+      "frame": 232,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "one"
+      ]
+    },
+    {
+      "t": 281.267932838,
+      "tEnd": 281.282897838,
+      "waitedS": 0.014965,
+      "frame": 232,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 281.283440838,
+      "tEnd": 281.375867838,
+      "waitedS": 0.092427,
+      "frame": 232,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "one"
+      ]
+    },
+    {
+      "t": 281.376328838,
+      "tEnd": 281.389753838,
+      "waitedS": 0.013425,
+      "frame": 232,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 291.155979838,
+      "frame": 233,
+      "type": "note",
+      "what": "Observação completa replayed/one-press+1: quadro 233, MEM1 832ece95aa5a, MEM2 37d221d3c695, Tick 92, Held 0",
+      "whatEn": "Full observation replayed/one-press+1: frame 233, MEM1 832ece95aa5a, MEM2 37d221d3c695, Tick 92, Held 0",
+      "whatEs": "Observación completa replayed/one-press+1: cuadro 233, MEM1 832ece95aa5a, MEM2 37d221d3c695, Tick 92, Held 0"
+    },
+    {
+      "t": 291.170972838,
+      "tEnd": 291.175272838,
+      "waitedS": 0.0043,
+      "frame": 233,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 291.176025838,
+      "tEnd": 291.267502838,
+      "waitedS": 0.091477,
+      "frame": 233,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "one"
+      ]
+    },
+    {
+      "t": 291.268025838,
+      "tEnd": 291.279392838,
+      "waitedS": 0.011367,
+      "frame": 233,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 301.410864838,
+      "frame": 234,
+      "type": "note",
+      "what": "Observação completa replayed/one-press+2: quadro 234, MEM1 c75e655076d0, MEM2 415af031272d, Tick 93, Held 4",
+      "whatEn": "Full observation replayed/one-press+2: frame 234, MEM1 c75e655076d0, MEM2 415af031272d, Tick 93, Held 4",
+      "whatEs": "Observación completa replayed/one-press+2: cuadro 234, MEM1 c75e655076d0, MEM2 415af031272d, Tick 93, Held 4"
+    },
+    {
+      "t": 301.426411838,
+      "tEnd": 301.428993838,
+      "waitedS": 0.002582,
+      "frame": 234,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 301.429474838,
+      "tEnd": 301.518693838,
+      "waitedS": 0.089219,
+      "frame": 234,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "one"
+      ]
+    },
+    {
+      "t": 301.519159838,
+      "tEnd": 301.530469838,
+      "waitedS": 0.01131,
+      "frame": 234,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 311.512226838,
+      "frame": 235,
+      "type": "note",
+      "what": "Observação completa replayed/one-press+3: quadro 235, MEM1 f5972a9be66e, MEM2 415af031272d, Tick 94, Held 4",
+      "whatEn": "Full observation replayed/one-press+3: frame 235, MEM1 f5972a9be66e, MEM2 415af031272d, Tick 94, Held 4",
+      "whatEs": "Observación completa replayed/one-press+3: cuadro 235, MEM1 f5972a9be66e, MEM2 415af031272d, Tick 94, Held 4"
+    },
+    {
+      "t": 311.528068838,
+      "tEnd": 311.530635838,
+      "waitedS": 0.002567,
+      "frame": 235,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 311.531281838,
+      "tEnd": 311.891141838,
+      "waitedS": 0.35986,
+      "frame": 235,
+      "type": "step",
+      "frames": 5,
+      "buttons": [
+        "one"
+      ]
+    },
+    {
+      "t": 311.891469838,
+      "tEnd": 311.902445838,
+      "waitedS": 0.010976,
+      "frame": 235,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 321.563100838,
+      "frame": 240,
+      "type": "note",
+      "what": "Observação completa replayed/one-held: quadro 240, MEM1 5b9d24025afa, MEM2 37d221d3c695, Tick 99, Held 4",
+      "whatEn": "Full observation replayed/one-held: frame 240, MEM1 5b9d24025afa, MEM2 37d221d3c695, Tick 99, Held 4",
+      "whatEs": "Observación completa replayed/one-held: cuadro 240, MEM1 5b9d24025afa, MEM2 37d221d3c695, Tick 99, Held 4"
+    },
+    {
+      "t": 321.581080838,
+      "tEnd": 321.585318838,
+      "waitedS": 0.004238,
+      "frame": 240,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "one"
+      ]
+    },
+    {
+      "t": 321.585802838,
+      "tEnd": 321.602841838,
+      "waitedS": 0.017039,
+      "frame": 240,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 321.603362838,
+      "tEnd": 321.695029838,
+      "waitedS": 0.091667,
+      "frame": 240,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 321.695366838,
+      "tEnd": 321.712037838,
+      "waitedS": 0.016671,
+      "frame": 240,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 331.592610838,
+      "frame": 241,
+      "type": "note",
+      "what": "Observação completa replayed/one-release+1: quadro 241, MEM1 59d6719f7bf7, MEM2 eafedbda25bb, Tick 100, Held 4",
+      "whatEn": "Full observation replayed/one-release+1: frame 241, MEM1 59d6719f7bf7, MEM2 eafedbda25bb, Tick 100, Held 4",
+      "whatEs": "Observación completa replayed/one-release+1: cuadro 241, MEM1 59d6719f7bf7, MEM2 eafedbda25bb, Tick 100, Held 4"
+    },
+    {
+      "t": 331.608169838,
+      "tEnd": 331.611415838,
+      "waitedS": 0.003246,
+      "frame": 241,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 331.612000838,
+      "tEnd": 331.702520838,
+      "waitedS": 0.09052,
+      "frame": 241,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 331.702964838,
+      "tEnd": 331.713909838,
+      "waitedS": 0.010945,
+      "frame": 241,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 341.361751838,
+      "frame": 242,
+      "type": "note",
+      "what": "Observação completa replayed/one-release+2: quadro 242, MEM1 aa7393d85bbe, MEM2 abcf15066707, Tick 101, Held 0",
+      "whatEn": "Full observation replayed/one-release+2: frame 242, MEM1 aa7393d85bbe, MEM2 abcf15066707, Tick 101, Held 0",
+      "whatEs": "Observación completa replayed/one-release+2: cuadro 242, MEM1 aa7393d85bbe, MEM2 abcf15066707, Tick 101, Held 0"
+    },
+    {
+      "t": 341.380446838,
+      "tEnd": 341.383045838,
+      "waitedS": 0.002599,
+      "frame": 242,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 341.383752838,
+      "tEnd": 341.783979838,
+      "waitedS": 0.400227,
+      "frame": 242,
+      "type": "step",
+      "frames": 6,
+      "buttons": []
+    },
+    {
+      "t": 341.784424838,
+      "tEnd": 341.794737838,
+      "waitedS": 0.010313,
+      "frame": 242,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 351.368453838,
+      "frame": 248,
+      "type": "note",
+      "what": "Observação completa replayed/one-released: quadro 248, MEM1 533c6b6e9d4a, MEM2 eafedbda25bb, Tick 107, Held 0",
+      "whatEn": "Full observation replayed/one-released: frame 248, MEM1 533c6b6e9d4a, MEM2 eafedbda25bb, Tick 107, Held 0",
+      "whatEs": "Observación completa replayed/one-released: cuadro 248, MEM1 533c6b6e9d4a, MEM2 eafedbda25bb, Tick 107, Held 0"
+    },
+    {
+      "t": 351.385737838,
+      "tEnd": 351.389843838,
+      "waitedS": 0.004106,
+      "frame": 248,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "two"
+      ]
+    },
+    {
+      "t": 351.390175838,
+      "tEnd": 351.399977838,
+      "waitedS": 0.009802,
+      "frame": 248,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 351.400628838,
+      "tEnd": 351.486073838,
+      "waitedS": 0.085445,
+      "frame": 248,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "two"
+      ]
+    },
+    {
+      "t": 351.486531838,
+      "tEnd": 351.496331838,
+      "waitedS": 0.0098,
+      "frame": 248,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 361.382380838,
+      "frame": 249,
+      "type": "note",
+      "what": "Observação completa replayed/two-press+1: quadro 249, MEM1 d5e6579f7430, MEM2 d0e5e4037ce8, Tick 108, Held 0",
+      "whatEn": "Full observation replayed/two-press+1: frame 249, MEM1 d5e6579f7430, MEM2 d0e5e4037ce8, Tick 108, Held 0",
+      "whatEs": "Observación completa replayed/two-press+1: cuadro 249, MEM1 d5e6579f7430, MEM2 d0e5e4037ce8, Tick 108, Held 0"
+    },
+    {
+      "t": 361.397545838,
+      "tEnd": 361.400116838,
+      "waitedS": 0.002571,
+      "frame": 249,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 361.400678838,
+      "tEnd": 361.491376838,
+      "waitedS": 0.090698,
+      "frame": 249,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "two"
+      ]
+    },
+    {
+      "t": 361.491709838,
+      "tEnd": 361.507960838,
+      "waitedS": 0.016251,
+      "frame": 249,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 371.149603838,
+      "frame": 250,
+      "type": "note",
+      "what": "Observação completa replayed/two-press+2: quadro 250, MEM1 4984dde8a592, MEM2 d0e5e4037ce8, Tick 109, Held 8",
+      "whatEn": "Full observation replayed/two-press+2: frame 250, MEM1 4984dde8a592, MEM2 d0e5e4037ce8, Tick 109, Held 8",
+      "whatEs": "Observación completa replayed/two-press+2: cuadro 250, MEM1 4984dde8a592, MEM2 d0e5e4037ce8, Tick 109, Held 8"
+    },
+    {
+      "t": 371.163540838,
+      "tEnd": 371.166987838,
+      "waitedS": 0.003447,
+      "frame": 250,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 371.167766838,
+      "tEnd": 371.594583838,
+      "waitedS": 0.426817,
+      "frame": 250,
+      "type": "step",
+      "frames": 6,
+      "buttons": [
+        "two"
+      ]
+    },
+    {
+      "t": 371.594938838,
+      "tEnd": 371.605738838,
+      "waitedS": 0.0108,
+      "frame": 250,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 381.006511838,
+      "frame": 256,
+      "type": "note",
+      "what": "Observação completa replayed/two-held: quadro 256, MEM1 251b742ff1a6, MEM2 d0e5e4037ce8, Tick 115, Held 8",
+      "whatEn": "Full observation replayed/two-held: frame 256, MEM1 251b742ff1a6, MEM2 d0e5e4037ce8, Tick 115, Held 8",
+      "whatEs": "Observación completa replayed/two-held: cuadro 256, MEM1 251b742ff1a6, MEM2 d0e5e4037ce8, Tick 115, Held 8"
+    },
+    {
+      "t": 381.020376838,
+      "tEnd": 381.024079838,
+      "waitedS": 0.003703,
+      "frame": 256,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "two"
+      ]
+    },
+    {
+      "t": 381.024398838,
+      "tEnd": 381.049075838,
+      "waitedS": 0.024677,
+      "frame": 256,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 381.049613838,
+      "tEnd": 381.140064838,
+      "waitedS": 0.090451,
+      "frame": 256,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 381.140609838,
+      "tEnd": 381.151117838,
+      "waitedS": 0.010508,
+      "frame": 256,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 390.623381838,
+      "frame": 257,
+      "type": "note",
+      "what": "Observação completa replayed/two-release+1: quadro 257, MEM1 de71309cdba9, MEM2 eafedbda25bb, Tick 116, Held 8",
+      "whatEn": "Full observation replayed/two-release+1: frame 257, MEM1 de71309cdba9, MEM2 eafedbda25bb, Tick 116, Held 8",
+      "whatEs": "Observación completa replayed/two-release+1: cuadro 257, MEM1 de71309cdba9, MEM2 eafedbda25bb, Tick 116, Held 8"
+    },
+    {
+      "t": 390.638518838,
+      "tEnd": 390.643373838,
+      "waitedS": 0.004855,
+      "frame": 257,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 390.643838838,
+      "tEnd": 390.747734838,
+      "waitedS": 0.103896,
+      "frame": 257,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 390.748081838,
+      "tEnd": 390.757829838,
+      "waitedS": 0.009748,
+      "frame": 257,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     }
   ]
 }
