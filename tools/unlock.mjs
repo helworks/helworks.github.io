@@ -39,6 +39,8 @@ function inspect(column, platform) {
   try { receipt = readJson(receiptFile); } catch (e) { return { ok: false, reasons: ['receipt.json is not valid JSON'], receipt: null }; }
   if (receipt.platform !== platform) reasons.push(`receipt platform is "${receipt.platform}"`);
   if (receipt.feature !== column) reasons.push(`receipt feature is "${receipt.feature}"`);
+  // A rehearsal (admission) record, or one relabelled from a rehearsal for a validator test, never unlocks a cell.
+  if (/"(relabelledFromAdmission|admissionOnly)"\s*:/.test(JSON.stringify(receipt))) reasons.push("receipt is a rehearsal (admission) record");
   const { passed, total } = receipt;
   if (!Number.isInteger(passed) || !Number.isInteger(total) || total <= 0) reasons.push('receipt has no integer passed/total');
   else if (passed !== total) reasons.push(`receipt is ${passed}/${total}`);
