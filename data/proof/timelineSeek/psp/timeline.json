@@ -1,0 +1,917 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "psp",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 186.088000059,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-13T00:21:43.919846+00:00",
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "ppsspp",
+    "system": "psp",
+    "emulatorSha256": "9e695280534cc02770477923d3631bfcf9ec55c037680d9388d6607f9665c403",
+    "contentName": "dedicated PSP EBOOT holding only the Demo Disc Replay test scene (module Harness)",
+    "contentSha256": "da783ce7be20703fd6438d7ba805bf3a774f31743beb93da7658fa1d93e015bd",
+    "elfSha256": "a25ec33e54bccaa01969a41ce11f67f9ed5ea8af64d6891fb40e3bf9e476a327",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "serverProvenance": "emucap main, local commits 99fb1b0 (lifts the stale ppsspp.timeline.save-load-blocked exception) and d1d301c (a refused timeline_start keeps the active timeline) on top of 3404292, not pushed, not official; built with cargo --locked --release; embedded build string d1d301c-dirty only because of other agents' uncommitted adapters/rpcs3 changes and untracked files; no file under src/, contracts/, Cargo.toml, Cargo.lock or build.rs differs from d1d301c",
+    "bridgeSha256": "6d5643121f5116dc06fdf453f2324fd8bce11fb4bb4cdf31ef58d18ab785813b",
+    "renderer": "PPSSPPHeadless candidate presenting through EGL/GLES on a private Xvfb, software GL, no window manager",
+    "boot": "PPSSPP's HLE loader (no firmware); start_frozen stop before the first instruction; PSP clock fixed at 2020-03-04T00:00:00Z",
+    "frameNumbers": "event frames are guest frames since the launch; emucap's PSP status.frame is a host-session counter that a load does not rewind (kept in every observation as hostFrame)"
+  },
+  "events": [
+    {
+      "t": 0.202130069,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa t000-before-start: quadro 120 (contador do host 120), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEn": "Full observation t000-before-start: frame 120 (host counter 120), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEs": "Observación completa t000-before-start: cuadro 120 (contador del host 120), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012"
+    },
+    {
+      "t": 0.202750069,
+      "tEnd": 2.397802069,
+      "waitedS": 2.195052,
+      "frame": 120,
+      "type": "note",
+      "what": "MCP debug timeline_start",
+      "whatEn": "MCP debug timeline_start",
+      "whatEs": "MCP debug timeline_start"
+    },
+    {
+      "t": 3.498533069,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa t000: quadro 120 (contador do host 120), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEn": "Full observation t000: frame 120 (host counter 120), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEs": "Observación completa t000: cuadro 120 (contador del host 120), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012"
+    },
+    {
+      "t": 3.499200069,
+      "frame": 120,
+      "type": "check",
+      "ok": true,
+      "what": "Timeline iniciada no quadro 120 (quadro 0 da timeline); o jogo não muda",
+      "whatEn": "Timeline started at frame 120 (timeline frame 0); the game does not change",
+      "whatEs": "Línea de tiempo iniciada en el cuadro 120 (cuadro 0 de la línea); el juego no cambia"
+    },
+    {
+      "t": 3.499339069,
+      "tEnd": 7.694086069,
+      "waitedS": 4.194747,
+      "frame": 120,
+      "frameAfter": 121,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 8.990344069,
+      "frame": 121,
+      "type": "note",
+      "what": "Observação completa t001: quadro 121 (contador do host 121), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293",
+      "whatEn": "Full observation t001: frame 121 (host counter 121), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293",
+      "whatEs": "Observación completa t001: cuadro 121 (contador del host 121), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293"
+    },
+    {
+      "t": 8.991185069,
+      "frame": 121,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 0 ao 1 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 0 to 1 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 0 al 1 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 8.991331069,
+      "tEnd": 15.169493069,
+      "waitedS": 6.178162,
+      "frame": 121,
+      "frameAfter": 150,
+      "type": "step",
+      "frames": 29,
+      "buttons": []
+    },
+    {
+      "t": 16.396671069,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa t030: quadro 150 (contador do host 150), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945",
+      "whatEn": "Full observation t030: frame 150 (host counter 150), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945",
+      "whatEs": "Observación completa t030: cuadro 150 (contador del host 150), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945"
+    },
+    {
+      "t": 16.397533069,
+      "frame": 150,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 1 ao 30 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 1 to 30 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 1 al 30 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 16.397722069,
+      "tEnd": 21.705417069,
+      "waitedS": 5.307695,
+      "frame": 150,
+      "frameAfter": 165,
+      "type": "step",
+      "frames": 15,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 22.850157069,
+      "frame": 165,
+      "type": "note",
+      "what": "Observação completa t045: quadro 165 (contador do host 165), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d",
+      "whatEn": "Full observation t045: frame 165 (host counter 165), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d",
+      "whatEs": "Observación completa t045: cuadro 165 (contador del host 165), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d"
+    },
+    {
+      "t": 22.851074069,
+      "frame": 165,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 30 ao 45 da timeline (segurando CRUZ); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 30 to 45 (holding CROSS); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 30 al 45 de la línea (manteniendo CRUZ); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 22.851242069,
+      "tEnd": 28.587369069,
+      "waitedS": 5.736127,
+      "frame": 165,
+      "frameAfter": 180,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 30.012155069,
+      "frame": 180,
+      "type": "note",
+      "what": "Observação completa t060: quadro 180 (contador do host 180), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703",
+      "whatEn": "Full observation t060: frame 180 (host counter 180), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703",
+      "whatEs": "Observación completa t060: cuadro 180 (contador del host 180), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703"
+    },
+    {
+      "t": 30.012941069,
+      "frame": 180,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 45 ao 60 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 45 to 60 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 45 al 60 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 30.013097069,
+      "tEnd": 36.365921069,
+      "waitedS": 6.352824,
+      "frame": 180,
+      "frameAfter": 210,
+      "type": "step",
+      "frames": 30,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 37.487822069,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa t090: quadro 210 (contador do host 210), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a",
+      "whatEn": "Full observation t090: frame 210 (host counter 210), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a",
+      "whatEs": "Observación completa t090: cuadro 210 (contador del host 210), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a"
+    },
+    {
+      "t": 37.489547069,
+      "frame": 210,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 60 ao 90 da timeline (segurando CÍRCULO); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 60 to 90 (holding CIRCLE); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 60 al 90 de la línea (manteniendo CÍRCULO); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 37.489789069,
+      "tEnd": 47.321803069,
+      "waitedS": 9.832014,
+      "frame": 210,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 45 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 45 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 45 cuadros"
+    },
+    {
+      "t": 48.497171069,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa t135: quadro 255 (contador do host 255), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEn": "Full observation t135: frame 255 (host counter 255), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEs": "Observación completa t135: cuadro 255 (contador del host 255), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b"
+    },
+    {
+      "t": 48.498064069,
+      "frame": 255,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 90 ao 135 da timeline (tocando QUADRADO, TRIÂNGULO); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 90 to 135 (pressing SQUARE, TRIANGLE); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 90 al 135 de la línea (pulsando CUADRADO, TRIÁNGULO); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 48.498218069,
+      "tEnd": 55.907021069,
+      "waitedS": 7.408803,
+      "frame": 255,
+      "frameAfter": 300,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "l"
+      ]
+    },
+    {
+      "t": 57.236695069,
+      "frame": 300,
+      "type": "note",
+      "what": "Observação completa t180: quadro 300 (contador do host 300), RAM 86edaf4326db, Tick 278, Held 10, Digest 140cb907",
+      "whatEn": "Full observation t180: frame 300 (host counter 300), RAM 86edaf4326db, Tick 278, Held 10, Digest 140cb907",
+      "whatEs": "Observación completa t180: cuadro 300 (contador del host 300), RAM 86edaf4326db, Tick 278, Held 10, Digest 140cb907"
+    },
+    {
+      "t": 57.238018069,
+      "frame": 300,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 135 ao 180 da timeline (segurando L); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 135 to 180 (holding L); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 135 al 180 de la línea (manteniendo L); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 57.238239069,
+      "tEnd": 65.760479069,
+      "waitedS": 8.52224,
+      "frame": 300,
+      "frameAfter": 360,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 66.882801069,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa t240: quadro 360 (contador do host 360), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEn": "Full observation t240: frame 360 (host counter 360), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEs": "Observación completa t240: cuadro 360 (contador del host 360), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3"
+    },
+    {
+      "t": 66.883867069,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 180 ao 240 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 180 to 240 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 180 al 240 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 66.884076069,
+      "tEnd": 74.849004069,
+      "waitedS": 7.964928,
+      "frame": 360,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 50 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 50 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 50 cuadros"
+    },
+    {
+      "t": 75.870673069,
+      "frame": 410,
+      "type": "note",
+      "what": "Observação completa t290: quadro 410 (contador do host 410), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4",
+      "whatEn": "Full observation t290: frame 410 (host counter 410), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4",
+      "whatEs": "Observación completa t290: cuadro 410 (contador del host 410), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4"
+    },
+    {
+      "t": 75.872257069,
+      "frame": 410,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 240 ao 290 da timeline (segurando CIMA, ESQUERDA); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 240 to 290 (holding UP, LEFT); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 240 al 290 de la línea (manteniendo ARRIBA, IZQUIERDA); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 75.872610069,
+      "tEnd": 87.039969069,
+      "waitedS": 11.167359,
+      "frame": 410,
+      "frameAfter": 479,
+      "type": "step",
+      "frames": 69,
+      "buttons": []
+    },
+    {
+      "t": 87.916531069,
+      "frame": 479,
+      "type": "note",
+      "what": "Observação completa t359: quadro 479 (contador do host 479), RAM 90c68251a5ed, Tick 457, Held 0, Digest 8e5daa6b",
+      "whatEn": "Full observation t359: frame 479 (host counter 479), RAM 90c68251a5ed, Tick 457, Held 0, Digest 8e5daa6b",
+      "whatEs": "Observación completa t359: cuadro 479 (contador del host 479), RAM 90c68251a5ed, Tick 457, Held 0, Digest 8e5daa6b"
+    },
+    {
+      "t": 87.917714069,
+      "frame": 479,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 290 ao 359 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 290 to 359 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 290 al 359 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 87.917888069,
+      "tEnd": 92.184432069,
+      "waitedS": 4.266544,
+      "frame": 479,
+      "frameAfter": 480,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 93.567800069,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa t360: quadro 480 (contador do host 480), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEn": "Full observation t360: frame 480 (host counter 480), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEs": "Observación completa t360: cuadro 480 (contador del host 480), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b"
+    },
+    {
+      "t": 93.569223069,
+      "frame": 480,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 359 ao 360 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 359 to 360 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 359 al 360 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 93.579475069,
+      "frame": 480,
+      "type": "note",
+      "what": "Pasta da timeline do emucap lida pelo roteiro",
+      "whatEn": "The driver read emucap's timeline folder",
+      "whatEs": "El guion leyó la carpeta de la línea de tiempo de emucap"
+    },
+    {
+      "t": 94.612297069,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa pre-s01: quadro 480 (contador do host 480), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEn": "Full observation pre-s01: frame 480 (host counter 480), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEs": "Observación completa pre-s01: cuadro 480 (contador del host 480), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b"
+    },
+    {
+      "t": 94.613032069,
+      "tEnd": 106.600865069,
+      "waitedS": 11.987833,
+      "frame": 480,
+      "frameAfter": 165,
+      "type": "seek",
+      "target": 45,
+      "checkpoint": 0,
+      "framesRerun": 45
+    },
+    {
+      "t": 107.996259069,
+      "frame": 165,
+      "type": "note",
+      "what": "Observação completa post-s01: quadro 165 (contador do host 525), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d",
+      "whatEn": "Full observation post-s01: frame 165 (host counter 525), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d",
+      "whatEs": "Observación completa post-s01: cuadro 165 (contador del host 525), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d"
+    },
+    {
+      "t": 107.997215069,
+      "frame": 165,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 45 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 45: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 45 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 109.398824069,
+      "frame": 165,
+      "type": "note",
+      "what": "Observação completa pre-s02: quadro 165 (contador do host 525), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d",
+      "whatEn": "Full observation pre-s02: frame 165 (host counter 525), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d",
+      "whatEs": "Observación completa pre-s02: cuadro 165 (contador del host 525), RAM ad12974dbe66, Tick 143, Held 1, Digest d57d020d"
+    },
+    {
+      "t": 109.399412069,
+      "tEnd": 117.522813069,
+      "waitedS": 8.123401,
+      "frame": 165,
+      "frameAfter": 410,
+      "type": "seek",
+      "target": 290,
+      "checkpoint": 240,
+      "framesRerun": 50
+    },
+    {
+      "t": 118.461121069,
+      "frame": 410,
+      "type": "note",
+      "what": "Observação completa post-s02: quadro 410 (contador do host 575), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4",
+      "whatEn": "Full observation post-s02: frame 410 (host counter 575), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4",
+      "whatEs": "Observación completa post-s02: cuadro 410 (contador del host 575), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4"
+    },
+    {
+      "t": 118.462177069,
+      "frame": 410,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 290 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 290: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 290 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 119.983182069,
+      "frame": 410,
+      "type": "note",
+      "what": "Observação completa pre-s03: quadro 410 (contador do host 575), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4",
+      "whatEn": "Full observation pre-s03: frame 410 (host counter 575), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4",
+      "whatEs": "Observación completa pre-s03: cuadro 410 (contador del host 575), RAM 674c1444c6e7, Tick 388, Held 1400, Digest 218aa4b4"
+    },
+    {
+      "t": 119.983766069,
+      "tEnd": 122.346502069,
+      "waitedS": 2.362736,
+      "frame": 410,
+      "frameAfter": 120,
+      "type": "seek",
+      "target": 0,
+      "checkpoint": 0,
+      "framesRerun": 0
+    },
+    {
+      "t": 123.573830069,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa post-s03: quadro 120 (contador do host 575), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEn": "Full observation post-s03: frame 120 (host counter 575), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEs": "Observación completa post-s03: cuadro 120 (contador del host 575), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012"
+    },
+    {
+      "t": 123.574935069,
+      "frame": 120,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 0 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 0: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 0 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 125.079173069,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa pre-s04: quadro 120 (contador do host 575), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEn": "Full observation pre-s04: frame 120 (host counter 575), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012",
+      "whatEs": "Observación completa pre-s04: cuadro 120 (contador del host 575), RAM 30e984983120, Tick 98, Held 0, Digest 4776f012"
+    },
+    {
+      "t": 125.079774069,
+      "tEnd": 130.444520069,
+      "waitedS": 5.364746,
+      "frame": 120,
+      "frameAfter": 255,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 131.417354069,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa post-s04: quadro 255 (contador do host 590), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEn": "Full observation post-s04: frame 255 (host counter 590), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEs": "Observación completa post-s04: cuadro 255 (contador del host 590), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b"
+    },
+    {
+      "t": 131.418394069,
+      "frame": 255,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 132.726896069,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa pre-s05: quadro 255 (contador do host 590), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEn": "Full observation pre-s05: frame 255 (host counter 590), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEs": "Observación completa pre-s05: cuadro 255 (contador del host 590), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b"
+    },
+    {
+      "t": 132.727537069,
+      "tEnd": 134.949281069,
+      "waitedS": 2.221744,
+      "frame": 255,
+      "frameAfter": 480,
+      "type": "seek",
+      "target": 360,
+      "checkpoint": 360,
+      "framesRerun": 0
+    },
+    {
+      "t": 136.447634069,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa post-s05: quadro 480 (contador do host 590), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEn": "Full observation post-s05: frame 480 (host counter 590), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEs": "Observación completa post-s05: cuadro 480 (contador del host 590), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b"
+    },
+    {
+      "t": 136.448668069,
+      "frame": 480,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 360 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 360: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 360 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 137.863130069,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa pre-s06: quadro 480 (contador do host 590), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEn": "Full observation pre-s06: frame 480 (host counter 590), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b",
+      "whatEs": "Observación completa pre-s06: cuadro 480 (contador del host 590), RAM 9ebe2d4b800f, Tick 458, Held 0, Digest 7fb9068b"
+    },
+    {
+      "t": 137.863672069,
+      "tEnd": 142.230172069,
+      "waitedS": 4.3665,
+      "frame": 480,
+      "frameAfter": 121,
+      "type": "seek",
+      "target": 1,
+      "checkpoint": 0,
+      "framesRerun": 1
+    },
+    {
+      "t": 143.493075069,
+      "frame": 121,
+      "type": "note",
+      "what": "Observação completa post-s06: quadro 121 (contador do host 591), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293",
+      "whatEn": "Full observation post-s06: frame 121 (host counter 591), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293",
+      "whatEs": "Observación completa post-s06: cuadro 121 (contador del host 591), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293"
+    },
+    {
+      "t": 143.494102069,
+      "frame": 121,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 1 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 1: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 1 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 144.842282069,
+      "frame": 121,
+      "type": "note",
+      "what": "Observação completa pre-s07: quadro 121 (contador do host 591), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293",
+      "whatEn": "Full observation pre-s07: frame 121 (host counter 591), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293",
+      "whatEs": "Observación completa pre-s07: cuadro 121 (contador del host 591), RAM 726bc67d2500, Tick 99, Held 0, Digest c4e05293"
+    },
+    {
+      "t": 144.843207069,
+      "tEnd": 146.964947069,
+      "waitedS": 2.12174,
+      "frame": 121,
+      "frameAfter": 180,
+      "type": "seek",
+      "target": 60,
+      "checkpoint": 60,
+      "framesRerun": 0
+    },
+    {
+      "t": 148.310681069,
+      "frame": 180,
+      "type": "note",
+      "what": "Observação completa post-s07: quadro 180 (contador do host 591), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703",
+      "whatEn": "Full observation post-s07: frame 180 (host counter 591), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703",
+      "whatEs": "Observación completa post-s07: cuadro 180 (contador del host 591), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703"
+    },
+    {
+      "t": 148.311601069,
+      "frame": 180,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 60 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 60: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 60 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 149.739691069,
+      "frame": 180,
+      "type": "note",
+      "what": "Observação completa pre-s08: quadro 180 (contador do host 591), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703",
+      "whatEn": "Full observation pre-s08: frame 180 (host counter 591), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703",
+      "whatEs": "Observación completa pre-s08: cuadro 180 (contador del host 591), RAM 5d82104883ec, Tick 158, Held 0, Digest 3d65f703"
+    },
+    {
+      "t": 149.740430069,
+      "tEnd": 156.011984069,
+      "waitedS": 6.271554,
+      "frame": 180,
+      "frameAfter": 210,
+      "type": "seek",
+      "target": 90,
+      "checkpoint": 60,
+      "framesRerun": 30
+    },
+    {
+      "t": 157.430287069,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa post-s08: quadro 210 (contador do host 621), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a",
+      "whatEn": "Full observation post-s08: frame 210 (host counter 621), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a",
+      "whatEs": "Observación completa post-s08: cuadro 210 (contador del host 621), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a"
+    },
+    {
+      "t": 157.431209069,
+      "frame": 210,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 90 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 90: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 90 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 158.798338069,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa pre-s09: quadro 210 (contador do host 621), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a",
+      "whatEn": "Full observation pre-s09: frame 210 (host counter 621), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a",
+      "whatEs": "Observación completa pre-s09: cuadro 210 (contador del host 621), RAM c308be1167e6, Tick 188, Held 2, Digest 5f402c1a"
+    },
+    {
+      "t": 158.799117069,
+      "tEnd": 167.227468069,
+      "waitedS": 8.428351,
+      "frame": 210,
+      "frameAfter": 150,
+      "type": "seek",
+      "target": 30,
+      "checkpoint": 0,
+      "framesRerun": 30
+    },
+    {
+      "t": 168.327926069,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa post-s09: quadro 150 (contador do host 651), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945",
+      "whatEn": "Full observation post-s09: frame 150 (host counter 651), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945",
+      "whatEs": "Observación completa post-s09: cuadro 150 (contador del host 651), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945"
+    },
+    {
+      "t": 168.328861069,
+      "frame": 150,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 30 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 30: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 30 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 169.726392069,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa pre-s10: quadro 150 (contador do host 651), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945",
+      "whatEn": "Full observation pre-s10: frame 150 (host counter 651), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945",
+      "whatEs": "Observación completa pre-s10: cuadro 150 (contador del host 651), RAM a0c22e264675, Tick 128, Held 0, Digest aa4ec945"
+    },
+    {
+      "t": 169.727207069,
+      "tEnd": 171.833921069,
+      "waitedS": 2.106714,
+      "frame": 150,
+      "frameAfter": 360,
+      "type": "seek",
+      "target": 240,
+      "checkpoint": 240,
+      "framesRerun": 0
+    },
+    {
+      "t": 173.169883069,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa post-s10: quadro 360 (contador do host 651), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEn": "Full observation post-s10: frame 360 (host counter 651), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEs": "Observación completa post-s10: cuadro 360 (contador del host 651), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3"
+    },
+    {
+      "t": 173.171383069,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 240 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 240: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 240 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 173.171728069,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Dez pulos para trás e para frente, fora de ordem: todos iguais à gravação",
+      "whatEn": "Ten seeks backward and forward, out of order: all equal to the recording",
+      "whatEs": "Diez saltos hacia atrás y hacia delante, sin orden: todos iguales a la grabación",
+      "requirement": "seekBoth"
+    },
+    {
+      "t": 174.343670069,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa pre-s11: quadro 360 (contador do host 651), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEn": "Full observation pre-s11: frame 360 (host counter 651), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEs": "Observación completa pre-s11: cuadro 360 (contador del host 651), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3"
+    },
+    {
+      "t": 174.344235069,
+      "tEnd": 179.795074069,
+      "waitedS": 5.450839,
+      "frame": 360,
+      "frameAfter": 255,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 181.026200069,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa post-s11: quadro 255 (contador do host 666), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEn": "Full observation post-s11: frame 255 (host counter 666), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b",
+      "whatEs": "Observación completa post-s11: cuadro 255 (contador del host 666), RAM c61e30450cf0, Tick 233, Held 0, Digest 1ef0ef9b"
+    },
+    {
+      "t": 181.027599069,
+      "frame": 255,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (os 24 MiB da memória do usuário, registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (all 24 MiB of user memory, CPU registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (los 24 MiB de memoria de usuario, registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 181.027786069,
+      "tEnd": 181.041932069,
+      "waitedS": 0.014146,
+      "frame": 255,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "l"
+      ]
+    },
+    {
+      "t": 181.042422069,
+      "tEnd": 181.065805069,
+      "waitedS": 0.023383,
+      "frame": 255,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 181.066401069,
+      "tEnd": 181.959748069,
+      "waitedS": 0.893347,
+      "frame": 255,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "l"
+      ]
+    },
+    {
+      "t": 181.960113069,
+      "tEnd": 181.980275069,
+      "waitedS": 0.020162,
+      "frame": 255,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 183.035944069,
+      "frame": 300,
+      "type": "note",
+      "what": "Observação completa cont-s11-t180: quadro 300 (contador do host 711), RAM 86edaf4326db, Tick 278, Held 10, Digest 140cb907",
+      "whatEn": "Full observation cont-s11-t180: frame 300 (host counter 711), RAM 86edaf4326db, Tick 278, Held 10, Digest 140cb907",
+      "whatEs": "Observación completa cont-s11-t180: cuadro 300 (contador del host 711), RAM 86edaf4326db, Tick 278, Held 10, Digest 140cb907"
+    },
+    {
+      "t": 183.036756069,
+      "tEnd": 183.049194069,
+      "waitedS": 0.012438,
+      "frame": 300,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "l"
+      ]
+    },
+    {
+      "t": 183.049686069,
+      "tEnd": 183.071793069,
+      "waitedS": 0.022107,
+      "frame": 300,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 183.072358069,
+      "tEnd": 184.196570069,
+      "waitedS": 1.124212,
+      "frame": 300,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 184.197010069,
+      "tEnd": 184.216242069,
+      "waitedS": 0.019232,
+      "frame": 300,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 185.781831069,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa cont-s11-t240: quadro 360 (contador do host 771), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEn": "Full observation cont-s11-t240: frame 360 (host counter 771), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3",
+      "whatEs": "Observación completa cont-s11-t240: cuadro 360 (contador del host 771), RAM f2408c418199, Tick 338, Held 0, Digest f7fe41e3"
+    },
+    {
+      "t": 185.783037069,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do pulo, as mesmas entradas repetem a gravação nos quadros 180 e 240 da timeline",
+      "whatEn": "After the seek, the same inputs repeat the recording at timeline frames 180 and 240",
+      "whatEs": "Tras el salto, las mismas entradas repiten la grabación en los cuadros 180 y 240 de la línea",
+      "requirement": "resume"
+    }
+  ]
+}
