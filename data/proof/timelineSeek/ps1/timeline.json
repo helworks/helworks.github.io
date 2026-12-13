@@ -1,0 +1,1018 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "ps1",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 73.835000038,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-13T15:39:25.082603+00:00",
+  "subject": {
+    "adapter": "mednafen",
+    "emulatorSha256": "acae9d1a0b7392c3a8b7f5cd18ed0d45e84d0be81908b1490c433208bf8e5107",
+    "contentName": "The full helengine Demo Disc for PS1, re-wrapped as MODE2/2352 (cue + bin); the timeline runs in its Cube Test scene",
+    "contentSha256": "c9efc56d534eb62a90cf263ffaa2cd6fdd8e545d4a559b61dc5af2979004f55a",
+    "biosSha256": "6e47b4ec230ccd742d5f1afbd565a0516e2e13923b68272403a4c4e1d43bde46",
+    "bios": "OpenBIOS (open-source PS1 BIOS replacement); never a Sony BIOS",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "serverProvenance": "emucap candidate server, local commits 99fb1b0 and d1d301c on top of 3404292 (not pushed, not official); embedded build string d1d301c-dirty only because of other agents' uncommitted adapters/rpcs3 changes; no Rust source differs from d1d301c",
+    "emulatorProvenance": "candidate Mednafen 1.32.1 + emucap adapter patch series (local commit 2b24d3c, not pushed, not official); start_frozen launch",
+    "renderer": "Mednafen window on a private Xvfb with openbox",
+    "boot": "Controlled stop before the first instruction; OpenBIOS start-up animation, then the Demo Disc menu; Cross, Cross into Cube Test, all at Mednafen's default 100 % speed",
+    "input": "PS1 digital pad 0 through emucap's set_input, from the timeline's recorded rows and from debug set_input; not a physical controller",
+    "timeline": "emucap's server-composed timeline (debug timeline_start/advance/seek/end): checkpoints every 60 frames (Mednafen save states) plus the recorded per-frame inputs; a seek loads the nearest checkpoint at or before the target and re-runs the recorded inputs inside the same launch. Not a native rewind; it ends when the emulator stops"
+  },
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "t": 0.213612918,
+      "frame": 3132,
+      "type": "note",
+      "what": "Observação completa t000-before-start: quadro 3132 (contador do host 3132), RAM 985a066bb567, contador do jogo 2493, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t000-before-start: frame 3132 (host counter 3132), RAM 985a066bb567, game counter 2493, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t000-before-start: cuadro 3132 (contador del host 3132), RAM 985a066bb567, contador del juego 2493, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 0.214187918,
+      "tEnd": 0.764584918,
+      "waitedS": 0.550397,
+      "frame": 3132,
+      "type": "note",
+      "what": "MCP debug timeline_start",
+      "whatEn": "MCP debug timeline_start",
+      "whatEs": "MCP debug timeline_start"
+    },
+    {
+      "t": 1.518115918,
+      "frame": 3132,
+      "type": "note",
+      "what": "Observação completa t000: quadro 3132 (contador do host 3132), RAM 985a066bb567, contador do jogo 2493, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t000: frame 3132 (host counter 3132), RAM 985a066bb567, game counter 2493, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t000: cuadro 3132 (contador del host 3132), RAM 985a066bb567, contador del juego 2493, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 1.518912918,
+      "frame": 3132,
+      "type": "check",
+      "ok": true,
+      "what": "Timeline iniciada no Cube Test, quadro 3132 (quadro 0 da timeline); o jogo não muda",
+      "whatEn": "Timeline started in Cube Test at frame 3132 (timeline frame 0); the game does not change",
+      "whatEs": "Línea de tiempo iniciada en Cube Test en el cuadro 3132 (cuadro 0 de la línea); el juego no cambia"
+    },
+    {
+      "t": 1.519040918,
+      "tEnd": 2.467282918,
+      "waitedS": 0.948242,
+      "frame": 3132,
+      "frameAfter": 3133,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 3.218654918,
+      "frame": 3133,
+      "type": "note",
+      "what": "Observação completa t001: quadro 3133 (contador do host 3133), RAM e6a6aa070fb4, contador do jogo 2494, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t001: frame 3133 (host counter 3133), RAM e6a6aa070fb4, game counter 2494, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t001: cuadro 3133 (contador del host 3133), RAM e6a6aa070fb4, contador del juego 2494, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 3.219425918,
+      "frame": 3133,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 0 ao 1 da timeline (sem entrada); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 0 to 1 (no input); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 0 al 1 de la línea (sin entrada); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 3.219563918,
+      "tEnd": 5.101483918,
+      "waitedS": 1.88192,
+      "frame": 3133,
+      "frameAfter": 3162,
+      "type": "step",
+      "frames": 29,
+      "buttons": []
+    },
+    {
+      "t": 5.888658918,
+      "frame": 3162,
+      "type": "note",
+      "what": "Observação completa t030: quadro 3162 (contador do host 3162), RAM 35c19e9b3bee, contador do jogo 2523, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t030: frame 3162 (host counter 3162), RAM 35c19e9b3bee, game counter 2523, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t030: cuadro 3162 (contador del host 3162), RAM 35c19e9b3bee, contador del juego 2523, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 5.889533918,
+      "frame": 3162,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 1 ao 30 da timeline (sem entrada); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 1 to 30 (no input); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 1 al 30 de la línea (sin entrada); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 5.889685918,
+      "tEnd": 7.297461918,
+      "waitedS": 1.407776,
+      "frame": 3162,
+      "frameAfter": 3177,
+      "type": "step",
+      "frames": 15,
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 8.056717918,
+      "frame": 3177,
+      "type": "note",
+      "what": "Observação completa t045: quadro 3177 (contador do host 3177), RAM 1df41a5654b7, contador do jogo 2538, botões captados 400, relatório do controle ffef",
+      "whatEn": "Full observation t045: frame 3177 (host counter 3177), RAM 1df41a5654b7, game counter 2538, captured buttons 400, pad report ffef",
+      "whatEs": "Observación completa t045: cuadro 3177 (contador del host 3177), RAM 1df41a5654b7, contador del juego 2538, botones captados 400, informe del mando ffef"
+    },
+    {
+      "t": 8.057618918,
+      "frame": 3177,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 30 ao 45 da timeline (segurando CIMA); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 30 to 45 (holding UP); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 30 al 45 de la línea (manteniendo ARRIBA); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 8.057751918,
+      "tEnd": 9.555095918,
+      "waitedS": 1.497344,
+      "frame": 3177,
+      "frameAfter": 3192,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 10.305721918,
+      "frame": 3192,
+      "type": "note",
+      "what": "Observação completa t060: quadro 3192 (contador do host 3192), RAM 4ac9e49f2da9, contador do jogo 2553, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t060: frame 3192 (host counter 3192), RAM 4ac9e49f2da9, game counter 2553, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t060: cuadro 3192 (contador del host 3192), RAM 4ac9e49f2da9, contador del juego 2553, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 10.306661918,
+      "frame": 3192,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 45 ao 60 da timeline (sem entrada); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 45 to 60 (no input); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 45 al 60 de la línea (sin entrada); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 10.306811918,
+      "tEnd": 12.238974918,
+      "waitedS": 1.932163,
+      "frame": 3192,
+      "frameAfter": 3222,
+      "type": "step",
+      "frames": 30,
+      "buttons": [
+        "l1"
+      ]
+    },
+    {
+      "t": 13.028476918,
+      "frame": 3222,
+      "type": "note",
+      "what": "Observação completa t090: quadro 3222 (contador do host 3222), RAM be65669ad159, contador do jogo 2583, botões captados 10, relatório do controle fbff",
+      "whatEn": "Full observation t090: frame 3222 (host counter 3222), RAM be65669ad159, game counter 2583, captured buttons 10, pad report fbff",
+      "whatEs": "Observación completa t090: cuadro 3222 (contador del host 3222), RAM be65669ad159, contador del juego 2583, botones captados 10, informe del mando fbff"
+    },
+    {
+      "t": 13.029273918,
+      "frame": 3222,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 60 ao 90 da timeline (segurando L1); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 60 to 90 (holding L1); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 60 al 90 de la línea (manteniendo L1); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 13.029412918,
+      "tEnd": 15.995637918,
+      "waitedS": 2.966225,
+      "frame": 3222,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 45 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 45 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 45 cuadros"
+    },
+    {
+      "t": 16.779466918,
+      "frame": 3267,
+      "type": "note",
+      "what": "Observação completa t135: quadro 3267 (contador do host 3267), RAM 7ed06175a897, contador do jogo 2628, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t135: frame 3267 (host counter 3267), RAM 7ed06175a897, game counter 2628, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t135: cuadro 3267 (contador del host 3267), RAM 7ed06175a897, contador del juego 2628, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 16.780380918,
+      "frame": 3267,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 90 ao 135 da timeline (tocando R2, SELECT); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 90 to 135 (pressing R2, SELECT); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 90 al 135 de la línea (pulsando R2, SELECT); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 16.780514918,
+      "tEnd": 19.347139918,
+      "waitedS": 2.566625,
+      "frame": 3267,
+      "frameAfter": 3312,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 20.126180918,
+      "frame": 3312,
+      "type": "note",
+      "what": "Observação completa t180: quadro 3312 (contador do host 3312), RAM e26ba4f7a6b2, contador do jogo 2673, botões captados 800, relatório do controle ffbf",
+      "whatEn": "Full observation t180: frame 3312 (host counter 3312), RAM e26ba4f7a6b2, game counter 2673, captured buttons 800, pad report ffbf",
+      "whatEs": "Observación completa t180: cuadro 3312 (contador del host 3312), RAM e26ba4f7a6b2, contador del juego 2673, botones captados 800, informe del mando ffbf"
+    },
+    {
+      "t": 20.127110918,
+      "frame": 3312,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 135 ao 180 da timeline (segurando BAIXO); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 135 to 180 (holding DOWN); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 135 al 180 de la línea (manteniendo ABAJO); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 20.127246918,
+      "tEnd": 23.152135918,
+      "waitedS": 3.024889,
+      "frame": 3312,
+      "frameAfter": 3372,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 23.929358918,
+      "frame": 3372,
+      "type": "note",
+      "what": "Observação completa t240: quadro 3372 (contador do host 3372), RAM 8269d2620061, contador do jogo 2733, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t240: frame 3372 (host counter 3372), RAM 8269d2620061, game counter 2733, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t240: cuadro 3372 (contador del host 3372), RAM 8269d2620061, contador del juego 2733, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 23.930410918,
+      "frame": 3372,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 180 ao 240 da timeline (sem entrada); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 180 to 240 (no input); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 180 al 240 de la línea (sin entrada); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 23.930584918,
+      "tEnd": 26.518049918,
+      "waitedS": 2.587465,
+      "frame": 3372,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 50 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 50 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 50 cuadros"
+    },
+    {
+      "t": 27.278120918,
+      "frame": 3422,
+      "type": "note",
+      "what": "Observação completa t290: quadro 3422 (contador do host 3422), RAM e806e903fabc, contador do jogo 2783, botões captados 1400, relatório do controle ff6f",
+      "whatEn": "Full observation t290: frame 3422 (host counter 3422), RAM e806e903fabc, game counter 2783, captured buttons 1400, pad report ff6f",
+      "whatEs": "Observación completa t290: cuadro 3422 (contador del host 3422), RAM e806e903fabc, contador del juego 2783, botones captados 1400, informe del mando ff6f"
+    },
+    {
+      "t": 27.278942918,
+      "frame": 3422,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 240 ao 290 da timeline (segurando CIMA, ESQUERDA); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 240 to 290 (holding UP, LEFT); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 240 al 290 de la línea (manteniendo ARRIBA, IZQUIERDA); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 27.279078918,
+      "tEnd": 31.071832918,
+      "waitedS": 3.792754,
+      "frame": 3422,
+      "frameAfter": 3491,
+      "type": "step",
+      "frames": 69,
+      "buttons": []
+    },
+    {
+      "t": 31.830140918,
+      "frame": 3491,
+      "type": "note",
+      "what": "Observação completa t359: quadro 3491 (contador do host 3491), RAM 2d9cb3b607ef, contador do jogo 2852, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t359: frame 3491 (host counter 3491), RAM 2d9cb3b607ef, game counter 2852, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t359: cuadro 3491 (contador del host 3491), RAM 2d9cb3b607ef, contador del juego 2852, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 31.831056918,
+      "frame": 3491,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 290 ao 359 da timeline (sem entrada); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 290 to 359 (no input); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 290 al 359 de la línea (sin entrada); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 31.831186918,
+      "tEnd": 32.861790918,
+      "waitedS": 1.030604,
+      "frame": 3491,
+      "frameAfter": 3492,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 33.627266918,
+      "frame": 3492,
+      "type": "note",
+      "what": "Observação completa t360: quadro 3492 (contador do host 3492), RAM 5f679d9f0582, contador do jogo 2853, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation t360: frame 3492 (host counter 3492), RAM 5f679d9f0582, game counter 2853, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa t360: cuadro 3492 (contador del host 3492), RAM 5f679d9f0582, contador del juego 2853, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 33.628084918,
+      "frame": 3492,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 359 ao 360 da timeline (sem entrada); no fim o Cube Test roda, o contador do jogo marca esse quadro e os botões que o jogo captou são os gravados",
+      "whatEn": "Recorded timeline frames 359 to 360 (no input); at the end Cube Test runs, the game's counter names that frame and the buttons the game captured are the recorded ones",
+      "whatEs": "Grabado del cuadro 359 al 360 de la línea (sin entrada); al final Cube Test corre, el contador del juego marca ese cuadro y los botones que captó el juego son los grabados",
+      "requirement": "record"
+    },
+    {
+      "t": 33.665359918,
+      "frame": 3492,
+      "type": "note",
+      "what": "Pasta da timeline do emucap lida pelo roteiro",
+      "whatEn": "The driver read emucap's timeline folder",
+      "whatEs": "El guion leyó la carpeta de la línea de tiempo de emucap"
+    },
+    {
+      "t": 34.438895918,
+      "frame": 3492,
+      "type": "note",
+      "what": "Observação completa pre-s01: quadro 3492 (contador do host 3492), RAM 5f679d9f0582, contador do jogo 2853, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s01: frame 3492 (host counter 3492), RAM 5f679d9f0582, game counter 2853, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s01: cuadro 3492 (contador del host 3492), RAM 5f679d9f0582, contador del juego 2853, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 34.439429918,
+      "tEnd": 37.878787918,
+      "waitedS": 3.439358,
+      "frame": 3492,
+      "frameAfter": 3177,
+      "type": "seek",
+      "target": 45,
+      "checkpoint": 0,
+      "framesRerun": 45
+    },
+    {
+      "t": 38.661510918,
+      "frame": 3177,
+      "type": "note",
+      "what": "Observação completa post-s01: quadro 3177 (contador do host 3537), RAM 1df41a5654b7, contador do jogo 2538, botões captados 400, relatório do controle ffef",
+      "whatEn": "Full observation post-s01: frame 3177 (host counter 3537), RAM 1df41a5654b7, game counter 2538, captured buttons 400, pad report ffef",
+      "whatEs": "Observación completa post-s01: cuadro 3177 (contador del host 3537), RAM 1df41a5654b7, contador del juego 2538, botones captados 400, informe del mando ffef"
+    },
+    {
+      "t": 38.662999918,
+      "frame": 3177,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 45 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 45: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 45 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 39.473165918,
+      "frame": 3177,
+      "type": "note",
+      "what": "Observação completa pre-s02: quadro 3177 (contador do host 3537), RAM 1df41a5654b7, contador do jogo 2538, botões captados 400, relatório do controle ffef",
+      "whatEn": "Full observation pre-s02: frame 3177 (host counter 3537), RAM 1df41a5654b7, game counter 2538, captured buttons 400, pad report ffef",
+      "whatEs": "Observación completa pre-s02: cuadro 3177 (contador del host 3537), RAM 1df41a5654b7, contador del juego 2538, botones captados 400, informe del mando ffef"
+    },
+    {
+      "t": 39.473672918,
+      "tEnd": 42.267010918,
+      "waitedS": 2.793338,
+      "frame": 3177,
+      "frameAfter": 3422,
+      "type": "seek",
+      "target": 290,
+      "checkpoint": 240,
+      "framesRerun": 50
+    },
+    {
+      "t": 43.073909918,
+      "frame": 3422,
+      "type": "note",
+      "what": "Observação completa post-s02: quadro 3422 (contador do host 3587), RAM e806e903fabc, contador do jogo 2783, botões captados 1400, relatório do controle ff6f",
+      "whatEn": "Full observation post-s02: frame 3422 (host counter 3587), RAM e806e903fabc, game counter 2783, captured buttons 1400, pad report ff6f",
+      "whatEs": "Observación completa post-s02: cuadro 3422 (contador del host 3587), RAM e806e903fabc, contador del juego 2783, botones captados 1400, informe del mando ff6f"
+    },
+    {
+      "t": 43.075477918,
+      "frame": 3422,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 290 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 290: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 290 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 43.864237918,
+      "frame": 3422,
+      "type": "note",
+      "what": "Observação completa pre-s03: quadro 3422 (contador do host 3587), RAM e806e903fabc, contador do jogo 2783, botões captados 1400, relatório do controle ff6f",
+      "whatEn": "Full observation pre-s03: frame 3422 (host counter 3587), RAM e806e903fabc, game counter 2783, captured buttons 1400, pad report ff6f",
+      "whatEs": "Observación completa pre-s03: cuadro 3422 (contador del host 3587), RAM e806e903fabc, contador del juego 2783, botones captados 1400, informe del mando ff6f"
+    },
+    {
+      "t": 43.864905918,
+      "tEnd": 44.398725918,
+      "waitedS": 0.53382,
+      "frame": 3422,
+      "frameAfter": 3132,
+      "type": "seek",
+      "target": 0,
+      "checkpoint": 0,
+      "framesRerun": 0
+    },
+    {
+      "t": 45.179851918,
+      "frame": 3132,
+      "type": "note",
+      "what": "Observação completa post-s03: quadro 3132 (contador do host 3587), RAM 985a066bb567, contador do jogo 2493, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s03: frame 3132 (host counter 3587), RAM 985a066bb567, game counter 2493, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s03: cuadro 3132 (contador del host 3587), RAM 985a066bb567, contador del juego 2493, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 45.181305918,
+      "frame": 3132,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 0 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 0: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 0 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 46.002083918,
+      "frame": 3132,
+      "type": "note",
+      "what": "Observação completa pre-s04: quadro 3132 (contador do host 3587), RAM 985a066bb567, contador do jogo 2493, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s04: frame 3132 (host counter 3587), RAM 985a066bb567, game counter 2493, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s04: cuadro 3132 (contador del host 3587), RAM 985a066bb567, contador del juego 2493, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 46.003250918,
+      "tEnd": 47.487024918,
+      "waitedS": 1.483774,
+      "frame": 3132,
+      "frameAfter": 3267,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 48.263685918,
+      "frame": 3267,
+      "type": "note",
+      "what": "Observação completa post-s04: quadro 3267 (contador do host 3602), RAM 7ed06175a897, contador do jogo 2628, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s04: frame 3267 (host counter 3602), RAM 7ed06175a897, game counter 2628, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s04: cuadro 3267 (contador del host 3602), RAM 7ed06175a897, contador del juego 2628, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 48.265077918,
+      "frame": 3267,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 49.070107918,
+      "frame": 3267,
+      "type": "note",
+      "what": "Observação completa pre-s05: quadro 3267 (contador do host 3602), RAM 7ed06175a897, contador do jogo 2628, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s05: frame 3267 (host counter 3602), RAM 7ed06175a897, game counter 2628, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s05: cuadro 3267 (contador del host 3602), RAM 7ed06175a897, contador del juego 2628, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 49.070751918,
+      "tEnd": 49.606293918,
+      "waitedS": 0.535542,
+      "frame": 3267,
+      "frameAfter": 3492,
+      "type": "seek",
+      "target": 360,
+      "checkpoint": 360,
+      "framesRerun": 0
+    },
+    {
+      "t": 50.397738918,
+      "frame": 3492,
+      "type": "note",
+      "what": "Observação completa post-s05: quadro 3492 (contador do host 3602), RAM 5f679d9f0582, contador do jogo 2853, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s05: frame 3492 (host counter 3602), RAM 5f679d9f0582, game counter 2853, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s05: cuadro 3492 (contador del host 3602), RAM 5f679d9f0582, contador del juego 2853, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 50.400535918,
+      "frame": 3492,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 360 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 360: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 360 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 51.273432918,
+      "frame": 3492,
+      "type": "note",
+      "what": "Observação completa pre-s06: quadro 3492 (contador do host 3602), RAM 5f679d9f0582, contador do jogo 2853, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s06: frame 3492 (host counter 3602), RAM 5f679d9f0582, game counter 2853, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s06: cuadro 3492 (contador del host 3602), RAM 5f679d9f0582, contador del juego 2853, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 51.273913918,
+      "tEnd": 52.294902918,
+      "waitedS": 1.020989,
+      "frame": 3492,
+      "frameAfter": 3133,
+      "type": "seek",
+      "target": 1,
+      "checkpoint": 0,
+      "framesRerun": 1
+    },
+    {
+      "t": 53.099055918,
+      "frame": 3133,
+      "type": "note",
+      "what": "Observação completa post-s06: quadro 3133 (contador do host 3603), RAM e6a6aa070fb4, contador do jogo 2494, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s06: frame 3133 (host counter 3603), RAM e6a6aa070fb4, game counter 2494, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s06: cuadro 3133 (contador del host 3603), RAM e6a6aa070fb4, contador del juego 2494, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 53.101100918,
+      "frame": 3133,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 1 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 1: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 1 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 53.881917918,
+      "frame": 3133,
+      "type": "note",
+      "what": "Observação completa pre-s07: quadro 3133 (contador do host 3603), RAM e6a6aa070fb4, contador do jogo 2494, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s07: frame 3133 (host counter 3603), RAM e6a6aa070fb4, game counter 2494, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s07: cuadro 3133 (contador del host 3603), RAM e6a6aa070fb4, contador del juego 2494, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 53.882417918,
+      "tEnd": 54.414285918,
+      "waitedS": 0.531868,
+      "frame": 3133,
+      "frameAfter": 3192,
+      "type": "seek",
+      "target": 60,
+      "checkpoint": 60,
+      "framesRerun": 0
+    },
+    {
+      "t": 55.195772918,
+      "frame": 3192,
+      "type": "note",
+      "what": "Observação completa post-s07: quadro 3192 (contador do host 3603), RAM 4ac9e49f2da9, contador do jogo 2553, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s07: frame 3192 (host counter 3603), RAM 4ac9e49f2da9, game counter 2553, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s07: cuadro 3192 (contador del host 3603), RAM 4ac9e49f2da9, contador del juego 2553, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 55.197322918,
+      "frame": 3192,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 60 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 60: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 60 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 56.023814918,
+      "frame": 3192,
+      "type": "note",
+      "what": "Observação completa pre-s08: quadro 3192 (contador do host 3603), RAM 4ac9e49f2da9, contador do jogo 2553, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s08: frame 3192 (host counter 3603), RAM 4ac9e49f2da9, game counter 2553, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s08: cuadro 3192 (contador del host 3603), RAM 4ac9e49f2da9, contador del juego 2553, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 56.024418918,
+      "tEnd": 58.084346918,
+      "waitedS": 2.059928,
+      "frame": 3192,
+      "frameAfter": 3222,
+      "type": "seek",
+      "target": 90,
+      "checkpoint": 60,
+      "framesRerun": 30
+    },
+    {
+      "t": 58.890281918,
+      "frame": 3222,
+      "type": "note",
+      "what": "Observação completa post-s08: quadro 3222 (contador do host 3633), RAM be65669ad159, contador do jogo 2583, botões captados 10, relatório do controle fbff",
+      "whatEn": "Full observation post-s08: frame 3222 (host counter 3633), RAM be65669ad159, game counter 2583, captured buttons 10, pad report fbff",
+      "whatEs": "Observación completa post-s08: cuadro 3222 (contador del host 3633), RAM be65669ad159, contador del juego 2583, botones captados 10, informe del mando fbff"
+    },
+    {
+      "t": 58.893401918,
+      "frame": 3222,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 90 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 90: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 90 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 59.692442918,
+      "frame": 3222,
+      "type": "note",
+      "what": "Observação completa pre-s09: quadro 3222 (contador do host 3633), RAM be65669ad159, contador do jogo 2583, botões captados 10, relatório do controle fbff",
+      "whatEn": "Full observation pre-s09: frame 3222 (host counter 3633), RAM be65669ad159, game counter 2583, captured buttons 10, pad report fbff",
+      "whatEs": "Observación completa pre-s09: cuadro 3222 (contador del host 3633), RAM be65669ad159, contador del juego 2583, botones captados 10, informe del mando fbff"
+    },
+    {
+      "t": 59.693446918,
+      "tEnd": 62.160813918,
+      "waitedS": 2.467367,
+      "frame": 3222,
+      "frameAfter": 3162,
+      "type": "seek",
+      "target": 30,
+      "checkpoint": 0,
+      "framesRerun": 30
+    },
+    {
+      "t": 62.981725918,
+      "frame": 3162,
+      "type": "note",
+      "what": "Observação completa post-s09: quadro 3162 (contador do host 3663), RAM 35c19e9b3bee, contador do jogo 2523, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s09: frame 3162 (host counter 3663), RAM 35c19e9b3bee, game counter 2523, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s09: cuadro 3162 (contador del host 3663), RAM 35c19e9b3bee, contador del juego 2523, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 62.984037918,
+      "frame": 3162,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 30 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 30: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 30 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 63.770736918,
+      "frame": 3162,
+      "type": "note",
+      "what": "Observação completa pre-s10: quadro 3162 (contador do host 3663), RAM 35c19e9b3bee, contador do jogo 2523, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s10: frame 3162 (host counter 3663), RAM 35c19e9b3bee, game counter 2523, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s10: cuadro 3162 (contador del host 3663), RAM 35c19e9b3bee, contador del juego 2523, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 63.771286918,
+      "tEnd": 64.307783918,
+      "waitedS": 0.536497,
+      "frame": 3162,
+      "frameAfter": 3372,
+      "type": "seek",
+      "target": 240,
+      "checkpoint": 240,
+      "framesRerun": 0
+    },
+    {
+      "t": 65.101146918,
+      "frame": 3372,
+      "type": "note",
+      "what": "Observação completa post-s10: quadro 3372 (contador do host 3663), RAM 8269d2620061, contador do jogo 2733, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s10: frame 3372 (host counter 3663), RAM 8269d2620061, game counter 2733, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s10: cuadro 3372 (contador del host 3663), RAM 8269d2620061, contador del juego 2733, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 65.104322918,
+      "frame": 3372,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 240 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 240: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 240 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 65.104579918,
+      "frame": 3372,
+      "type": "check",
+      "ok": true,
+      "what": "Dez pulos para trás e para frente, fora de ordem: todos iguais à gravação",
+      "whatEn": "Ten seeks backward and forward, out of order: all equal to the recording",
+      "whatEs": "Diez saltos hacia atrás y hacia delante, sin orden: todos iguales a la grabación",
+      "requirement": "seekBoth"
+    },
+    {
+      "t": 65.937948918,
+      "frame": 3372,
+      "type": "note",
+      "what": "Observação completa pre-s11: quadro 3372 (contador do host 3663), RAM 8269d2620061, contador do jogo 2733, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation pre-s11: frame 3372 (host counter 3663), RAM 8269d2620061, game counter 2733, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa pre-s11: cuadro 3372 (contador del host 3663), RAM 8269d2620061, contador del juego 2733, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 65.938454918,
+      "tEnd": 67.439830918,
+      "waitedS": 1.501376,
+      "frame": 3372,
+      "frameAfter": 3267,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 68.223993918,
+      "frame": 3267,
+      "type": "note",
+      "what": "Observação completa post-s11: quadro 3267 (contador do host 3678), RAM 7ed06175a897, contador do jogo 2628, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation post-s11: frame 3267 (host counter 3678), RAM 7ed06175a897, game counter 2628, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa post-s11: cuadro 3267 (contador del host 3678), RAM 7ed06175a897, contador del juego 2628, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 68.226281918,
+      "frame": 3267,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (RAM, VRAM, RAM de som, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (RAM, VRAM, sound RAM, registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (RAM, VRAM, RAM de sonido, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 68.226558918,
+      "tEnd": 68.230969918,
+      "waitedS": 0.004411,
+      "frame": 3267,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 68.231318918,
+      "tEnd": 68.248682918,
+      "waitedS": 0.017364,
+      "frame": 3267,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 68.249123918,
+      "tEnd": 68.295158918,
+      "waitedS": 0.046035,
+      "frame": 3267,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 68.295464918,
+      "tEnd": 68.322530918,
+      "waitedS": 0.027066,
+      "frame": 3268,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 69.128120918,
+      "frame": 3268,
+      "type": "note",
+      "what": "Observação completa cont-s11-t136: quadro 3268 (contador do host 3679), RAM 65d645652052, contador do jogo 2629, botões captados 0, relatório do controle ffbf",
+      "whatEn": "Full observation cont-s11-t136: frame 3268 (host counter 3679), RAM 65d645652052, game counter 2629, captured buttons 0, pad report ffbf",
+      "whatEs": "Observación completa cont-s11-t136: cuadro 3268 (contador del host 3679), RAM 65d645652052, contador del juego 2629, botones captados 0, informe del mando ffbf"
+    },
+    {
+      "t": 69.129147918,
+      "tEnd": 69.134398918,
+      "waitedS": 0.005251,
+      "frame": 3268,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 69.134731918,
+      "tEnd": 69.147326918,
+      "waitedS": 0.012595,
+      "frame": 3268,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 69.147970918,
+      "tEnd": 69.190687918,
+      "waitedS": 0.042717,
+      "frame": 3268,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 69.191333918,
+      "tEnd": 69.202815918,
+      "waitedS": 0.011482,
+      "frame": 3269,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 70.017699918,
+      "frame": 3269,
+      "type": "note",
+      "what": "Observação completa cont-s11-t137: quadro 3269 (contador do host 3680), RAM bc0b84e6c686, contador do jogo 2630, botões captados 800, relatório do controle ffbf",
+      "whatEn": "Full observation cont-s11-t137: frame 3269 (host counter 3680), RAM bc0b84e6c686, game counter 2630, captured buttons 800, pad report ffbf",
+      "whatEs": "Observación completa cont-s11-t137: cuadro 3269 (contador del host 3680), RAM bc0b84e6c686, contador del juego 2630, botones captados 800, informe del mando ffbf"
+    },
+    {
+      "t": 70.019363918,
+      "tEnd": 70.023282918,
+      "waitedS": 0.003919,
+      "frame": 3269,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 70.023729918,
+      "tEnd": 70.034152918,
+      "waitedS": 0.010423,
+      "frame": 3269,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 70.034843918,
+      "tEnd": 70.780485918,
+      "waitedS": 0.745642,
+      "frame": 3269,
+      "type": "step",
+      "frames": 43,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 70.780888918,
+      "tEnd": 70.795737918,
+      "waitedS": 0.014849,
+      "frame": 3312,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 71.596736918,
+      "frame": 3312,
+      "type": "note",
+      "what": "Observação completa cont-s11-t180: quadro 3312 (contador do host 3723), RAM e26ba4f7a6b2, contador do jogo 2673, botões captados 800, relatório do controle ffbf",
+      "whatEn": "Full observation cont-s11-t180: frame 3312 (host counter 3723), RAM e26ba4f7a6b2, game counter 2673, captured buttons 800, pad report ffbf",
+      "whatEs": "Observación completa cont-s11-t180: cuadro 3312 (contador del host 3723), RAM e26ba4f7a6b2, contador del juego 2673, botones captados 800, informe del mando ffbf"
+    },
+    {
+      "t": 71.598599918,
+      "tEnd": 71.603911918,
+      "waitedS": 0.005312,
+      "frame": 3312,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 71.604249918,
+      "tEnd": 71.616978918,
+      "waitedS": 0.012729,
+      "frame": 3312,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 71.617545918,
+      "tEnd": 72.688472918,
+      "waitedS": 1.070927,
+      "frame": 3312,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 72.688886918,
+      "tEnd": 72.700133918,
+      "waitedS": 0.011247,
+      "frame": 3372,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 73.531304918,
+      "frame": 3372,
+      "type": "note",
+      "what": "Observação completa cont-s11-t240: quadro 3372 (contador do host 3783), RAM 8269d2620061, contador do jogo 2733, botões captados 0, relatório do controle ffff",
+      "whatEn": "Full observation cont-s11-t240: frame 3372 (host counter 3783), RAM 8269d2620061, game counter 2733, captured buttons 0, pad report ffff",
+      "whatEs": "Observación completa cont-s11-t240: cuadro 3372 (contador del host 3783), RAM 8269d2620061, contador del juego 2733, botones captados 0, informe del mando ffff"
+    },
+    {
+      "t": 73.533414918,
+      "frame": 3372,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do pulo, a mesma entrada (Baixo) repete a gravação nos quadros 180 e 240 da timeline; o jogo capta Baixo no quadro 137",
+      "whatEn": "After the seek, the same input (Down) repeats the recording at timeline frames 180 and 240; the game captures Down at frame 137",
+      "whatEs": "Tras el salto, la misma entrada (Abajo) repite la grabación en los cuadros 180 y 240 de la línea; el juego capta Abajo en el cuadro 137",
+      "requirement": "resume"
+    }
+  ]
+}
