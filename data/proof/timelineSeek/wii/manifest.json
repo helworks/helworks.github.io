@@ -1,444 +1,297 @@
 {
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "feature": "timelineSeek",
- "recordedUtc": "2026-12-08T22:07:23.931Z",
- "timelineSource": "recording",
- "timeline": "timeline.json",
- "clipZero": {
-  "utc": "2026-12-08T22:07:23.931Z",
-  "method": "host-clock capture time of the first recorded frame kept by the trim (ffmpeg x11grab -use_wallclock_as_timestamps 1 -copyts; read back with framemd5 -copyts); all clip times = host time - this instant"
- },
- "timelineStart": {
-  "frame": 0,
-  "checkpoint_interval": 30,
-  "checkpoint": {
-   "bytes": 2115353,
-   "frame": 0
+  "platform": "wii",
+  "feature": "timelineSeek",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "0b8e76170a14a2259fe838eb1ec2a953759a8c4553f3f7008c6ed513df56ad5b",
+      "durationS": 433.829598,
+      "fps": 60
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "ab788e34e8c2a16b2eb154629a4b719b36b8c0c92d2c70ebdb6e6e7578e6af60",
+      "durationS": 433.829598,
+      "fps": 60
+    }
+  ],
+  "recordedUtc": "2026-12-13T01:25:19.046044+00:00",
+  "bytes": 1881790,
+  "fallbackBytes": 1271133,
+  "sha256": "0b8e76170a14a2259fe838eb1ec2a953759a8c4553f3f7008c6ed513df56ad5b",
+  "fallbackSha256": "ab788e34e8c2a16b2eb154629a4b719b36b8c0c92d2c70ebdb6e6e7578e6af60",
+  "caption": "Navegar na timeline no Wii, num disco dedicado que contém só a cena de teste Harness do Demo Disc — a mesma cena usada na prova de Replay, por isso os títulos na tela dizem \"REPLAY - HARNESS\" e \"REPLAY THE SAME INPUTS\"; aqui ela é conduzida pela timeline do emucap (carregar um ponto de retorno e reexecutar as entradas gravadas, dentro da mesma abertura; não é um retrocesso nativo). Trecho contínuo de 433,8 s da mesma execução integral (1.575,5 s): cada imagem do trecho é uma captura do master, na ordem, sem nenhuma descartada ou repetida, colocada numa grade regular de 60 imagens por segundo (até 20 ms do instante em que foi capturada). Horários da lista de eventos: o trecho começa na gravação do último quadro da primeira passagem (359 a 360), conferida em 0:23.7. Depois dez pulos para trás e para frente: quadro 45 (pedido em 0:34.0), 290 (1:35.3), 0 (2:27.5), 135 (2:55.6), 360 (3:37.9), 1 (4:04.8), 60 (4:37.8), 30 (5:04.1), 240 (5:50.9) e 121 (6:16.4). Nos pulos com quadros reexecutados a tela mostra primeiro o ponto de retorno carregado e depois sobe pelos quadros reexecutados; os pulos a 0, 360, 60 e 240 caem exatamente num ponto de retorno e não reexecutam nada. Nos dez a tela termina na imagem que a gravação mostrava naquele quadro, com GAME UPDATES, HELD, SEEN, RELEASED, HASH e o marcador nos valores gravados ali; nenhum pulo deixa na tela a imagem anterior. O pulo a 121 carrega o ponto de retorno 120, em que a libogc já tinha o aperto de 2 e o jogo ainda não; o jogo lê esse aperto restaurado em 121. Em 6:37.8 a verificação dos dez pulos nos dois sentidos; depois o roteiro manda as entradas gravadas (2 por 8 quadros, nada por 6, MENOS por 45) e o resultado é igual à gravação nos quadros 135 e 180, conferido em 7:13.5. As verificações comparam a memória, os registradores e o estado do jogo, não a imagem. Os números na tela mostram a atualização anterior do jogo (GAME UPDATES = contador do jogo − 1); leia-os na imagem. Os números de quadro da lista de eventos são os do emulador (quadro da timeline + 200): no pulo ao quadro 45 ela mostra \"quadro 560 → 245\". O marcador \"ambos os sentidos\" do site fica no fim da resposta do segundo pulo (2:06.6); é só um marcador, e a verificação que avalia os dez pulos vem em 6:37.8. Ficam fora do trecho, na mesma gravação e no mesmo recibo: o arranque, a gravação dos quadros 0 a 359, as mesmas entradas e outra entrada depois de outro pulo para trás, os outros dez pulos (entre eles o ao quadro 301), a extensão até 420, as recusas, o ponto de retorno corrompido, a identidade e o fim da timeline.",
+  "captionEn": "Timeline seek on Wii, on a dedicated disc holding only the Demo Disc's Harness test scene — the same scene used for the Replay proof, so the on-screen titles read \"REPLAY - HARNESS\" and \"REPLAY THE SAME INPUTS\"; here it is driven by emucap's timeline (load a checkpoint and re-run the recorded inputs, inside the same launch; not a native rewind). A continuous 433.8 s excerpt of the same full run (1,575.5 s): each picture of the excerpt is one master grab, in order, none dropped or repeated, placed on an even grid of 60 pictures per second (within 20 ms of the time it was grabbed). Times on the event-list clock: the excerpt starts in the recording of the last first-pass frame (359 to 360), checked at 0:23.7. Then ten seeks backward and forward: frame 45 (requested at 0:34.0), 290 (1:35.3), 0 (2:27.5), 135 (2:55.6), 360 (3:37.9), 1 (4:04.8), 60 (4:37.8), 30 (5:04.1), 240 (5:50.9) and 121 (6:16.4). In the seeks with re-run frames the screen first shows the loaded checkpoint and then climbs through the re-run frames; the seeks to 0, 360, 60 and 240 land exactly on a checkpoint and re-run nothing. In all ten the screen ends on the picture the recording showed at that frame, with GAME UPDATES, HELD, SEEN, RELEASED, HASH and the marker at the values recorded there; no seek leaves the previous picture on screen. The seek to 121 loads checkpoint 120, where libogc already held the 2 press and the game did not yet; the game reads that restored press at 121. At 6:37.8 the check of the ten seeks in both directions; then the driver sends the recorded inputs (2 for 8 frames, nothing for 6, MINUS for 45) and the result equals the recording at frames 135 and 180, checked at 7:13.5. The checks compare memory, registers and game state, not the picture. The on-screen numbers show the game's previous update (GAME UPDATES = the game's counter − 1); read them off the picture. The event list's frame numbers are the emulator's (timeline frame + 200): at the seek to frame 45 it shows \"frame 560 → 245\". The site's \"both directions\" marker sits at the end of the second seek's reply (2:06.6); it is only a marker, and the check that grades the ten seeks comes at 6:37.8. Outside the excerpt, in the same recording and receipt: the boot, the recording of frames 0 to 359, the same inputs and a different input after another backward seek, the other ten seeks (among them the one to frame 301), the extension to 420, the refusals, the corrupted checkpoint, identity and the end of the timeline.",
+  "captionEs": "Recorrer la línea de tiempo en Wii, en un disco dedicado que contiene solo la escena de prueba Harness del Demo Disc — la misma escena usada en la prueba de Replay, por eso los títulos en pantalla dicen \"REPLAY - HARNESS\" y \"REPLAY THE SAME INPUTS\"; aquí la conduce la línea de tiempo de emucap (cargar un punto de retorno y reejecutar las entradas grabadas, dentro de la misma apertura; no es un retroceso nativo). Fragmento continuo de 433,8 s de la misma ejecución completa (1.575,5 s): cada imagen del fragmento es una captura del master, en orden, sin ninguna descartada ni repetida, colocada en una rejilla regular de 60 imágenes por segundo (a menos de 20 ms del instante en que se capturó). Horarios de la lista de eventos: el fragmento empieza en la grabación del último cuadro de la primera pasada (359 a 360), comprobada en 0:23.7. Luego diez saltos hacia atrás y hacia delante: cuadro 45 (pedido en 0:34.0), 290 (1:35.3), 0 (2:27.5), 135 (2:55.6), 360 (3:37.9), 1 (4:04.8), 60 (4:37.8), 30 (5:04.1), 240 (5:50.9) y 121 (6:16.4). En los saltos con cuadros reejecutados la pantalla muestra primero el punto de retorno cargado y luego sube por los cuadros reejecutados; los saltos a 0, 360, 60 y 240 caen justo en un punto de retorno y no reejecutan nada. En los diez la pantalla termina en la imagen que la grabación mostraba en ese cuadro, con GAME UPDATES, HELD, SEEN, RELEASED, HASH y el marcador en los valores grabados allí; ningún salto deja en pantalla la imagen anterior. El salto al 121 carga el punto de retorno 120, en el que libogc ya tenía la pulsación de 2 y el juego todavía no; el juego lee esa pulsación restaurada en 121. En 6:37.8 la comprobación de los diez saltos en ambos sentidos; luego el guion envía las entradas grabadas (2 durante 8 cuadros, nada durante 6, MENOS durante 45) y el resultado es igual a la grabación en los cuadros 135 y 180, comprobado en 7:13.5. Las comprobaciones comparan la memoria, los registros y el estado del juego, no la imagen. Los números en pantalla muestran la actualización anterior del juego (GAME UPDATES = contador del juego − 1); léanse en la imagen. Los números de cuadro de la lista de eventos son los del emulador (cuadro de la línea + 200): en el salto al cuadro 45 muestra \"cuadro 560 → 245\". La marca de \"ambos sentidos\" del sitio está al final de la respuesta del segundo salto (2:06.6); es solo una marca, y la comprobación que evalúa los diez saltos llega en 6:37.8. Fuera del fragmento, en la misma grabación y el mismo recibo: el arranque, la grabación de los cuadros 0 a 359, las mismas entradas y otra entrada tras otro salto hacia atrás, los otros diez saltos (entre ellos el del cuadro 301), la extensión hasta 420, los rechazos, el punto de retorno corrompido, la identidad y el fin de la línea de tiempo.",
+  "captions": [
+    {
+      "t": 0.0,
+      "tEnd": 34.067,
+      "pt": "Gravação, último trecho da primeira passagem: a timeline avança do quadro 359 ao 360 sem entrada (GAME UPDATES 417 → 418 na tela); o roteiro observa o quadro 360 por inteiro e a verificação em 0:23.7 (o marcador de gravação) confere o estado do jogo com a previsão. Os títulos \"REPLAY - HARNESS\" e \"REPLAY THE SAME INPUTS\" são da cena de teste Harness, a mesma usada no Replay. Os números na tela mostram a atualização anterior do jogo (GAME UPDATES = contador do jogo − 1).",
+      "en": "Recording, last first-pass stretch: the timeline advances from frame 359 to 360 with no input (GAME UPDATES 417 → 418 on screen); the driver observes frame 360 in full and the check at 0:23.7 (the recording marker) compares the game state with the prediction. The titles \"REPLAY - HARNESS\" and \"REPLAY THE SAME INPUTS\" belong to the Harness test scene, the same one used for Replay. The numbers on screen show the game's previous update (GAME UPDATES = the game's counter − 1).",
+      "es": "Grabación, último tramo de la primera pasada: la línea avanza del cuadro 359 al 360 sin entrada (GAME UPDATES 417 → 418 en pantalla); el guion observa el cuadro 360 por completo y la comprobación en 0:23.7 (la marca de grabación) compara el estado del juego con la previsión. Los títulos \"REPLAY - HARNESS\" y \"REPLAY THE SAME INPUTS\" son de la escena de prueba Harness, la misma usada en Replay. Los números en pantalla muestran la actualización anterior del juego (GAME UPDATES = contador del juego − 1)."
+    },
+    {
+      "t": 34.067,
+      "tEnd": 73.722,
+      "pt": "Pulando para o quadro 45 da timeline: menos de meio segundo depois do pedido a tela mostra o ponto de retorno 0 carregado (GAME UPDATES 58), depois sobe pelos 45 quadros reexecutados até GAME UPDATES 103 e fica nessa imagem até a resposta do emucap.",
+      "en": "Seeking to timeline frame 45: less than half a second after the request the screen shows the loaded checkpoint 0 (GAME UPDATES 58), then climbs through the 45 re-run frames to GAME UPDATES 103 and stays on that picture until emucap's reply.",
+      "es": "Saltando al cuadro 45 de la línea: menos de medio segundo después del pedido la pantalla muestra el punto de retorno 0 cargado (GAME UPDATES 58), luego sube por los 45 cuadros reejecutados hasta GAME UPDATES 103 y se queda en esa imagen hasta la respuesta de emucap."
+    },
+    {
+      "t": 73.722,
+      "tEnd": 95.307,
+      "pt": "Pulo ao quadro 45 da timeline concluído: GAME UPDATES 103, um atrás do contador do jogo (104), a mesma imagem de quando o quadro 45 foi gravado; a verificação de chegada em 1:24.4 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação. É o primeiro marcador de igualdade de estado.",
+      "en": "Seek to timeline frame 45 done: GAME UPDATES 103, one behind the game's counter (104), the same picture as when frame 45 was recorded; the landing check at 1:24.4 finds MEM1, MEM2, registers and game state equal to the recording. This is the first state-match marker.",
+      "es": "Salto al cuadro 45 de la línea terminado: GAME UPDATES 103, uno detrás del contador del juego (104), la misma imagen de cuando se grabó el cuadro 45; la comprobación de llegada en 1:24.4 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación. Es la primera marca de igualdad de estado."
+    },
+    {
+      "t": 95.307,
+      "tEnd": 126.612,
+      "pt": "Pulando para o quadro 290 da timeline: menos de meio segundo depois do pedido a tela mostra o ponto de retorno 240 carregado (GAME UPDATES 298), depois sobe pelos 50 quadros reexecutados até GAME UPDATES 348 e fica nessa imagem até a resposta do emucap.",
+      "en": "Seeking to timeline frame 290: less than half a second after the request the screen shows the loaded checkpoint 240 (GAME UPDATES 298), then climbs through the 50 re-run frames to GAME UPDATES 348 and stays on that picture until emucap's reply.",
+      "es": "Saltando al cuadro 290 de la línea: menos de medio segundo después del pedido la pantalla muestra el punto de retorno 240 cargado (GAME UPDATES 298), luego sube por los 50 cuadros reejecutados hasta GAME UPDATES 348 y se queda en esa imagen hasta la respuesta de emucap."
+    },
+    {
+      "t": 126.612,
+      "tEnd": 147.526,
+      "pt": "Pulo ao quadro 290 da timeline concluído: GAME UPDATES 348, um atrás do contador do jogo (349), a mesma imagem de quando o quadro 290 foi gravado; a verificação de chegada em 2:16.5 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação. O marcador \"ambos os sentidos\" do site fica no início deste trecho, no fim da resposta deste segundo pulo; é só um marcador: a verificação que avalia os dez pulos vem em 6:37.8.",
+      "en": "Seek to timeline frame 290 done: GAME UPDATES 348, one behind the game's counter (349), the same picture as when frame 290 was recorded; the landing check at 2:16.5 finds MEM1, MEM2, registers and game state equal to the recording. The site's \"both directions\" marker sits at the start of this stretch, at the end of this second seek's reply; it is only a marker: the check that grades the ten seeks comes at 6:37.8.",
+      "es": "Salto al cuadro 290 de la línea terminado: GAME UPDATES 348, uno detrás del contador del juego (349), la misma imagen de cuando se grabó el cuadro 290; la comprobación de llegada en 2:16.5 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación. La marca de \"ambos sentidos\" del sitio está al principio de este tramo, al final de la respuesta de este segundo salto; es solo una marca: la comprobación que evalúa los diez saltos llega en 6:37.8."
+    },
+    {
+      "t": 147.526,
+      "tEnd": 154.092,
+      "pt": "Pulando para o quadro 0 da timeline, que é um ponto de retorno: o emucap o carrega e não reexecuta nada; menos de meio segundo depois do pedido a tela passa à imagem do próprio ponto de retorno (GAME UPDATES 58) e fica nela até a resposta.",
+      "en": "Seeking to timeline frame 0, which is a checkpoint: emucap loads it and re-runs nothing; less than half a second after the request the screen changes to the checkpoint's own picture (GAME UPDATES 58) and stays on it until the reply.",
+      "es": "Saltando al cuadro 0 de la línea, que es un punto de retorno: emucap lo carga y no reejecuta nada; menos de medio segundo después del pedido la pantalla pasa a la imagen del propio punto de retorno (GAME UPDATES 58) y se queda en ella hasta la respuesta."
+    },
+    {
+      "t": 154.092,
+      "tEnd": 175.664,
+      "pt": "Pulo ao quadro 0 da timeline concluído: GAME UPDATES 58, um atrás do contador do jogo (59), a mesma imagem de quando o quadro 0 foi gravado; a verificação de chegada em 2:45.3 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação.",
+      "en": "Seek to timeline frame 0 done: GAME UPDATES 58, one behind the game's counter (59), the same picture as when frame 0 was recorded; the landing check at 2:45.3 finds MEM1, MEM2, registers and game state equal to the recording.",
+      "es": "Salto al cuadro 0 de la línea terminado: GAME UPDATES 58, uno detrás del contador del juego (59), la misma imagen de cuando se grabó el cuadro 0; la comprobación de llegada en 2:45.3 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación."
+    },
+    {
+      "t": 175.664,
+      "tEnd": 198.219,
+      "pt": "Pulando para o quadro 135 da timeline: menos de meio segundo depois do pedido a tela mostra o ponto de retorno 120 carregado (GAME UPDATES 178), depois sobe pelos 15 quadros reexecutados até GAME UPDATES 193 e fica nessa imagem até a resposta do emucap.",
+      "en": "Seeking to timeline frame 135: less than half a second after the request the screen shows the loaded checkpoint 120 (GAME UPDATES 178), then climbs through the 15 re-run frames to GAME UPDATES 193 and stays on that picture until emucap's reply.",
+      "es": "Saltando al cuadro 135 de la línea: menos de medio segundo después del pedido la pantalla muestra el punto de retorno 120 cargado (GAME UPDATES 178), luego sube por los 15 cuadros reejecutados hasta GAME UPDATES 193 y se queda en esa imagen hasta la respuesta de emucap."
+    },
+    {
+      "t": 198.219,
+      "tEnd": 217.988,
+      "pt": "Pulo ao quadro 135 da timeline concluído: GAME UPDATES 193, um atrás do contador do jogo (194), a mesma imagem de quando o quadro 135 foi gravado; a verificação de chegada em 3:27.6 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação.",
+      "en": "Seek to timeline frame 135 done: GAME UPDATES 193, one behind the game's counter (194), the same picture as when frame 135 was recorded; the landing check at 3:27.6 finds MEM1, MEM2, registers and game state equal to the recording.",
+      "es": "Salto al cuadro 135 de la línea terminado: GAME UPDATES 193, uno detrás del contador del juego (194), la misma imagen de cuando se grabó el cuadro 135; la comprobación de llegada en 3:27.6 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación."
+    },
+    {
+      "t": 217.988,
+      "tEnd": 224.074,
+      "pt": "Pulando para o quadro 360 da timeline, que é um ponto de retorno: o emucap o carrega e não reexecuta nada; menos de meio segundo depois do pedido a tela passa à imagem do próprio ponto de retorno (GAME UPDATES 418) e fica nela até a resposta.",
+      "en": "Seeking to timeline frame 360, which is a checkpoint: emucap loads it and re-runs nothing; less than half a second after the request the screen changes to the checkpoint's own picture (GAME UPDATES 418) and stays on it until the reply.",
+      "es": "Saltando al cuadro 360 de la línea, que es un punto de retorno: emucap lo carga y no reejecuta nada; menos de medio segundo después del pedido la pantalla pasa a la imagen del propio punto de retorno (GAME UPDATES 418) y se queda en ella hasta la respuesta."
+    },
+    {
+      "t": 224.074,
+      "tEnd": 244.89,
+      "pt": "Pulo ao quadro 360 da timeline concluído: GAME UPDATES 418, um atrás do contador do jogo (419), a mesma imagem de quando o quadro 360 foi gravado; a verificação de chegada em 3:54.2 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação.",
+      "en": "Seek to timeline frame 360 done: GAME UPDATES 418, one behind the game's counter (419), the same picture as when frame 360 was recorded; the landing check at 3:54.2 finds MEM1, MEM2, registers and game state equal to the recording.",
+      "es": "Salto al cuadro 360 de la línea terminado: GAME UPDATES 418, uno detrás del contador del juego (419), la misma imagen de cuando se grabó el cuadro 360; la comprobación de llegada en 3:54.2 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación."
+    },
+    {
+      "t": 244.89,
+      "tEnd": 257.559,
+      "pt": "Pulando para o quadro 1 da timeline: menos de meio segundo depois do pedido a tela mostra o ponto de retorno 0 carregado (GAME UPDATES 58), depois passa ao único quadro reexecutado (GAME UPDATES 59) e fica nessa imagem até a resposta do emucap.",
+      "en": "Seeking to timeline frame 1: less than half a second after the request the screen shows the loaded checkpoint 0 (GAME UPDATES 58), then moves to the one re-run frame (GAME UPDATES 59) and stays on that picture until emucap's reply.",
+      "es": "Saltando al cuadro 1 de la línea: menos de medio segundo después del pedido la pantalla muestra el punto de retorno 0 cargado (GAME UPDATES 58), luego pasa al único cuadro reejecutado (GAME UPDATES 59) y se queda en esa imagen hasta la respuesta de emucap."
+    },
+    {
+      "t": 257.559,
+      "tEnd": 277.831,
+      "pt": "Pulo ao quadro 1 da timeline concluído: GAME UPDATES 59, um atrás do contador do jogo (60), a mesma imagem de quando o quadro 1 foi gravado; a verificação de chegada em 4:27.7 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação.",
+      "en": "Seek to timeline frame 1 done: GAME UPDATES 59, one behind the game's counter (60), the same picture as when frame 1 was recorded; the landing check at 4:27.7 finds MEM1, MEM2, registers and game state equal to the recording.",
+      "es": "Salto al cuadro 1 de la línea terminado: GAME UPDATES 59, uno detrás del contador del juego (60), la misma imagen de cuando se grabó el cuadro 1; la comprobación de llegada en 4:27.7 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación."
+    },
+    {
+      "t": 277.831,
+      "tEnd": 283.977,
+      "pt": "Pulando para o quadro 60 da timeline, que é um ponto de retorno: o emucap o carrega e não reexecuta nada; menos de meio segundo depois do pedido a tela passa à imagem do próprio ponto de retorno (GAME UPDATES 118) e fica nela até a resposta.",
+      "en": "Seeking to timeline frame 60, which is a checkpoint: emucap loads it and re-runs nothing; less than half a second after the request the screen changes to the checkpoint's own picture (GAME UPDATES 118) and stays on it until the reply.",
+      "es": "Saltando al cuadro 60 de la línea, que es un punto de retorno: emucap lo carga y no reejecuta nada; menos de medio segundo después del pedido la pantalla pasa a la imagen del propio punto de retorno (GAME UPDATES 118) y se queda en ella hasta la respuesta."
+    },
+    {
+      "t": 283.977,
+      "tEnd": 304.104,
+      "pt": "Pulo ao quadro 60 da timeline concluído: GAME UPDATES 118, um atrás do contador do jogo (119), a mesma imagem de quando o quadro 60 foi gravado; a verificação de chegada em 4:54.0 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação.",
+      "en": "Seek to timeline frame 60 done: GAME UPDATES 118, one behind the game's counter (119), the same picture as when frame 60 was recorded; the landing check at 4:54.0 finds MEM1, MEM2, registers and game state equal to the recording.",
+      "es": "Salto al cuadro 60 de la línea terminado: GAME UPDATES 118, uno detrás del contador del juego (119), la misma imagen de cuando se grabó el cuadro 60; la comprobación de llegada en 4:54.0 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación."
+    },
+    {
+      "t": 304.104,
+      "tEnd": 331.183,
+      "pt": "Pulando para o quadro 30 da timeline: menos de meio segundo depois do pedido a tela mostra o ponto de retorno 0 carregado (GAME UPDATES 58), depois sobe pelos 30 quadros reexecutados até GAME UPDATES 88 e fica nessa imagem até a resposta do emucap.",
+      "en": "Seeking to timeline frame 30: less than half a second after the request the screen shows the loaded checkpoint 0 (GAME UPDATES 58), then climbs through the 30 re-run frames to GAME UPDATES 88 and stays on that picture until emucap's reply.",
+      "es": "Saltando al cuadro 30 de la línea: menos de medio segundo después del pedido la pantalla muestra el punto de retorno 0 cargado (GAME UPDATES 58), luego sube por los 30 cuadros reejecutados hasta GAME UPDATES 88 y se queda en esa imagen hasta la respuesta de emucap."
+    },
+    {
+      "t": 331.183,
+      "tEnd": 350.904,
+      "pt": "Pulo ao quadro 30 da timeline concluído: GAME UPDATES 88, um atrás do contador do jogo (89), a mesma imagem de quando o quadro 30 foi gravado; a verificação de chegada em 5:41.0 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação.",
+      "en": "Seek to timeline frame 30 done: GAME UPDATES 88, one behind the game's counter (89), the same picture as when frame 30 was recorded; the landing check at 5:41.0 finds MEM1, MEM2, registers and game state equal to the recording.",
+      "es": "Salto al cuadro 30 de la línea terminado: GAME UPDATES 88, uno detrás del contador del juego (89), la misma imagen de cuando se grabó el cuadro 30; la comprobación de llegada en 5:41.0 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación."
+    },
+    {
+      "t": 350.904,
+      "tEnd": 356.829,
+      "pt": "Pulando para o quadro 240 da timeline, que é um ponto de retorno: o emucap o carrega e não reexecuta nada; menos de meio segundo depois do pedido a tela passa à imagem do próprio ponto de retorno (GAME UPDATES 298) e fica nela até a resposta.",
+      "en": "Seeking to timeline frame 240, which is a checkpoint: emucap loads it and re-runs nothing; less than half a second after the request the screen changes to the checkpoint's own picture (GAME UPDATES 298) and stays on it until the reply.",
+      "es": "Saltando al cuadro 240 de la línea, que es un punto de retorno: emucap lo carga y no reejecuta nada; menos de medio segundo después del pedido la pantalla pasa a la imagen del propio punto de retorno (GAME UPDATES 298) y se queda en ella hasta la respuesta."
+    },
+    {
+      "t": 356.829,
+      "tEnd": 376.471,
+      "pt": "Pulo ao quadro 240 da timeline concluído: GAME UPDATES 298, um atrás do contador do jogo (299), a mesma imagem de quando o quadro 240 foi gravado; a verificação de chegada em 6:06.5 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação.",
+      "en": "Seek to timeline frame 240 done: GAME UPDATES 298, one behind the game's counter (299), the same picture as when frame 240 was recorded; the landing check at 6:06.5 finds MEM1, MEM2, registers and game state equal to the recording.",
+      "es": "Salto al cuadro 240 de la línea terminado: GAME UPDATES 298, uno detrás del contador del juego (299), la misma imagen de cuando se grabó el cuadro 240; la comprobación de llegada en 6:06.5 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación."
+    },
+    {
+      "t": 376.471,
+      "tEnd": 388.209,
+      "pt": "Pulando para o quadro 121 da timeline: menos de meio segundo depois do pedido a tela mostra o ponto de retorno 120 carregado (GAME UPDATES 178), depois passa ao único quadro reexecutado (GAME UPDATES 179) e fica nessa imagem até a resposta do emucap. No ponto de retorno 120 a libogc já tem o aperto de 2 e o jogo ainda não; no quadro reexecutado o jogo lê esse aperto restaurado.",
+      "en": "Seeking to timeline frame 121: less than half a second after the request the screen shows the loaded checkpoint 120 (GAME UPDATES 178), then moves to the one re-run frame (GAME UPDATES 179) and stays on that picture until emucap's reply. At checkpoint 120 libogc already holds the 2 press and the game does not yet; in the re-run frame the game reads that restored press.",
+      "es": "Saltando al cuadro 121 de la línea: menos de medio segundo después del pedido la pantalla muestra el punto de retorno 120 cargado (GAME UPDATES 178), luego pasa al único cuadro reejecutado (GAME UPDATES 179) y se queda en esa imagen hasta la respuesta de emucap. En el punto de retorno 120 libogc ya tiene la pulsación de 2 y el juego todavía no; en el cuadro reejecutado el juego lee esa pulsación restaurada."
+    },
+    {
+      "t": 388.209,
+      "tEnd": 397.875,
+      "pt": "Pulo ao quadro 121 da timeline concluído: GAME UPDATES 179, um atrás do contador do jogo (180), a mesma imagem de quando o quadro 121 foi gravado; a verificação de chegada em 6:37.8 encontra MEM1, MEM2, registradores e estado do jogo iguais à gravação. Em 6:37.8, a verificação dos dez pulos para trás e para frente, fora de ordem: todos iguais à gravação.",
+      "en": "Seek to timeline frame 121 done: GAME UPDATES 179, one behind the game's counter (180), the same picture as when frame 121 was recorded; the landing check at 6:37.8 finds MEM1, MEM2, registers and game state equal to the recording. At 6:37.8, the check of the ten seeks backward and forward, out of order: all equal to the recording.",
+      "es": "Salto al cuadro 121 de la línea terminado: GAME UPDATES 179, uno detrás del contador del juego (180), la misma imagen de cuando se grabó el cuadro 121; la comprobación de llegada en 6:37.8 encuentra MEM1, MEM2, registros y estado del juego iguales a la grabación. En 6:37.8, la comprobación de los diez saltos hacia atrás y hacia delante, sin orden: todos iguales a la grabación."
+    },
+    {
+      "t": 397.875,
+      "tEnd": 433.83,
+      "pt": "Continuação depois do pulo ao 121, com as entradas gravadas: 2 por mais 8 quadros (até o 129), nada por 6 (até o 135) e MENOS por 45 (até o 180); nos quadros 135 e 180 da timeline o jogo é igual ao gravado ali (GAME UPDATES 193 e 238 na tela), conferido em 7:13.5. O trecho acaba aqui; as mesmas entradas e outra entrada depois de outro pulo, as recusas, o pulo ao 301, a extensão até 420 e a identidade ficam fora dele.",
+      "en": "Continuing after the seek to 121 with the recorded inputs: 2 for 8 more frames (to 129), nothing for 6 (to 135) and MINUS for 45 (to 180); at timeline frames 135 and 180 the game equals what was recorded there (GAME UPDATES 193 and 238 on screen), checked at 7:13.5. The excerpt ends here; the same inputs and a different input after another seek, the refusals, the seek to 301, the extension to 420 and identity are outside it.",
+      "es": "Continuación tras el salto al 121, con las entradas grabadas: 2 durante 8 cuadros más (hasta el 129), nada durante 6 (hasta el 135) y MENOS durante 45 (hasta el 180); en los cuadros 135 y 180 de la línea el juego es igual a lo grabado allí (GAME UPDATES 193 y 238 en pantalla), comprobado en 7:13.5. El fragmento termina aquí; las mismas entradas y otra entrada tras otro salto, los rechazos, el salto al 301, la extensión hasta 420 y la identidad quedan fuera."
+    }
+  ],
+  "subject": {
+    "adapter": "dolphin",
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "contentName": "Dedicated Wii disc built from the Demo Disc project, holding only its Harness test scene (the scene also used for Replay; harness-replay)",
+    "contentSha256": "acbe3c569d0bc816cffa99453dbc8a8f0ef0748741ab3a569f0cd3e1866195ac",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "serverProvenance": "emucap candidate server, local commit 3404292 (not pushed, not official); embedded build string 3404292-dirty only because of another agent's uncommitted adapters/rpcs3 changes; no Rust source differs from 3404292",
+    "emulatorProvenance": "candidate Dolphin ea724c5a (upstream 409881c3 + emucap patchset + a private patch), not official; start_frozen launch, single-core, Dolphin's emulated Wii boot (no System Menu, IOS emulated at high level); the JIT block cache is emptied before every stepped frame",
+    "renderer": "Dolphin native X11 on private Xvfb, software GL, no window manager or decorations",
+    "boot": "Dolphin's emulated Wii boot of the disc (no System Menu; IOS at high level); controlled stop before the first instruction. The disc's data partition is encrypted and was not decrypted here; the tie to the code is the DOL text and data in memory",
+    "input": "Dolphin's emulated Wii Remote 1 (no extension, empty host mapping: the IR pointer and accelerometer are those of a resting remote) through emucap's adapter-local override of its core buttons, from the timeline's recorded rows and from debug set_input. Not a physical remote; 7 of the 11 core buttons are used (A, B, 1, 2, MINUS, UP, LEFT)",
+    "timeline": "emucap's server-composed timeline (debug timeline_start/advance/seek/end): checkpoints every 60 frames plus the recorded per-frame inputs; a seek loads the nearest checkpoint at or before the target and re-runs the recorded inputs inside the same launch. Not a native rewind; it ends when the emulator stops"
   },
-  "emulator_frame": 1067,
-  "digest": {
-   "memory_bytes": 92274688,
-   "memory_sha256": "ca168d95e71d5c0298ccc4b08e35bbfb88a0ead983c07540525b009fe0e3ddd4",
-   "registers_sha256": "fa3a19b2c8d45f19f84c8cd75b239937ea000d2473a8f975b2fcc10ddb8b2cc3",
-   "sha256": "130ab63a53f1a4881c2d847da38977a404312b7c44269f84326689080fcd269c"
-  }
- },
- "sceneEmulatorFrame": 1067,
- "navigationBeforeRecording": [
-  [
-   "step",
-   300
+  "qualification": {
+    "runId": "wii-timeline-full-20261212-r1",
+    "singleRun": true,
+    "passed": 69,
+    "total": 69,
+    "clipWindow": {
+      "startS": 493.965035,
+      "endS": 927.794633
+    },
+    "fullReceiptSha256": "21c66cf40ce2df4bbd4df1e1f2e403d71a4e2daee500b0f581a479bd7096c78f",
+    "runTimelineSha256": "cfecde0be6b63055048d637b2f0a55306dbc052b9e06009fd4b674e5d8e832d6",
+    "masterSha256": "077adf3acd511a6c2f095e6d8a1e3cef9bac0e2ad1f09472291fb5b5b8cced44",
+    "logsSha256": [
+      "71082ef6cdad7bb60889d7f150825bcbccf7b8f22ba4220ab4bae9ae71bf19b1"
+    ],
+    "policyId": "wii-harness-timeline-single-run-v1",
+    "policySha256": "7ea4c4150f23838690405b3d5674f1893be5003e20ca4b3662ead2a4191efa3d",
+    "producerPinsSha256": "adc3e85cc8b9c02174181fb73133a35820fa0e18500ce836bf93efd9dec3e509",
+    "scope": "Seekable range: the timeline frames recorded in this launch (0 to 420, emulator frames 200 to 620), not any point of the run. Compared at each observation: frame, 38 registers, all 24 MiB of MEM1, all 64 MiB of MEM2 and the game state decoded from MEM1. Not compared: FPRs and paired singles, other SPRs, GPU, VI, DSP, audio, NAND, the Starlet/IOS state including emulated Bluetooth, the emulated Wii Remote's own state, the JIT cache. Capture: x11grab with no rate conversion; the clip is consecutive master grabs, one frame each, re-timed to an even 60 fps grid.",
+    "preservation": "Full master, qualification journal, raw RPC log and canonical timeline are preserved privately; this publication contains one continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000079",
+    "e000080",
+    "e000081",
+    "e000082",
+    "e000083",
+    "e000084",
+    "e000085",
+    "e000086",
+    "e000087",
+    "e000088",
+    "e000089",
+    "e000090",
+    "e000091",
+    "e000092",
+    "e000093",
+    "e000094",
+    "e000095",
+    "e000096",
+    "e000097",
+    "e000098",
+    "e000099",
+    "e000100",
+    "e000101",
+    "e000102",
+    "e000103",
+    "e000104",
+    "e000105",
+    "e000106",
+    "e000107",
+    "e000108",
+    "e000109",
+    "e000110",
+    "e000111",
+    "e000112",
+    "e000113",
+    "e000114",
+    "e000115",
+    "e000116",
+    "e000117",
+    "e000118",
+    "e000119",
+    "e000120",
+    "e000121",
+    "e000122",
+    "e000123",
+    "e000124",
+    "e000125",
+    "e000126",
+    "e000127",
+    "e000128",
+    "e000129",
+    "e000130",
+    "e000131",
+    "e000132",
+    "e000133",
+    "e000134",
+    "e000135",
+    "e000136",
+    "e000137",
+    "e000138",
+    "e000139"
   ],
-  [
-   "tap",
-   "a",
-   3,
-   30
-  ],
-  [
-   "step",
-   400
-  ],
-  [
-   "tap",
-   "a",
-   3,
-   30
-  ],
-  [
-   "step",
-   300
+  "inWindowChecks": [
+    "record.segment.r13",
+    "seek.s01.t045",
+    "seek.s02.t290",
+    "seek.s03.t000",
+    "seek.s04.t135",
+    "seek.s05.t360",
+    "seek.s06.t001",
+    "seek.s07.t060",
+    "seek.s08.t030",
+    "seek.s09.t240",
+    "seek.s10.t121",
+    "seek.both_directions_first_ten",
+    "continue.inflight_press.reproduce_recording"
   ]
- ],
- "events": [
-  {
-   "t": 2.425,
-   "tAck": 37.594,
-   "op": "timeline_advance",
-   "tag": "advance-1",
-   "args": {
-    "frames": 15
-   },
-   "requestUtc": "2026-12-08T22:07:26.357Z",
-   "ackUtc": "2026-12-08T22:08:01.526Z",
-   "timelineFrame": 15,
-   "emulatorFrameBefore": 1067,
-   "emulatorFrameAfter": 1082,
-   "stateAfter": "frozen",
-   "checkpointUsed": null,
-   "framesRerun": null,
-   "digest": "f1a34ff7b5322f4b00811bf0015dbeb6a7b983a050bb2e4524405564c4c24f77",
-   "cost": null,
-   "load": null
-  },
-  {
-   "t": 38.673,
-   "tAck": 73.978,
-   "op": "timeline_advance",
-   "tag": "advance-2",
-   "args": {
-    "frames": 15
-   },
-   "requestUtc": "2026-12-08T22:08:02.605Z",
-   "ackUtc": "2026-12-08T22:08:37.910Z",
-   "timelineFrame": 30,
-   "emulatorFrameBefore": 1082,
-   "emulatorFrameAfter": 1097,
-   "stateAfter": "frozen",
-   "checkpointUsed": null,
-   "framesRerun": null,
-   "digest": "f614cb99a2daf8bdee20c7f1ba9553448d9305dec26e7e8832a123aa094c8768",
-   "cost": null,
-   "load": null
-  },
-  {
-   "t": 75.06,
-   "tAck": 110.32,
-   "op": "timeline_advance",
-   "tag": "advance-3",
-   "args": {
-    "frames": 15
-   },
-   "requestUtc": "2026-12-08T22:08:38.992Z",
-   "ackUtc": "2026-12-08T22:09:14.252Z",
-   "timelineFrame": 45,
-   "emulatorFrameBefore": 1097,
-   "emulatorFrameAfter": 1112,
-   "stateAfter": "frozen",
-   "checkpointUsed": null,
-   "framesRerun": null,
-   "digest": "5d269a16b3a6181d04585e4c96947492cb3c6ae24efa163de9a2068fabfde854",
-   "cost": null,
-   "load": null
-  },
-  {
-   "t": 111.401,
-   "tAck": 146.86,
-   "op": "timeline_advance",
-   "tag": "advance-4",
-   "args": {
-    "frames": 15
-   },
-   "requestUtc": "2026-12-08T22:09:15.333Z",
-   "ackUtc": "2026-12-08T22:09:50.792Z",
-   "timelineFrame": 60,
-   "emulatorFrameBefore": 1112,
-   "emulatorFrameAfter": 1127,
-   "stateAfter": "frozen",
-   "checkpointUsed": null,
-   "framesRerun": null,
-   "digest": "e78438efd952d2b2106693d1e38747d9d15b671fbaaefd65906a695f0611a097",
-   "cost": null,
-   "load": null
-  },
-  {
-   "t": 150.054,
-   "tAck": 185.849,
-   "op": "timeline_seek",
-   "tag": "seek-back",
-   "args": {
-    "frame": 15
-   },
-   "requestUtc": "2026-12-08T22:09:53.986Z",
-   "ackUtc": "2026-12-08T22:10:29.781Z",
-   "timelineFrame": 15,
-   "emulatorFrameBefore": 1127,
-   "emulatorFrameAfter": 1082,
-   "stateAfter": "frozen",
-   "checkpointUsed": 0,
-   "framesRerun": 15,
-   "digest": "f1a34ff7b5322f4b00811bf0015dbeb6a7b983a050bb2e4524405564c4c24f77",
-   "cost": {
-    "frames_stepped": 15,
-    "full_digests": 2,
-    "host_ms_informational": 35770,
-    "loads": 1
-   },
-   "load": {
-    "generation": "launch-01m9bv3eqyk1j6knsp7jpyfqyd",
-    "path": "/home/helena/dev/helworks-emu/scratch/timeline-wii/clip/emu-home/sessions/49933/generations/launch-01m9bv3eqyk1j6knsp7jpyfqyd/timeline/checkpoint-000000000.state",
-    "presentation_history": "restored",
-    "state": "frozen",
-    "status": "loaded"
-   }
-  },
-  {
-   "t": 189.035,
-   "tAck": 224.207,
-   "op": "timeline_seek",
-   "tag": "seek-forward",
-   "args": {
-    "frame": 45
-   },
-   "requestUtc": "2026-12-08T22:10:32.967Z",
-   "ackUtc": "2026-12-08T22:11:08.139Z",
-   "timelineFrame": 45,
-   "emulatorFrameBefore": 1082,
-   "emulatorFrameAfter": 1112,
-   "stateAfter": "frozen",
-   "checkpointUsed": 30,
-   "framesRerun": 15,
-   "digest": "5d269a16b3a6181d04585e4c96947492cb3c6ae24efa163de9a2068fabfde854",
-   "cost": {
-    "frames_stepped": 15,
-    "full_digests": 2,
-    "host_ms_informational": 35148,
-    "loads": 1
-   },
-   "load": {
-    "generation": "launch-01m9bv3eqyk1j6knsp7jpyfqyd",
-    "path": "/home/helena/dev/helworks-emu/scratch/timeline-wii/clip/emu-home/sessions/49933/generations/launch-01m9bv3eqyk1j6knsp7jpyfqyd/timeline/checkpoint-000000030.state",
-    "presentation_history": "restored",
-    "state": "frozen",
-    "status": "loaded"
-   }
-  }
- ],
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 2.425,
-   "state": "frozen"
-  },
-  {
-   "t0": 2.425,
-   "t1": 37.594,
-   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 15)"
-  },
-  {
-   "t0": 37.594,
-   "t1": 38.673,
-   "state": "frozen at timeline frame 15"
-  },
-  {
-   "t0": 38.673,
-   "t1": 73.978,
-   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 30)"
-  },
-  {
-   "t0": 73.978,
-   "t1": 75.06,
-   "state": "frozen at timeline frame 30"
-  },
-  {
-   "t0": 75.06,
-   "t1": 110.32,
-   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 45)"
-  },
-  {
-   "t0": 110.32,
-   "t1": 111.401,
-   "state": "frozen at timeline frame 45"
-  },
-  {
-   "t0": 111.401,
-   "t1": 146.86,
-   "state": "recording forward (timeline_advance 15 frames, ends at timeline frame 60)"
-  },
-  {
-   "t0": 146.86,
-   "t1": 150.054,
-   "state": "frozen at timeline frame 60"
-  },
-  {
-   "t0": 150.054,
-   "t1": 185.849,
-   "state": "seeking to timeline frame 15 (load checkpoint 0, re-run 15 recorded frames, verify)"
-  },
-  {
-   "t0": 185.849,
-   "t1": 189.035,
-   "state": "frozen at timeline frame 15"
-  },
-  {
-   "t0": 189.035,
-   "t1": 224.207,
-   "state": "seeking to timeline frame 45 (load checkpoint 30, re-run 15 recorded frames, verify)"
-  },
-  {
-   "t0": 224.207,
-   "t1": 227.126,
-   "state": "frozen at timeline frame 45"
-  }
- ],
- "videoSeekCheck": {
-  "frozenLeadIdentical": true,
-  "heldAfterEachCall": [
-   {
-    "tag": "advance-1",
-    "timeline_frame": 15,
-    "settle_ms": 0,
-    "identical_after_settle": true,
-    "md5": "15357a98363637d848d2611eefcaa4ba",
-    "frozen_frames": 64
-   },
-   {
-    "tag": "advance-2",
-    "timeline_frame": 30,
-    "settle_ms": 0,
-    "identical_after_settle": true,
-    "md5": "ff85977fda2654eb070786060040493b",
-    "frozen_frames": 64
-   },
-   {
-    "tag": "advance-3",
-    "timeline_frame": 45,
-    "settle_ms": 0,
-    "identical_after_settle": true,
-    "md5": "c0d72adc33f21737e940c8b0ecbb0856",
-    "frozen_frames": 64
-   },
-   {
-    "tag": "advance-4",
-    "timeline_frame": 60,
-    "settle_ms": 0,
-    "identical_after_settle": true,
-    "md5": "af277d216c473cff526b1fad8ecfc3d7",
-    "frozen_frames": 191
-   },
-   {
-    "tag": "seek-back",
-    "timeline_frame": 15,
-    "settle_ms": 0,
-    "identical_after_settle": true,
-    "md5": "15357a98363637d848d2611eefcaa4ba",
-    "frozen_frames": 191
-   },
-   {
-    "tag": "seek-forward",
-    "timeline_frame": 45,
-    "settle_ms": 0,
-    "identical_after_settle": true,
-    "md5": "c0d72adc33f21737e940c8b0ecbb0856",
-    "frozen_frames": 175
-   }
-  ],
-  "distinctImagesWhileRunning": {
-   "advance-1": 16,
-   "advance-2": 16,
-   "advance-3": 16,
-   "advance-4": 16,
-   "seek-back": 16,
-   "seek-forward": 17
-  },
-  "recordingForwardShowsMotion": true,
-  "allHoldsIdenticalAfterSettle": true,
-  "maxSettleMs": 0,
-  "settleToleranceMs": 300.0,
-  "afterSeekBackEqualsPictureRecordedAtThatFrame": true,
-  "afterSeekForwardEqualsPictureRecordedAtThatFrame": true,
-  "seekBackPictureDiffersFromEndOfRecording": true,
-  "seekForwardPictureDiffersFromSeekBackPicture": true,
-  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0"
- },
- "guestStateCheck": {
-  "seekBackDigestEqualsRecorded": true,
-  "seekForwardDigestEqualsRecorded": true,
-  "frozenAfterEverySeek": true,
-  "when": "each seek reply digest (all CPU registers + every byte of every advertised memory window) compared with the digest returned when the recording reached that frame"
- },
- "timelineEnd": {
-  "bytes_removed": 6342947,
-  "checkpoints_removed": 3,
-  "ended": true,
-  "error": null,
-  "recorded_frames": 60,
-  "removed": true,
-  "session_dir": "/home/helena/dev/helworks-emu/scratch/timeline-wii/clip/emu-home/sessions/49933/generations/launch-01m9bv3eqyk1j6knsp7jpyfqyd/timeline",
-  "status": "completed"
- },
- "caption": "Wii (Dolphin) no Cube Test do Demo Disc. O jogo começa congelado. A Timeline grava 60 quadros em quatro trechos de 15; cada trecho demora cerca de 35 s porque o emucap tira um resumo completo do estado (registradores e toda a memória) nos pontos de retorno e no fim, por isso a imagem anda devagar. Depois, um salto para trás até o quadro 15 da Timeline: a imagem volta exatamente à que apareceu nesse quadro. Depois, um salto para frente até o quadro 45: a imagem pula para a desse quadro. O jogo fica congelado depois de cada comando. Cada salto carrega o ponto de retorno mais próximo e refaz os quadros gravados, conferindo registradores a cada quadro e toda a memória nos pontos de retorno e no destino.",
- "captionEn": "Wii (Dolphin) in the Demo Disc's Cube Test. The game starts frozen. The Timeline records 60 frames in four chunks of 15; each chunk takes about 35 s because emucap takes a full state digest (registers and all memory) at checkpoints and at the end, so the picture moves slowly. Then a seek back to Timeline frame 15: the picture returns exactly to the one shown at that frame. Then a seek forward to frame 45: the picture jumps to that frame's. The game stays frozen after every command. Each seek loads the nearest checkpoint and re-runs the recorded frames, checking registers on every frame and all memory at checkpoints and at the target.",
- "captionEs": "Wii (Dolphin) en el Cube Test del Demo Disc. El juego empieza congelado. La Timeline graba 60 cuadros en cuatro tramos de 15; cada tramo tarda unos 35 s porque emucap toma un resumen completo del estado (registros y toda la memoria) en los puntos de retorno y al final, por eso la imagen avanza despacio. Luego, un salto hacia atrás al cuadro 15 de la Timeline: la imagen vuelve exactamente a la que apareció en ese cuadro. Luego, un salto hacia adelante al cuadro 45: la imagen salta a la de ese cuadro. El juego queda congelado después de cada comando. Cada salto carga el punto de retorno más cercano y rehace los cuadros grabados, comprobando los registros en cada cuadro y toda la memoria en los puntos de retorno y en el destino.",
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps; no screenshot calls during the recording",
-  "window": {
-   "client": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "frame": "0x200175 (has no name): ()  642x507+639+346  +639+346",
-   "decorated": true,
-   "x": 639,
-   "y": 346,
-   "w": 642,
-   "h": 506,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 642,
-    "h": 507
-   }
-  },
-  "display": ":2"
- },
- "platform": "wii",
- "adapter": "dolphin",
- "emulatorSha256": "0f499f04dfb083b7fe3a187e4d99bd89fcc3acac0bf2c2503da491f11c96b7d9",
- "discSha256": "ea5dedd2811164898088ec837007f580cefc3a04873bd6d913870767687dfa3e",
- "scene": "Cube Test (Demo Disc), alcançado com passos exatos antes do vídeo",
- "notes": [
-  "Same Dolphin binary (0f499f04...) and disc as the Replay qualification; recorded through emucap-mcp fe27cd0e... (e1f3104).",
-  "The proof run uses checkpoint interval 30 (the qualification used 60); seek back to 15 loads checkpoint 0 and re-runs 15 frames, seek forward to 45 loads checkpoint 30 and re-runs 15 frames.",
-  "Dolphin draws in its own X11 window (headless platform swapped for x11 by a pass-through wrapper, on-screen messages off); nothing is drawn into the video."
- ],
- "qualification": "docs/cpu-tracing-timeline-20261207/wii/receipt.json (69/69)",
- "clipSha256": "9695490e8b02ca22552ded8249f0ab14582fd3d2ac78893409157e981c5869ea",
- "clipH264Sha256": "5f8d173c3dde01b76cdeccd65270e3f34da539032ad6addc533cafea3eb4dae3",
- "bytes": 1670487,
- "fallbackBytes": 1337388,
- "durationS": 227.15,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "13629"
-    }
-   ],
-   "format": {
-    "duration": "227.150000",
-    "size": "1670487"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "13629"
-    }
-   ],
-   "format": {
-    "duration": "227.150000",
-    "size": "1337388"
-   }
-  },
-  "filter": "trim=start=0.093412:end=227.243079,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     1670487
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     1337388
-    ]
-   ]
-  }
- }
 }
