@@ -1,410 +1,184 @@
 {
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T17:57:11.000Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 3.007,
-   "state": "running"
-  },
-  {
-   "t0": 3.007,
-   "t1": 7.042,
-   "state": "paused"
-  },
-  {
-   "t0": 7.042,
-   "t1": 10.033,
-   "state": "running"
-  }
- ],
- "frames": [
-  {
-   "t": 0.165,
-   "guestFrame": 323
-  },
-  {
-   "t": 0.367,
-   "guestFrame": 335
-  },
-  {
-   "t": 0.569,
-   "guestFrame": 347
-  },
-  {
-   "t": 0.771,
-   "guestFrame": 359
-  },
-  {
-   "t": 0.974,
-   "guestFrame": 371
-  },
-  {
-   "t": 1.176,
-   "guestFrame": 383
-  },
-  {
-   "t": 1.378,
-   "guestFrame": 395
-  },
-  {
-   "t": 1.581,
-   "guestFrame": 407
-  },
-  {
-   "t": 1.783,
-   "guestFrame": 419
-  },
-  {
-   "t": 1.985,
-   "guestFrame": 431
-  },
-  {
-   "t": 2.188,
-   "guestFrame": 444
-  },
-  {
-   "t": 2.39,
-   "guestFrame": 456
-  },
-  {
-   "t": 2.593,
-   "guestFrame": 468
-  },
-  {
-   "t": 2.796,
-   "guestFrame": 480
-  },
-  {
-   "t": 2.998,
-   "guestFrame": 492
-  },
-  {
-   "t": 3.008,
-   "guestFrame": 493
-  },
-  {
-   "t": 3.015,
-   "guestFrame": 493
-  },
-  {
-   "t": 3.518,
-   "guestFrame": 493
-  },
-  {
-   "t": 4.02,
-   "guestFrame": 493
-  },
-  {
-   "t": 4.522,
-   "guestFrame": 493
-  },
-  {
-   "t": 5.024,
-   "guestFrame": 493
-  },
-  {
-   "t": 5.527,
-   "guestFrame": 493
-  },
-  {
-   "t": 6.029,
-   "guestFrame": 493
-  },
-  {
-   "t": 6.532,
-   "guestFrame": 493
-  },
-  {
-   "t": 7.04,
-   "guestFrame": 493
-  },
-  {
-   "t": 7.043,
-   "guestFrame": 493
-  },
-  {
-   "t": 7.245,
-   "guestFrame": 505
-  },
-  {
-   "t": 7.448,
-   "guestFrame": 517
-  },
-  {
-   "t": 7.65,
-   "guestFrame": 529
-  },
-  {
-   "t": 7.852,
-   "guestFrame": 541
-  },
-  {
-   "t": 8.055,
-   "guestFrame": 554
-  },
-  {
-   "t": 8.257,
-   "guestFrame": 566
-  },
-  {
-   "t": 8.459,
-   "guestFrame": 578
-  },
-  {
-   "t": 8.662,
-   "guestFrame": 590
-  },
-  {
-   "t": 8.864,
-   "guestFrame": 602
-  },
-  {
-   "t": 9.066,
-   "guestFrame": 614
-  },
-  {
-   "t": 9.269,
-   "guestFrame": 626
-  },
-  {
-   "t": 9.472,
-   "guestFrame": 638
-  },
-  {
-   "t": 9.674,
-   "guestFrame": 650
-  },
-  {
-   "t": 9.877,
-   "guestFrame": 663
-  }
- ],
- "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
- "caption": "Gravação real e contínua da imagem do melonDS (host emucap sem janela, duas telas) rodando o Demo Disc na versão nullguard, no menu principal com o logo animado (o Cube Test no DS mostra um quadrado cinza parado). Roda por 3,0 s, pausa aos 3,0 s por 4,0 s (pause real via emucap) e retoma por mais 3,0 s. Este clipe vem de um host recompilado hoje com um fluxo de quadros (não é o binário qualificado de manhã); a pausa foi reverificada com ele: o clipe confere contador de quadros, registradores e a imagem, e a memória completa foi conferida fora do trecho gravado.",
- "captionEn": "Real continuous recording of the melonDS picture (windowless emucap host, both screens) running the nullguard build of the Demo Disc, at the main menu with the animated logo (Cube Test on DS shows a static grey square). Runs for 3.0 s, pauses at 3.0 s for 4.0 s (a real emucap pause) and resumes for 3.0 more seconds. This clip comes from a host rebuilt today with a frame stream (not the binary qualified this morning); pause was re-verified with it: the clip checks frame counter, registers and the image, and full memory was checked outside the recorded part.",
- "captionEs": "Grabación real y continua de la imagen de melonDS (host emucap sin ventana, dos pantallas) ejecutando la versión nullguard del Demo Disc, en el menú principal con el logo animado (el Cube Test en DS muestra un cuadrado gris quieto). Corre 3,0 s, se pausa a los 3,0 s durante 4,0 s (pausa real vía emucap) y se reanuda 3,0 s más. Este clip viene de un host recompilado hoy con un flujo de cuadros (no es el binario calificado por la mañana); la pausa se volvió a verificar con él: el clip comprueba contador de cuadros, registros y la imagen, y la memoria completa se comprobó fuera del tramo grabado.",
- "pausedFrames": "recorded",
- "pause": {
-  "requestUtc": "2026-12-07T17:57:13.999Z",
-  "ackUtc": "2026-12-07T17:57:14.007Z",
-  "ackFrame": 493,
-  "resumeRequestUtc": "2026-12-07T17:57:18.041Z",
-  "resumeAckUtc": "2026-12-07T17:57:18.042Z"
- },
- "freezeCheck": {
-  "observations": 2,
-  "frameCounterEqual": true,
-  "registersDigestEqual": true,
-  "ramDigest": "not taken in this clip",
-  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/ds/receipt.json (sha256 5c1fad5a02795219d133be774fca141e01d87b95eaecad781d532d0575a174b6), qualified with the previous host binary",
-  "observationUtc": [
-   "2026-12-07T17:57:14.013Z",
-   "2026-12-07T17:57:18.037Z"
-  ],
-  "frozenFrame": 493,
-  "registersSha256": "cbe17171c7dc4dd4cfd336811469fbdb1775181c53917def3065821e41d5cc77",
-  "cpuTargets": [
-   "arm9",
-   "arm7"
-  ],
-  "statusFieldsCompared": []
- },
- "videoFreezeCheck": {
-  "pausedIntervalFramesIdentical": true,
-  "pausedIntervalRecordedFrames": 242,
-  "strictFromPauseAckIdentical": true,
-  "displaySettledMsAfterPauseAck": 9.7,
-  "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 242,
-  "distinctFramesBefore": 171,
-  "distinctFramesAfter": 175,
-  "recordedFramesBefore": 180,
-  "recordedFramesAfter": 180,
-  "lastImageChangeBeforeResumeMsAfterPauseAck": 9.7,
-  "firstImageChangeAfterResumeMsAfterResumeAck": 8.0,
-  "method": "framemd5 of the lossless x11grab recording, whole recorded window",
-  "framesPresentedByHostDuringPause": 0
- },
- "captureRateFps": {
-  "before": 59.83,
-  "after": 59.83
- },
- "presentedFps": {
-  "before": 57.32,
-  "after": 58.66
- },
- "capture": {
-  "method": "host frame stream (EMUCAP_FRAME_STREAM): every presented frame with its host timestamps, laid on a 60 fps wall-clock grid (each slot shows the latest presented frame); lossless intermediate",
-  "display": null
- },
- "platform": "ds",
- "adapter": "melonds (emucap-melonds-host, frame-stream build)",
- "emulatorSha256": "56cb4affc20bffd427fae00d6e6f7df01a7ef9bda9948015bd6366dc3e6954d3",
- "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
- "scene": "Main menu with the animated helengine cat logo (top screen; bottom screen: menu list). Cube Test was not used: on this DS build it shows a static grey square with no motion (frames 295+ of the stream are identical).",
- "streamCheck": {
-  "format": "EFS1 (56-byte header per frame: width, height, format, guest frame, CLOCK_MONOTONIC ns, CLOCK_REALTIME ns, drops)",
-  "frameSize": [
-   256,
-   384
-  ],
-  "pixelFormat": "XRGB8888",
-  "framesInStream": 723,
-  "framesDroppedByHost": 0,
-  "framesPresentedDuringPause": 0,
-  "lastFrameBeforePause": {
-   "guestFrame": 493,
-   "msBeforePauseAck": 1.0
-  },
-  "firstFrameAfterResume": {
-   "guestFrame": 494,
-   "msAfterResumeAck": 7.8
-  },
-  "presentedFramesPerSecond": {
-   "before": 59.83,
-   "after": 59.83
-  },
-  "timeline": "60 fps grid on host wall-clock time; each slot shows the latest frame the host presented at or before it"
- },
- "postBuildFullMemoryCheck": {
-  "observations": 2,
-  "ramMode": "batch",
-  "frameCounterEqual": true,
-  "registersDigestEqual": true,
-  "ramDigestEqual": true,
-  "ramBytes": 4341760,
-  "identical": true,
-  "hostSpreadS": 2.198,
-  "frozenFrame": 202,
-  "registersSha256": "79b6aad4e162010043d278eab492d8d79ecccadb2b88e0795356ef2916964caf",
-  "ram": {
-   "main@0x0": {
-    "sha256": "e2994fabe8703d5a3c17aa559abaef45a0c7ba426a1911b537686e3553c9b1f9",
-    "bytes": 4194304,
-    "boundaries": [
-     "{\"clocks\": [{\"domain\": \"frame\", \"value\": 202}], \"kind\": \"frame_boundary\", \"memory_mapping_epoch\": \"f202#s1\", \"runtime_generation\": \"launch-01m98tdt8dxxxg8zqp75qh8m25\", \"stop_epoch\": \"f202#s1\"}"
-    ]
-   },
-   "shared_wram@0x0": {
-    "sha256": "05e6c14d009e3e1f2410a69dd6b538eb131f713da22c33454b8562ed964ddf01",
-    "bytes": 32768,
-    "boundaries": [
-     "{\"clocks\": [{\"domain\": \"frame\", \"value\": 202}], \"kind\": \"frame_boundary\", \"memory_mapping_epoch\": \"f202#s1\", \"runtime_generation\": \"launch-01m98tdt8dxxxg8zqp75qh8m25\", \"stop_epoch\": \"f202#s1\"}"
-    ]
-   },
-   "arm7_wram@0x0": {
-    "sha256": "3b76d8254aa4953655543402307ab12ff77b51c36a0c8774f70e383394d899a8",
-    "bytes": 65536,
-    "boundaries": [
-     "{\"clocks\": [{\"domain\": \"frame\", \"value\": 202}], \"kind\": \"frame_boundary\", \"memory_mapping_epoch\": \"f202#s1\", \"runtime_generation\": \"launch-01m98tdt8dxxxg8zqp75qh8m25\", \"stop_epoch\": \"f202#s1\"}"
-    ]
-   },
-   "itcm@0x0": {
-    "sha256": "197285e8f05108013f1ffe7a620b2bf301c52d47c202671a91ad1a1136e5c699",
-    "bytes": 32768,
-    "boundaries": [
-     "{\"clocks\": [{\"domain\": \"frame\", \"value\": 202}], \"kind\": \"frame_boundary\", \"memory_mapping_epoch\": \"f202#s1\", \"runtime_generation\": \"launch-01m98tdt8dxxxg8zqp75qh8m25\", \"stop_epoch\": \"f202#s1\"}"
-    ]
-   },
-   "dtcm@0x0": {
-    "sha256": "2c536fdb4f83bab94d166f536d3ba1474ba2b2cd603dff8f5d6f18a71173a0ff",
-    "bytes": 16384,
-    "boundaries": [
-     "{\"clocks\": [{\"domain\": \"frame\", \"value\": 202}], \"kind\": \"frame_boundary\", \"memory_mapping_epoch\": \"f202#s1\", \"runtime_generation\": \"launch-01m98tdt8dxxxg8zqp75qh8m25\", \"stop_epoch\": \"f202#s1\"}"
-    ]
-   }
-  },
-  "observationUtc": [
-   "2026-12-07T17:57:06.950Z",
-   "2026-12-07T17:57:09.148Z"
-  ],
-  "when": "outside the recorded window (during navigation, before recording started), same launch"
- },
- "notes": [
-  "Light in-clip freeze check: at the start and the end of the pause, status (frame counter, state) and get_state of every advertised CPU target are read and digested. The full-memory check with this new binary was done in the same launch outside the recorded window (postBuildFullMemoryCheck).",
-  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While paused the host presents nothing, so the last frame repeats for exactly the real pause duration (no frames were synthesized or interpolated)."
- ],
- "contentName": "helengine_ds-nullguard.nds (the nullguard-patched Demo Disc from harness/continuation/ds-menu-fix, the ROM the DS pause qualification used to reach Cube Test)",
- "captureMethod": "host frame stream (EMUCAP_FRAME_STREAM)",
- "windowDecorations": false,
- "build": {
-  "what": "emucap-melonds-host rebuilt with an opt-in frame stream (EMUCAP_FRAME_STREAM); melonDS core unchanged (pinned melonDS 1.1, b86390e4428bf38ce4c1ce0e9ca446d6d25955e8, no patches)",
-  "sourceChanges": {
-   "adapters/melonds/host/emucap_melonds.cpp": "+78 lines (FrameStream class + 9-line hook after each presented frame + stop at exit), sha256 96542a531cf5e1c46032e93526814ab136bf3956a8e0e7fded8fe9e0a31a3942",
-   "adapters/melonds/README.md": "+1 line"
-  },
-  "base": "emucap checkout /home/helena/dev/helworks-emu/emucap at HEAD ffcdb1cc9d7258b00eee7505b4dbb877e185c6bf plus uncommitted work already present in that checkout; these edits are uncommitted",
-  "buildCommand": "adapters/melonds/build.sh with EMUCAP_MELONDS_WORK=/tmp/helworks-proof-20261207/ds/work, EMUCAP_MELONDS_SRC=adapters/melonds/work/melonDS (local origin), in image emucap-new-build:v2",
-  "newBinary": {
-   "path": "/tmp/helworks-proof-20261207/ds/work/build/emucap-melonds-host",
-   "sha256": "56cb4affc20bffd427fae00d6e6f7df01a7ef9bda9948015bd6366dc3e6954d3",
-   "buildId": "ffcdb1cc9d72@melonds-b86390e4428b"
-  },
-  "qualifiedBinary": {
-   "path": "adapters/melonds/work/build/emucap-melonds-host",
-   "sha256": "0e9d694d0ac879c22776b41c0ce087d13719078b5b5e0ce16bcb27ee7c7bbeff",
-   "replaced": false,
-   "backup": "/tmp/helworks-proof-20261207/ds/backup/emucap-melonds-host"
-  },
-  "launchOverride": "EMUCAP_MELONDS_BIN=<newBinary.path>"
- },
- "clipSha256": "d72defd21993793ed679ae6ab7763f79629e814e35cbb926185570a5a4a09b07",
- "clipH264Sha256": "1cebb405349560656d6a3ee764d4178000491523a48e1a22dd81b775c40d7937",
- "bytes": 562460,
- "fallbackBytes": 367019,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+  "platform": "ds",
+  "feature": "pause",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
     {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 480,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "603"
-    }
-   ],
-   "format": {
-    "duration": "10.050000",
-    "size": "562460"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+      "path": "clip.mp4",
+      "sha256": "5f42bc6b8ec582deb1a8b6c3dc96386e3ff1bc51e1f3719961c803e7344fe167",
+      "durationS": 13.999999999999998,
+      "fps": 60
+    },
     {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 480,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "603"
+      "path": "clip-h264.mp4",
+      "sha256": "f467face8e66a4abc1066589fc22ed11a1bfa8fc3f828c03991cbf61024b13b9",
+      "durationS": 13.999999999999998,
+      "fps": 60
     }
-   ],
-   "format": {
-    "duration": "10.050000",
-    "size": "367019"
-   }
+  ],
+  "recordedUtc": "2026-12-12T23:51:32.676435+00:00",
+  "bytes": 311302,
+  "fallbackBytes": 144582,
+  "sha256": "5f42bc6b8ec582deb1a8b6c3dc96386e3ff1bc51e1f3719961c803e7344fe167",
+  "fallbackSha256": "f467face8e66a4abc1066589fc22ed11a1bfa8fc3f828c03991cbf61024b13b9",
+  "caption": "Trecho de 14.0 s de 41.4 s: a fase \"cena em movimento\", com uma das três pausas avaliadas; as 49 verificações da execução passaram, veja a linha do tempo completa. Trecho comprimido do master sem perdas, com as duas telas do DS. A pausa em 0:03.2 é a avaliada: o jogo estava rodando e o emucap o parou num limite de quadro. A lista mostra o quadro 481, o quadro em que o pedido foi enviado; o jogo parou no quadro 483. De 0:03.2 a 0:10.7 nada se move: cinco observações completas, com pelo menos 1 s entre elas, acharam iguais o contador de quadros, os registradores dos dois processadores, 4.341.760 bytes e o Tick do jogo, e nenhum quadro novo foi apresentado. A pausa em 0:10.3 é uma segunda pausa que não muda nada. Em 0:10.7 o jogo retoma; em 0:11.5 é uma retomada com o jogo já rodando, que não muda nada. A pausa em 0:12.3 não é avaliada: ela arma o breakpoint de identidade, e as duas paradas curtas depois dela são paradas de breakpoint em HarnessSceneComponent::Update, não pausas. As linhas ✓ em 0:12.7 são as verificações desta fase, escritas depois das suas observações; elas certificam a pausa de 0:03.2. A tela de baixo é preta nesta cena; o que se move são os números; a letra I aparece como um bloco cheio; o número GAME UPDATES na tela é um a menos que o Tick lido da memória no mesmo momento (436 na tela na pausa avaliada, Tick 437 nas notas).",
+  "captionEn": "A 14.0 s excerpt of 41.4 s: the scene-in-motion phase, which holds one of the three scored pauses; all 49 checks of the run passed, see the full timeline. A compressed excerpt of the lossless master, with both DS screens. The pause at 0:03.2 is the scored one: the game was running and emucap stopped it at a frame boundary. The list shows frame 481, the frame when the request was sent; the game stopped at frame 483. From 0:03.2 to 0:10.7 nothing moves: five full observations at least 1 s apart found the frame counter, both CPUs' registers, 4,341,760 bytes and the game's Tick unchanged, and no new frame was presented. The pause at 0:10.3 is a second pause that changes nothing. 0:10.7 resumes; 0:11.5 is a resume while already running, which changes nothing. The pause at 0:12.3 is not scored: it arms the identity breakpoint, and the two short holds after it are breakpoint stops at HarnessSceneComponent::Update, not pauses. The ✓ lines at 0:12.7 are this phase's checks, written after its observations; they certify the pause at 0:03.2. The bottom screen is black in this scene; what moves are the numbers; the letter I shows as a solid block; the GAME UPDATES number on screen reads one less than the Tick read from memory at the same moment (436 on screen at the scored pause, Tick 437 in the notes).",
+  "captionEs": "Fragmento de 14.0 s de 41.4 s: la fase \"escena en movimiento\", con una de las tres pausas evaluadas; las 49 comprobaciones de la ejecución pasaron, vea la línea de tiempo completa. Fragmento comprimido del master sin pérdidas, con las dos pantallas de la DS. La pausa en 0:03.2 es la evaluada: el juego estaba en ejecución y emucap lo detuvo en un límite de cuadro. La lista muestra el cuadro 481, el cuadro en que se envió la petición; el juego se detuvo en el cuadro 483. De 0:03.2 a 0:10.7 nada se mueve: cinco observaciones completas, con al menos 1 s entre ellas, hallaron iguales el contador de cuadros, los registros de las dos CPU, 4.341.760 bytes y el Tick del juego, y no se presentó ningún cuadro nuevo. La pausa en 0:10.3 es una segunda pausa que no cambia nada. En 0:10.7 el juego se reanuda; en 0:11.5 es una reanudación con el juego ya en ejecución, que no cambia nada. La pausa en 0:12.3 no es evaluada: arma el breakpoint de identidad, y las dos paradas cortas posteriores son paradas de breakpoint en HarnessSceneComponent::Update, no pausas. Las líneas ✓ en 0:12.7 son las comprobaciones de esta fase, escritas después de sus observaciones; certifican la pausa de 0:03.2. La pantalla de abajo es negra en esta escena; lo que se mueve son los números; la letra I aparece como un bloque lleno; el número GAME UPDATES en pantalla es uno menos que el Tick leído de la memoria en el mismo momento (436 en pantalla en la pausa evaluada, Tick 437 en las notas).",
+  "subject": {
+    "adapter": "melonds",
+    "emulatorSha256": "a37c376ad892cf233b40f415d6a9d5ca6b235da84f66db14a50fceaec6de4f43",
+    "contentName": "Dedicated Nintendo DS ROM built from the Demo Disc project, holding only its Pause test scene harness-pause (module Harness) plus the engine's GeneratedBootScene routing helper; not the full Demo Disc",
+    "contentSha256": "c7bf2e7525f07579d43251d0a6a899441e4de1d5aa4d47863ece26c375e8eaa9",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "serverProvenance": "emucap-mcp candidate server d1d301c: private, local, not pushed, not official",
+    "emulatorProvenance": "emucap melonDS producer, candidate 36f5284 (melonDS 1.1 b86390e4428b with one emucap patch: a pre-instruction hook for ARM9 exec breakpoints): private, local, not pushed, not official. Interpreter, JIT off. cpu.pc is the instruction about to run. Breakpoints are ARM9 only and interpreter only.",
+    "renderer": "melonDS software renderer in a headless producer (no window); the picture is the producer's own presented-frame stream, top screen over bottom screen",
+    "bios": "The ARM9 BIOS slot is melonDS FreeBIOS (checked in the run: the 4 KiB at 0xFFFF0000 equal FreeBIOS plus the ROM logo melonDS copies in for direct boot); firmware generated by melonDS; direct boot. The ARM7 BIOS cannot be read through this emulator, so its FreeBIOS status rests on the pinned host source. No Nintendo BIOS or firmware files were used.",
+    "capture": "The video is rebuilt after the run from the frames melonDS presented during it (the producer's frame stream), not from a window. Each frame is shown once, at its presentation time rounded up to the next 1/60 s; the limit is 50 ms after presentation, and the measured delay was 1.0 to 34.2 ms. The DS runs at 59.83 frames per second, so while running the 60 fps video repeats a frame about every 6 s; while paused or stopped at a breakpoint it repeats the last presented frame, and no new frame exists in the stream. No frame was lost or repeated in the frame stream (848 frames, numbered 1 to 848, no drops). Largest gap between consecutive frames while running: 20.0 ms in the checked stretches (limit 50 ms); 25.8 ms during the boot before the game's first Update. The emulator's own count of written frames is lost because stopping the emulator kills it, so the counts come from the stream's own frame headers. The public clip is a compressed excerpt of the lossless master.",
+    "paused": "Pause stops the emulator at a frame boundary. While paused, five full observations at least 1 s apart found the same frame counter, the same registers of both CPUs (ARM9 and ARM7, current mode), the same 4,341,760 bytes of the five readable memory windows (main RAM 4 MiB, shared WRAM, ARM7 WRAM, ITCM, DTCM), the same game counter (Tick), and no new presented frame. Not readable and not claimed: VRAM, palettes, OAM, I/O registers, the 3D engine, sound, banked registers, CP15.",
+    "limits": "Identity in each phase: the game's ARM9 code (808,048 bytes) equals memory; the PC stops at the game's HarnessSceneComponent::Update with this = the live component; the game's Tick advances. Tick rises exactly with the frames, except one extra at the game's first Update. This identifies the game; it does not authenticate the emulator or the capture. Scene defects: the letter I renders as a solid block; the moving marker sits below the top screen and is never visible, so the motion on screen is the changing numbers; the bottom screen is black in this scene. A private admission run on the same pins passed before this run; one full run before this one (ds-pause-full-r1) passed all 49 checks but failed capture approval because one frame during the boot appeared 51.8 ms after it was presented (limit 50 ms, at a load average of 20); this run repeats it: nothing changed in the pins, policy or tools; the box was less loaded (load average 5.8 at the start, 20.0 for r1). The GAME UPDATES number on screen reads one less than the Tick read from memory at the same moment (436 on screen at the scored pause, Tick 437 in the notes)."
   },
-  "filter": "trim=start=0.850000:end=10.900000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     562460
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     367019
-    ]
-   ]
-  }
- }
+  "qualification": {
+    "runId": "ds-pause-full-r2",
+    "singleRun": true,
+    "passed": 49,
+    "total": 49,
+    "clipWindow": {
+      "startS": 14.9,
+      "endS": 28.9
+    },
+    "fullReceiptSha256": "a46e65f05f4717f13ce70bafa0c79c96eafd4b7545ee46a65006524ddccc66ca",
+    "runTimelineSha256": "0a77957d455133f2d759b5aa8fe0596047e8e99617702de2bdbba0a25c16598e",
+    "masterSha256": "a9f10a336fcd645e359f5c9d304a9c9e4994864c0b8c1807856333c2bc1717eb",
+    "logsSha256": [
+      "4b1a4609f1addc092307bab913ac1affe013389e1a1bf805b8ef4ad7168a123c"
+    ],
+    "policyId": "ds-harness-pause-single-run-v1",
+    "policySha256": "e8b518e9e586c3b90c387aa1ebfeafc03ef76411c5f610e094c20a18c3d1a135",
+    "producerPinsSha256": "2ba4d59a77cb5b437155572c709ae2adbe5098e67517c7d2cee120b13ea8b8d1",
+    "scope": "Pause on a dedicated DS ROM (only the Pause test scene), three phases of one launch: game start, scene in motion, scene after resume. Menu: not applicable (the ROM starts directly in its only scene). The BIOS/crt0 frames 1-46 before the game's first Update are recorded and never paused or claimed.",
+    "preservation": "Full master, qualification journal, raw RPC log and canonical timeline are preserved privately; this publication contains one continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000075",
+    "e000076",
+    "e000077",
+    "e000078",
+    "e000079",
+    "e000080",
+    "e000081",
+    "e000082",
+    "e000083",
+    "e000084",
+    "e000085",
+    "e000086",
+    "e000087",
+    "e000088",
+    "e000089",
+    "e000090",
+    "e000091",
+    "e000092",
+    "e000093",
+    "e000094",
+    "e000095",
+    "e000096",
+    "e000097",
+    "e000098",
+    "e000099",
+    "e000100",
+    "e000101",
+    "e000102",
+    "e000103",
+    "e000104",
+    "e000105",
+    "e000106",
+    "e000107",
+    "e000108",
+    "e000109",
+    "e000110",
+    "e000111",
+    "e000112",
+    "e000113",
+    "e000114",
+    "e000115",
+    "e000116",
+    "e000117",
+    "e000118",
+    "e000119",
+    "e000120",
+    "e000121",
+    "e000122",
+    "e000123",
+    "e000124",
+    "e000125",
+    "e000126",
+    "e000127",
+    "e000128",
+    "e000129",
+    "e000130"
+  ],
+  "inWindowChecks": [
+    "scene-motion.running_before_pause",
+    "scene-motion.pause_ack",
+    "scene-motion.frozen_observations",
+    "scene-motion.coverage_complete",
+    "scene-motion.pause_idempotent",
+    "scene-motion.visual_frozen",
+    "scene-motion.resume_ack",
+    "scene-motion.resume_progress",
+    "scene-motion.visual_running_after_resume",
+    "scene-motion.resume_running_ack",
+    "scene-motion.resume_running_progress",
+    "scene-motion.ram_changed",
+    "scene-motion.identity.code",
+    "scene-motion.identity.pc",
+    "scene-motion.identity.counter"
+  ],
+  "captions": [
+    {
+      "t": 3.215,
+      "pt": "Pausa avaliada: o jogo está rodando e o emucap o pausa num limite de quadro (a lista mostra o quadro 481 do pedido; o jogo parou no 483).",
+      "en": "Scored pause: the game is running and emucap pauses it at a frame boundary (the list shows frame 481 of the request; the game stopped at 483).",
+      "es": "Pausa evaluada: el juego está en ejecución y emucap lo pausa en un límite de cuadro (la lista muestra el cuadro 481 de la petición; el juego se detuvo en el 483)."
+    },
+    {
+      "t": 3.3,
+      "tEnd": 10.7,
+      "pt": "Congelado: contador de quadros, registradores dos dois processadores e 4.341.760 bytes iguais em cinco observações, com pelo menos 1 s entre elas; nenhum quadro novo é apresentado.",
+      "en": "Frozen: frame counter, both CPUs' registers and 4,341,760 bytes identical in five observations, at least 1 s apart; no new frame is presented.",
+      "es": "Congelado: contador de cuadros, registros de las dos CPU y 4.341.760 bytes idénticos en cinco observaciones, con al menos 1 s entre ellas; no se presenta ningún cuadro nuevo."
+    },
+    {
+      "t": 10.342,
+      "pt": "Uma segunda pausa não muda nada.",
+      "en": "A second pause changes nothing.",
+      "es": "Una segunda pausa no cambia nada."
+    },
+    {
+      "t": 10.704,
+      "pt": "Retomar: o jogo volta a rodar.",
+      "en": "Resume: the game runs again.",
+      "es": "Reanudar: el juego vuelve a correr."
+    },
+    {
+      "t": 11.51,
+      "pt": "Retomar com o jogo já rodando não muda nada.",
+      "en": "Resuming while already running changes nothing.",
+      "es": "Reanudar con el juego ya en ejecución no cambia nada."
+    },
+    {
+      "t": 12.313,
+      "pt": "Pausa para armar o breakpoint de identidade (não avaliada); as duas paradas curtas seguintes são paradas de breakpoint em HarnessSceneComponent::Update, não pausas.",
+      "en": "Pause to arm the identity breakpoint (not scored); the next two short holds are breakpoint stops at HarnessSceneComponent::Update, not pauses.",
+      "es": "Pausa para armar el breakpoint de identidad (no evaluada); las dos paradas cortas siguientes son paradas de breakpoint en HarnessSceneComponent::Update, no pausas."
+    },
+    {
+      "t": 12.797,
+      "pt": "As linhas ✓ em 0:12.7 são as verificações desta fase, escritas depois das suas observações; elas certificam a pausa de 0:03.2.",
+      "en": "The ✓ lines at 0:12.7 are this phase's checks, written after its observations; they certify the pause at 0:03.2.",
+      "es": "Las líneas ✓ en 0:12.7 son las comprobaciones de esta fase, escritas después de sus observaciones; certifican la pausa de 0:03.2."
+    }
+  ]
 }
