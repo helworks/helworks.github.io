@@ -1,0 +1,916 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "n64",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 92.085999966,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-13T01:12:49.247869+00:00",
+  "subject": {
+    "adapter": "mupen64plus",
+    "emulatorSha256": "b167ed2e342fb6e874e22fa45debd0988a58922655e8fb55517f2b8a21b3bcaf",
+    "emulatorProvenance": "private candidate N64 host built from emucap 945cb43 (contains 969155a and 344079a) plus the N64 Frames presentation patch; core with adapter patches 0030/0031; angrylion-plus with adapter patch 0001 and the presentation tracker; cxd4 RSP; pure interpreter; not official; launched from a copy in this proof's workspace, hash-checked",
+    "coreSha256": "c23c362081ab9bda9b6ea81932c8a2cb71bb46137822fd530536da491d3c5bd4",
+    "pluginSha256": "67c8f2138bf0792a15cb0f0d2123d6eff18766d130c5ba6a386a89adf891c8c4",
+    "contentSha256": "fc780ec345dc08e8a597adb7468e61541e5fe8da446c5620229bd5fb3b0466e9",
+    "elfSha256": "532aca74fd935ba94b968d318f9def6b312673f6495c8d97cdc42c3a49017dbb",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "serverProvenance": "emucap main, local commits 99fb1b0 and d1d301c on top of 3404292 (d1d301c: a refused timeline_start keeps the active timeline), not pushed, not official; private candidate build build/candidates/emucap-mcp-d1d301c; embedded build string reads d1d301c-dirty only because of another agent's uncommitted adapter changes outside src/",
+    "renderer": "angrylion-plus LLE + cxd4 RSP, pure interpreter, native X11 window on a private Xvfb",
+    "frameDomain": "n64.rdp_completed_color_target_present",
+    "contentName": "Dedicated N64 ROM built from the Demo Disc project, holding only its Harness test scene (the scene also used for Replay; harness-replay)",
+    "input": "Controller port 1 through emucap set_input (adapter-local override), from the timeline's recorded inputs and from debug set_input; digital buttons only. An emulated Controller Pak is plugged on port 1; the game's own code never uses it.",
+    "timeline": "emucap's server-composed timeline (candidate d1d301c): a checkpoint every 60 frames plus the recorded per-frame inputs; a seek loads the nearest checkpoint at or before the target and re-runs the recorded inputs inside the same launch. Not a native rewind; it ends when the emulator stops.",
+    "frameNumbering": "target and checkpoint are timeline frames (counted by emucap since timeline_start). The frame line is the emulator's own counter: it does not go back on a seek and keeps counting the re-run frames; timeline frame t is emulator frame 120 + t only before the first seek. The game's own counter (GAME UPDATES) is what returns to the recorded value."
+  },
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": "Continuous excerpt of one full run (65/65 checks). Outside it, in the same recording: B instead of Z (divergence), the refusals, the seeks to 301 and 359, the extension to 420 and the seeks into it, the corrupted checkpoint, identity. Seeks that land exactly on a checkpoint (here to timeline frames 0, 360, 60 and 240) only load it: the previous picture stays on screen until the window draws a new frame (here, during the next seek).",
+  "source": "recording",
+  "events": [
+    {
+      "t": 0.501014918,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa t000-before-start: quadro do emulador 120, VI 250, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEn": "Full observation t000-before-start: emulator frame 120, VI 250, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEs": "Observación completa t000-before-start: cuadro del emulador 120, VI 250, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4"
+    },
+    {
+      "t": 0.501782918,
+      "tEnd": 1.237926918,
+      "waitedS": 0.736144,
+      "frame": 120,
+      "type": "note",
+      "what": "MCP debug timeline_start",
+      "whatEn": "MCP debug timeline_start",
+      "whatEs": "MCP debug timeline_start"
+    },
+    {
+      "t": 2.206351918,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa t000: quadro do emulador 120, VI 250, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEn": "Full observation t000: emulator frame 120, VI 250, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEs": "Observación completa t000: cuadro del emulador 120, VI 250, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4"
+    },
+    {
+      "t": 2.207986918,
+      "frame": 120,
+      "type": "check",
+      "ok": true,
+      "what": "Timeline iniciada no quadro 120 do emulador (quadro 0 da timeline); o jogo não muda",
+      "whatEn": "Timeline started at emulator frame 120 (timeline frame 0); the game does not change",
+      "whatEs": "Línea de tiempo iniciada en el cuadro 120 del emulador (cuadro 0 de la línea); el juego no cambia"
+    },
+    {
+      "t": 2.208184918,
+      "tEnd": 3.165448918,
+      "waitedS": 0.957264,
+      "frame": 120,
+      "frameAfter": 121,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.074284918,
+      "frame": 121,
+      "type": "note",
+      "what": "Observação completa t001: quadro do emulador 121, VI 252, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea",
+      "whatEn": "Full observation t001: emulator frame 121, VI 252, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea",
+      "whatEs": "Observación completa t001: cuadro del emulador 121, VI 252, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea"
+    },
+    {
+      "t": 4.075546918,
+      "frame": 121,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 0 ao 1 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 0 to 1 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 0 al 1 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 4.075681918,
+      "tEnd": 6.620669918,
+      "waitedS": 2.544988,
+      "frame": 121,
+      "frameAfter": 150,
+      "type": "step",
+      "frames": 29,
+      "buttons": []
+    },
+    {
+      "t": 7.521786918,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa t030: quadro do emulador 150, VI 310, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f",
+      "whatEn": "Full observation t030: emulator frame 150, VI 310, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f",
+      "whatEs": "Observación completa t030: cuadro del emulador 150, VI 310, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f"
+    },
+    {
+      "t": 7.523587918,
+      "frame": 150,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 1 ao 30 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 1 to 30 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 1 al 30 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 7.523769918,
+      "tEnd": 9.319274918,
+      "waitedS": 1.795505,
+      "frame": 150,
+      "frameAfter": 165,
+      "type": "step",
+      "frames": 15,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 10.266963918,
+      "frame": 165,
+      "type": "note",
+      "what": "Observação completa t045: quadro do emulador 165, VI 340, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3",
+      "whatEn": "Full observation t045: emulator frame 165, VI 340, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3",
+      "whatEs": "Observación completa t045: cuadro del emulador 165, VI 340, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3"
+    },
+    {
+      "t": 10.268686918,
+      "frame": 165,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 30 ao 45 da timeline (segurando A); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 30 to 45 (holding A); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 30 al 45 de la línea (manteniendo A); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 10.268831918,
+      "tEnd": 12.232013918,
+      "waitedS": 1.963182,
+      "frame": 165,
+      "frameAfter": 180,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 13.143472918,
+      "frame": 180,
+      "type": "note",
+      "what": "Observação completa t060: quadro do emulador 180, VI 370, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f",
+      "whatEn": "Full observation t060: emulator frame 180, VI 370, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f",
+      "whatEs": "Observación completa t060: cuadro del emulador 180, VI 370, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f"
+    },
+    {
+      "t": 13.145006918,
+      "frame": 180,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 45 ao 60 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 45 to 60 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 45 al 60 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 13.145167918,
+      "tEnd": 15.753799918,
+      "waitedS": 2.608632,
+      "frame": 180,
+      "frameAfter": 210,
+      "type": "step",
+      "frames": 30,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 16.788098918,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa t090: quadro do emulador 210, VI 430, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330",
+      "whatEn": "Full observation t090: emulator frame 210, VI 430, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330",
+      "whatEs": "Observación completa t090: cuadro del emulador 210, VI 430, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330"
+    },
+    {
+      "t": 16.789570918,
+      "frame": 210,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 60 ao 90 da timeline (segurando B); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 60 to 90 (holding B); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 60 al 90 de la línea (manteniendo B); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 20.967130918,
+      "frame": 210,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 45 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 45 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 45 cuadros"
+    },
+    {
+      "t": 21.913496918,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa t135: quadro do emulador 255, VI 520, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEn": "Full observation t135: emulator frame 255, VI 520, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEs": "Observación completa t135: cuadro del emulador 255, VI 520, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8"
+    },
+    {
+      "t": 21.916495918,
+      "frame": 255,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 90 ao 135 da timeline (tocando C-CIMA, C-BAIXO); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 90 to 135 (pressing C-UP, C-DOWN); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 90 al 135 de la línea (pulsando C-ARRIBA, C-ABAJO); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 21.916703918,
+      "tEnd": 25.670764918,
+      "waitedS": 3.754061,
+      "frame": 255,
+      "frameAfter": 300,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 26.587431918,
+      "frame": 300,
+      "type": "note",
+      "what": "Observação completa t180: quadro do emulador 300, VI 610, RDRAM ce52fb8f1a31, Tick 301, Held 100, Digest c2018173",
+      "whatEn": "Full observation t180: emulator frame 300, VI 610, RDRAM ce52fb8f1a31, Tick 301, Held 100, Digest c2018173",
+      "whatEs": "Observación completa t180: cuadro del emulador 300, VI 610, RDRAM ce52fb8f1a31, Tick 301, Held 100, Digest c2018173"
+    },
+    {
+      "t": 26.589009918,
+      "frame": 300,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 135 ao 180 da timeline (segurando Z); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 135 to 180 (holding Z); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 135 al 180 de la línea (manteniendo Z); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 26.589147918,
+      "tEnd": 31.193148918,
+      "waitedS": 4.604001,
+      "frame": 300,
+      "frameAfter": 360,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 32.179192918,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa t240: quadro do emulador 360, VI 730, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEn": "Full observation t240: emulator frame 360, VI 730, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEs": "Observación completa t240: cuadro del emulador 360, VI 730, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b"
+    },
+    {
+      "t": 32.181508918,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 180 ao 240 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 180 to 240 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 180 al 240 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 35.933271918,
+      "frame": 360,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 50 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 50 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 50 cuadros"
+    },
+    {
+      "t": 36.876868918,
+      "frame": 410,
+      "type": "note",
+      "what": "Observação completa t290: quadro do emulador 410, VI 830, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28",
+      "whatEn": "Full observation t290: emulator frame 410, VI 830, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28",
+      "whatEs": "Observación completa t290: cuadro del emulador 410, VI 830, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28"
+    },
+    {
+      "t": 36.878506918,
+      "frame": 410,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 240 ao 290 da timeline (segurando DIRECIONAL CIMA, DIRECIONAL ESQUERDA); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 240 to 290 (holding D-UP, D-LEFT); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 240 al 290 de la línea (manteniendo CRUCETA ARRIBA, CRUCETA IZQUIERDA); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 36.878657918,
+      "tEnd": 42.329458918,
+      "waitedS": 5.450801,
+      "frame": 410,
+      "frameAfter": 479,
+      "type": "step",
+      "frames": 69,
+      "buttons": []
+    },
+    {
+      "t": 43.263409918,
+      "frame": 479,
+      "type": "note",
+      "what": "Observação completa t359: quadro do emulador 479, VI 968, RDRAM c08909f41929, Tick 480, Held 0, Digest 6ea2a178",
+      "whatEn": "Full observation t359: emulator frame 479, VI 968, RDRAM c08909f41929, Tick 480, Held 0, Digest 6ea2a178",
+      "whatEs": "Observación completa t359: cuadro del emulador 479, VI 968, RDRAM c08909f41929, Tick 480, Held 0, Digest 6ea2a178"
+    },
+    {
+      "t": 43.265148918,
+      "frame": 479,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 290 ao 359 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 290 to 359 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 290 al 359 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 43.265284918,
+      "tEnd": 44.401018918,
+      "waitedS": 1.135734,
+      "frame": 479,
+      "frameAfter": 480,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 45.313875918,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa t360: quadro do emulador 480, VI 970, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEn": "Full observation t360: emulator frame 480, VI 970, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEs": "Observación completa t360: cuadro del emulador 480, VI 970, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b"
+    },
+    {
+      "t": 45.317667918,
+      "frame": 480,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 359 ao 360 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada um quadro depois)",
+      "whatEn": "Recorded timeline frames 359 to 360 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input one frame later)",
+      "whatEs": "Grabado del cuadro 359 al 360 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada un cuadro después)",
+      "requirement": "record"
+    },
+    {
+      "t": 45.323796918,
+      "frame": 480,
+      "type": "note",
+      "what": "Pasta da timeline do emucap lida pelo roteiro",
+      "whatEn": "The driver read emucap's timeline folder",
+      "whatEs": "El guion leyó la carpeta de la línea de tiempo de emucap"
+    },
+    {
+      "t": 46.264634918,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa pre-s01: quadro do emulador 480, VI 970, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEn": "Full observation pre-s01: emulator frame 480, VI 970, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEs": "Observación completa pre-s01: cuadro del emulador 480, VI 970, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b"
+    },
+    {
+      "t": 46.265297918,
+      "tEnd": 50.614321918,
+      "waitedS": 4.349024,
+      "frame": 480,
+      "frameAfter": 525,
+      "type": "seek",
+      "target": 45,
+      "checkpoint": 0,
+      "framesRerun": 45
+    },
+    {
+      "t": 51.536079918,
+      "frame": 525,
+      "type": "note",
+      "what": "Observação completa post-s01: quadro do emulador 525, VI 1060, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3",
+      "whatEn": "Full observation post-s01: emulator frame 525, VI 1060, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3",
+      "whatEs": "Observación completa post-s01: cuadro del emulador 525, VI 1060, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3"
+    },
+    {
+      "t": 51.539442918,
+      "frame": 525,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 45 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 45: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 45 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 52.415392918,
+      "frame": 525,
+      "type": "note",
+      "what": "Observação completa pre-s02: quadro do emulador 525, VI 1060, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3",
+      "whatEn": "Full observation pre-s02: emulator frame 525, VI 1060, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3",
+      "whatEs": "Observación completa pre-s02: cuadro del emulador 525, VI 1060, RDRAM 820234b48c39, Tick 166, Held 1, Digest c7b62ab3"
+    },
+    {
+      "t": 52.416215918,
+      "tEnd": 56.209667918,
+      "waitedS": 3.793452,
+      "frame": 525,
+      "frameAfter": 575,
+      "type": "seek",
+      "target": 290,
+      "checkpoint": 240,
+      "framesRerun": 50
+    },
+    {
+      "t": 57.123668918,
+      "frame": 575,
+      "type": "note",
+      "what": "Observação completa post-s02: quadro do emulador 575, VI 1160, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28",
+      "whatEn": "Full observation post-s02: emulator frame 575, VI 1160, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28",
+      "whatEs": "Observación completa post-s02: cuadro del emulador 575, VI 1160, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28"
+    },
+    {
+      "t": 57.126727918,
+      "frame": 575,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 290 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 290: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 290 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 58.065891918,
+      "frame": 575,
+      "type": "note",
+      "what": "Observação completa pre-s03: quadro do emulador 575, VI 1160, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28",
+      "whatEn": "Full observation pre-s03: emulator frame 575, VI 1160, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28",
+      "whatEs": "Observación completa pre-s03: cuadro del emulador 575, VI 1160, RDRAM e41ebbe9225f, Tick 411, Held 1400, Digest 3839ae28"
+    },
+    {
+      "t": 58.066530918,
+      "tEnd": 58.605544918,
+      "waitedS": 0.539014,
+      "frame": 575,
+      "frameAfter": 575,
+      "type": "seek",
+      "target": 0,
+      "checkpoint": 0,
+      "framesRerun": 0
+    },
+    {
+      "t": 59.562700918,
+      "frame": 575,
+      "type": "note",
+      "what": "Observação completa post-s03: quadro do emulador 575, VI 1160, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEn": "Full observation post-s03: emulator frame 575, VI 1160, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEs": "Observación completa post-s03: cuadro del emulador 575, VI 1160, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4"
+    },
+    {
+      "t": 59.564507918,
+      "frame": 575,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 0 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 0: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 0 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 60.499549918,
+      "frame": 575,
+      "type": "note",
+      "what": "Observação completa pre-s04: quadro do emulador 575, VI 1160, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEn": "Full observation pre-s04: emulator frame 575, VI 1160, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4",
+      "whatEs": "Observación completa pre-s04: cuadro del emulador 575, VI 1160, RDRAM cf0f94468a5a, Tick 121, Held 0, Digest 2f951ab4"
+    },
+    {
+      "t": 60.500203918,
+      "tEnd": 62.388331918,
+      "waitedS": 1.888128,
+      "frame": 575,
+      "frameAfter": 590,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 63.307351918,
+      "frame": 590,
+      "type": "note",
+      "what": "Observação completa post-s04: quadro do emulador 590, VI 1190, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEn": "Full observation post-s04: emulator frame 590, VI 1190, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEs": "Observación completa post-s04: cuadro del emulador 590, VI 1190, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8"
+    },
+    {
+      "t": 63.309983918,
+      "frame": 590,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 64.194475918,
+      "frame": 590,
+      "type": "note",
+      "what": "Observação completa pre-s05: quadro do emulador 590, VI 1190, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEn": "Full observation pre-s05: emulator frame 590, VI 1190, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEs": "Observación completa pre-s05: cuadro del emulador 590, VI 1190, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8"
+    },
+    {
+      "t": 64.195133918,
+      "tEnd": 64.741353918,
+      "waitedS": 0.54622,
+      "frame": 590,
+      "frameAfter": 590,
+      "type": "seek",
+      "target": 360,
+      "checkpoint": 360,
+      "framesRerun": 0
+    },
+    {
+      "t": 65.673239918,
+      "frame": 590,
+      "type": "note",
+      "what": "Observação completa post-s05: quadro do emulador 590, VI 1190, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEn": "Full observation post-s05: emulator frame 590, VI 1190, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEs": "Observación completa post-s05: cuadro del emulador 590, VI 1190, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b"
+    },
+    {
+      "t": 65.675232918,
+      "frame": 590,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 360 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 360: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 360 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 66.582296918,
+      "frame": 590,
+      "type": "note",
+      "what": "Observação completa pre-s06: quadro do emulador 590, VI 1190, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEn": "Full observation pre-s06: emulator frame 590, VI 1190, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b",
+      "whatEs": "Observación completa pre-s06: cuadro del emulador 590, VI 1190, RDRAM 6f4c591111b2, Tick 481, Held 0, Digest e35ec69b"
+    },
+    {
+      "t": 66.582980918,
+      "tEnd": 67.587865918,
+      "waitedS": 1.004885,
+      "frame": 590,
+      "frameAfter": 591,
+      "type": "seek",
+      "target": 1,
+      "checkpoint": 0,
+      "framesRerun": 1
+    },
+    {
+      "t": 68.493091918,
+      "frame": 591,
+      "type": "note",
+      "what": "Observação completa post-s06: quadro do emulador 591, VI 1192, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea",
+      "whatEn": "Full observation post-s06: emulator frame 591, VI 1192, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea",
+      "whatEs": "Observación completa post-s06: cuadro del emulador 591, VI 1192, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea"
+    },
+    {
+      "t": 68.494881918,
+      "frame": 591,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 1 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 1: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 1 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 69.415257918,
+      "frame": 591,
+      "type": "note",
+      "what": "Observação completa pre-s07: quadro do emulador 591, VI 1192, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea",
+      "whatEn": "Full observation pre-s07: emulator frame 591, VI 1192, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea",
+      "whatEs": "Observación completa pre-s07: cuadro del emulador 591, VI 1192, RDRAM 2004a1602651, Tick 122, Held 0, Digest a21272ea"
+    },
+    {
+      "t": 69.416484918,
+      "tEnd": 69.949159918,
+      "waitedS": 0.532675,
+      "frame": 591,
+      "frameAfter": 591,
+      "type": "seek",
+      "target": 60,
+      "checkpoint": 60,
+      "framesRerun": 0
+    },
+    {
+      "t": 70.834857918,
+      "frame": 591,
+      "type": "note",
+      "what": "Observação completa post-s07: quadro do emulador 591, VI 1192, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f",
+      "whatEn": "Full observation post-s07: emulator frame 591, VI 1192, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f",
+      "whatEs": "Observación completa post-s07: cuadro del emulador 591, VI 1192, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f"
+    },
+    {
+      "t": 70.837899918,
+      "frame": 591,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 60 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 60: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 60 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 71.706430918,
+      "frame": 591,
+      "type": "note",
+      "what": "Observação completa pre-s08: quadro do emulador 591, VI 1192, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f",
+      "whatEn": "Full observation pre-s08: emulator frame 591, VI 1192, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f",
+      "whatEs": "Observación completa pre-s08: cuadro del emulador 591, VI 1192, RDRAM be0dba9677bc, Tick 181, Held 0, Digest 13d67e6f"
+    },
+    {
+      "t": 71.707282918,
+      "tEnd": 74.347788918,
+      "waitedS": 2.640506,
+      "frame": 591,
+      "frameAfter": 621,
+      "type": "seek",
+      "target": 90,
+      "checkpoint": 60,
+      "framesRerun": 30
+    },
+    {
+      "t": 75.239100918,
+      "frame": 621,
+      "type": "note",
+      "what": "Observação completa post-s08: quadro do emulador 621, VI 1252, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330",
+      "whatEn": "Full observation post-s08: emulator frame 621, VI 1252, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330",
+      "whatEs": "Observación completa post-s08: cuadro del emulador 621, VI 1252, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330"
+    },
+    {
+      "t": 75.242204918,
+      "frame": 621,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 90 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 90: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 90 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 76.150578918,
+      "frame": 621,
+      "type": "note",
+      "what": "Observação completa pre-s09: quadro do emulador 621, VI 1252, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330",
+      "whatEn": "Full observation pre-s09: emulator frame 621, VI 1252, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330",
+      "whatEs": "Observación completa pre-s09: cuadro del emulador 621, VI 1252, RDRAM 83ac9c42ecd7, Tick 211, Held 2, Digest 09f0d330"
+    },
+    {
+      "t": 76.151312918,
+      "tEnd": 79.181165918,
+      "waitedS": 3.029853,
+      "frame": 621,
+      "frameAfter": 651,
+      "type": "seek",
+      "target": 30,
+      "checkpoint": 0,
+      "framesRerun": 30
+    },
+    {
+      "t": 80.091661918,
+      "frame": 651,
+      "type": "note",
+      "what": "Observação completa post-s09: quadro do emulador 651, VI 1312, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f",
+      "whatEn": "Full observation post-s09: emulator frame 651, VI 1312, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f",
+      "whatEs": "Observación completa post-s09: cuadro del emulador 651, VI 1312, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f"
+    },
+    {
+      "t": 80.093826918,
+      "frame": 651,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 30 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 30: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 30 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 81.018118918,
+      "frame": 651,
+      "type": "note",
+      "what": "Observação completa pre-s10: quadro do emulador 651, VI 1312, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f",
+      "whatEn": "Full observation pre-s10: emulator frame 651, VI 1312, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f",
+      "whatEs": "Observación completa pre-s10: cuadro del emulador 651, VI 1312, RDRAM 27a553145c4b, Tick 151, Held 0, Digest 741c407f"
+    },
+    {
+      "t": 81.019196918,
+      "tEnd": 81.557265918,
+      "waitedS": 0.538069,
+      "frame": 651,
+      "frameAfter": 651,
+      "type": "seek",
+      "target": 240,
+      "checkpoint": 240,
+      "framesRerun": 0
+    },
+    {
+      "t": 82.440855918,
+      "frame": 651,
+      "type": "note",
+      "what": "Observação completa post-s10: quadro do emulador 651, VI 1312, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEn": "Full observation post-s10: emulator frame 651, VI 1312, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEs": "Observación completa post-s10: cuadro del emulador 651, VI 1312, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b"
+    },
+    {
+      "t": 82.442965918,
+      "frame": 651,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 240 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 240: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 240 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 82.443200918,
+      "frame": 651,
+      "type": "check",
+      "ok": true,
+      "what": "Dez pulos para trás e para frente, fora de ordem: todos iguais à gravação",
+      "whatEn": "Ten seeks backward and forward, out of order: all equal to the recording",
+      "whatEs": "Diez saltos hacia atrás y hacia delante, sin orden: todos iguales a la grabación",
+      "requirement": "seekBoth"
+    },
+    {
+      "t": 83.322305918,
+      "frame": 651,
+      "type": "note",
+      "what": "Observação completa pre-s11: quadro do emulador 651, VI 1312, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEn": "Full observation pre-s11: emulator frame 651, VI 1312, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEs": "Observación completa pre-s11: cuadro del emulador 651, VI 1312, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b"
+    },
+    {
+      "t": 83.323316918,
+      "tEnd": 85.112280918,
+      "waitedS": 1.788964,
+      "frame": 651,
+      "frameAfter": 666,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 86.006287918,
+      "frame": 666,
+      "type": "note",
+      "what": "Observação completa post-s11: quadro do emulador 666, VI 1342, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEn": "Full observation post-s11: emulator frame 666, VI 1342, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8",
+      "whatEs": "Observación completa post-s11: cuadro del emulador 666, VI 1342, RDRAM 0c42f6901c9e, Tick 256, Held 0, Digest 1dfb08d8"
+    },
+    {
+      "t": 86.008972918,
+      "frame": 666,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (os 8 MiB da RDRAM, os 35 registradores da CPU, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (all 8 MiB of RDRAM, the 35 CPU registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (los 8 MiB de RDRAM, los 35 registros de la CPU, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 86.009137918,
+      "tEnd": 86.019209918,
+      "waitedS": 0.010072,
+      "frame": 666,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 86.019611918,
+      "tEnd": 86.044505918,
+      "waitedS": 0.024894,
+      "frame": 666,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 86.045010918,
+      "tEnd": 87.727653918,
+      "waitedS": 1.682643,
+      "frame": 666,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 87.728172918,
+      "tEnd": 87.744442918,
+      "waitedS": 0.01627,
+      "frame": 711,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 88.627954918,
+      "frame": 711,
+      "type": "note",
+      "what": "Observação completa cont-s11-t180: quadro do emulador 711, VI 1432, RDRAM ce52fb8f1a31, Tick 301, Held 100, Digest c2018173",
+      "whatEn": "Full observation cont-s11-t180: emulator frame 711, VI 1432, RDRAM ce52fb8f1a31, Tick 301, Held 100, Digest c2018173",
+      "whatEs": "Observación completa cont-s11-t180: cuadro del emulador 711, VI 1432, RDRAM ce52fb8f1a31, Tick 301, Held 100, Digest c2018173"
+    },
+    {
+      "t": 88.629838918,
+      "tEnd": 88.641555918,
+      "waitedS": 0.011717,
+      "frame": 711,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 88.642169918,
+      "tEnd": 88.659801918,
+      "waitedS": 0.017632,
+      "frame": 711,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 88.660289918,
+      "tEnd": 90.857135918,
+      "waitedS": 2.196846,
+      "frame": 711,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 90.857508918,
+      "tEnd": 90.876759918,
+      "waitedS": 0.019251,
+      "frame": 771,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 91.793868918,
+      "frame": 771,
+      "type": "note",
+      "what": "Observação completa cont-s11-t240: quadro do emulador 771, VI 1552, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEn": "Full observation cont-s11-t240: emulator frame 771, VI 1552, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b",
+      "whatEs": "Observación completa cont-s11-t240: cuadro del emulador 771, VI 1552, RDRAM bd5be8d9e409, Tick 361, Held 0, Digest f212a61b"
+    },
+    {
+      "t": 91.796775918,
+      "frame": 771,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do pulo, as mesmas entradas dão o mesmo que a gravação nos quadros 180 e 240 da timeline",
+      "whatEn": "After the seek, the same inputs give what the recording had at timeline frames 180 and 240",
+      "whatEs": "Tras el salto, las mismas entradas dan lo mismo que la grabación en los cuadros 180 y 240 de la línea",
+      "requirement": "resume"
+    }
+  ]
+}
