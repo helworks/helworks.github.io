@@ -1,0 +1,912 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "gamecube",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 225.424532006,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-13T01:05:29.360595+00:00",
+  "subject": {
+    "adapter": "dolphin",
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "contentName": "Dedicated GameCube disc built from the Demo Disc project, holding only its Harness test scene (the scene also used for Replay; harness-replay)",
+    "contentSha256": "4da2b5d00d6a84bfb2bf66a1c317cfd37d2e6e37f016ea89f20eea703a54f3aa",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "serverProvenance": "emucap candidate server, local commit 3404292 (not pushed, not official); embedded build string 3404292-dirty only because of another agent's uncommitted adapters/rpcs3 changes; no Rust source differs from 3404292",
+    "emulatorProvenance": "candidate Dolphin ea724c5a (upstream 409881c3 + emucap patchset + a private patch), not official; start_frozen launch, single-core, HLE boot (no IPL); the JIT block cache is emptied before every stepped frame",
+    "renderer": "Dolphin native X11 on private Xvfb, software GL, no window manager or decorations",
+    "boot": "Dolphin's HLE boot (no IPL); controlled stop before the first instruction",
+    "input": "emulated GameCube controller port 1 through emucap set_input (adapter-local override): from the timeline's recorded rows and from debug set_input",
+    "timeline": "emucap's server-composed timeline (debug timeline_start/advance/seek/end): checkpoints every 60 frames plus the recorded per-frame inputs; a seek loads the nearest checkpoint at or before the target and re-runs the recorded inputs inside the same launch. Not a native rewind; it ends when the emulator stops"
+  },
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "t": 0.501655006,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa t000-before-start: quadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEn": "Full observation t000-before-start: frame 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEs": "Observación completa t000-before-start: cuadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d"
+    },
+    {
+      "t": 0.502303006,
+      "tEnd": 2.099183006,
+      "waitedS": 1.59688,
+      "frame": 120,
+      "type": "note",
+      "what": "MCP debug timeline_start",
+      "whatEn": "MCP debug timeline_start",
+      "whatEs": "MCP debug timeline_start"
+    },
+    {
+      "t": 4.638489006,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa t000: quadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEn": "Full observation t000: frame 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEs": "Observación completa t000: cuadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d"
+    },
+    {
+      "t": 4.639717006,
+      "frame": 120,
+      "type": "check",
+      "ok": true,
+      "what": "Timeline iniciada no quadro 120 do emulador (quadro 0 da timeline); o jogo não muda",
+      "whatEn": "Timeline started at emulator frame 120 (timeline frame 0); the game does not change",
+      "whatEs": "Línea de tiempo iniciada en el cuadro 120 del emulador (cuadro 0 de la línea); el juego no cambia"
+    },
+    {
+      "t": 4.639945006,
+      "tEnd": 7.698144006,
+      "waitedS": 3.058199,
+      "frame": 120,
+      "frameAfter": 121,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 10.318358006,
+      "frame": 121,
+      "type": "note",
+      "what": "Observação completa t001: quadro 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980",
+      "whatEn": "Full observation t001: frame 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980",
+      "whatEs": "Observación completa t001: cuadro 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980"
+    },
+    {
+      "t": 10.319475006,
+      "frame": 121,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 0 ao 1 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 0 to 1 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 0 al 1 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 10.319649006,
+      "tEnd": 15.575277006,
+      "waitedS": 5.255628,
+      "frame": 121,
+      "frameAfter": 150,
+      "type": "step",
+      "frames": 29,
+      "buttons": []
+    },
+    {
+      "t": 18.469975006,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa t030: quadro 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2",
+      "whatEn": "Full observation t030: frame 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2",
+      "whatEs": "Observación completa t030: cuadro 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2"
+    },
+    {
+      "t": 18.471667006,
+      "frame": 150,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 1 ao 30 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 1 to 30 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 1 al 30 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 18.471951006,
+      "tEnd": 22.926995006,
+      "waitedS": 4.455044,
+      "frame": 150,
+      "frameAfter": 165,
+      "type": "step",
+      "frames": 15,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 25.970322006,
+      "frame": 165,
+      "type": "note",
+      "what": "Observação completa t045: quadro 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca",
+      "whatEn": "Full observation t045: frame 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca",
+      "whatEs": "Observación completa t045: cuadro 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca"
+    },
+    {
+      "t": 25.972370006,
+      "frame": 165,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 30 ao 45 da timeline (segurando A); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 30 to 45 (holding A); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 30 al 45 de la línea (manteniendo A); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 25.972658006,
+      "tEnd": 30.555980006,
+      "waitedS": 4.583322,
+      "frame": 165,
+      "frameAfter": 180,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 33.504719006,
+      "frame": 180,
+      "type": "note",
+      "what": "Observação completa t060: quadro 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78",
+      "whatEn": "Full observation t060: frame 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78",
+      "whatEs": "Observación completa t060: cuadro 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78"
+    },
+    {
+      "t": 33.506065006,
+      "frame": 180,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 45 ao 60 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 45 to 60 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 45 al 60 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 33.506237006,
+      "tEnd": 39.129564006,
+      "waitedS": 5.623327,
+      "frame": 180,
+      "frameAfter": 210,
+      "type": "step",
+      "frames": 30,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 42.157507006,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa t090: quadro 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961",
+      "whatEn": "Full observation t090: frame 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961",
+      "whatEs": "Observación completa t090: cuadro 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961"
+    },
+    {
+      "t": 42.159703006,
+      "frame": 210,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 60 ao 90 da timeline (segurando B); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 60 to 90 (holding B); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 60 al 90 de la línea (manteniendo B); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 50.352126006,
+      "frame": 210,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 45 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 45 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 45 cuadros"
+    },
+    {
+      "t": 53.175525006,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa t135: quadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEn": "Full observation t135: frame 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEs": "Observación completa t135: cuadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330"
+    },
+    {
+      "t": 53.176963006,
+      "frame": 255,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 90 ao 135 da timeline (tocando X, Y); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 90 to 135 (pressing X, Y); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 90 al 135 de la línea (pulsando X, Y); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 53.177121006,
+      "tEnd": 59.739196006,
+      "waitedS": 6.562075,
+      "frame": 255,
+      "frameAfter": 300,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 62.592978006,
+      "frame": 300,
+      "type": "note",
+      "what": "Observação completa t180: quadro 300, MEM1 8a2bbfcdc727, Tick 264, Held 8000, Digest 7cafea98",
+      "whatEn": "Full observation t180: frame 300, MEM1 8a2bbfcdc727, Tick 264, Held 8000, Digest 7cafea98",
+      "whatEs": "Observación completa t180: cuadro 300, MEM1 8a2bbfcdc727, Tick 264, Held 8000, Digest 7cafea98"
+    },
+    {
+      "t": 62.594774006,
+      "frame": 300,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 135 ao 180 da timeline (segurando Z); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 135 to 180 (holding Z); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 135 al 180 de la línea (manteniendo Z); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 62.594990006,
+      "tEnd": 70.342497006,
+      "waitedS": 7.747507,
+      "frame": 300,
+      "frameAfter": 360,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 73.141973006,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa t240: quadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEn": "Full observation t240: frame 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEs": "Observación completa t240: cuadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c"
+    },
+    {
+      "t": 73.144212006,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 180 ao 240 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 180 to 240 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 180 al 240 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 80.107981006,
+      "frame": 360,
+      "type": "note",
+      "what": "timeline_advance (lista de entradas por quadro): 50 quadros",
+      "whatEn": "timeline_advance (per-frame input list): 50 frames",
+      "whatEs": "timeline_advance (lista de entradas por cuadro): 50 cuadros"
+    },
+    {
+      "t": 82.922909006,
+      "frame": 410,
+      "type": "note",
+      "what": "Observação completa t290: quadro 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f",
+      "whatEn": "Full observation t290: frame 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f",
+      "whatEs": "Observación completa t290: cuadro 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f"
+    },
+    {
+      "t": 82.925006006,
+      "frame": 410,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 240 ao 290 da timeline (segurando CIMA, ESQUERDA); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 240 to 290 (holding UP, LEFT); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 240 al 290 de la línea (manteniendo ARRIBA, IZQUIERDA); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 82.925363006,
+      "tEnd": 93.079663006,
+      "waitedS": 10.1543,
+      "frame": 410,
+      "frameAfter": 479,
+      "type": "step",
+      "frames": 69,
+      "buttons": []
+    },
+    {
+      "t": 95.908518006,
+      "frame": 479,
+      "type": "note",
+      "what": "Observação completa t359: quadro 479, MEM1 fe75b339362a, Tick 443, Held 0, Digest 8bdf76f0",
+      "whatEn": "Full observation t359: frame 479, MEM1 fe75b339362a, Tick 443, Held 0, Digest 8bdf76f0",
+      "whatEs": "Observación completa t359: cuadro 479, MEM1 fe75b339362a, Tick 443, Held 0, Digest 8bdf76f0"
+    },
+    {
+      "t": 95.910289006,
+      "frame": 479,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 290 ao 359 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 290 to 359 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 290 al 359 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 95.910462006,
+      "tEnd": 99.258682006,
+      "waitedS": 3.34822,
+      "frame": 479,
+      "frameAfter": 480,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 102.174452006,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa t360: quadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEn": "Full observation t360: frame 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEs": "Observación completa t360: cuadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24"
+    },
+    {
+      "t": 102.176292006,
+      "frame": 480,
+      "type": "check",
+      "ok": true,
+      "what": "Gravado do quadro 359 ao 360 da timeline (sem entrada); o estado do jogo no fim é o previsto por todas as entradas gravadas (o jogo lê a entrada dois quadros depois)",
+      "whatEn": "Recorded timeline frames 359 to 360 (no input); the game state at the segment end equals the prediction from every recorded input (the game reads input two frames later)",
+      "whatEs": "Grabado del cuadro 359 al 360 de la línea (sin entrada); el estado del juego al final es el previsto por todas las entradas grabadas (el juego lee la entrada dos cuadros después)",
+      "requirement": "record"
+    },
+    {
+      "t": 102.186169006,
+      "frame": 480,
+      "type": "note",
+      "what": "Pasta da timeline do emucap lida pelo roteiro",
+      "whatEn": "The driver read emucap's timeline folder",
+      "whatEs": "El guion leyó la carpeta de la línea de tiempo de emucap"
+    },
+    {
+      "t": 105.070878006,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa pre-s01: quadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEn": "Full observation pre-s01: frame 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEs": "Observación completa pre-s01: cuadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24"
+    },
+    {
+      "t": 105.071971006,
+      "tEnd": 115.126993006,
+      "waitedS": 10.055022,
+      "frame": 480,
+      "frameAfter": 165,
+      "type": "seek",
+      "target": 45,
+      "checkpoint": 0,
+      "framesRerun": 45
+    },
+    {
+      "t": 117.988991006,
+      "frame": 165,
+      "type": "note",
+      "what": "Observação completa post-s01: quadro 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca",
+      "whatEn": "Full observation post-s01: frame 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca",
+      "whatEs": "Observación completa post-s01: cuadro 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca"
+    },
+    {
+      "t": 117.990945006,
+      "frame": 165,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 45 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 45: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 45 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 120.783014006,
+      "frame": 165,
+      "type": "note",
+      "what": "Observação completa pre-s02: quadro 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca",
+      "whatEn": "Full observation pre-s02: frame 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca",
+      "whatEs": "Observación completa pre-s02: cuadro 165, MEM1 d4eea26e9d90, Tick 129, Held 1, Digest 98f276ca"
+    },
+    {
+      "t": 120.783562006,
+      "tEnd": 127.795608006,
+      "waitedS": 7.012046,
+      "frame": 165,
+      "frameAfter": 410,
+      "type": "seek",
+      "target": 290,
+      "checkpoint": 240,
+      "framesRerun": 50
+    },
+    {
+      "t": 130.573629006,
+      "frame": 410,
+      "type": "note",
+      "what": "Observação completa post-s02: quadro 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f",
+      "whatEn": "Full observation post-s02: frame 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f",
+      "whatEs": "Observación completa post-s02: cuadro 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f"
+    },
+    {
+      "t": 130.575384006,
+      "frame": 410,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 290 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 290: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 290 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 133.401141006,
+      "frame": 410,
+      "type": "note",
+      "what": "Observação completa pre-s03: quadro 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f",
+      "whatEn": "Full observation pre-s03: frame 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f",
+      "whatEs": "Observación completa pre-s03: cuadro 410, MEM1 682d021f4057, Tick 374, Held 1400, Digest 209a0d7f"
+    },
+    {
+      "t": 133.401859006,
+      "tEnd": 135.088561006,
+      "waitedS": 1.686702,
+      "frame": 410,
+      "frameAfter": 120,
+      "type": "seek",
+      "target": 0,
+      "checkpoint": 0,
+      "framesRerun": 0
+    },
+    {
+      "t": 137.893709006,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa post-s03: quadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEn": "Full observation post-s03: frame 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEs": "Observación completa post-s03: cuadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d"
+    },
+    {
+      "t": 137.895265006,
+      "frame": 120,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 0 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 0: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 0 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 140.663608006,
+      "frame": 120,
+      "type": "note",
+      "what": "Observação completa pre-s04: quadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEn": "Full observation pre-s04: frame 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d",
+      "whatEs": "Observación completa pre-s04: cuadro 120, MEM1 aa552352382e, Tick 84, Held 0, Digest 0726dd8d"
+    },
+    {
+      "t": 140.664211006,
+      "tEnd": 145.159253006,
+      "waitedS": 4.495042,
+      "frame": 120,
+      "frameAfter": 255,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 147.979645006,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa post-s04: quadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEn": "Full observation post-s04: frame 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEs": "Observación completa post-s04: cuadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330"
+    },
+    {
+      "t": 147.981308006,
+      "frame": 255,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 150.761185006,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa pre-s05: quadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEn": "Full observation pre-s05: frame 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEs": "Observación completa pre-s05: cuadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330"
+    },
+    {
+      "t": 150.762069006,
+      "tEnd": 152.492869006,
+      "waitedS": 1.7308,
+      "frame": 255,
+      "frameAfter": 480,
+      "type": "seek",
+      "target": 360,
+      "checkpoint": 360,
+      "framesRerun": 0
+    },
+    {
+      "t": 155.224269006,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa post-s05: quadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEn": "Full observation post-s05: frame 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEs": "Observación completa post-s05: cuadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24"
+    },
+    {
+      "t": 155.226737006,
+      "frame": 480,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 360 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 360: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 360 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 158.002398006,
+      "frame": 480,
+      "type": "note",
+      "what": "Observação completa pre-s06: quadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEn": "Full observation pre-s06: frame 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24",
+      "whatEs": "Observación completa pre-s06: cuadro 480, MEM1 49657dd01df7, Tick 444, Held 0, Digest 9243cc24"
+    },
+    {
+      "t": 158.003416006,
+      "tEnd": 161.432459006,
+      "waitedS": 3.429043,
+      "frame": 480,
+      "frameAfter": 121,
+      "type": "seek",
+      "target": 1,
+      "checkpoint": 0,
+      "framesRerun": 1
+    },
+    {
+      "t": 164.228785006,
+      "frame": 121,
+      "type": "note",
+      "what": "Observação completa post-s06: quadro 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980",
+      "whatEn": "Full observation post-s06: frame 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980",
+      "whatEs": "Observación completa post-s06: cuadro 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980"
+    },
+    {
+      "t": 164.231124006,
+      "frame": 121,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 1 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 1: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 1 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 167.067795006,
+      "frame": 121,
+      "type": "note",
+      "what": "Observação completa pre-s07: quadro 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980",
+      "whatEn": "Full observation pre-s07: frame 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980",
+      "whatEs": "Observación completa pre-s07: cuadro 121, MEM1 dec021b95557, Tick 85, Held 0, Digest 22f9f980"
+    },
+    {
+      "t": 167.068467006,
+      "tEnd": 168.847286006,
+      "waitedS": 1.778819,
+      "frame": 121,
+      "frameAfter": 180,
+      "type": "seek",
+      "target": 60,
+      "checkpoint": 60,
+      "framesRerun": 0
+    },
+    {
+      "t": 171.704329006,
+      "frame": 180,
+      "type": "note",
+      "what": "Observação completa post-s07: quadro 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78",
+      "whatEn": "Full observation post-s07: frame 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78",
+      "whatEs": "Observación completa post-s07: cuadro 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78"
+    },
+    {
+      "t": 171.707409006,
+      "frame": 180,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 60 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 60: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 60 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 174.549506006,
+      "frame": 180,
+      "type": "note",
+      "what": "Observação completa pre-s08: quadro 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78",
+      "whatEn": "Full observation pre-s08: frame 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78",
+      "whatEs": "Observación completa pre-s08: cuadro 180, MEM1 55d024ecdd00, Tick 144, Held 0, Digest 8fe1ff78"
+    },
+    {
+      "t": 174.550133006,
+      "tEnd": 180.108040006,
+      "waitedS": 5.557907,
+      "frame": 180,
+      "frameAfter": 210,
+      "type": "seek",
+      "target": 90,
+      "checkpoint": 60,
+      "framesRerun": 30
+    },
+    {
+      "t": 182.950473006,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa post-s08: quadro 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961",
+      "whatEn": "Full observation post-s08: frame 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961",
+      "whatEs": "Observación completa post-s08: cuadro 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961"
+    },
+    {
+      "t": 182.953864006,
+      "frame": 210,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 90 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 90: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 90 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 185.762918006,
+      "frame": 210,
+      "type": "note",
+      "what": "Observação completa pre-s09: quadro 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961",
+      "whatEn": "Full observation pre-s09: frame 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961",
+      "whatEs": "Observación completa pre-s09: cuadro 210, MEM1 ca740ce86194, Tick 174, Held 2, Digest 4790f961"
+    },
+    {
+      "t": 185.763456006,
+      "tEnd": 192.865988006,
+      "waitedS": 7.102532,
+      "frame": 210,
+      "frameAfter": 150,
+      "type": "seek",
+      "target": 30,
+      "checkpoint": 0,
+      "framesRerun": 30
+    },
+    {
+      "t": 195.705075006,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa post-s09: quadro 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2",
+      "whatEn": "Full observation post-s09: frame 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2",
+      "whatEs": "Observación completa post-s09: cuadro 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2"
+    },
+    {
+      "t": 195.707659006,
+      "frame": 150,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 30 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 30: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 30 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 198.515078006,
+      "frame": 150,
+      "type": "note",
+      "what": "Observação completa pre-s10: quadro 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2",
+      "whatEn": "Full observation pre-s10: frame 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2",
+      "whatEs": "Observación completa pre-s10: cuadro 150, MEM1 fd26ff446058, Tick 114, Held 0, Digest ac757da2"
+    },
+    {
+      "t": 198.515703006,
+      "tEnd": 200.250018006,
+      "waitedS": 1.734315,
+      "frame": 150,
+      "frameAfter": 360,
+      "type": "seek",
+      "target": 240,
+      "checkpoint": 240,
+      "framesRerun": 0
+    },
+    {
+      "t": 203.100698006,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa post-s10: quadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEn": "Full observation post-s10: frame 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEs": "Observación completa post-s10: cuadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c"
+    },
+    {
+      "t": 203.104158006,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 240 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 240: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 240 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 203.104603006,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Dez pulos para trás e para frente, fora de ordem: todos iguais à gravação",
+      "whatEn": "Ten seeks backward and forward, out of order: all equal to the recording",
+      "whatEs": "Diez saltos hacia atrás y hacia delante, sin orden: todos iguales a la grabación",
+      "requirement": "seekBoth"
+    },
+    {
+      "t": 205.948811006,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa pre-s11: quadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEn": "Full observation pre-s11: frame 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEs": "Observación completa pre-s11: cuadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c"
+    },
+    {
+      "t": 205.949573006,
+      "tEnd": 210.374807006,
+      "waitedS": 4.425234,
+      "frame": 360,
+      "frameAfter": 255,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 213.188744006,
+      "frame": 255,
+      "type": "note",
+      "what": "Observação completa post-s11: quadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEn": "Full observation post-s11: frame 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330",
+      "whatEs": "Observación completa post-s11: cuadro 255, MEM1 bec7bb62e44b, Tick 219, Held 0, Digest 66aaf330"
+    },
+    {
+      "t": 213.191255006,
+      "frame": 255,
+      "type": "check",
+      "ok": true,
+      "what": "Pulo ao quadro 135 da timeline: igual ao que foi gravado ali (memória, registradores, estado do jogo)",
+      "whatEn": "Seek to timeline frame 135: equal to what was recorded there (memory, registers, game state)",
+      "whatEs": "Salto al cuadro 135 de la línea: igual a lo grabado allí (memoria, registros, estado del juego)",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 213.191476006,
+      "tEnd": 213.195452006,
+      "waitedS": 0.003976,
+      "frame": 255,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 213.195785006,
+      "tEnd": 213.208642006,
+      "waitedS": 0.012857,
+      "frame": 255,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 213.209239006,
+      "tEnd": 215.893673006,
+      "waitedS": 2.684434,
+      "frame": 255,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 215.894013006,
+      "tEnd": 215.904607006,
+      "waitedS": 0.010594,
+      "frame": 255,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 218.665262006,
+      "frame": 300,
+      "type": "note",
+      "what": "Observação completa cont-s11-t180: quadro 300, MEM1 8a2bbfcdc727, Tick 264, Held 8000, Digest 7cafea98",
+      "whatEn": "Full observation cont-s11-t180: frame 300, MEM1 8a2bbfcdc727, Tick 264, Held 8000, Digest 7cafea98",
+      "whatEs": "Observación completa cont-s11-t180: cuadro 300, MEM1 8a2bbfcdc727, Tick 264, Held 8000, Digest 7cafea98"
+    },
+    {
+      "t": 218.667550006,
+      "tEnd": 218.671860006,
+      "waitedS": 0.00431,
+      "frame": 300,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "z"
+      ]
+    },
+    {
+      "t": 218.672301006,
+      "tEnd": 218.683650006,
+      "waitedS": 0.011349,
+      "frame": 300,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 218.684342006,
+      "tEnd": 222.283028006,
+      "waitedS": 3.598686,
+      "frame": 300,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 222.283462006,
+      "tEnd": 222.293461006,
+      "waitedS": 0.009999,
+      "frame": 300,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 225.121603006,
+      "frame": 360,
+      "type": "note",
+      "what": "Observação completa cont-s11-t240: quadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEn": "Full observation cont-s11-t240: frame 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c",
+      "whatEs": "Observación completa cont-s11-t240: cuadro 360, MEM1 a7ae765ac1af, Tick 324, Held 0, Digest 6d04929c"
+    },
+    {
+      "t": 225.124532006,
+      "frame": 360,
+      "type": "check",
+      "ok": true,
+      "what": "Depois do pulo, as mesmas entradas dão o mesmo que a gravação nos quadros 180 e 240 da timeline",
+      "whatEn": "After the seek, the same inputs give what the recording had at timeline frames 180 and 240",
+      "whatEs": "Tras el salto, las mismas entradas dan lo mismo que la grabación en los cuadros 180 y 240 de la línea",
+      "requirement": "resume"
+    }
+  ]
+}
