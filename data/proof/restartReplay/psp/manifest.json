@@ -7,22 +7,90 @@
   "clips": [
     {
       "path": "clip.mp4",
-      "sha256": "1237be0d71b84fe0ee83bc7e5f6221aab27a0dd6a1538e1bef251ad130810e10",
-      "durationS": 290.633333,
-      "fps": 60.0
+      "sha256": "f6fb70f86e444c430e1b942cbe1dffae1563aa590d1c8333eca00bdac99c0d4e",
+      "durationS": 281.97199988365173,
+      "fps": 59.99886513554537
     },
     {
       "path": "clip-h264.mp4",
-      "sha256": "dcc1b2f47ce410e7cabdd3d4e3e1915cac49652ed929017d3be7362b041f4508",
-      "durationS": 290.633333,
-      "fps": 60.0
+      "sha256": "478d4d867d229a57258c16438fe62273428c96c34b3685671ec978f2c7c04910",
+      "durationS": 281.97199988365173,
+      "fps": 59.99886513554537
     }
   ],
-  "recordedUtc": "2026-12-12T14:35:59.683000+00:00",
-  "bytes": 1498440,
-  "fallbackBytes": 1086877,
-  "sha256": "1237be0d71b84fe0ee83bc7e5f6221aab27a0dd6a1538e1bef251ad130810e10",
-  "fallbackSha256": "dcc1b2f47ce410e7cabdd3d4e3e1915cac49652ed929017d3be7362b041f4508",
+  "recordedUtc": "2026-12-13T17:07:05.154906+00:00",
+  "bytes": 1792123,
+  "fallbackBytes": 1552598,
+  "sha256": "f6fb70f86e444c430e1b942cbe1dffae1563aa590d1c8333eca00bdac99c0d4e",
+  "fallbackSha256": "478d4d867d229a57258c16438fe62273428c96c34b3685671ec978f2c7c04910",
+  "caption": "Trecho contínuo de 281,9 s da mesma execução (o vídeo integral tem 629,2 s), a janela nativa 480×272 do PPSSPP sem escala; cada quadro do vídeo é uma captura do vídeo integral, no instante em que foi capturada (59,998 por segundo em média, sem conversão de taxa). O emulador fica parado e avança quadro a quadro pelo roteiro desta prova; HELD mostra o que está segurado, SEEN e RELEASED acumulam o histórico do jogo e HASH muda a cada atualização do jogo; o selo verde DEBUG é a marca da compilação de depuração do próprio motor. Passada gravada (1ª abertura): a partir de 0:02.2 cada um dos 12 botões sozinho, depois as duas combinações a partir de 1:53.0; em 2:12.5 o jogo roda até um breakpoint no fim. Em 2:14.0 o emulador é encerrado e a imagem fica preta; em 2:14.3 ele é aberto de novo, parado no quadro 0 e ainda sem imagem, e de 2:20.3 a 2:26.8 o reprodutor recusa cinco registros inválidos. Em 2:26.8 ele aceita o registro; a passada repetida (2ª abertura) roda só a partir do registro, com a imagem de volta a partir de 2:28.5, e as verificações de comparação rodam de 4:41.1 a 4:41.6. Fora deste trecho, na mesma gravação: os primeiros 11,1 s (início da captura, 1ª abertura e pontos de controle do quadro 0 e da partida), o encerramento da 2ª abertura, a passada de controle (3ª abertura, um Cima trocado por Baixo), a passada deslocada (4ª abertura, um toque de L um quadro atrasado) com as suas verificações, e o encerramento final.",
+  "captionEn": "A continuous 281.9 s excerpt of the same run (the full master is 629.2 s), PPSSPP's native 480×272 window with no scaling; each video frame is one master grab, at the time it was captured (59.998 per second on average, no rate conversion). The emulator is halted and advanced frame by frame by this proof's driver; HELD shows what is held, SEEN and RELEASED accumulate the game's history and HASH changes with every game update; the green DEBUG mark is the engine's own debug-build marker. Recorded pass (launch 1): from 0:02.2 each of the 12 buttons alone, then the two combinations from 1:53.0; at 2:12.5 the game runs to a breakpoint at the end. At 2:14.0 the emulator is stopped and the picture goes black; at 2:14.3 it is launched again, halted at frame 0 with no picture yet, and from 2:20.3 to 2:26.8 the replayer refuses five invalid records. At 2:26.8 it accepts the record; the replayed pass (launch 2) runs from the record alone, with the picture back from 2:28.5, and the comparison checks run from 4:41.1 to 4:41.6. Outside this excerpt, in the same recording: the first 11.1 s (capture start, launch 1 and the frame-0 and boot checkpoints), the stop of launch 2, the control pass (launch 3, one Up replaced by Down), the shifted pass (launch 4, one L press one frame late) with their checks, and the final stop.",
+  "captionEs": "Fragmento continuo de 281,9 s de la misma ejecución (el video completo dura 629,2 s), la ventana nativa 480×272 de PPSSPP sin escalar; cada cuadro del video es una captura del video completo, en el instante en que se capturó (59,998 por segundo de media, sin conversión de tasa). El emulador está detenido y avanza cuadro a cuadro por el guion de esta prueba; HELD muestra lo que está pulsado, SEEN y RELEASED acumulan el historial del juego y HASH cambia en cada actualización del juego; la marca verde DEBUG es el sello de compilación de depuración del propio motor. Pasada grabada (1.ª apertura): desde 0:02.2 cada uno de los 12 botones solo, luego las dos combinaciones desde 1:53.0; en 2:12.5 el juego corre hasta un breakpoint al final. En 2:14.0 el emulador se cierra y la imagen queda negra; en 2:14.3 se abre de nuevo, detenido en el cuadro 0 y todavía sin imagen, y de 2:20.3 a 2:26.8 el reproductor rechaza cinco registros inválidos. En 2:26.8 acepta el registro; la pasada repetida (2.ª apertura) corre solo a partir del registro, con la imagen de vuelta desde 2:28.5, y las comprobaciones de comparación corren de 4:41.1 a 4:41.6. Fuera de este fragmento, en la misma grabación: los primeros 11,1 s (inicio de la captura, 1.ª apertura y puntos de control del cuadro 0 y del arranque), el cierre de la 2.ª apertura, la pasada de control (3.ª apertura, un Arriba cambiado por Abajo), la pasada desplazada (4.ª apertura, una pulsación de L un cuadro tarde) con sus comprobaciones, y el cierre final.",
+  "captions": [
+    {
+      "t": 0.0,
+      "tEnd": 2.242,
+      "pt": "Passada gravada (1ª abertura): o emulador está parado e o roteiro avança quadro a quadro; em 0:00.6, o ponto de controle ocioso, nada apertado.",
+      "en": "Recorded pass (launch 1): the emulator is halted and the driver advances it frame by frame; at 0:00.6, the idle checkpoint, nothing pressed.",
+      "es": "Pasada grabada (1.ª apertura): el emulador está detenido y el guion lo avanza cuadro a cuadro; en 0:00.6, el punto de control ocioso, nada pulsado."
+    },
+    {
+      "t": 2.242,
+      "tEnd": 113.08,
+      "pt": "A partir de 0:02.2, cada um dos 12 botões sozinho por 8 quadros: HELD mostra o botão segurado, SEEN e RELEASED acumulam o histórico, HASH muda a cada atualização.",
+      "en": "From 0:02.2, each of the 12 buttons alone for 8 frames: HELD shows the held button, SEEN and RELEASED accumulate the history, HASH changes with every update.",
+      "es": "Desde 0:02.2, cada uno de los 12 botones solo durante 8 cuadros: HELD muestra el botón pulsado, SEEN y RELEASED acumulan el historial, HASH cambia en cada actualización."
+    },
+    {
+      "t": 113.08,
+      "tEnd": 132.576,
+      "pt": "Duas combinações de 6 botões, em 1:53.0 e 2:01.5 (com Cima+Baixo, Esquerda+Direita e Start+Select juntos).",
+      "en": "Two 6-button combinations, at 1:53.0 and 2:01.5 (with Up+Down, Left+Right and Start+Select together).",
+      "es": "Dos combinaciones de 6 botones, en 1:53.0 y 2:01.5 (con Arriba+Abajo, Izquierda+Derecha y Start+Select juntos)."
+    },
+    {
+      "t": 132.576,
+      "tEnd": 134.053,
+      "pt": "Em 2:12.5 o jogo roda até um breakpoint no fim da sua função de atualização.",
+      "en": "At 2:12.5 the game runs to a breakpoint at the end of its update function.",
+      "es": "En 2:12.5 el juego corre hasta un breakpoint al final de su función de actualización."
+    },
+    {
+      "t": 134.053,
+      "tEnd": 139.374,
+      "pt": "Em 2:14.0 o emulador é encerrado (imagem preta) e em 2:14.3 aberto de novo: novos processos, o mesmo jogo, parado no quadro 0.",
+      "en": "At 2:14.0 the emulator is stopped (black picture) and at 2:14.3 launched again: new processes, the same game, halted at frame 0.",
+      "es": "En 2:14.0 el emulador se cierra (imagen negra) y en 2:14.3 se abre de nuevo: procesos nuevos, el mismo juego, detenido en el cuadro 0."
+    },
+    {
+      "t": 139.374,
+      "tEnd": 146.853,
+      "pt": "Ainda sem imagem: de 2:20.3 a 2:26.8 o reprodutor desta prova recusa cinco registros inválidos (vazio, não registro, truncado, adulterado, de outro conteúdo) sem enviar nenhum comando.",
+      "en": "Still no picture: from 2:20.3 to 2:26.8 this proof's replayer refuses five invalid records (empty, not a record, truncated, tampered, for other content) without sending any command.",
+      "es": "Todavía sin imagen: de 2:20.3 a 2:26.8 el reproductor de esta prueba rechaza cinco registros inválidos (vacío, no registro, truncado, alterado, de otro contenido) sin enviar ningún comando."
+    },
+    {
+      "t": 146.853,
+      "tEnd": 151.709,
+      "pt": "Em 2:26.8 o registro é aceito: a passada repetida (2ª abertura) roda só a partir do registro; imagem de volta a partir de 2:28.5.",
+      "en": "At 2:26.8 the record is accepted: the replayed pass (launch 2) runs from the record alone; picture back from 2:28.5.",
+      "es": "En 2:26.8 se acepta el registro: la pasada repetida (2.ª apertura) corre solo a partir del registro; imagen de vuelta desde 2:28.5."
+    },
+    {
+      "t": 151.709,
+      "tEnd": 277.21,
+      "pt": "As mesmas entradas nos mesmos quadros, lidas do registro: os 12 botões e as duas combinações de novo.",
+      "en": "The same inputs on the same frames, read from the record: the 12 buttons and the two combinations again.",
+      "es": "Las mismas entradas en los mismos cuadros, leídas del registro: los 12 botones y las dos combinaciones otra vez."
+    },
+    {
+      "t": 277.21,
+      "tEnd": 281.971999884,
+      "pt": "Em 4:39.6 o jogo roda até o mesmo breakpoint; de 4:41.1 a 4:41.6, as comparações: 90 de 90 pontos de controle idênticos e cada botão visto e solto nos mesmos quadros nas duas passadas.",
+      "en": "At 4:39.6 the game runs to the same breakpoint; from 4:41.1 to 4:41.6, the comparisons: 90 of 90 checkpoints identical and every button seen and released on the same frames in both passes.",
+      "es": "En 4:39.6 el juego corre hasta el mismo breakpoint; de 4:41.1 a 4:41.6, las comparaciones: 90 de 90 puntos de control idénticos y cada botón visto y soltado en los mismos cuadros en ambas pasadas."
+    }
+  ],
   "subject": {
     "adapter": "ppsspp",
     "emulatorSha256": "9e695280534cc02770477923d3631bfcf9ec55c037680d9388d6607f9665c403",
@@ -30,32 +98,60 @@
     "contentSha256": "da783ce7be20703fd6438d7ba805bf3a774f31743beb93da7658fa1d93e015bd",
     "elfSha256": "a25ec33e54bccaa01969a41ce11f67f9ed5ea8af64d6891fb40e3bf9e476a327",
     "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
-    "serverProvenance": "emucap main, local commit 3404292 (state content binding e660063 + frame-boundary saves 3404292, on top of 945cb43), not pushed and not official; built with cargo --locked --release; the embedded build string reads 3404292-dirty only because of pre-existing uncommitted adapters/rpcs3 changes of another agent; no Rust source differs from 3404292",
+    "serverProvenance": "emucap main, local commit 3404292 (state content binding e660063 + frame-boundary saves 3404292, on top of 945cb43), not pushed and not official; built with cargo --locked --release; the embedded build string reads 3404292-dirty only because of unrelated uncommitted adapter files (adapters/rpcs3); no Rust source differs from 3404292",
     "bridgeSha256": "6d5643121f5116dc06fdf453f2324fd8bce11fb4bb4cdf31ef58d18ab785813b",
     "renderer": "PPSSPPHeadless SDL3 OpenGL ES via EGL (software Mesa), EMUCAP_HEADLESS_PRESENT=1, EMUCAP_HEADLESS_PRESENT_FROZEN=1, private Xvfb",
     "firmware": "none: PPSSPP high-level emulates the PSP kernel; no Sony firmware is used"
   },
-  "caption": "Trecho contínuo de 290 s da mesma execução (60 quadros por segundo, a imagem nativa 480×272 do PPSSPP). Primeiro a passada gravada: o roteiro aperta e solta cada botão e depois as duas combinações; HELD mostra o que está segurado, SEEN e RELEASED acumulam o histórico e HASH muda a cada atualização do jogo. A imagem mostra o estado do jogo da atualização anterior, um quadro atrás da memória que as verificações leem; o atraso é o mesmo nas duas passadas. Aos 140 s o emulador é encerrado e a imagem fica preta; o novo emulador abre parado no quadro 0, ainda sem imagem (tela preta), enquanto o reprodutor recusa cinco registros inválidos. A partir de 157 s a passada repetida roda só a partir do registro e mostra os mesmos valores nos mesmos quadros; o trecho termina logo depois das comparações. O selo verde DEBUG é do próprio jogo (compilação de depuração). As passadas de controle (entrada trocada e toque atrasado) estão no mesmo vídeo integral e no recibo, fora deste trecho.",
-  "captionEn": "A continuous 290 s excerpt of the same run (60 frames per second, PPSSPP's native 480×272 picture). First the recorded pass: the driver presses and releases each button and then the two combinations; HELD shows what is held, SEEN and RELEASED accumulate the history and HASH changes with every game update. The picture shows the game's state as of the previous update, one frame behind the memory the checks read; it lags the same way in both passes. At 140 s the emulator is stopped and the picture goes black; the new emulator opens halted at frame 0, with no picture yet (black), while the replayer refuses five invalid records. From 157 s the replayed pass runs from the record alone and shows the same values on the same frames; the excerpt ends just after the comparisons. The green DEBUG label is the game's own (debug build). The control passes (replaced input and late press) are in the same full video and receipt, outside this excerpt.",
-  "captionEs": "Fragmento continuo de 290 s de la misma ejecución (60 cuadros por segundo, la imagen nativa 480×272 de PPSSPP). Primero la pasada grabada: el guion pulsa y suelta cada botón y luego las dos combinaciones; HELD muestra lo que está pulsado, SEEN y RELEASED acumulan el historial y HASH cambia en cada actualización del juego. La imagen muestra el estado del juego de la actualización anterior, un cuadro detrás de la memoria que leen las comprobaciones; el retraso es el mismo en ambas pasadas. A los 140 s el emulador se cierra y la imagen se queda negra; el nuevo emulador abre detenido en el cuadro 0, todavía sin imagen (negro), mientras el reproductor rechaza cinco registros inválidos. Desde los 157 s la pasada repetida corre solo a partir del registro y muestra los mismos valores en los mismos cuadros; el fragmento termina justo después de las comparaciones. La etiqueta verde DEBUG es del propio juego (compilación de depuración). Las pasadas de control (entrada cambiada y pulsación atrasada) están en el mismo video completo y en el recibo, fuera de este fragmento.",
   "qualification": {
-    "runId": "psp-replay-v1-full-20261212-r1",
+    "runId": "psp-replay-v2-full-20261213-r1",
     "singleRun": true,
     "passed": 169,
     "total": 169,
     "clipWindow": {
-      "startS": 12.467000007629395,
-      "endS": 303.09999990463257
+      "startS": 11.114000082015991,
+      "endS": 293.0859999656677
     },
-    "fullReceiptSha256": "b4ad7cec487730191c196cb5174e867c6b2cf1ff3e982e71c86390aaebc827e0",
-    "runTimelineSha256": "f8dde964e5a4d0a0321f7c692040d78bdefbfb36584b7d6a60e4905e2469e67d",
-    "masterSha256": "4e7e1af11e7f9cb555772b36ace4a1e1ae3fb8041d541763ea4881eb03612f51",
+    "fullReceiptSha256": "9d05164bf8e62ee5ef411e9aee267afbf81b153179c1e026ae62feb94fcec16f",
+    "runTimelineSha256": "ed325fac56b0f790f92192b291153547cb1a24e24885f7b57c288412aff7b4f0",
+    "masterSha256": "24258fb61a01927fc5fa9985b5183855083921d45a68cef1195c2bcd215016f7",
     "logsSha256": [
-      "8a462e9e1894b4a60aa655b2011fd10f3d4af33889bc965c9eb8f6358f70c242"
+      "f4301e5e7914440cb6c56846dca53a05a2ba9748c8b88af4d2a22d0a200cd923"
     ],
-    "policyId": "psp-harness-replay-single-run-v1",
-    "policySha256": "39bffcc81af3305fdf1f634e18722a5362e7bece93f2c74cef494d9f4e240e3c",
-    "producerPinsSha256": "93f9b00f8c1e2081fdf2045f34da68fc040931621de4e2bef361f4b5df7dacd0",
+    "policyId": "psp-harness-replay-single-run-v2",
+    "policySha256": "08b23b4db452727bad10c2eb134c0baf6ab029340724f00af68f577e47ab91d2",
+    "producerPinsSha256": "9f1a05cc5530ad4644f58450d7f07a8cf8ff6fd035270158ce23b8efd053afdf",
+    "capture": {
+      "rule": "B with declared allowance stretches",
+      "grabs": 37752,
+      "slots": 37752,
+      "maxLatenessOutsideStretchesS": 0.005616996444672395,
+      "maxLatenessInsideStretchesS": 0.003697125579845903,
+      "stretchesS": [
+        [
+          0.0,
+          5.837476015090942
+        ],
+        [
+          145.16690492630005,
+          150.48819708824158
+        ],
+        [
+          294.28852105140686,
+          299.62217807769775
+        ],
+        [
+          470.3475570678711,
+          475.68584299087524
+        ]
+      ],
+      "maxGrabGapS": 0.021425962448120117,
+      "clipFramesEqualMasterGrabs": [
+        16918,
+        16918,
+        16918
+      ]
+    },
     "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
   },
   "sourceEvents": [
