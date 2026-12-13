@@ -7,22 +7,97 @@
   "clips": [
     {
       "path": "clip.mp4",
-      "sha256": "49fff39dff65457aa9982421e673f01dc6e86f215e17aede1912181296e00d89",
-      "durationS": 32.333333,
-      "fps": 60.0
+      "sha256": "8946308dc3b9208188efa1b4546a02e62957528474333f50a21ae7394ee25853",
+      "durationS": 35.700000047683716,
+      "fps": 60.00168071934788
     },
     {
       "path": "clip-h264.mp4",
-      "sha256": "5741ff295f123f1a1a4610197e4d3d5af825189b113dc5d857db9fb323776350",
-      "durationS": 32.333333,
-      "fps": 60.0
+      "sha256": "0897e872f6ff8ace16db9bcaca0e03da8066b08fa354d090f9303807972f106c",
+      "durationS": 35.700000047683716,
+      "fps": 60.00168071934788
     }
   ],
-  "recordedUtc": "2026-12-11T03:12:00.067000+00:00",
-  "bytes": 575401,
-  "fallbackBytes": 469648,
-  "sha256": "49fff39dff65457aa9982421e673f01dc6e86f215e17aede1912181296e00d89",
-  "fallbackSha256": "5741ff295f123f1a1a4610197e4d3d5af825189b113dc5d857db9fb323776350",
+  "recordedUtc": "2026-12-13T14:30:37.946123+00:00",
+  "bytes": 616909,
+  "fallbackBytes": 505245,
+  "sha256": "8946308dc3b9208188efa1b4546a02e62957528474333f50a21ae7394ee25853",
+  "fallbackSha256": "0897e872f6ff8ace16db9bcaca0e03da8066b08fa354d090f9303807972f106c",
+  "caption": "Salvar e carregar estado no Demo Disc PSP (cena de teste de save/load), trecho contínuo de 35,7 s da mesma execução integral (a gravação completa tem 153,1 s). Os números na tela mostram a atualização anterior do jogo; a marca verde DEBUG é o marcador da própria engine para builds de depuração. Em 0:01.6 um passo exato de 1 quadro chega ao ponto salvo (GAME UPDATES 508, TOKEN EC5BD58F) e o save acontece em 0:03.0; 60 quadros passo a passo levam à continuação original (568, 3DFF789F, a partir de 0:07.7). Em 0:11.3 o jogo para num breakpoint na sua função de atualização (569, 83061D0A) e um save pedido ali é recusado em 0:12.7. O jogo segue rodando até 694 (0:16.3) e o save é carregado em 0:19.7: o PPSSPP não redesenha a tela ao carregar, então a imagem antiga (694) fica até o próximo quadro. Os 60 quadros seguintes mostram 568 / 3DFF789F de novo (0:25.1), a mesma imagem da continuação original; depois a mesma parada no breakpoint (569) e, após outro carregamento em 0:30.3 e mais 60 quadros, 568 outra vez (0:31.6). Um último carregamento em 0:33.0 (a tela ainda mostra 568) e o jogo volta a rodar a partir do valor salvo (516 em 0:33.3). Fora deste trecho, na mesma gravação: as fases de início e de entrada (botão pressionado e solto), as nove recusas de carregamento, o save depois de uma pausa simples e o segundo lançamento que carrega os três saves.",
+  "captionEn": "Save and load state in the PSP Demo Disc (save/load test scene), a continuous 35.7 s excerpt of the same full run (the full recording is 153.1 s). The numbers on screen show the game's previous update; the green DEBUG mark is the engine's own debug-build marker. At 0:01.6 an exact 1-frame step reaches the saved point (GAME UPDATES 508, TOKEN EC5BD58F) and the save happens at 0:03.0; 60 stepped frames lead to the original continuation (568, 3DFF789F, from 0:07.7). At 0:11.3 the game stops at a breakpoint in its update function (569, 83061D0A) and a save requested there is refused at 0:12.7. The game runs on to 694 (0:16.3) and the save is loaded at 0:19.7: PPSSPP does not repaint the screen on a load, so the old picture (694) stays until the next frame. The next 60 frames show 568 / 3DFF789F again (0:25.1), the same picture as the original continuation; then the same breakpoint stop (569) and, after another load at 0:30.3 and 60 more frames, 568 again (0:31.6). A last load at 0:33.0 (the screen still shows 568) and the game runs again from the saved value (516 at 0:33.3). Outside this excerpt, in the same recording: the startup and input phases (a button pressed and released), the nine refused loads, the save after a plain pause and the second launch that loads the three saves.",
+  "captionEs": "Guardar y cargar estado en el Demo Disc PSP (escena de prueba de guardado/carga), fragmento continuo de 35,7 s de la misma ejecución integral (la grabación completa dura 153,1 s). Los números en pantalla muestran la actualización anterior del juego; la marca verde DEBUG es el marcador del propio motor para builds de depuración. En 0:01.6 un paso exacto de 1 cuadro llega al punto guardado (GAME UPDATES 508, TOKEN EC5BD58F) y el guardado ocurre en 0:03.0; 60 cuadros paso a paso llevan a la continuación original (568, 3DFF789F, desde 0:07.7). En 0:11.3 el juego se detiene en un breakpoint de su función de actualización (569, 83061D0A) y un guardado pedido allí es rechazado en 0:12.7. El juego sigue corriendo hasta 694 (0:16.3) y el guardado se carga en 0:19.7: PPSSPP no redibuja la pantalla al cargar, así que la imagen vieja (694) queda hasta el próximo cuadro. Los 60 cuadros siguientes muestran 568 / 3DFF789F otra vez (0:25.1), la misma imagen de la continuación original; luego la misma parada en el breakpoint (569) y, tras otra carga en 0:30.3 y 60 cuadros más, 568 otra vez (0:31.6). Una última carga en 0:33.0 (la pantalla todavía muestra 568) y el juego vuelve a correr desde el valor guardado (516 en 0:33.3). Fuera de este fragmento, en la misma grabación: las fases de inicio y de entrada (un botón presionado y soltado), las nueve cargas rechazadas, el guardado tras una pausa simple y el segundo lanzamiento que carga los tres guardados.",
+  "captions": [
+    {
+      "t": 0.0,
+      "tEnd": 1.699,
+      "pt": "O jogo está rodando (GAME UPDATES sobe). Pausa em 0:01.5 e um passo exato de 1 quadro em 0:01.6: é o ponto que será salvo.",
+      "en": "The game is running (GAME UPDATES climbs). Pause at 0:01.5 and an exact 1-frame step at 0:01.6: this is the point that will be saved.",
+      "es": "El juego está corriendo (GAME UPDATES sube). Pausa en 0:01.5 y un paso exacto de 1 cuadro en 0:01.6: es el punto que se guardará."
+    },
+    {
+      "t": 1.699,
+      "tEnd": 6.622,
+      "pt": "Ponto salvo na tela: GAME UPDATES 508, TOKEN EC5BD58F. O save em 0:03.0 não muda nada (o emucap confirmou a fronteira de quadro porque viu o passo terminar).",
+      "en": "Saved point on screen: GAME UPDATES 508, TOKEN EC5BD58F. The save at 0:03.0 changes nothing (emucap confirmed the frame boundary because it saw the step complete).",
+      "es": "Punto guardado en pantalla: GAME UPDATES 508, TOKEN EC5BD58F. El guardado en 0:03.0 no cambia nada (emucap confirmó la frontera de cuadro porque vio terminar el paso)."
+    },
+    {
+      "t": 6.622,
+      "tEnd": 11.266,
+      "pt": "60 quadros passo a passo a partir do ponto salvo, sem nenhum carregamento desde o save: a continuação original, 568 / 3DFF789F (a partir de 0:07.7).",
+      "en": "60 stepped frames from the saved point, with no load since the save: the original continuation, 568 / 3DFF789F (from 0:07.7).",
+      "es": "60 cuadros paso a paso desde el punto guardado, sin ninguna carga desde el guardado: la continuación original, 568 / 3DFF789F (desde 0:07.7)."
+    },
+    {
+      "t": 11.266,
+      "tEnd": 14.201,
+      "pt": "O jogo roda até parar num breakpoint na entrada da sua atualização (569 / 83061D0A). Um save pedido nessa parada, no meio de um quadro, é recusado em 0:12.7 sem gravar arquivo.",
+      "en": "The game runs until it stops at a breakpoint at the entry of its update (569 / 83061D0A). A save requested at that mid-frame stop is refused at 0:12.7 and writes no file.",
+      "es": "El juego corre hasta detenerse en un breakpoint a la entrada de su actualización (569 / 83061D0A). Un guardado pedido en esa parada, a mitad de cuadro, es rechazado en 0:12.7 sin escribir archivo."
+    },
+    {
+      "t": 14.201,
+      "tEnd": 19.71,
+      "pt": "O jogo segue rodando e é pausado em 0:16.2 em 694 / CEA32360: o estado agora é diferente do salvo.",
+      "en": "The game runs on and is paused at 0:16.2 at 694 / CEA32360: the state now differs from the saved one.",
+      "es": "El juego sigue corriendo y se pausa en 0:16.2 en 694 / CEA32360: el estado ahora es distinto del guardado."
+    },
+    {
+      "t": 19.71,
+      "tEnd": 24.002,
+      "pt": "Carregamento em 0:19.7. O PPSSPP não redesenha a tela ao carregar: a imagem 694 é antiga. A memória lida depois do carregamento já é a do ponto salvo.",
+      "en": "Load at 0:19.7. PPSSPP does not repaint the screen on a load: the 694 picture is stale. The memory read after the load is already the saved point's.",
+      "es": "Carga en 0:19.7. PPSSPP no redibuja la pantalla al cargar: la imagen 694 es vieja. La memoria leída después de la carga ya es la del punto guardado."
+    },
+    {
+      "t": 24.002,
+      "tEnd": 28.541,
+      "pt": "60 quadros passo a passo a partir do estado carregado: 568 / 3DFF789F (a partir de 0:25.1), a mesma imagem da continuação original em 0:07.7.",
+      "en": "60 stepped frames from the loaded state: 568 / 3DFF789F (from 0:25.1), the same picture as the original continuation at 0:07.7.",
+      "es": "60 cuadros paso a paso desde el estado cargado: 568 / 3DFF789F (desde 0:25.1), la misma imagen de la continuación original en 0:07.7."
+    },
+    {
+      "t": 28.541,
+      "tEnd": 30.395,
+      "pt": "A mesma parada no breakpoint da atualização: 569 / 83061D0A, como no caminho original.",
+      "en": "The same breakpoint stop in the update: 569 / 83061D0A, as on the original path.",
+      "es": "La misma parada en el breakpoint de la actualización: 569 / 83061D0A, como en el camino original."
+    },
+    {
+      "t": 30.395,
+      "tEnd": 33.07,
+      "pt": "Novo carregamento em 0:30.3 (a tela fica em 569, imagem antiga) e mais 60 quadros: 568 / 3DFF789F de novo a partir de 0:31.6.",
+      "en": "Another load at 0:30.3 (the screen stays at 569, a stale picture) and 60 more frames: 568 / 3DFF789F again from 0:31.6.",
+      "es": "Otra carga en 0:30.3 (la pantalla queda en 569, imagen vieja) y 60 cuadros más: 568 / 3DFF789F otra vez desde 0:31.6."
+    },
+    {
+      "t": 33.07,
+      "tEnd": 35.7,
+      "pt": "Último carregamento em 0:33.0 (a tela ainda mostra 568, imagem antiga) e o jogo volta a rodar em 0:33.1: o contador recomeça do valor salvo (516 em 0:33.3).",
+      "en": "Last load at 0:33.0 (the screen still shows 568, a stale picture) and the game runs again at 0:33.1: the counter starts again from the saved value (516 at 0:33.3).",
+      "es": "Última carga en 0:33.0 (la pantalla todavía muestra 568, imagen vieja) y el juego vuelve a correr en 0:33.1: el contador vuelve a empezar desde el valor guardado (516 en 0:33.3)."
+    }
+  ],
   "subject": {
     "adapter": "ppsspp",
     "emulatorSha256": "9e695280534cc02770477923d3631bfcf9ec55c037680d9388d6607f9665c403",
@@ -35,29 +110,51 @@
     "renderer": "PPSSPPHeadless SDL3 OpenGL ES via EGL (software Mesa), EMUCAP_HEADLESS_PRESENT=1, EMUCAP_HEADLESS_PRESENT_FROZEN=1, private Xvfb",
     "firmware": "none: PPSSPP high-level emulates the PSP kernel; no Sony firmware is used"
   },
-  "caption": "Salvar e carregar estado no Demo Disc PSP (cena de teste de save/load). Trecho contínuo da mesma execução integral: salva (GAME UPDATES e TOKEN na tela), avança 60 quadros, segue rodando, carrega e avança os mesmos 60 quadros: a imagem é idêntica à da continuação original; depois segue rodando. O PPSSPP não redesenha a tela no momento do carregamento; depois do carregamento o contador recomeça do valor salvo.",
-  "captionEn": "Save and load state in the PSP Demo Disc (save/load test scene). A continuous excerpt of the same full run: it saves (GAME UPDATES and TOKEN on screen), steps 60 frames, runs on, loads and steps the same 60 frames: the picture is identical to the original continuation; then it runs on. PPSSPP does not repaint the screen at the moment of the load; after the load the counter starts again from the saved value.",
-  "captionEs": "Guardar y cargar estado en el Demo Disc PSP (escena de prueba de guardado/carga). Fragmento continuo de la misma ejecución integral: guarda (GAME UPDATES y TOKEN en pantalla), avanza 60 cuadros, sigue corriendo, carga y avanza los mismos 60 cuadros: la imagen es idéntica a la de la continuación original; después sigue corriendo. PPSSPP no redibuja la pantalla en el momento de la carga; después de la carga el contador vuelve a empezar desde el valor guardado.",
   "qualification": {
-    "runId": "psp-saveload-v1-full-20261211-r1",
+    "runId": "psp-saveload-v2-full-20261213-r1",
     "singleRun": true,
     "passed": 87,
     "total": 87,
     "clipWindow": {
-      "startS": 48.950000047683716,
-      "endS": 81.2829999923706
+      "startS": 57.549999952316284,
+      "endS": 93.25
     },
-    "fullReceiptSha256": "4f2a0caa15b2235626d6eff822999dcbdf9cc3ae6d57e2700b165f8978d1a8a4",
-    "runTimelineSha256": "f8e9c74dfbd539f017828afd4f6bcf6511b468ffd132a09cd35b7242b2008c44",
-    "masterSha256": "cbced22ae23afe8cb8837d732fa517f5f27a3cefb7668e75d19bda9e81e3c5b0",
+    "fullReceiptSha256": "d848929085e99a4abc51a7bd0467ecaa330d84187c53d67973e59cd8ae09f50b",
+    "runTimelineSha256": "30195748f4a8395cb6dc731941a71f7292b16c9f16cf8efe6a01caade89691b2",
+    "masterSha256": "de6d9481ef395454699d14364a23cc0d9429cb0ec646b3fcd3a8c5306a1780dd",
     "logsSha256": [
-      "4a86314e600dba8126165a640b42320b557b585a215bc61c11907e736e79bde3"
+      "8cc5ef4b3e7ff4399c7dd8d012f986b56671c7fc4d9ae9fd183bd57d31d94ada"
     ],
-    "policyId": "psp-harness-save-load-single-run-v1",
-    "policySha256": "29e4b74fe696b97270e1fd8a63912a3c05d1613fded99e81224029e696ca3114",
+    "policyId": "psp-harness-save-load-single-run-v2",
+    "policySha256": "22047ae24f9c7f622b747f759bb4717f345b8d8c4937307a49b04a8e25c587ae",
+    "producerPinsSha256": "08148a40e9dd148ec32a7d3743cae8ef7085197ce790ff60590c2ea385635f67",
+    "capture": {
+      "rule": "B with declared allowance stretches",
+      "grabs": 9184,
+      "slots": 9184,
+      "maxLatenessOutsideStretchesS": 0.004071997146610329,
+      "maxLatenessInsideStretchesS": 0.0024869480743472255,
+      "stretchesS": [
+        [
+          0.0,
+          5.82950496673584
+        ],
+        [
+          123.08094692230225,
+          128.39925503730774
+        ]
+      ],
+      "clipFramesEqualMasterGrabs": [
+        2142,
+        2142,
+        2142
+      ]
+    },
     "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
   },
   "sourceEvents": [
+    "e000645",
+    "e000646",
     "e000647",
     "e000648",
     "e000649",
@@ -365,10 +462,6 @@
     "e000951",
     "e000952",
     "e000953",
-    "e000954",
-    "e000955",
-    "e000956",
-    "e000957",
-    "e000958"
+    "e000954"
   ]
 }
