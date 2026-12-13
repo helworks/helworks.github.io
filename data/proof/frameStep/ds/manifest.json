@@ -1,422 +1,263 @@
 {
- "feature": "frameStep",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T19:51:35.751Z",
- "durationS": 11.07,
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 2.006,
-   "state": "frozen"
-  },
-  {
-   "t0": 2.006,
-   "t1": 2.023,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 2.023,
-   "t1": 2.528,
-   "state": "frozen"
-  },
-  {
-   "t0": 2.528,
-   "t1": 2.547,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 2.547,
-   "t1": 3.053,
-   "state": "frozen"
-  },
-  {
-   "t0": 3.053,
-   "t1": 3.071,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 3.071,
-   "t1": 3.574,
-   "state": "frozen"
-  },
-  {
-   "t0": 3.574,
-   "t1": 3.591,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 3.591,
-   "t1": 4.095,
-   "state": "frozen"
-  },
-  {
-   "t0": 4.095,
-   "t1": 4.11,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 4.11,
-   "t1": 4.614,
-   "state": "frozen"
-  },
-  {
-   "t0": 4.614,
-   "t1": 4.631,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 4.631,
-   "t1": 5.134,
-   "state": "frozen"
-  },
-  {
-   "t0": 5.134,
-   "t1": 5.149,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 5.149,
-   "t1": 5.655,
-   "state": "frozen"
-  },
-  {
-   "t0": 5.655,
-   "t1": 5.673,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 5.673,
-   "t1": 6.176,
-   "state": "frozen"
-  },
-  {
-   "t0": 6.176,
-   "t1": 6.192,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 6.192,
-   "t1": 6.696,
-   "state": "frozen"
-  },
-  {
-   "t0": 6.696,
-   "t1": 6.71,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 6.71,
-   "t1": 7.213,
-   "state": "frozen"
-  },
-  {
-   "t0": 7.213,
-   "t1": 7.226,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 7.226,
-   "t1": 7.728,
-   "state": "frozen"
-  },
-  {
-   "t0": 7.728,
-   "t1": 7.746,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 7.746,
-   "t1": 8.748,
-   "state": "frozen"
-  },
-  {
-   "t0": 8.748,
-   "t1": 9.068,
-   "state": "stepping",
-   "frames": 30
-  },
-  {
-   "t0": 9.068,
-   "t1": 11.07,
-   "state": "frozen"
-  }
- ],
- "steps": [
-  {
-   "t": 2.023,
-   "frames": 1,
-   "guestFrameBefore": 240,
-   "guestFrameAfter": 241,
-   "ackUtc": "2026-12-07T19:51:37.775Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 2.547,
-   "frames": 1,
-   "guestFrameBefore": 241,
-   "guestFrameAfter": 242,
-   "ackUtc": "2026-12-07T19:51:38.298Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 3.071,
-   "frames": 1,
-   "guestFrameBefore": 242,
-   "guestFrameAfter": 243,
-   "ackUtc": "2026-12-07T19:51:38.822Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 3.591,
-   "frames": 1,
-   "guestFrameBefore": 243,
-   "guestFrameAfter": 244,
-   "ackUtc": "2026-12-07T19:51:39.342Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 4.11,
-   "frames": 1,
-   "guestFrameBefore": 244,
-   "guestFrameAfter": 245,
-   "ackUtc": "2026-12-07T19:51:39.861Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 4.631,
-   "frames": 1,
-   "guestFrameBefore": 245,
-   "guestFrameAfter": 246,
-   "ackUtc": "2026-12-07T19:51:40.382Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 5.149,
-   "frames": 1,
-   "guestFrameBefore": 246,
-   "guestFrameAfter": 247,
-   "ackUtc": "2026-12-07T19:51:40.900Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 5.673,
-   "frames": 1,
-   "guestFrameBefore": 247,
-   "guestFrameAfter": 248,
-   "ackUtc": "2026-12-07T19:51:41.424Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 6.192,
-   "frames": 1,
-   "guestFrameBefore": 248,
-   "guestFrameAfter": 249,
-   "ackUtc": "2026-12-07T19:51:41.943Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 6.71,
-   "frames": 1,
-   "guestFrameBefore": 249,
-   "guestFrameAfter": 250,
-   "ackUtc": "2026-12-07T19:51:42.461Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 7.226,
-   "frames": 1,
-   "guestFrameBefore": 250,
-   "guestFrameAfter": 251,
-   "ackUtc": "2026-12-07T19:51:42.977Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 7.746,
-   "frames": 1,
-   "guestFrameBefore": 251,
-   "guestFrameAfter": 252,
-   "ackUtc": "2026-12-07T19:51:43.497Z",
-   "status": "completed",
-   "framesPresentedByHost": 1,
-   "pictureChanged": true
-  },
-  {
-   "t": 9.068,
-   "frames": 30,
-   "guestFrameBefore": 252,
-   "guestFrameAfter": 282,
-   "ackUtc": "2026-12-07T19:51:44.819Z",
-   "status": "completed",
-   "framesPresentedByHost": 30,
-   "pictureChanged": true
-  }
- ],
- "stepsSource": "every real emucap step call in the recorded window with its terminal reply (frame_before, frame, status) and ack time; the next status call after each ack showed the guest frozen at that frame",
- "stepCheck": {
-  "allStepsExact": true,
-  "chainContiguous": true,
-  "frozenAtStart": {
-   "state": "frozen",
-   "frame": 240
-  },
-  "frozenAtEnd": {
-   "state": "frozen",
-   "frame": 282
-  },
-  "framesPresentedExactlyPerStep": true
- },
- "videoStepCheck": {
-  "method": "framemd5 of the lossless 60 fps timeline (recording.mkv), whole picture",
-  "recordedFrames": 665,
-  "stepsIssued": 13,
-  "singleStepsIssued": 12,
-  "singleStepFrames": 1,
-  "stepsWithPictureChange": 13,
-  "imageChanges": 31,
-  "imageChangesOutsideSteps": 0,
-  "identicalBetweenSteps": true,
-  "framesPresentedByHostWhileFrozen": 0
- },
- "streamCheck": {
-  "frameSize": [
-   256,
-   384
+  "platform": "ds",
+  "feature": "frameStep",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "de4c2fba74ff5bf5ffc5c1ff2185d12c6a4ed1e726f99122774b33afa6eea97d",
+      "durationS": 16.900000000000006,
+      "fps": 60
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "a49953eb614b77e298c9f65c256c50955832fa3bb0c838523e0974c8a9633456",
+      "durationS": 16.900000000000006,
+      "fps": 60
+    }
   ],
-  "pixelFormat": "XRGB8888",
-  "framesInStreamTotal": 282,
-  "framesPresentedInRecordedWindow": 42,
-  "framesDroppedByHost": 0,
-  "framesPresentedWhileFrozen": 0,
-  "strayTags": []
- },
- "capture": {
-  "method": "host frame stream (EMUCAP_FRAME_STREAM): every presented frame with its host timestamps, laid on a 60 fps wall-clock grid (each slot shows the latest presented frame); lossless intermediate",
-  "display": null
- },
- "captureMethod": "host frame stream (EMUCAP_FRAME_STREAM)",
- "windowDecorations": false,
- "platform": "ds",
- "clipSha256": "92e0e74f63a9cbd98fa151cd4e4864aadfe0881e70a515fbf64a8c56ae33d1b0",
- "clipH264Sha256": "9cac3c5f8b5245dbb0d2fd8a4eb19a0a8c6287b00d46694a06ed7ce9ef8d8153",
- "recordingLosslessSha256": "842b970bfee1076addddc9aa537497dcc5317b769bb541a384d72044c21f36db",
- "bytes": 127043,
- "fallbackBytes": 110910,
- "encode": {
-  "filter": "fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     127043
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     110910
-    ]
-   ]
+  "recordedUtc": "2026-12-13T15:15:27.859504+00:00",
+  "bytes": 166251,
+  "fallbackBytes": 139015,
+  "sha256": "de4c2fba74ff5bf5ffc5c1ff2185d12c6a4ed1e726f99122774b33afa6eea97d",
+  "fallbackSha256": "a49953eb614b77e298c9f65c256c50955832fa3bb0c838523e0974c8a9633456",
+  "caption": "Trecho de 16,9 s de 118,7 s da fase \"cena estável\"; as 91 verificações da execução passaram (as 27 desta fase aparecem em 0:16.8). Avanços de 1 quadro em 0:00.3, 0:02.2 e 0:04.0; de 2 em 0:05.9; de 10 em 0:07.7; de 60 em 0:09.6; depois, de 0:11.7 a 0:14.1, A segurado em três quadros avançados seguidos (três taps de 1 quadro), solto pelo avanço simples seguinte; depois B por 2 quadros, solto por um avanço simples; retomar em 0:14.5. Na lista de eventos, \"Pausa · quadro 727 → 789\" em 0:16.4 mostra como primeiro quadro o último que uma leitura de status informou, 1,0 s antes do pedido (o jogo parou em 789); o \"Retoma\" em 0:16.8, depois das linhas ✓, inicia a execução da fase seguinte até o seu breakpoint de identidade. O vídeo mostra os quadros que o próprio melonDS apresentou (não uma captura de tela). Um avanço de n quadros roda no host o mais rápido possível, então o vídeo repassa seus quadros um por 1/60 s e continua mostrando quadros novos por até cerca de n/60 s com o emulador já congelado: 0,74 a 0,76 s depois dos avanços de 60 nesta execução e 7,47 s depois do de 600 (fora do trecho). Testemunhas do jogo: Tick (com o Digest coerente, a mesma testemunha) e o VBlankCount do DS, independente. Só A e B, num único grupo e em quadros avançados (não é cobertura de Entrada nem de Replay); este servidor não tem set_input, por isso foi usado o tap do servidor. Sem comparação 10×1 = 1×10 a partir de estado salvo; o avanço parcial a partir de um breakpoint nunca é usado. GAME UPDATES na tela mostra um a menos que o Tick (quadro 594: 547 na tela, Tick 548); o marcador fica fora da tela. Servidor e host melonDS são candidatos privados. Ensaios antes desta execução: sondas sem gravação, quatro ensaios só de captura e a admissão ds-frames-adm-r1 (91/91 sob a política de admissão, que nunca qualifica); esta é a primeira execução completa, ds-frames-full-r1.",
+  "captionEn": "A 16.9 s excerpt of 118.7 s from the \"steady scene\" phase; all 91 checks of the run passed (this phase's 27 appear at 0:16.8). One-frame steps at 0:00.3, 0:02.2 and 0:04.0; a step of 2 at 0:05.9; of 10 at 0:07.7; of 60 at 0:09.6; then, from 0:11.7 to 0:14.1, A held on three consecutive stepped frames (three 1-frame taps), released by the next plain step; then B for 2 frames, released by one plain step; resume at 0:14.5. In the event list, \"Pause · frame 727 → 789\" at 0:16.4 shows as its first frame the last frame a status read reported, 1.0 s before the request (the game stopped at 789); the \"Resume\" at 0:16.8, after the ✓ lines, starts the next phase's run to its identity breakpoint. The video shows the frames melonDS itself presented (not a screen grab). A step of n frames runs flat out on the host, so the video replays its frames one per 1/60 s and keeps showing new frames for up to about n/60 s while the emulator is already frozen: 0.74 to 0.76 s after the steps of 60 in this run and 7.47 s after the step of 600 (outside the clip). Game witnesses: Tick (with Digest consistent, the same witness) and the DS VBlankCount, independent. Only A and B, in one group and on stepped frames (not Input or Replay coverage); this server has no set_input, so the server's tap was used. No 10×1 = 1×10 comparison from a saved state; the partial-frame step from a breakpoint is never used. GAME UPDATES on screen reads one less than Tick (frame 594: 547 on screen, Tick 548); the marker is off-screen. Server and melonDS host are private candidates. Rehearsals before this run: unrecorded probes, four capture-only trials and the admission ds-frames-adm-r1 (91/91 under the admission policy, which never qualifies); this is the first full run, ds-frames-full-r1.",
+  "captionEs": "Fragmento de 16,9 s de 118,7 s de la fase \"escena estable\"; las 91 comprobaciones de la ejecución pasaron (las 27 de esta fase aparecen en 0:16.8). Avances de 1 cuadro en 0:00.3, 0:02.2 y 0:04.0; de 2 en 0:05.9; de 10 en 0:07.7; de 60 en 0:09.6; después, de 0:11.7 a 0:14.1, A mantenido en tres cuadros avanzados seguidos (tres taps de 1 cuadro), soltado por el avance simple siguiente; después B durante 2 cuadros, soltado por un avance simple; reanudar en 0:14.5. En la lista de eventos, \"Pausa · cuadro 727 → 789\" en 0:16.4 muestra como primer cuadro el último que informó una lectura de status, 1,0 s antes de la petición (el juego se detuvo en 789); el \"Reanuda\" en 0:16.8, después de las líneas ✓, inicia la ejecución de la fase siguiente hasta su breakpoint de identidad. El video muestra los cuadros que el propio melonDS presentó (no una captura de pantalla). Un avance de n cuadros se ejecuta en el host lo más rápido posible, así que el video repasa sus cuadros uno por 1/60 s y sigue mostrando cuadros nuevos hasta unos n/60 s con el emulador ya congelado: 0,74 a 0,76 s tras los avances de 60 en esta ejecución y 7,47 s tras el de 600 (fuera del fragmento). Testigos del juego: Tick (con el Digest coherente, el mismo testigo) y el VBlankCount de la DS, independiente. Solo A y B, en un solo grupo y en cuadros avanzados (no es cobertura de Entrada ni de Replay); este servidor no tiene set_input, por eso se usó el tap del servidor. Sin comparación 10×1 = 1×10 desde un estado guardado; el avance parcial desde un breakpoint nunca se usa. GAME UPDATES en pantalla muestra uno menos que el Tick (cuadro 594: 547 en pantalla, Tick 548); el marcador queda fuera de la pantalla. Servidor y host melonDS son candidatos privados. Ensayos antes de esta ejecución: sondas sin grabar, cuatro ensayos solo de captura y la admisión ds-frames-adm-r1 (91/91 bajo la política de admisión, que nunca califica); esta es la primera ejecución completa, ds-frames-full-r1.",
+  "subject": {
+    "adapter": "melonds",
+    "emulatorSha256": "a37c376ad892cf233b40f415d6a9d5ca6b235da84f66db14a50fceaec6de4f43",
+    "contentName": "Dedicated Nintendo DS ROM built from the Demo Disc project, holding only its Frames test scene harness-frames (module Harness) plus the engine's GeneratedBootScene routing helper; not the full Demo Disc",
+    "contentSha256": "ef629722cde8e2288e5ca8cfd7f4f4906ed706b276495df3fded45987578b4c8",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "serverProvenance": "emucap-mcp candidate server d1d301c: private, local, not pushed, not official",
+    "emulatorProvenance": "emucap melonDS producer, candidate 36f5284 (melonDS 1.1 b86390e4428b with one emucap patch: a pre-instruction hook for ARM9 exec breakpoints): private, local, not pushed, not official. Interpreter, JIT off. A step of n frames runs n emulated frames flat out (no real-time pacing).",
+    "renderer": "melonDS software renderer in a headless producer (no window); the picture is the producer's own presented-frame stream, top screen over bottom screen",
+    "bios": "The ARM9 BIOS slot is melonDS FreeBIOS (checked in the run); firmware generated by melonDS; direct boot. The ARM7 BIOS cannot be read through this emulator, so its FreeBIOS status rests on the pinned host source. No Nintendo BIOS or firmware files were used.",
+    "capture": "The master is derived from the emulator's own presented-frame stream (1722 frames, none lost, repeated or out of order), not from a screen grab, lossless, one frame per new picture. A frame presented while the game runs is shown at most 50 ms after it was presented (measured 0.6 to 30.3 ms). A step of n frames runs flat out on the host, so its frames are replayed in the video one per 1/60 s, and the video keeps showing new frames of that step for up to about n/60 s while the emulator is already frozen: measured 0.74 to 0.76 s after the steps of 60 and 7.47 s after the step of 600 (each stepped frame at most 16.6 ms later than the 1/60 s schedule allows, limit 50 ms), and always before the next step or resume. While frozen the emulator presents no new frame.",
+    "frameStep": "Each step is sent while the emulator is frozen at a frame boundary. A step of n frames (1 twelve times, 2, 10, 60, and 600 in the last phase) runs exactly n emulated frames: the emulator frame counter rises by n; the game's own Tick rises by n, and its Digest is consistent with n updates (one witness: both are written by the same game update); the DS runtime's VBlankCount, written only by its VBlank interrupt handler, rises by n (the independent witness); exactly n new pictures are presented. After each step outside the input group, two full observations at least 1 s apart are identical (both CPUs' current-mode registers and 4,341,760 bytes of memory) with no frame presented between them.",
+    "limits": "Buttons: only A and B, held during stepped frames in one group of seven requests in the steady scene (the server's tap tool, because this server does not expose set_input); the game read them on exactly those frames. This is not Input or Replay coverage. No 10x1 = 1x10 comparison from a saved state (DS save/load is not qualified). Steps only from frame-boundary stops; the partial-frame step from a breakpoint stop is never used. The on-screen GAME UPDATES number reads one less than Tick in memory, and the cell marker is placed below the visible screen. Not readable, not claimed: VRAM, palettes, OAM, I/O registers, 3D engine, sound. Server and melonDS host are private candidates."
   },
-  "probe": {
-   "clip.mp4": {
-    "programs": [],
-    "stream_groups": [],
-    "streams": [
-     {
-      "codec_name": "hevc",
-      "codec_tag_string": "hvc1",
-      "width": 480,
-      "height": 720,
-      "pix_fmt": "yuv420p",
-      "r_frame_rate": "60/1",
-      "nb_frames": "665"
-     }
+  "qualification": {
+    "runId": "ds-frames-full-r1",
+    "singleRun": true,
+    "passed": 91,
+    "total": 91,
+    "clipWindow": {
+      "startS": 57.0,
+      "endS": 73.9
+    },
+    "masterSlots": [
+      3420,
+      4433
     ],
-    "format": {
-     "duration": "11.083333",
-     "size": "127043"
-    }
-   },
-   "clip-h264.mp4": {
-    "programs": [],
-    "stream_groups": [],
-    "streams": [
-     {
-      "codec_name": "h264",
-      "codec_tag_string": "avc1",
-      "width": 480,
-      "height": 720,
-      "pix_fmt": "yuv420p",
-      "r_frame_rate": "60/1",
-      "nb_frames": "665"
-     }
+    "clipFrameIsMasterSlot": "clip frame i = master slot 3420 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "2fd9f9ea6aac63c04cd0c147639c4c60d782b7354ce62dafb07544aac9790c67",
+    "runTimelineSha256": "889e5643fe1cfd777f825932e86bf59f705ec5cdfccee8e78356dc1d6b856594",
+    "masterSha256": "19df043d220d56630b1d0ab8b140723c5e05ba5172a8dbc14048898de2b84f77",
+    "logsSha256": [
+      "778066f31a388e10af4cf9926a8e952091367113b92f9269e8537abd187e2d96"
     ],
-    "format": {
-     "duration": "11.083333",
-     "size": "110910"
+    "policyId": "ds-harness-frames-single-run-v1",
+    "policySha256": "0fe78044e4b827af8a3b1bf994f82d8a1c25eb7589498acad4e1102700b497e7",
+    "producerPinsSha256": "a4318ab9579a6ed650bc90e608930166f18b0ab9b7ee92a8b1cd07ae3afa6a27",
+    "scope": "91/91 checks in one recorded run, three phases (game start, steady scene, scene after resume). Outside this clip: the boot-game and scene-after-resume phases, the first nine single steps of this phase, the six malformed or unsupported step requests (refused with the server's own text, frame and stop unchanged), the step refused while running, the step refused after the stop, the step of 600 and the identity checks of the other phases.",
+    "scopePt": "91/91 verificações numa execução gravada, três fases (início do jogo, cena estável, cena após retomar). Fora deste trecho: as fases início do jogo e cena após retomar, os nove primeiros avanços de 1 quadro desta fase, os seis pedidos de avanço malformados ou sem suporte (recusados com o texto do próprio servidor, quadro e parada inalterados), o avanço recusado com o jogo rodando, o avanço recusado depois do stop, o avanço de 600 e as verificações de identidade das outras fases.",
+    "scopeEs": "91/91 comprobaciones en una ejecución grabada, tres fases (inicio del juego, escena estable, escena tras reanudar). Fuera de este fragmento: las fases inicio del juego y escena tras reanudar, los nueve primeros avances de 1 cuadro de esta fase, las seis peticiones de avance mal formadas o no admitidas (rechazadas con el texto del propio servidor, cuadro y parada sin cambios), el avance rechazado con el juego en ejecución, el avance rechazado tras el stop, el avance de 600 y las comprobaciones de identidad de las otras fases.",
+    "preservation": "Full master, qualification journal, raw RPC log, frame stream and canonical timeline are preserved privately; this publication contains one continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000226",
+    "e000227",
+    "e000228",
+    "e000229",
+    "e000230",
+    "e000231",
+    "e000232",
+    "e000233",
+    "e000234",
+    "e000235",
+    "e000236",
+    "e000237",
+    "e000238",
+    "e000239",
+    "e000240",
+    "e000241",
+    "e000242",
+    "e000243",
+    "e000244",
+    "e000245",
+    "e000246",
+    "e000247",
+    "e000248",
+    "e000249",
+    "e000250",
+    "e000251",
+    "e000252",
+    "e000253",
+    "e000254",
+    "e000255",
+    "e000256",
+    "e000257",
+    "e000258",
+    "e000259",
+    "e000260",
+    "e000261",
+    "e000262",
+    "e000263",
+    "e000264",
+    "e000265",
+    "e000266",
+    "e000267",
+    "e000268",
+    "e000269",
+    "e000270",
+    "e000271",
+    "e000272",
+    "e000273",
+    "e000274",
+    "e000275",
+    "e000276",
+    "e000277",
+    "e000278",
+    "e000279",
+    "e000280",
+    "e000281",
+    "e000282",
+    "e000283",
+    "e000284",
+    "e000285",
+    "e000286",
+    "e000287",
+    "e000288",
+    "e000289",
+    "e000290",
+    "e000291",
+    "e000292",
+    "e000293",
+    "e000294",
+    "e000295",
+    "e000296",
+    "e000297",
+    "e000298",
+    "e000299",
+    "e000300",
+    "e000301",
+    "e000302",
+    "e000303",
+    "e000304",
+    "e000305",
+    "e000306",
+    "e000307",
+    "e000308",
+    "e000309",
+    "e000310",
+    "e000311",
+    "e000312",
+    "e000313",
+    "e000314",
+    "e000315",
+    "e000316",
+    "e000317",
+    "e000318",
+    "e000319",
+    "e000320",
+    "e000321",
+    "e000322",
+    "e000323",
+    "e000324",
+    "e000325",
+    "e000326",
+    "e000327",
+    "e000328",
+    "e000329"
+  ],
+  "inWindowChecks": [
+    "scene-steady.running_before_steps",
+    "scene-steady.pause_before_steps",
+    "scene-steady.coverage_complete",
+    "scene-steady.step1x12.exact",
+    "scene-steady.step1x12.game_advanced",
+    "scene-steady.step1x12.frozen_after",
+    "scene-steady.step1x12.picture",
+    "scene-steady.step2.exact",
+    "scene-steady.step2.game_advanced",
+    "scene-steady.step2.frozen_after",
+    "scene-steady.step2.picture",
+    "scene-steady.step10.exact",
+    "scene-steady.step10.game_advanced",
+    "scene-steady.step10.frozen_after",
+    "scene-steady.step10.picture",
+    "scene-steady.step60.exact",
+    "scene-steady.step60.game_advanced",
+    "scene-steady.step60.frozen_after",
+    "scene-steady.step60.picture",
+    "scene-steady.input.exact",
+    "scene-steady.input.game_consumed",
+    "scene-steady.input.picture",
+    "scene-steady.resume_after_steps",
+    "scene-steady.game_runs_after_resume",
+    "scene-steady.identity.code",
+    "scene-steady.identity.pc",
+    "scene-steady.identity.counter"
+  ],
+  "captions": [
+    {
+      "t": 0.349,
+      "tEnd": 5.921,
+      "pt": "Avanços de 1 quadro (os três últimos dos 12): emulador congelado; cada um apresenta exatamente um quadro novo (594, 595, 596) e a imagem para até o próximo.",
+      "en": "One-frame steps (the last three of 12): emulator frozen; each presents exactly one new frame (594, 595, 596) and the picture holds until the next.",
+      "es": "Avances de 1 cuadro (los tres últimos de 12): emulador congelado; cada uno presenta exactamente un cuadro nuevo (594, 595, 596) y la imagen se detiene hasta el siguiente."
+    },
+    {
+      "t": 5.921,
+      "tEnd": 7.765,
+      "pt": "Avanço de 2 quadros: duas imagens novas, depois parada.",
+      "en": "Step of 2 frames: two new pictures, then still.",
+      "es": "Avance de 2 cuadros: dos imágenes nuevas, después quieta."
+    },
+    {
+      "t": 7.765,
+      "tEnd": 9.678,
+      "pt": "Avanço de 10 quadros: seus quadros foram apresentados em 40 ms do primeiro ao último (48 ms do pedido à resposta); o vídeo mostra as 10 imagens uma por 1/60 s e ainda as repassa por 0,12 s com o emulador já congelado; depois, parada.",
+      "en": "Step of 10 frames: its frames were presented within 40 ms from first to last (48 ms from request to reply); the video shows the 10 pictures one per 1/60 s and still replays them for 0.12 s with the emulator already frozen; then still.",
+      "es": "Avance de 10 cuadros: sus cuadros se presentaron en 40 ms del primero al último (48 ms de la petición a la respuesta); el video muestra las 10 imágenes una por 1/60 s y todavía las repasa durante 0,12 s con el emulador ya congelado; después, quieta."
+    },
+    {
+      "t": 9.678,
+      "tEnd": 11.749,
+      "pt": "Avanço de 60 quadros: seus quadros foram apresentados em 235 ms do primeiro ao último (242 ms do pedido à resposta) e o emulador já está congelado; o vídeo ainda os repassa por 0,76 s depois disso.",
+      "en": "Step of 60 frames: its frames were presented within 235 ms from first to last (242 ms from request to reply) and the emulator is already frozen; the video still replays them for 0.76 s after that.",
+      "es": "Avance de 60 cuadros: sus cuadros se presentaron en 235 ms del primero al último (242 ms de la petición a la respuesta) y el emulador ya está congelado; el video todavía los repasa durante 0,76 s después."
+    },
+    {
+      "t": 11.749,
+      "tEnd": 14.582,
+      "pt": "Avanços segurando botão (tap do servidor; set_input não existe neste servidor): A por 1 quadro três vezes, dois avanços soltos, B por 2 quadros, um avanço solto. Na memória, o jogo leu A (Held 1) e B (Held 2) exatamente nesses quadros; a tela não mostra botões.",
+      "en": "Steps holding a button (the server's tap; this server has no set_input): A for 1 frame three times, two plain steps, B for 2 frames, one plain step. In memory the game read A (Held 1) and B (Held 2) on exactly those frames; the screen does not show buttons.",
+      "es": "Avances manteniendo un botón (tap del servidor; este servidor no tiene set_input): A durante 1 cuadro tres veces, dos avances sueltos, B durante 2 cuadros, un avance suelto. En memoria el juego leyó A (Held 1) y B (Held 2) exactamente en esos cuadros; la pantalla no muestra botones."
+    },
+    {
+      "t": 14.582,
+      "tEnd": 16.443,
+      "pt": "Retomar: o jogo volta a rodar normalmente a partir do último quadro avançado.",
+      "en": "Resume: the game runs normally again from the last stepped frame.",
+      "es": "Reanudar: el juego vuelve a ejecutarse con normalidad desde el último cuadro avanzado."
+    },
+    {
+      "t": 16.443,
+      "tEnd": 16.883,
+      "pt": "Pausa e parada no breakpoint de identidade (HarnessSceneComponent::Update), não avaliadas como avanço; depois do último quadro da pausa, nenhum quadro novo.",
+      "en": "Pause and stop at the identity breakpoint (HarnessSceneComponent::Update), not scored as steps; after the pause's last frame, no new frame.",
+      "es": "Pausa y parada en el breakpoint de identidad (HarnessSceneComponent::Update), no evaluadas como avance; después del último cuadro de la pausa, ningún cuadro nuevo."
+    },
+    {
+      "t": 16.883,
+      "pt": "As 27 verificações desta fase, registradas no fim dela; elas certificam os avanços acima.",
+      "en": "This phase's 27 checks, journalled at its end; they certify the steps above.",
+      "es": "Las 27 comprobaciones de esta fase, registradas al final; certifican los avances de arriba."
     }
-   }
-  }
- },
- "emulatorSha256": "6a8f2187a75f997941ce559623656026574083050f728697426246aede1a32d4",
- "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
- "mcpSha256": "ec5413a7e05c6af42526722175ed3d7bca8755deaf88f5c25e670410c52a20ae",
- "adapter": "melonds (emucap-melonds-host, frame-stream build)",
- "contentName": "helengine_ds-nullguard.nds (the nullguard-patched Demo Disc from harness/continuation/ds-menu-fix; the original disc data-aborts in DemoDiscTitleLayout::Find right after drawing the menu)",
- "scene": "Main menu with the animated helengine cat logo (top screen; bottom screen: menu list). Cube Test was not used: on DS it is a static grey square.",
- "caption": "Gravação real e contínua da imagem do melonDS (host emucap sem janela, duas telas) com o Demo Disc na versão nullguard, no menu principal com o gato animado. O jogo fica congelado 2 s; depois avança 1 quadro por vez, 12 vezes (um comando step real do emucap a cada ~0,5 s, quadros 240 a 252), e então um step de 30 quadros (252 a 282), e fica congelado de novo. A imagem só muda nos passos: cada step de 1 quadro mostra exatamente um quadro novo; entre passos a imagem fica idêntica. O movimento do gato é pequeno a cada quadro (o DS roda a 60 quadros por segundo). Este host é um build recompilado hoje com fluxo de quadros, não o binário qualificado para pausa de manhã; o avanço de quadros foi qualificado nos dois binários.",
- "captionEn": "Real continuous recording of the melonDS picture (windowless emucap host, both screens) running the nullguard build of the Demo Disc, at the main menu with the animated cat. The game stays frozen for 2 s; then it advances one frame at a time, 12 times (a real emucap step call about every 0.5 s, frames 240 to 252), then one step of 30 frames (252 to 282), and is frozen again. The picture changes only at the steps: each 1-frame step shows exactly one new frame; between steps the picture is identical. The cat moves only a little per frame (the DS runs at 60 frames per second). This host is a build recompiled today with a frame stream, not the binary qualified for pause this morning; frame stepping was qualified on both binaries.",
- "captionEs": "Grabación real y continua de la imagen de melonDS (host emucap sin ventana, dos pantallas) con la versión nullguard del Demo Disc, en el menú principal con el gato animado. El juego queda congelado 2 s; luego avanza un cuadro a la vez, 12 veces (un comando step real de emucap cada ~0,5 s, cuadros 240 a 252), después un step de 30 cuadros (252 a 282), y queda congelado otra vez. La imagen solo cambia en los pasos: cada step de 1 cuadro muestra exactamente un cuadro nuevo; entre pasos la imagen es idéntica. El gato se mueve poco por cuadro (el DS corre a 60 cuadros por segundo). Este host es un build recompilado hoy con flujo de cuadros, no el binario calificado para pausa por la mañana; el avance de cuadros se calificó en los dos binarios.",
- "qualification": "docs/cpu-tracing-frames-20261207/ds/receipt.json (sha256 d14d0dcf85473a0dd2cb1b7616092694cb91052db2ccfeff12356ffa5a760a4d): 224/224 checks, frame-stream host and pause-qualified host, original and nullguard discs",
- "build": {
-  "frameStreamHost": {
-   "path": "/tmp/emucap-tidy/ds/work/build/emucap-melonds-host",
-   "sha256": "6a8f2187a75f997941ce559623656026574083050f728697426246aede1a32d4",
-   "source": "emucap main 1e8da4e (adapters/melonds with EMUCAP_FRAME_STREAM); melonDS core pinned 1.1 b86390e4, unpatched"
-  },
-  "pauseQualifiedHost": {
-   "path": "adapters/melonds/work/build/emucap-melonds-host",
-   "sha256": "0e9d694d0ac879c22776b41c0ce087d13719078b5b5e0ce16bcb27ee7c7bbeff"
-  },
-  "launchOverride": "EMUCAP_MELONDS_BIN=<frameStreamHost.path>, EMUCAP_FRAME_STREAM=<run>/frames.efs, launch(system=nds, nds_backend=melonds, start_frozen=true)"
- },
- "notes": [
-  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While frozen the host presents nothing, so the last frame repeats (no frames were synthesized or interpolated).",
-  "No screenshot calls were made inside the recorded window. Navigation to frame 240 was done with exact step calls before recording started."
- ]
+  ]
 }
