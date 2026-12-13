@@ -217,3 +217,18 @@ tool, even when their recording flag was removed; use the pure projection API to
 artifact for review. This change does not alter the site's UI, receipts, or `unlock.mjs` behavior.
 
 An optional check field, requirement, binds an existing recorded check to a presentation rule. The validator restricts its value to that feature's rule IDs (for Pause: pause, freeze, resume). It must label evidence already present; it must not invent a check or a timestamp. Public excerpts may retain audited provenance hashes in manifest.qualification while full qualification artifacts remain preserved privately.
+
+## Timed captions (in manifest.json)
+
+The player shows two kinds of caption from `manifest.json`: the static `caption` / `captionEn` / `captionEs`
+paragraph under the event list, and an optional timed list `captions`:
+
+```json
+"captions": [ { "t": 3.215, "pt": "…", "en": "…", "es": "…" }, { "t": 3.3, "tEnd": 10.7, "pt": "…", "en": "…", "es": "…" } ]
+```
+
+`t` and `tEnd` are seconds in clip time. A caption is shown while the playhead is inside its stretch: from `t` to
+`tEnd`, or to the next caption's `t` when `tEnd` is absent. Captions explain what the event list cannot (for example
+which of several pause lines is the scored one, or that the picture on screen is stale after a seek that re-runs
+nothing). They are presentation only: they are not evidence, and the static caption must still be sufficient on its
+own for a reader who never plays the video.
