@@ -5,171 +5,415 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.033,
+    "durationS": 30.750999928,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T20:22:42.500Z",
-  "subject": {
-    "adapter": "pcsx2 (emucap PINE bridge)",
-    "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
-    "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
-    "contentName": "current-rendering.iso",
-    "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses"
-  },
+  "recordedUtc": "2026-12-14T15:52:53.922979+00:00",
   "start": {
-    "frame": 2029,
-    "state": "frozen"
+    "frame": null,
+    "state": null
   },
   "completeness": "full",
-  "completenessNote": "The register and memory comparison with the save point (guestStateCheck) was made after the recording and is not listed. The save and load sha256 is the manifest's stateFile digest.",
-  "source": "manifest.json",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "pcsx2",
+    "emulatorSha256": "a454ecc4652c774e48a36a0d5d4ccfb01b9122df29bb852ab692a8a44eb02678",
+    "contentName": "Demo Disc harness-pause R3 (PS2 ISO)",
+    "contentSha256": "304298efa594c019006e0d647d8f0d6e99b3aafb8f44343a4b63965e6ea846ba",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "PCSX2 Qt on Xvfb",
+    "serverProvenance": "Local server 3404292-dirty, bridge e660063-dirty, PCSX2 fd9d310 with local patchset 71ab94d9. PINE checks resume on the CPU thread. The frame counter increments at VSyncStart, the native frame-step boundary. Private R3 ISO with decimal parsing fallback, single-unit LTO and two optional file probes limited to disc paths.",
+    "capture": "Private Xvfb at nominal 60 Hz, lossless RGB master. The native PCSX2 audio warning, when present, stays below the display. The continuous excerpt shows the game crop only.",
+    "limits": "Single harness-pause scene. EE RAM and 35 exposed EE register fields only. No IOP, GS, VU, FPU or scratchpad comparison. Two bound saves and a fresh PCSX2 process. Picture comparison after 60 frames only. Audio is outside this test.",
+    "bios": "SCPH-70012 BIOS V12 USA 200",
+    "emulatorBuild": "e660063-dirty"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 2.733,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.988687053,
+      "frame": 997,
+      "type": "note",
+      "what": "Estado após soltar Cross",
+      "whatEn": "State after releasing Cross",
+      "whatEs": "Estado tras soltar Cross"
     },
     {
-      "t": 0,
-      "tEnd": 1.299,
+      "t": 1.007742053,
+      "frame": 997,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do save",
-      "whatEn": "In the recording, the picture stays still before the save",
-      "whatEs": "En la grabación, la imagen queda quieta antes del save"
+      "what": "O jogo registrou Cross pressionado e solto",
+      "whatEn": "The game registered the press and release of Cross",
+      "whatEs": "El juego registró la pulsación y la liberación de Cross"
     },
     {
-      "t": 1.299,
-      "tEnd": 1.627,
-      "waitedS": 0.328,
-      "frame": 2029,
-      "frameAfter": 2029,
-      "type": "save",
-      "sha256": "316e55df24adeb205de20e8d11fcb96b78f4a086c68ee05211a270764afdeca4"
+      "t": 1.012155053,
+      "frame": 997,
+      "type": "note",
+      "what": "Pedido para salvar enviado",
+      "whatEn": "Save requested",
+      "whatEs": "Petición para guardar enviada"
     },
     {
-      "t": 1.627,
-      "tEnd": 2.718,
+      "t": 1.012155053,
+      "tEnd": 1.236375053,
+      "waitedS": 0.22422000000000253,
+      "frame": 997,
+      "type": "save"
+    },
+    {
+      "t": 3.901248053,
+      "frame": 997,
+      "type": "note",
+      "what": "Leitura completa após salvar",
+      "whatEn": "Full reading after saving",
+      "whatEs": "Lectura completa tras guardar"
+    },
+    {
+      "t": 3.923256053,
+      "frame": 997,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois do save, até o jogo voltar a rodar",
-      "whatEn": "In the recording, the picture stays still after the save until the game runs again",
-      "whatEs": "En la grabación, la imagen queda quieta después del save hasta que el juego vuelve a correr"
+      "what": "Estado salvo e vinculado ao conteúdo",
+      "whatEn": "State saved and bound to the content",
+      "whatEs": "Estado guardado y vinculado al contenido"
     },
     {
-      "t": 2.718,
-      "tEnd": 2.733,
-      "waitedS": 0.015,
-      "frame": 2029,
-      "frameAfter": 2032,
-      "type": "resume"
-    },
-    {
-      "t": 2.733,
-      "tEnd": 5.111,
-      "type": "state",
-      "state": "running"
-    },
-    {
-      "t": 5.037,
-      "tEnd": 5.111,
-      "waitedS": 0.074,
-      "frame": 2139,
-      "frameAfter": 2140,
-      "type": "pause"
-    },
-    {
-      "t": 5.111,
-      "tEnd": 6.2,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 5.111,
-      "tEnd": 6.2,
+      "t": 3.930244053,
+      "frame": 997,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
-      "whatEn": "In the recording, the picture stays still between the pause and the load",
-      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+      "what": "O estado medido permaneceu igual ao salvar",
+      "whatEn": "The measured state was unchanged by saving",
+      "whatEs": "El estado medido no cambió al guardar"
     },
     {
-      "t": 6.2,
-      "tEnd": 6.301,
-      "type": "state",
-      "state": "loading"
+      "t": 3.934214053,
+      "frame": 997,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
     },
     {
-      "t": 6.2,
-      "tEnd": 6.301,
-      "waitedS": 0.101,
-      "frame": 2140,
-      "frameAfter": 2029,
-      "type": "load",
-      "sha256": "316e55df24adeb205de20e8d11fcb96b78f4a086c68ee05211a270764afdeca4"
+      "t": 3.934214053,
+      "tEnd": 3.950429053,
+      "waitedS": 0.016214999999988322,
+      "frame": 997,
+      "frameAfter": 997,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
     },
     {
-      "t": 6.2,
+      "t": 3.954396053,
+      "frame": 997,
+      "type": "note",
+      "what": "Pedido de avanço enviado",
+      "whatEn": "Frame step requested",
+      "whatEs": "Petición de avance enviada"
+    },
+    {
+      "t": 3.954396053,
+      "tEnd": 5.190118053,
+      "waitedS": 1.2357220000000098,
+      "frame": 997,
+      "frameAfter": 1057,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 5.193750053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 5.193750053,
+      "tEnd": 5.216356053,
+      "waitedS": 0.02260599999999613,
+      "frame": 1057,
+      "frameAfter": 1057,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 5.875596053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Janela do PCSX2 verificada no primeiro avanço",
+      "whatEn": "PCSX2 window checked after the first advance",
+      "whatEs": "Ventana de PCSX2 verificada tras el primer avance"
+    },
+    {
+      "t": 8.625109053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Leitura completa no primeiro avanço",
+      "whatEn": "Full reading after the first advance",
+      "whatEs": "Lectura completa tras el primer avance"
+    },
+    {
+      "t": 10.747884053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Imagens decodificadas no primeiro avanço",
+      "whatEn": "Pictures decoded after the first advance",
+      "whatEs": "Imágenes decodificadas tras el primer avance"
+    },
+    {
+      "t": 10.759297053,
+      "frame": 1057,
       "type": "check",
       "ok": true,
-      "what": "Antes do load a imagem é diferente da do momento salvo (o jogo andou)",
-      "whatEn": "Before the load the picture differs from the saved moment (the game moved on)",
-      "whatEs": "Antes del load la imagen es distinta de la del momento guardado (el juego avanzó)"
+      "what": "Primeiro avanço de 60 quadros verificado",
+      "whatEn": "First 60-vblank advance verified",
+      "whatEs": "Primer avance de 60 cuadros verificado"
     },
     {
-      "t": 6.301,
-      "tEnd": 7.929,
-      "type": "state",
-      "state": "frozen"
+      "t": 10.764073053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
     },
     {
-      "t": 6.301,
-      "tEnd": 7.919,
+      "t": 10.764073053,
+      "tEnd": 10.779568053,
+      "waitedS": 0.015495000000001369,
+      "frame": 1057,
+      "frameAfter": 1057,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 10.783553053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Pedido de avanço enviado",
+      "whatEn": "Frame step requested",
+      "whatEs": "Petición de avance enviada"
+    },
+    {
+      "t": 10.783553053,
+      "tEnd": 13.039689053,
+      "waitedS": 2.256135999999998,
+      "frame": 1057,
+      "frameAfter": 1177,
+      "type": "step",
+      "frames": 120,
+      "buttons": []
+    },
+    {
+      "t": 13.043119053,
+      "frame": 1177,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 13.043119053,
+      "tEnd": 13.066410053,
+      "waitedS": 0.023291000000000395,
+      "frame": 1177,
+      "frameAfter": 1177,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 13.724219053,
+      "frame": 1177,
+      "type": "note",
+      "what": "Janela do PCSX2 verificada após mais 120 quadros",
+      "whatEn": "PCSX2 window checked after another 120 frames",
+      "whatEs": "Ventana de PCSX2 verificada tras otros 120 cuadros"
+    },
+    {
+      "t": 16.374204053,
+      "frame": 1177,
+      "type": "note",
+      "what": "Leitura completa após mais 120 quadros",
+      "whatEn": "Full reading after another 120 frames",
+      "whatEs": "Lectura completa tras otros 120 cuadros"
+    },
+    {
+      "t": 18.861810053,
+      "frame": 1177,
+      "type": "note",
+      "what": "Imagens decodificadas após mais 120 quadros",
+      "whatEn": "Pictures decoded after another 120 frames",
+      "whatEs": "Imágenes decodificadas tras otros 120 cuadros"
+    },
+    {
+      "t": 18.878739053,
+      "frame": 1177,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
-      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
-      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
+      "what": "O Tick e a RAM mudaram",
+      "whatEn": "Tick and RAM changed",
+      "whatEs": "El Tick y la RAM cambiaron"
     },
     {
-      "t": 6.301,
-      "type": "check",
-      "ok": false,
-      "what": "Logo depois do load a imagem é a mesma do momento salvo",
-      "whatEn": "Right after the load the picture is the same as at the saved moment",
-      "whatEs": "Justo después del load la imagen es la misma del momento guardado"
+      "t": 18.884692053,
+      "frame": 1177,
+      "type": "note",
+      "what": "Pedido para carregar enviado",
+      "whatEn": "Load requested",
+      "whatEs": "Petición para cargar enviada"
     },
     {
-      "t": 7.919,
-      "tEnd": 7.929,
-      "waitedS": 0.01,
-      "frame": 2029,
-      "frameAfter": 2032,
-      "type": "resume"
+      "t": 18.884692053,
+      "tEnd": 18.971091053,
+      "waitedS": 0.08639900000000011,
+      "frame": 1177,
+      "type": "load"
     },
     {
-      "t": 7.919,
-      "tEnd": 10.033,
+      "t": 18.980125053,
+      "frame": 1177,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 18.980125053,
+      "tEnd": 19.002822053,
+      "waitedS": 0.02269700000000796,
+      "frame": 1177,
+      "frameAfter": 997,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 21.834333053,
+      "frame": 997,
+      "type": "note",
+      "what": "Leitura completa após carregar",
+      "whatEn": "Full reading after loading",
+      "whatEs": "Lectura completa tras cargar"
+    },
+    {
+      "t": 21.852204053,
+      "frame": 997,
       "type": "check",
       "ok": true,
-      "what": "Ao rodar de novo depois do load, as imagens seguintes são idênticas às da primeira vez",
-      "whatEn": "Running again after the load, the next pictures are identical to the first time",
-      "whatEs": "Al correr de nuevo después del load, las imágenes siguientes son idénticas a las de la primera vez"
+      "what": "Estado carregado com a execução parada",
+      "whatEn": "State loaded with execution frozen",
+      "whatEs": "Estado cargado con la ejecución detenida"
     },
     {
-      "t": 7.929,
-      "tEnd": 10.017,
-      "type": "state",
-      "state": "running"
+      "t": 21.857617053,
+      "frame": 997,
+      "type": "check",
+      "ok": true,
+      "what": "Os dados lidos coincidem com os do ponto salvo",
+      "whatEn": "Readings match the save point",
+      "whatEs": "Las lecturas coinciden con el punto guardado"
     },
     {
-      "t": 9.774,
-      "tEnd": 9.833,
-      "waitedS": 0.059,
-      "frame": 2115,
-      "frameAfter": 2116,
-      "type": "pause"
+      "t": 25.623338053,
+      "frame": 997,
+      "type": "note",
+      "what": "Leitura completa com a cena ainda parada",
+      "whatEn": "Full reading while still frozen",
+      "whatEs": "Lectura completa con la escena aún detenida"
+    },
+    {
+      "t": 25.645686053,
+      "frame": 997,
+      "type": "check",
+      "ok": true,
+      "what": "Duas leituras completas iguais com a execução parada",
+      "whatEn": "Two matching full readings while frozen",
+      "whatEs": "Dos lecturas completas iguales con la ejecución detenida"
+    },
+    {
+      "t": 25.649140053,
+      "frame": 997,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 25.649140053,
+      "tEnd": 25.667805053,
+      "waitedS": 0.0186649999999986,
+      "frame": 997,
+      "frameAfter": 997,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 25.671687053,
+      "frame": 997,
+      "type": "note",
+      "what": "Pedido de avanço enviado",
+      "whatEn": "Frame step requested",
+      "whatEs": "Petición de avance enviada"
+    },
+    {
+      "t": 25.671687053,
+      "tEnd": 26.906492053,
+      "waitedS": 1.2348049999999944,
+      "frame": 997,
+      "frameAfter": 1057,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 26.909922053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 26.909922053,
+      "tEnd": 26.931556053,
+      "waitedS": 0.021633999999991715,
+      "frame": 1057,
+      "frameAfter": 1057,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 27.591789053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Janela do PCSX2 verificada ao repetir o avanço",
+      "whatEn": "PCSX2 window checked after repeating the advance",
+      "whatEs": "Ventana de PCSX2 verificada tras repetir el avance"
+    },
+    {
+      "t": 30.417248053,
+      "frame": 1057,
+      "type": "note",
+      "what": "Leitura completa ao repetir o avanço",
+      "whatEn": "Full reading after repeating the advance",
+      "whatEs": "Lectura completa tras repetir el avance"
     }
   ]
 }

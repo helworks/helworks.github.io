@@ -1,255 +1,194 @@
 {
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "feature": "saveLoad",
- "recordedUtc": "2026-12-07T20:22:42.500Z",
- "events": [
-  {
-   "t": 1.299,
-   "tool": "save_state",
-   "tag": "save",
-   "requestUtc": "2026-12-07T20:22:43.799Z",
-   "ackUtc": "2026-12-07T20:22:44.127Z",
-   "guestFrameBefore": 2029,
-   "guestFrameAfter": 2029,
-   "stateAfter": "frozen",
-   "ack": {
-    "saved": "/tmp/helworks-saveload-20261207/ps2/rec/proof.state",
-    "state": "frozen",
-    "status": "completed"
-   }
-  },
-  {
-   "t": 2.718,
-   "tool": "resume",
-   "tag": "resume-1",
-   "requestUtc": "2026-12-07T20:22:45.218Z",
-   "ackUtc": "2026-12-07T20:22:45.233Z",
-   "guestFrameBefore": 2029,
-   "guestFrameAfter": 2032,
-   "stateAfter": "running",
-   "ack": {
-    "state": "running",
-    "status": "completed"
-   }
-  },
-  {
-   "t": 5.037,
-   "tool": "pause",
-   "tag": "pause",
-   "requestUtc": "2026-12-07T20:22:47.537Z",
-   "ackUtc": "2026-12-07T20:22:47.611Z",
-   "guestFrameBefore": 2139,
-   "guestFrameAfter": 2140,
-   "stateAfter": "frozen",
-   "ack": {
-    "state": "frozen",
-    "status": "completed"
-   }
-  },
-  {
-   "t": 6.2,
-   "tool": "load_state",
-   "tag": "load",
-   "requestUtc": "2026-12-07T20:22:48.700Z",
-   "ackUtc": "2026-12-07T20:22:48.801Z",
-   "guestFrameBefore": 2140,
-   "guestFrameAfter": 2029,
-   "stateAfter": "frozen",
-   "ack": {
-    "loaded": "/tmp/helworks-saveload-20261207/ps2/rec/proof.state",
-    "state": "frozen",
-    "status": "completed"
-   }
-  },
-  {
-   "t": 7.919,
-   "tool": "resume",
-   "tag": "resume-2",
-   "requestUtc": "2026-12-07T20:22:50.419Z",
-   "ackUtc": "2026-12-07T20:22:50.429Z",
-   "guestFrameBefore": 2029,
-   "guestFrameAfter": 2032,
-   "stateAfter": "running",
-   "ack": {
-    "state": "running",
-    "status": "completed"
-   }
-  },
-  {
-   "t": 9.774,
-   "tool": "pause",
-   "tag": "pause-end",
-   "requestUtc": "2026-12-07T20:22:52.274Z",
-   "ackUtc": "2026-12-07T20:22:52.333Z",
-   "guestFrameBefore": 2115,
-   "guestFrameAfter": 2116,
-   "stateAfter": "frozen",
-   "ack": {
-    "state": "frozen",
-    "status": "completed"
-   }
-  }
- ],
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 2.733,
-   "state": "frozen",
-   "note": "save_state at 1.299 s"
-  },
-  {
-   "t0": 2.733,
-   "t1": 5.111,
-   "state": "running"
-  },
-  {
-   "t0": 5.111,
-   "t1": 6.2,
-   "state": "frozen"
-  },
-  {
-   "t0": 6.2,
-   "t1": 6.301,
-   "state": "loading"
-  },
-  {
-   "t0": 6.301,
-   "t1": 7.929,
-   "state": "frozen",
-   "note": "loaded state"
-  },
-  {
-   "t0": 7.929,
-   "t1": 10.017,
-   "state": "running"
-  }
- ],
- "videoLoadCheck": {
-  "frozenBeforeSaveIdentical": true,
-  "frozenAfterSaveIdentical": true,
-  "runningDistinctImages": 108,
-  "pausedBeforeLoadSettleMs": 0,
-  "pausedBeforeLoadIdenticalAfterSettle": true,
-  "pictureBeforeLoadDiffersFromSaved": true,
-  "loadSettleMs": 0,
-  "afterLoadIdenticalAfterSettle": true,
-  "afterLoadEqualsSavedPicture": false,
-  "runningAfterLoadDistinctImages": 88,
-  "settleToleranceMs": 200.0,
-  "method": "framemd5 of the lossless x11grab recording, game area crop=1050:618:1:44",
-  "continuationAfterLoadEqualsOriginal": true,
-  "continuationImagesCompared": 10,
-  "acceptedBy": "after-load continuation equals the original continuation (the frozen still shown right after the load is a different presentation of the same guest state)"
- },
- "guestStateCheck": {
-  "registersEqualSavePoint": true,
-  "ramEqualSavePoint": true,
-  "ram": {
-   "ee.bin": {
-    "sha256": "94e75dc8a69d3b75e140ffd6e8ca22a3210cc59dcab3b716021c76129c6233a0",
-    "bytes": 33554432
-   }
-  },
-  "registersSha256": "530c1a7b119946977b3658ae825bfc545e057ac5bff08d84f03037c1102dcc18",
-  "when": "the same state file loaded again right after the recording, same launch, compared with the frozen save point observed before the recording"
- },
- "stateFile": {
-  "path": "/tmp/helworks-saveload-20261207/ps2/rec/proof.state",
-  "sha256": "316e55df24adeb205de20e8d11fcb96b78f4a086c68ee05211a270764afdeca4",
-  "bytes": 3371602
- },
- "caption": "Gravação real e contínua da janela do PCSX2 com o Demo Disc de PS2. O jogo está pausado; aos 1,3 s um save_state real grava o estado (a imagem não muda). Aos 2,7 s o jogo volta a rodar e o cubo gira; aos 5,0 s pausa. Aos 6,2 s um load_state real volta ao estado salvo: o cubo volta para trás, quase na mesma posição do save (a imagem parada que o PCSX2 mostra logo após o load não é idêntica pixel a pixel à do save, mas o estado do jogo é idêntico). Aos 7,9 s o jogo roda de novo e as próximas 10 imagens são exatamente as mesmas que vieram depois do save.",
- "captionEn": "Real continuous recording of the PCSX2 window with the PS2 Demo Disc. The game is paused; at 1.3 s a real save_state stores the state (the picture does not change). At 2.7 s the game runs again and the cube turns; at 5.0 s it pauses. At 6.2 s a real load_state goes back to the saved state: the cube jumps back to almost the same position as at the save (the still picture PCSX2 shows right after the load is not pixel-identical to the one at the save, but the game state is identical). At 7.9 s the game runs again and the next 10 pictures are exactly the ones that followed the save.",
- "captionEs": "Grabación real y continua de la ventana de PCSX2 con el Demo Disc de PS2. El juego está en pausa; a los 1,3 s un save_state real guarda el estado (la imagen no cambia). A los 2,7 s el juego vuelve a correr y el cubo gira; a los 5,0 s se pausa. A los 6,2 s un load_state real vuelve al estado guardado: el cubo vuelve casi a la misma posición del save (la imagen fija que muestra PCSX2 justo tras el load no es idéntica píxel a píxel a la del save, pero el estado del juego es idéntico). A los 7,9 s el juego corre de nuevo y las 10 imágenes siguientes son exactamente las que siguieron al save.",
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x400011 \"pcsx2-qt\": (\"pcsx2-qt\" \"pcsx2-qt\")  1050x619+0+22  +435+297",
-   "frame": "0x200175 (has no name): ()  1052x693+434+253  +434+253",
-   "decorated": true,
-   "x": 434,
-   "y": 253,
-   "w": 1052,
-   "h": 692,
-   "client_rel": {
-    "x": 1,
-    "y": 44,
-    "w": 1050,
-    "h": 619
-   }
-  },
-  "display": ":2"
- },
- "platform": "ps2",
- "adapter": "pcsx2 (emucap PINE bridge)",
- "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
- "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
- "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses",
- "notes": [
-  "PCSX2 Qt window (launch display:true) with openbox decorations on a private Xvfb display; same pcsx2-qt binary as the qualification (headless there).",
-  "A PCSX2 host dialog about the missing audio device (cubeb) was dismissed with one click before recording.",
-  "The still picture PCSX2 shows while frozen right after the load is not pixel-identical to the still shown at the save (the cube angle and the game's own FPS text differ slightly): it is a different presentation of the restored GS state. The guest state is exact (registers and the full 32 MiB EE RAM equal the save point, checked after the recording), and once it runs again the next 10 pictures are identical to the 10 pictures that followed the save.",
-  "The emucap bridge includes today's uncommitted fixes (frame-step edge cases and a load preflight that refuses missing/garbage/foreign files before PCSX2's native load, which would otherwise reset the guest)."
- ],
- "contentName": "current-rendering.iso",
- "clipSha256": "8c4bb442e241f88007961cb66f0692c2ca55b3108c21922a42f4c97398cad2d8",
- "clipH264Sha256": "beda8f7ef443ecf6274f9cfce6a30526f57b252bfb0e8628826f78bb5d649e7c",
- "bytes": 134600,
- "fallbackBytes": 111058,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+  "platform": "ps2",
+  "feature": "saveLoad",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
     {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 1094,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "602"
-    }
-   ],
-   "format": {
-    "duration": "10.033333",
-    "size": "134600"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+      "path": "clip.mp4",
+      "sha256": "6639b6cb77cd334003cc28c024e72e2311e7f4f25402550fed26eb92c2d55a17",
+      "durationS": 30.750999927520752,
+      "fps": 59.99609781477628
+    },
     {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 1094,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "602"
+      "path": "clip-h264.mp4",
+      "sha256": "d58c7e682ba5689c93756fe12a9610483dfd0d2e7aa9da61d86b9baa4cf3c9da",
+      "durationS": 30.750999927520752,
+      "fps": 59.99609781477628
     }
-   ],
-   "format": {
-    "duration": "10.033333",
-    "size": "111058"
-   }
+  ],
+  "recordedUtc": "2026-12-14T15:52:53.922979+00:00",
+  "bytes": 657844,
+  "fallbackBytes": 475948,
+  "sha256": "6639b6cb77cd334003cc28c024e72e2311e7f4f25402550fed26eb92c2d55a17",
+  "fallbackSha256": "d58c7e682ba5689c93756fe12a9610483dfd0d2e7aa9da61d86b9baa4cf3c9da",
+  "caption": "PS2 · Salvar e carregar a cena",
+  "captionEn": "PS2 · Saving and loading the scene",
+  "captionEs": "PS2 · Guardar y cargar la escena",
+  "captions": [
+    {
+      "pt": "Após pressionar e soltar Cross, salvamos a cena com o Tick em 2.763.",
+      "en": "After pressing and releasing Cross, we save at Tick 2,763.",
+      "es": "Tras pulsar y soltar Cross, guardamos la escena en el Tick 2.763.",
+      "t": 0.0,
+      "tEnd": 3.954396053
+    },
+    {
+      "pt": "Avançamos 60 quadros e registramos o estado e a imagem.",
+      "en": "We advance 60 frames and record the state and picture.",
+      "es": "Avanzamos 60 cuadros y registramos el estado y la imagen.",
+      "t": 3.954396053,
+      "tEnd": 10.783553053
+    },
+    {
+      "pt": "Após mais 120 quadros, o Tick chega a 3.499.",
+      "en": "After 120 more frames, Tick reaches 3,499.",
+      "es": "Tras otros 120 cuadros, el Tick llega a 3.499.",
+      "t": 10.783553053,
+      "tEnd": 18.884692053
+    },
+    {
+      "pt": "A leitura após a carga confirma o quadro 997 e o Tick 2.763. A imagem pode levar mais tempo para mudar.",
+      "en": "The readback confirms frame 997 and Tick 2,763. The picture can take longer to update.",
+      "es": "La lectura tras la carga confirma el cuadro 997 y el Tick 2.763. La imagen puede tardar en cambiar.",
+      "t": 18.884692053,
+      "tEnd": 25.671687053
+    },
+    {
+      "pt": "Repetimos os 60 quadros. Os registradores, a memória e a imagem final coincidem com os da primeira vez.",
+      "en": "We repeat the 60 frames. The registers, memory and final picture match the first pass.",
+      "es": "Repetimos los 60 cuadros. Los registros, la memoria y la imagen final coinciden con los de la primera vez.",
+      "t": 25.671687053,
+      "tEnd": 30.750999928
+    }
+  ],
+  "subject": {
+    "adapter": "pcsx2",
+    "emulatorSha256": "a454ecc4652c774e48a36a0d5d4ccfb01b9122df29bb852ab692a8a44eb02678",
+    "contentName": "Demo Disc harness-pause R3 (PS2 ISO)",
+    "contentSha256": "304298efa594c019006e0d647d8f0d6e99b3aafb8f44343a4b63965e6ea846ba",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "PCSX2 Qt on Xvfb",
+    "serverProvenance": "Local server 3404292-dirty, bridge e660063-dirty, PCSX2 fd9d310 with local patchset 71ab94d9. PINE checks resume on the CPU thread. The frame counter increments at VSyncStart, the native frame-step boundary. Private R3 ISO with decimal parsing fallback, single-unit LTO and two optional file probes limited to disc paths.",
+    "capture": "Private Xvfb at nominal 60 Hz, lossless RGB master. The native PCSX2 audio warning, when present, stays below the display. The continuous excerpt shows the game crop only.",
+    "limits": "Single harness-pause scene. EE RAM and 35 exposed EE register fields only. No IOP, GS, VU, FPU or scratchpad comparison. Two bound saves and a fresh PCSX2 process. Picture comparison after 60 frames only. Audio is outside this test.",
+    "bios": "SCPH-70012 BIOS V12 USA 200",
+    "emulatorBuild": "e660063-dirty"
   },
-  "filter": "trim=start=0.000000:end=10.033334,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     134600
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     111058
-    ]
-   ]
-  }
- }
+  "inWindowChecks": [
+    "scene.input",
+    "scene.save.completed_bound",
+    "scene.save.guest_unchanged",
+    "scene.continuation.original_60",
+    "scene.run_on.state_differs",
+    "scene.load.completed_frozen",
+    "scene.load.state_equal_saved_point",
+    "scene.load.frozen_and_stable"
+  ],
+  "qualification": {
+    "runId": "ps2-saveload-full-20261214-r1",
+    "singleRun": true,
+    "passed": 63,
+    "total": 63,
+    "clipWindow": {
+      "startS": 74.73099994659424,
+      "endS": 105.48199987411499
+    },
+    "masterSlots": [
+      4484,
+      6328
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 4484 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "1aa8e40dfa83dbc06a1f77dca59c9c4d10990b18e359fde2582a53bd90f752c3",
+    "runTimelineSha256": "a341580c77b76c8bf7d2261703bbd14bf09d768ceb3b3009d7c8f4c8b9d7beac",
+    "masterSha256": "3f59fdc65444c1fa307a2649097ad8e6758b0f1a5bc2e1656a2f47faa5177877",
+    "logsSha256": [
+      "2e6ce2aca709949d05979db51b44cc15457617f9ac4f7c6a05d6be60ff00ad9e"
+    ],
+    "policyId": "ps2-harness-save-load-single-run-v1",
+    "policySha256": "e059343fea7803ec6bf8f3f2c56f2f9130888bca9a0c470582b9bbff54136d13",
+    "producerPinsSha256": "e8018d9afa2a4a1449a638390ba94364295ec43db02762e7962ccfbadd6fc647",
+    "capture": {
+      "rule": "B with B1 half-slot and two declared launch intervals (integer microseconds)",
+      "grabs": 11645,
+      "slots": 11645,
+      "packets": 11645,
+      "rateConversion": "none",
+      "judgedGrabs": 10910,
+      "maxLatenessOutsideStretchesS": 0.003683,
+      "maxLatenessInsideStretchesS": 0.00404,
+      "stretchesS": [
+        [
+          0.0,
+          6.342854
+        ],
+        [
+          142.765609,
+          148.669262
+        ]
+      ],
+      "maxGrabGapS": 0.019496,
+      "publicBoundsMs": {
+        "judgedUnderMs": 3.7,
+        "warmupUnderMs": 4.1,
+        "maxGapUnderMs": 19.5
+      },
+      "clipFramesEqualMasterGrabs": [
+        1845,
+        1845,
+        1845
+      ]
+    },
+    "scope": "The 30.7 s excerpt shows the second save after pressing and releasing Cross. The 194.0 s recording covers all 63 checks. We verified code, PC at Update and Tick progress in four phases. We sampled 35 register fields and EE RAM 39 times and compared the picture after stepping. This covers only the R3 Demo Disc test scene and a private PCSX2 build with frame counter and resume fixes. IOP, GS, VU, FPU, scratchpad and audio are outside the comparison. The unkeyed binding detects the cases tested. We retained 11,645 screen samples. Outside the two launch intervals, measured lateness stayed below 3.7 ms.",
+    "scopePt": "O trecho de 30,7 s mostra o segundo ponto, salvo após pressionar e soltar Cross. A gravação de 194,0 s cobre as 63 verificações. Em quatro fases conferimos o código, o PC em Update e o avanço do Tick. São 39 observações de 35 campos de registradores e da RAM do EE. A imagem é comparada após o avanço. Usamos apenas a cena de teste R3 do Demo Disc e uma versão privada do PCSX2 com correções no contador de quadros e na retomada. A comparação exclui IOP, GS, VU, FPU, scratchpad e áudio. O vínculo sem chave detecta os casos testados. A captura preservou 11.645 amostras de tela. Fora dos dois intervalos de inicialização, o atraso medido ficou abaixo de 3,7 ms.",
+    "scopeEs": "El fragmento de 30,7 s muestra el segundo punto guardado tras pulsar y soltar Cross. La grabación de 194,0 s cubre las 63 verificaciones. Comprobamos código, PC en Update y avance del Tick en cuatro fases. Tomamos 39 lecturas de 35 campos de registros y de la RAM del EE. Comparamos la imagen después del avance. Usamos solo la escena de prueba R3 del Demo Disc y una versión privada de PCSX2 con correcciones en el contador y la reanudación. La comparación excluye IOP, GS, VU, FPU, scratchpad y audio. El vínculo sin clave detecta los casos probados. Se conservaron 11.645 capturas. Fuera de los dos intervalos de inicio, el retraso medido fue inferior a 3,7 ms.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000165",
+    "e000166",
+    "e000167",
+    "e000168",
+    "e000169",
+    "e000170",
+    "e000171",
+    "e000172",
+    "e000173",
+    "e000174",
+    "e000175",
+    "e000176",
+    "e000177",
+    "e000178",
+    "e000179",
+    "e000180",
+    "e000181",
+    "e000182",
+    "e000183",
+    "e000184",
+    "e000185",
+    "e000186",
+    "e000187",
+    "e000188",
+    "e000189",
+    "e000190",
+    "e000191",
+    "e000192",
+    "e000193",
+    "e000194",
+    "e000195",
+    "e000196",
+    "e000197",
+    "e000198",
+    "e000199",
+    "e000200",
+    "e000201",
+    "e000202",
+    "e000203",
+    "e000204",
+    "e000205",
+    "e000206",
+    "e000207",
+    "e000208"
+  ]
 }
