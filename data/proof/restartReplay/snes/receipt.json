@@ -1,0 +1,224 @@
+{
+  "platform": "snes",
+  "feature": "restartReplay",
+  "passed": 82,
+  "total": 82,
+  "date": "2026-12-14",
+  "runId": "snes-replay-full-20261214-r1",
+  "singleRun": true,
+  "fullReceiptSha256": "35c0175a66ec351ce26a4b1f3bbd244856bc5c05fad86b0cf99ebf01dacfdd06",
+  "summary": "82 verificações em uma captura de 182,0 s. Após reiniciar, o jogo leu os 12 botões nos mesmos quadros. Os 44 pontos comparados coincidiram. A troca de direção e o atraso de um quadro produziram a primeira diferença no quadro 401.",
+  "summaryEn": "82 checks in one 182.0 s capture. After restart, the game read all 12 buttons on the same frames. All 44 checkpoints matched. Changing direction and delaying input by one frame each produced a first difference at frame 401.",
+  "summaryEs": "82 verificaciones en una captura de 182,0 s. Tras reiniciar, el juego leyó los 12 botones en los mismos cuadros. Coincidieron los 44 puntos comparados. Cambiar de dirección y retrasar la entrada un cuadro produjo la primera diferencia en el cuadro 401.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt.",
+  "digitalInput": {
+    "requiredKeys": [
+      "a",
+      "b",
+      "x",
+      "y",
+      "l",
+      "r",
+      "start",
+      "select",
+      "up",
+      "down",
+      "left",
+      "right"
+    ],
+    "checks": {
+      "a": {
+        "checkId": "button.a.observed_in_game_and_replayed",
+        "checkEvent": "e000479",
+        "held": {
+          "frame": 408,
+          "gameMask": 128,
+          "recordedEvent": "e000075",
+          "replayedEvent": "e000312"
+        },
+        "released": {
+          "frame": 410,
+          "gameMask": 0,
+          "recordedEvent": "e000085",
+          "replayedEvent": "e000322"
+        }
+      },
+      "b": {
+        "checkId": "button.b.observed_in_game_and_replayed",
+        "checkEvent": "e000482",
+        "held": {
+          "frame": 411,
+          "gameMask": 32768,
+          "recordedEvent": "e000090",
+          "replayedEvent": "e000327"
+        },
+        "released": {
+          "frame": 413,
+          "gameMask": 0,
+          "recordedEvent": "e000100",
+          "replayedEvent": "e000337"
+        }
+      },
+      "x": {
+        "checkId": "button.x.observed_in_game_and_replayed",
+        "checkEvent": "e000485",
+        "held": {
+          "frame": 414,
+          "gameMask": 64,
+          "recordedEvent": "e000105",
+          "replayedEvent": "e000342"
+        },
+        "released": {
+          "frame": 416,
+          "gameMask": 0,
+          "recordedEvent": "e000115",
+          "replayedEvent": "e000352"
+        }
+      },
+      "y": {
+        "checkId": "button.y.observed_in_game_and_replayed",
+        "checkEvent": "e000488",
+        "held": {
+          "frame": 417,
+          "gameMask": 16384,
+          "recordedEvent": "e000120",
+          "replayedEvent": "e000357"
+        },
+        "released": {
+          "frame": 419,
+          "gameMask": 0,
+          "recordedEvent": "e000130",
+          "replayedEvent": "e000367"
+        }
+      },
+      "l": {
+        "checkId": "button.l.observed_in_game_and_replayed",
+        "checkEvent": "e000491",
+        "held": {
+          "frame": 420,
+          "gameMask": 32,
+          "recordedEvent": "e000135",
+          "replayedEvent": "e000372"
+        },
+        "released": {
+          "frame": 422,
+          "gameMask": 0,
+          "recordedEvent": "e000145",
+          "replayedEvent": "e000382"
+        }
+      },
+      "r": {
+        "checkId": "button.r.observed_in_game_and_replayed",
+        "checkEvent": "e000494",
+        "held": {
+          "frame": 423,
+          "gameMask": 16,
+          "recordedEvent": "e000150",
+          "replayedEvent": "e000387"
+        },
+        "released": {
+          "frame": 425,
+          "gameMask": 0,
+          "recordedEvent": "e000160",
+          "replayedEvent": "e000397"
+        }
+      },
+      "start": {
+        "checkId": "button.start.observed_in_game_and_replayed",
+        "checkEvent": "e000497",
+        "held": {
+          "frame": 426,
+          "gameMask": 4096,
+          "recordedEvent": "e000165",
+          "replayedEvent": "e000402"
+        },
+        "released": {
+          "frame": 428,
+          "gameMask": 0,
+          "recordedEvent": "e000175",
+          "replayedEvent": "e000412"
+        }
+      },
+      "select": {
+        "checkId": "button.select.observed_in_game_and_replayed",
+        "checkEvent": "e000500",
+        "held": {
+          "frame": 429,
+          "gameMask": 8192,
+          "recordedEvent": "e000180",
+          "replayedEvent": "e000417"
+        },
+        "released": {
+          "frame": 431,
+          "gameMask": 0,
+          "recordedEvent": "e000190",
+          "replayedEvent": "e000427"
+        }
+      },
+      "up": {
+        "checkId": "button.up.observed_in_game_and_replayed",
+        "checkEvent": "e000503",
+        "held": {
+          "frame": 401,
+          "gameMask": 2048,
+          "recordedEvent": "e000036",
+          "replayedEvent": "e000273"
+        },
+        "released": {
+          "frame": 403,
+          "gameMask": 0,
+          "recordedEvent": "e000046",
+          "replayedEvent": "e000283"
+        }
+      },
+      "down": {
+        "checkId": "button.down.observed_in_game_and_replayed",
+        "checkEvent": "e000506",
+        "held": {
+          "frame": 405,
+          "gameMask": 1024,
+          "recordedEvent": "e000058",
+          "replayedEvent": "e000295"
+        },
+        "released": {
+          "frame": 407,
+          "gameMask": 0,
+          "recordedEvent": "e000068",
+          "replayedEvent": "e000305"
+        }
+      },
+      "left": {
+        "checkId": "button.left.observed_in_game_and_replayed",
+        "checkEvent": "e000509",
+        "held": {
+          "frame": 432,
+          "gameMask": 512,
+          "recordedEvent": "e000195",
+          "replayedEvent": "e000432"
+        },
+        "released": {
+          "frame": 434,
+          "gameMask": 0,
+          "recordedEvent": "e000205",
+          "replayedEvent": "e000442"
+        }
+      },
+      "right": {
+        "checkId": "button.right.observed_in_game_and_replayed",
+        "checkEvent": "e000512",
+        "held": {
+          "frame": 435,
+          "gameMask": 256,
+          "recordedEvent": "e000210",
+          "replayedEvent": "e000447"
+        },
+        "released": {
+          "frame": 437,
+          "gameMask": 0,
+          "recordedEvent": "e000220",
+          "replayedEvent": "e000457"
+        }
+      }
+    }
+  }
+}

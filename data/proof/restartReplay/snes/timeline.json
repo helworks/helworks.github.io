@@ -1,0 +1,464 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "snes",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 12.964999914,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-14T16:07:38.194144+00:00",
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Local emucap 3404292-dirty, MesenCE 2.2.1 at 20ba206c with 27 emucap patches (e242a2c4), repeatable profile b9f47609."
+  },
+  "events": [
+    {
+      "t": 0.451188952,
+      "frame": 400,
+      "type": "note",
+      "what": "Guest observation L1-menu",
+      "whatEn": "Guest observation L1-menu",
+      "whatEs": "Guest observation L1-menu"
+    },
+    {
+      "t": 2.267745952,
+      "frame": 400,
+      "type": "note",
+      "what": "Guest observation L1-menu-steady",
+      "whatEn": "Guest observation L1-menu-steady",
+      "whatEs": "Guest observation L1-menu-steady"
+    },
+    {
+      "t": 2.272777952,
+      "frame": 400,
+      "type": "check",
+      "ok": true,
+      "what": "L1-menu.steady",
+      "whatEn": "L1-menu.steady",
+      "whatEs": "L1-menu.steady"
+    },
+    {
+      "t": 2.276378952,
+      "frame": 400,
+      "type": "note",
+      "what": "MCP request dispatched: set_breakpoint",
+      "whatEn": "MCP request dispatched: set_breakpoint",
+      "whatEs": "MCP request dispatched: set_breakpoint"
+    },
+    {
+      "t": 2.276378952,
+      "tEnd": 2.296793952,
+      "waitedS": 0.02041499999999985,
+      "frame": 400,
+      "type": "note",
+      "what": "MCP set_breakpoint",
+      "whatEn": "MCP set_breakpoint",
+      "whatEs": "MCP set_breakpoint"
+    },
+    {
+      "t": 2.304776952,
+      "frame": 400,
+      "type": "note",
+      "what": "MCP request dispatched: tap",
+      "whatEn": "MCP request dispatched: tap",
+      "whatEs": "MCP request dispatched: tap"
+    },
+    {
+      "t": 2.304776952,
+      "tEnd": 2.468440952,
+      "waitedS": 0.1636640000000007,
+      "frame": 400,
+      "type": "input",
+      "frames": 1,
+      "buttons": [
+        "up"
+      ],
+      "action": "press"
+    },
+    {
+      "t": 2.476206952,
+      "frame": 400,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 2.476206952,
+      "tEnd": 2.500638952,
+      "waitedS": 0.024431999999997345,
+      "frame": 400,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 3.306411952,
+      "frame": 401,
+      "type": "note",
+      "what": "Guest observation L1-up-press",
+      "whatEn": "Guest observation L1-up-press",
+      "whatEs": "Guest observation L1-up-press"
+    },
+    {
+      "t": 3.311375952,
+      "frame": 401,
+      "type": "note",
+      "what": "MCP request dispatched: tap",
+      "whatEn": "MCP request dispatched: tap",
+      "whatEs": "MCP request dispatched: tap"
+    },
+    {
+      "t": 3.311375952,
+      "tEnd": 3.472197952,
+      "waitedS": 0.16082200000000313,
+      "frame": 401,
+      "type": "input",
+      "frames": 1,
+      "buttons": [
+        "up"
+      ],
+      "action": "press"
+    },
+    {
+      "t": 3.479514952,
+      "frame": 401,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 3.479514952,
+      "tEnd": 3.505160952,
+      "waitedS": 0.025646000000001834,
+      "frame": 401,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 4.307975952,
+      "frame": 402,
+      "type": "note",
+      "what": "Guest observation L1-up-hold",
+      "whatEn": "Guest observation L1-up-hold",
+      "whatEs": "Guest observation L1-up-hold"
+    },
+    {
+      "t": 4.314583952,
+      "frame": 402,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 4.314583952,
+      "tEnd": 4.431964952,
+      "waitedS": 0.11738100000000173,
+      "frame": 402,
+      "frameAfter": 403,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.442088952,
+      "frame": 403,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 4.442088952,
+      "tEnd": 4.466229952,
+      "waitedS": 0.02414100000000019,
+      "frame": 403,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 5.335009952,
+      "frame": 403,
+      "type": "note",
+      "what": "Guest observation L1-up-release",
+      "whatEn": "Guest observation L1-up-release",
+      "whatEs": "Guest observation L1-up-release"
+    },
+    {
+      "t": 7.068252952,
+      "frame": 403,
+      "type": "note",
+      "what": "Guest observation L1-up-release-steady",
+      "whatEn": "Guest observation L1-up-release-steady",
+      "whatEs": "Guest observation L1-up-release-steady"
+    },
+    {
+      "t": 7.073125952,
+      "frame": 403,
+      "type": "check",
+      "ok": true,
+      "what": "L1-up-release.steady",
+      "whatEn": "L1-up-release.steady",
+      "whatEs": "L1-up-release.steady"
+    },
+    {
+      "t": 7.076398952,
+      "frame": 403,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 7.076398952,
+      "tEnd": 7.195897952,
+      "waitedS": 0.11949899999999758,
+      "frame": 403,
+      "frameAfter": 404,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 7.205602952,
+      "frame": 404,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 7.205602952,
+      "tEnd": 7.228241952,
+      "waitedS": 0.02263900000000163,
+      "frame": 404,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 8.014111952,
+      "frame": 404,
+      "type": "note",
+      "what": "Guest observation L1-after-up",
+      "whatEn": "Guest observation L1-after-up",
+      "whatEs": "Guest observation L1-after-up"
+    },
+    {
+      "t": 8.019311952,
+      "frame": 404,
+      "type": "note",
+      "what": "MCP request dispatched: tap",
+      "whatEn": "MCP request dispatched: tap",
+      "whatEs": "MCP request dispatched: tap"
+    },
+    {
+      "t": 8.019311952,
+      "tEnd": 8.178336952,
+      "waitedS": 0.15902499999999975,
+      "frame": 404,
+      "type": "input",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ],
+      "action": "press"
+    },
+    {
+      "t": 8.185984952,
+      "frame": 404,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 8.185984952,
+      "tEnd": 8.211866952,
+      "waitedS": 0.025881999999999294,
+      "frame": 404,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 9.049035952,
+      "frame": 405,
+      "type": "note",
+      "what": "Guest observation L1-down-press",
+      "whatEn": "Guest observation L1-down-press",
+      "whatEs": "Guest observation L1-down-press"
+    },
+    {
+      "t": 9.055990952,
+      "frame": 405,
+      "type": "note",
+      "what": "MCP request dispatched: tap",
+      "whatEn": "MCP request dispatched: tap",
+      "whatEs": "MCP request dispatched: tap"
+    },
+    {
+      "t": 9.055990952,
+      "tEnd": 9.217113952,
+      "waitedS": 0.1611229999999999,
+      "frame": 405,
+      "type": "input",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ],
+      "action": "press"
+    },
+    {
+      "t": 9.224489952,
+      "frame": 405,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 9.224489952,
+      "tEnd": 9.250003952,
+      "waitedS": 0.025514000000001147,
+      "frame": 405,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 10.022820952,
+      "frame": 406,
+      "type": "note",
+      "what": "Guest observation L1-down-hold",
+      "whatEn": "Guest observation L1-down-hold",
+      "whatEs": "Guest observation L1-down-hold"
+    },
+    {
+      "t": 10.027712952,
+      "frame": 406,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 10.027712952,
+      "tEnd": 10.154799952,
+      "waitedS": 0.1270869999999995,
+      "frame": 406,
+      "frameAfter": 407,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 10.162297952,
+      "frame": 407,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 10.162297952,
+      "tEnd": 10.182925952,
+      "waitedS": 0.02062800000000209,
+      "frame": 407,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 10.979831952,
+      "frame": 407,
+      "type": "note",
+      "what": "Guest observation L1-down-release",
+      "whatEn": "Guest observation L1-down-release",
+      "whatEs": "Guest observation L1-down-release"
+    },
+    {
+      "t": 12.742535952,
+      "frame": 407,
+      "type": "note",
+      "what": "Guest observation L1-down-release-steady",
+      "whatEn": "Guest observation L1-down-release-steady",
+      "whatEs": "Guest observation L1-down-release-steady"
+    },
+    {
+      "t": 12.751618952,
+      "frame": 407,
+      "type": "check",
+      "ok": true,
+      "what": "L1-down-release.steady",
+      "whatEn": "L1-down-release.steady",
+      "whatEs": "L1-down-release.steady"
+    },
+    {
+      "t": 12.756061952,
+      "frame": 407,
+      "type": "note",
+      "what": "MCP request dispatched: tap",
+      "whatEn": "MCP request dispatched: tap",
+      "whatEs": "MCP request dispatched: tap"
+    },
+    {
+      "t": 12.756061952,
+      "tEnd": 12.918332952,
+      "waitedS": 0.1622710000000005,
+      "frame": 407,
+      "type": "input",
+      "frames": 1,
+      "buttons": [
+        "a"
+      ],
+      "action": "press"
+    },
+    {
+      "t": 12.925628952,
+      "frame": 407,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 12.925628952,
+      "tEnd": 12.950738952,
+      "waitedS": 0.02511000000000152,
+      "frame": 407,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    }
+  ]
+}

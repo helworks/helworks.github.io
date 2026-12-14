@@ -1,0 +1,186 @@
+{
+  "platform": "snes",
+  "feature": "restartReplay",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "38fad75b4a5b54c743fa09c73b778d5d4992dd1e5cda71a95bafa5117b13ce01",
+      "durationS": 12.964999914169312,
+      "fps": 60.01697138008177
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "becefc641604c364cabdc26f36c73160e34f0ade72ecd9783774359c382179c7",
+      "durationS": 12.964999914169312,
+      "fps": 60.01697138008177
+    }
+  ],
+  "recordedUtc": "2026-12-14T16:07:38.194144+00:00",
+  "bytes": 297166,
+  "fallbackBytes": 278134,
+  "sha256": "38fad75b4a5b54c743fa09c73b778d5d4992dd1e5cda71a95bafa5117b13ce01",
+  "fallbackSha256": "becefc641604c364cabdc26f36c73160e34f0ade72ecd9783774359c382179c7",
+  "caption": "O menu volta ao início com os mesmos comandos",
+  "captionEn": "The same inputs return the menu to its starting point",
+  "captionEs": "Los mismos comandos devuelven el menú al inicio",
+  "captions": [
+    {
+      "pt": "O menu está na primeira opção. Este trecho mostra a primeira passada.",
+      "en": "The menu starts on the first item. This excerpt shows the first pass.",
+      "es": "El menú empieza en la primera opción. Este fragmento muestra la primera pasada.",
+      "t": 0,
+      "tEnd": 2.304776952
+    },
+    {
+      "pt": "Cima leva a seleção da primeira opção à última. O jogo lê o botão por dois quadros.",
+      "en": "Up wraps the selection from first to last. The game reads the button for two frames.",
+      "es": "Arriba mueve la selección de la primera opción a la última. El juego lee el botón durante dos cuadros.",
+      "t": 2.304776952,
+      "tEnd": 8.019311952
+    },
+    {
+      "pt": "Baixo volta à primeira opção. O trecho termina com o início do teste de A.",
+      "en": "Down returns to the first item. The excerpt ends as the A button test begins.",
+      "es": "Abajo vuelve a la primera opción. El fragmento termina al comenzar la prueba de A.",
+      "t": 8.019311952,
+      "tEnd": 12.964999914
+    }
+  ],
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Local emucap 3404292-dirty, MesenCE 2.2.1 at 20ba206c with 27 emucap patches (e242a2c4), repeatable profile b9f47609."
+  },
+  "inWindowChecks": [
+    "L1-menu.steady",
+    "L1-up-release.steady",
+    "L1-down-release.steady"
+  ],
+  "qualification": {
+    "runId": "snes-replay-full-20261214-r1",
+    "singleRun": true,
+    "passed": 82,
+    "total": 82,
+    "clipWindow": {
+      "startS": 14.450000047683716,
+      "endS": 27.414999961853027
+    },
+    "masterSlots": [
+      867,
+      1644
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 867 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "35c0175a66ec351ce26a4b1f3bbd244856bc5c05fad86b0cf99ebf01dacfdd06",
+    "runTimelineSha256": "46197c6358199929c1ed2d3a9d5796fea101333a31a25c8f474fbf2022d2e6c7",
+    "masterSha256": "bd13cc48e79194e23e8f5d56339027eb4e57bf33cf274ecbe71f30bf6b3b5a06",
+    "logsSha256": [
+      "11e565c22a52035caf77cf93187b777ae44f1d20446681cb2e7fe5471ebe77e0"
+    ],
+    "policyId": "snes-replay-single-run-v1",
+    "policySha256": "ee36d31a591c7e95fb2795d20728a7fc1a227db21a62b71762b979eca306d819",
+    "producerPinsSha256": "8c585ccfcbb73aeeff00bbc6fde1099056527dbf8c7b914de239367f401de7eb",
+    "capture": {
+      "rule": "B with B1 half-slot and four declared launch warm-up stretches (integer microseconds)",
+      "grabs": 10925,
+      "slots": 10925,
+      "packets": 10925,
+      "rateConversion": "none",
+      "judgedGrabs": 9956,
+      "maxLatenessOutsideStretchesS": 0.004636,
+      "maxLatenessInsideStretchesS": 0.039766,
+      "stretchesS": [
+        [
+          0,
+          4.791955
+        ],
+        [
+          58.990309,
+          62.907063
+        ],
+        [
+          117.61913,
+          121.394444
+        ],
+        [
+          135.295313,
+          138.980752
+        ]
+      ],
+      "maxGrabGapS": 0.055953,
+      "publicBoundsMs": {
+        "judgedUnderMs": 4.7,
+        "warmupUnderMs": 39.8,
+        "maxGapUnderMs": 56.0
+      },
+      "clipFramesEqualMasterGrabs": [
+        778,
+        778,
+        778
+      ]
+    },
+    "scope": "One ROM on MesenCE with the repeatable profile and four successive processes. We compared exposed registers and five memory ranges. The CPU reads both JOY1 bytes. This menu retains the high byte and responds only to Up and Down. The excerpt shows the first pass. Images were compared at three stops in each pass. Audio was untested.",
+    "scopePt": "Uma ROM no MesenCE com perfil repeatable e quatro processos sucessivos. Comparamos os registradores expostos e cinco faixas de memória. A CPU lê os dois bytes de JOY1. O menu guarda o byte alto e só reage a Cima e Baixo. O vídeo mostra a primeira passada. As imagens foram comparadas em três paradas de cada passada. Sem teste de áudio.",
+    "scopeEs": "Una ROM en MesenCE con perfil repeatable y cuatro procesos sucesivos. Comparamos los registros expuestos y cinco regiones de memoria. La CPU lee ambos bytes de JOY1. El menú conserva el byte alto y solo responde a Arriba y Abajo. El vídeo muestra la primera pasada. Comparamos imágenes en tres paradas de cada pasada. Sin prueba de audio.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000027",
+    "e000028",
+    "e000029",
+    "e000030",
+    "e000031",
+    "e000032",
+    "e000033",
+    "e000034",
+    "e000035",
+    "e000036",
+    "e000037",
+    "e000038",
+    "e000039",
+    "e000040",
+    "e000041",
+    "e000042",
+    "e000043",
+    "e000044",
+    "e000045",
+    "e000046",
+    "e000047",
+    "e000048",
+    "e000049",
+    "e000050",
+    "e000051",
+    "e000052",
+    "e000053",
+    "e000054",
+    "e000055",
+    "e000056",
+    "e000057",
+    "e000058",
+    "e000059",
+    "e000060",
+    "e000061",
+    "e000062",
+    "e000063",
+    "e000064",
+    "e000065",
+    "e000066",
+    "e000067",
+    "e000068",
+    "e000069",
+    "e000070",
+    "e000071",
+    "e000072",
+    "e000073",
+    "e000074"
+  ]
+}

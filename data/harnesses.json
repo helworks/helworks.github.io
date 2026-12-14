@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:57:51.306Z",
+  "updatedAt": "2026-12-14T16:12:20.772Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -2804,11 +2804,138 @@
           }
         },
         "restartReplay": {
-          "status": "unsupported",
-          "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
-          "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
-          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705",
-          "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas."
+          "status": "verified",
+          "scope": "82 verificações em uma captura de 182,0 s. Após reiniciar, o jogo leu os 12 botões nos mesmos quadros. Os 44 pontos comparados coincidiram. A troca de direção e o atraso de um quadro produziram a primeira diferença no quadro 401.",
+          "scopeEn": "82 checks in one 182.0 s capture. After restart, the game read all 12 buttons on the same frames. All 44 checkpoints matched. Changing direction and delaying input by one frame each produced a first difference at frame 401.",
+          "source": "data/proof/restartReplay/snes/receipt.json",
+          "scopeEs": "82 verificaciones en una captura de 182,0 s. Tras reiniciar, el juego leyó los 12 botones en los mismos cuadros. Coincidieron los 44 puntos comparados. Cambiar de dirección y retrasar la entrada un cuadro produjo la primera diferencia en el cuadro 401.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Este adapter não anuncia reinício com journal de eventos. Carregar um savestate nativo ou repetir entradas são operações diferentes.",
+            "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
+            "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
+            "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+          },
+          "progress": {
+            "inputCoverage": {
+              "proof": "data/proof/restartReplay/snes/receipt.json",
+              "runId": "snes-replay-full-20261214-r1",
+              "fullReceiptSha256": "35c0175a66ec351ce26a4b1f3bbd244856bc5c05fad86b0cf99ebf01dacfdd06",
+              "inventoryEvidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/requiredKeys",
+              "requiredKeys": [
+                "a",
+                "b",
+                "x",
+                "y",
+                "l",
+                "r",
+                "start",
+                "select",
+                "up",
+                "down",
+                "left",
+                "right"
+              ],
+              "checks": [
+                {
+                  "key": "a",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/a"
+                },
+                {
+                  "key": "b",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/b"
+                },
+                {
+                  "key": "x",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/x"
+                },
+                {
+                  "key": "y",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/y"
+                },
+                {
+                  "key": "l",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/l"
+                },
+                {
+                  "key": "r",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/r"
+                },
+                {
+                  "key": "start",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/start"
+                },
+                {
+                  "key": "select",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/select"
+                },
+                {
+                  "key": "up",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/up"
+                },
+                {
+                  "key": "down",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/down"
+                },
+                {
+                  "key": "left",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/left"
+                },
+                {
+                  "key": "right",
+                  "proof": "data/proof/restartReplay/snes/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/snes/receipt.json#/digitalInput/checks/right"
+                }
+              ]
+            }
+          }
         },
         "crossProcessRestore": {
           "status": "unverified",
