@@ -1,0 +1,69 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "snes",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 18.51699996,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-14T19:36:26.746445+00:00",
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "037690ff77e686c41844edd56c63b65b63e1c4f1c059375cca7279828601c2a7",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Private emucap 36f5284-private-snes-timeline-r2, MesenCE 2.2.1 at 20ba206c with 27 emucap patches (e242a2c4), repeatable profile b9f47609."
+  },
+  "events": [
+    {
+      "t": 1.750020981,
+      "frame": 410,
+      "type": "note",
+      "what": "Guest observation seek03-steady",
+      "whatEn": "Guest observation seek03-steady",
+      "whatEs": "Guest observation seek03-steady"
+    },
+    {
+      "t": 1.755462981,
+      "frame": 410,
+      "type": "check",
+      "ok": true,
+      "what": "seek.s03.t000.steady",
+      "whatEn": "seek.s03.t000.steady",
+      "whatEs": "seek.s03.t000.steady"
+    },
+    {
+      "t": 1.758978981,
+      "frame": 410,
+      "type": "note",
+      "what": "MCP request dispatched: debug",
+      "whatEn": "MCP request dispatched: debug",
+      "whatEs": "MCP request dispatched: debug"
+    },
+    {
+      "t": 1.758978981,
+      "tEnd": 16.003361981,
+      "waitedS": 14.244383000000028,
+      "frame": 410,
+      "frameAfter": 410,
+      "type": "seek",
+      "target": 4,
+      "checkpoint": 4,
+      "framesRerun": 0
+    }
+  ]
+}

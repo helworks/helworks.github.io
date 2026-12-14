@@ -1,0 +1,14 @@
+{
+  "platform": "snes",
+  "feature": "timelineSeek",
+  "passed": 80,
+  "total": 80,
+  "date": "2026-12-14",
+  "runId": "snes-timeline-full-20261214-r2",
+  "singleRun": true,
+  "fullReceiptSha256": "84163b8e80e9833f8cbcfed78ba99fad9897e0f026187df951a8f23cee8f72e1",
+  "summary": "Na mesma execução, o servidor fez 13 buscas nos dois sentidos e estendeu a sequência de 8 para 12 quadros. O trecho mostra o salto direto ao checkpoint 4.",
+  "summaryEn": "In a single run, the server completed 13 seeks in both directions and extended the recording from 8 to 12 frames. This excerpt shows the direct jump to checkpoint 4.",
+  "summaryEs": "En una sola ejecución, el servidor completó 13 búsquedas en ambos sentidos y amplió la secuencia de 8 a 12 cuadros. El fragmento muestra el salto directo al punto de control 4.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
+}

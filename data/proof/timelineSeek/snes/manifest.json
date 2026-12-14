@@ -1,0 +1,128 @@
+{
+  "platform": "snes",
+  "feature": "timelineSeek",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "8ea4ae03d72d8fd97fbc05413769bfb7e2bec663d7093a2e783f7770f0fa2ef6",
+      "durationS": 18.51699995994568,
+      "fps": 59.99244019655489
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "ea21e57dad8441ca6b99054fae19934a0a6f767e146e44937421f206b876631c",
+      "durationS": 18.51699995994568,
+      "fps": 59.99244019655489
+    }
+  ],
+  "recordedUtc": "2026-12-14T19:36:26.746445+00:00",
+  "bytes": 371234,
+  "fallbackBytes": 348645,
+  "sha256": "8ea4ae03d72d8fd97fbc05413769bfb7e2bec663d7093a2e783f7770f0fa2ef6",
+  "fallbackSha256": "ea21e57dad8441ca6b99054fae19934a0a6f767e146e44937421f206b876631c",
+  "caption": "O menu do SNES salta do quadro 0 ao 4",
+  "captionEn": "The SNES menu jumps from frame 0 to 4",
+  "captionEs": "El menú de SNES salta del cuadro 0 al 4",
+  "captions": [
+    {
+      "pt": "O cursor está na primeira opção do menu, no quadro relativo 0.",
+      "en": "The cursor is on the first menu option at relative frame 0.",
+      "es": "El cursor está en la primera opción del menú, en el cuadro relativo 0.",
+      "t": 0,
+      "tEnd": 1.758978981
+    },
+    {
+      "pt": "O servidor carrega o checkpoint 4. O cursor vai à última opção enquanto a verificação termina.",
+      "en": "The server loads checkpoint 4. The cursor moves to the last option while verification finishes.",
+      "es": "El servidor carga el punto de control 4. El cursor pasa a la última opción mientras termina la verificación.",
+      "t": 1.758978981,
+      "tEnd": 16.003361981
+    },
+    {
+      "pt": "O salto foi confirmado sem reexecutar quadros. A leitura independente continua no registro completo.",
+      "en": "The jump was acknowledged with zero frames rerun. Independent readback continues in the full recording.",
+      "es": "El salto se confirmó sin repetir cuadros. La lectura independiente continúa en la grabación completa.",
+      "t": 16.003361981,
+      "tEnd": 18.51699996
+    }
+  ],
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "037690ff77e686c41844edd56c63b65b63e1c4f1c059375cca7279828601c2a7",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Private emucap 36f5284-private-snes-timeline-r2, MesenCE 2.2.1 at 20ba206c with 27 emucap patches (e242a2c4), repeatable profile b9f47609."
+  },
+  "inWindowChecks": [
+    "seek.s03.t000.steady"
+  ],
+  "qualification": {
+    "runId": "snes-timeline-full-20261214-r2",
+    "singleRun": true,
+    "passed": 80,
+    "total": 80,
+    "clipWindow": {
+      "startS": 422.1050000190735,
+      "endS": 440.62199997901917
+    },
+    "masterSlots": [
+      25326,
+      26436
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 25326 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "84163b8e80e9833f8cbcfed78ba99fad9897e0f026187df951a8f23cee8f72e1",
+    "runTimelineSha256": "9286c3e47cf8032edcbc6f815a74ab2cb0f9760a3a8faa4133dfa2ea319e166f",
+    "masterSha256": "e4882f4ad4a4ea12cbfdd657d1ddc1bb3f2fe02f1d0d22af272d08b2fd2f87f1",
+    "logsSha256": [
+      "a71d2487dd9481f7d9c427ed21d591df87158f4ca73e227f95bdf52fac546365"
+    ],
+    "policyId": "snes-timeline-single-run-v2",
+    "policySha256": "18b5bd6754c079f97b46e598cc46029d210f5cb163ab185e4055885e9ccd64dd",
+    "producerPinsSha256": "8f302d51dfd02a77b68469b0741c4d168ce718b09b106607f47cd398ef90d7cb",
+    "capture": {
+      "rule": "B with B1 half-slot and one declared launch warm-up interval (integer microseconds)",
+      "grabs": 70490,
+      "slots": 70490,
+      "packets": 70490,
+      "rateConversion": "none",
+      "judgedGrabs": 70038,
+      "maxLatenessOutsideStretchesS": 0.006715,
+      "maxLatenessInsideStretchesS": 0.003927,
+      "stretchesS": [
+        [
+          0,
+          7.531349
+        ]
+      ],
+      "maxGrabGapS": 0.023253,
+      "publicBoundsMs": {
+        "judgedUnderMs": 6.8,
+        "warmupUnderMs": 4.0,
+        "maxGapUnderMs": 23.3
+      },
+      "clipFramesEqualMasterGrabs": [
+        1111,
+        1111,
+        1111
+      ]
+    },
+    "scope": "One ROM menu, the Mesen repeatable profile and a private server. The origin is PPU frame 400. Each step advances one frame and requests an instruction step to a safe boundary within the reached frame. A frame stop alone is unsafe for saving. The callback counter does not rewind. Comparisons cover the exposed registers and five memory regions. Target 7 had no original full readback. Continuing from there reproduced frame 8.",
+    "scopePt": "Demonstração no menu de uma ROM, com o perfil repetível do Mesen e servidor privado. A origem é o quadro 400 da PPU. Cada passo inclui um quadro e um pedido de passo de instrução até uma fronteira segura no mesmo quadro. A parada de quadro sozinha é insegura para salvar. O contador de callbacks não retrocede. As comparações cobrem os registradores expostos e cinco regiões de memória. O alvo 7 não tinha leitura completa original. Sua continuação reproduziu o estado do quadro 8.",
+    "scopeEs": "Menú de una ROM con el perfil repetible de Mesen y un servidor privado. El origen es el cuadro 400 de la PPU. Cada paso avanza un cuadro y solicita un paso de instrucción hasta un límite seguro en el mismo cuadro. La parada de cuadro por sí sola es insegura para guardar. El contador de callbacks no retrocede. Se comparan los registros expuestos y cinco regiones de memoria. El destino 7 carecía de lectura completa original. La continuación reprodujo el cuadro 8.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000103",
+    "e000104",
+    "e000105",
+    "e000106"
+  ]
+}

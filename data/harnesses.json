@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:35:16.541Z",
+  "updatedAt": "2026-12-14T19:59:18.227Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -3101,11 +3101,18 @@
           "scopeEs": "Existe un load_state público, pero esta auditoría del código fuente no ha validado la restauración en un proceso independiente. El save/load en el mismo proceso no demuestra esa función."
         },
         "timelineSeek": {
-          "status": "unsupported",
-          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
-          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
-          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
-          "scopeEs": "No hay una API de búsqueda arbitraria en la línea de tiempo. Cuando se anuncia, probe(state,frame) o load_state seguido de step permite una observación limitada, no un servicio general de línea de tiempo ni la reejecución de código nuevo."
+          "status": "verified",
+          "scope": "Na mesma execução, o servidor fez 13 buscas nos dois sentidos e estendeu a sequência de 8 para 12 quadros. O trecho mostra o salto direto ao checkpoint 4.",
+          "scopeEn": "In a single run, the server completed 13 seeks in both directions and extended the recording from 8 to 12 frames. This excerpt shows the direct jump to checkpoint 4.",
+          "source": "data/proof/timelineSeek/snes/receipt.json",
+          "scopeEs": "En una sola ejecución, el servidor completó 13 búsquedas en ambos sentidos y amplió la secuencia de 8 a 12 cuadros. El fragmento muestra el salto directo al punto de control 4.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+            "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+            "scopeEs": "No hay una API de búsqueda arbitraria en la línea de tiempo. Cuando se anuncia, probe(state,frame) o load_state seguido de step permite una observación limitada, no un servicio general de línea de tiempo ni la reejecución de código nuevo.",
+            "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+          }
         },
         "codeRerun": {
           "status": "unsupported",
