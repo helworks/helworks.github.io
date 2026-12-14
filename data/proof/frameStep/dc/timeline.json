@@ -5,414 +5,111 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 9.65,
+    "durationS": 15.532999992,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T19:46:44.900Z",
-  "subject": {
-    "adapter": "flycast (native emucap adapter)",
-    "emulatorSha256": "815edf5fbea8ea118ed864bddf5c9b0f13a7ed58e1cfa6fe84e400e032d08b0c",
-    "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
-    "contentName": "current-rendering.runtime.elf",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses"
-  },
+  "recordedUtc": "2026-12-14T13:49:14.194752+00:00",
   "start": {
-    "frame": 1330,
-    "state": "frozen"
+    "frame": null,
+    "state": null
   },
   "completeness": "full",
   "completenessNote": null,
-  "source": "manifest.json",
+  "source": "recording",
+  "subject": {
+    "adapter": "flycast",
+    "emulatorSha256": "815edf5fbea8ea118ed864bddf5c9b0f13a7ed58e1cfa6fe84e400e032d08b0c",
+    "contentName": "helengine_dc.runtime.elf (dedicated harness-pause build)",
+    "contentSha256": "d2be5ea55a3d92d7339a8a3c5d4d06e122d05a625ec64253ba6849445035364c",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Flycast window (software OpenGL) on a private Xvfb display inside emucap-consoles:v1",
+    "serverProvenance": "Local emucap server build 3404292-dirty. The Flycast 2.7 host (5aa091fd) is a local build from emucap 1e8da4e-dirty with its native adapter and patches for SDL swap, timing and the renderer fence. It uses the interpreter and REIOS HLE BIOS.",
+    "capture": "The entire private X display was sampled at nominal 60 Hz with its own capture timestamps and no rate conversion. The long step includes a window inspection and a decoded motion check. A grab is a sample of the display. Multiple grabs may show the same picture.",
+    "limits": "Dedicated harness-pause ELF with the Demo Disc test scene. No retail game or menu. Frames count Flycast vblanks, including across loads. Game updates and displayed pictures can occur less often. The state comparison covers the 28 exposed SH-4 registers and 26 MiB of RAM, VRAM and AICA memory. It omits unexposed registers including floating-point registers, device internals and hidden state. Full observations bracket each main step. Two frozen observations follow each such step at least a second apart. The ten single steps of each comparison branch have status checks at every boundary and full reads at the endpoints. Restoring the saved state reproduces the observed guest data while the session frame counter continues. A held and released on port zero is observed after two 30-frame blocks. No claim about every intermediate input poll.",
+    "bios": "Flycast HLE BIOS (REIOS); no Dreamcast BIOS file",
+    "emulatorBuild": "1e8da4e-dirty@flycast-5aa091fde632+sdl-d46b1a9ed10036cc18794e7fb643af5de353831fafd0176c6c0a4a0939a329c7+timing-d40fc36a1ad072a470b04726c4914bf27d1b1396b3fb059661ba33b0bbeb3654+fence-dde8a0278db45a09d00c28d55902cce9130294eafe2878a17edc332443e29d1f"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.498,
-      "type": "state",
-      "state": "frozen"
+      "t": 2.468532952,
+      "frame": 1037,
+      "type": "note",
+      "what": "Segunda leitura completa após 60 quadros",
+      "whatEn": "Second full observation after 60 frames",
+      "whatEs": "Segunda lectura completa tras 60 cuadros"
     },
     {
-      "t": 0,
-      "tEnd": 1.498,
+      "t": 2.481403952,
+      "frame": 1037,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do primeiro step",
-      "whatEn": "In the recording, the picture stays still before the first step",
-      "whatEs": "En la grabación, la imagen queda quieta antes del primer paso"
+      "what": "O passo anterior avançou 60 quadros e as duas leituras com o jogo parado coincidiram.",
+      "whatEn": "The preceding step advanced 60 frames and the two frozen observations matched.",
+      "whatEs": "El paso anterior avanzó 60 cuadros y ambas lecturas con el juego detenido coincidieron."
     },
     {
-      "t": 1.498,
-      "tEnd": 1.574,
-      "waitedS": 0.076,
-      "frame": 1330,
-      "frameAfter": 1334,
+      "t": 2.485415952,
+      "frame": 1037,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 2.485415952,
+      "tEnd": 2.491865952,
+      "waitedS": 0.006450000000000955,
+      "frame": 1037,
+      "frameAfter": 1037,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 2.501356952,
+      "frame": 1037,
+      "type": "note",
+      "what": "Pedido de avanço de 600 quadros enviado",
+      "whatEn": "600-frame step requested",
+      "whatEs": "Petición de avance de 600 cuadros enviada"
+    },
+    {
+      "t": 2.501356952,
+      "tEnd": 12.531039952,
+      "waitedS": 10.029683000000006,
+      "frame": 1037,
+      "frameAfter": 1637,
       "type": "step",
-      "frames": 4,
+      "frames": 600,
       "buttons": []
     },
     {
-      "t": 1.498,
-      "tEnd": 8.149,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem não muda entre um step e outro",
-      "whatEn": "In the recording, the picture does not change between steps",
-      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
+      "t": 12.535353952,
+      "frame": 1637,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
     },
     {
-      "t": 1.574,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "t": 12.535353952,
+      "tEnd": 12.551030952,
+      "waitedS": 0.01567700000001082,
+      "frame": 1637,
+      "frameAfter": 1637,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
     },
     {
-      "t": 1.574,
-      "tEnd": 2.01,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 2.01,
-      "tEnd": 2.08,
-      "waitedS": 0.07,
-      "frame": 1334,
-      "frameAfter": 1338,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 2.08,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 2.08,
-      "tEnd": 2.521,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 2.521,
-      "tEnd": 2.598,
-      "waitedS": 0.077,
-      "frame": 1338,
-      "frameAfter": 1342,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 2.598,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 2.598,
-      "tEnd": 3.035,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 3.035,
-      "tEnd": 3.113,
-      "waitedS": 0.078,
-      "frame": 1342,
-      "frameAfter": 1346,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 3.113,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 3.113,
-      "tEnd": 3.546,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 3.546,
-      "tEnd": 3.627,
-      "waitedS": 0.081,
-      "frame": 1346,
-      "frameAfter": 1350,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 3.627,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 3.627,
-      "tEnd": 4.059,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 4.059,
-      "tEnd": 4.13,
-      "waitedS": 0.071,
-      "frame": 1350,
-      "frameAfter": 1354,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 4.13,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 4.13,
-      "tEnd": 4.574,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 4.574,
-      "tEnd": 4.65,
-      "waitedS": 0.076,
-      "frame": 1354,
-      "frameAfter": 1358,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 4.65,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 4.65,
-      "tEnd": 5.086,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 5.086,
-      "tEnd": 5.164,
-      "waitedS": 0.078,
-      "frame": 1358,
-      "frameAfter": 1362,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 5.164,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 5.164,
-      "tEnd": 5.598,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 5.598,
-      "tEnd": 5.675,
-      "waitedS": 0.077,
-      "frame": 1362,
-      "frameAfter": 1366,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 5.675,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 5.675,
-      "tEnd": 6.107,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 6.107,
-      "tEnd": 6.177,
-      "waitedS": 0.07,
-      "frame": 1366,
-      "frameAfter": 1370,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 6.177,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 6.177,
-      "tEnd": 6.615,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 6.615,
-      "tEnd": 6.693,
-      "waitedS": 0.078,
-      "frame": 1370,
-      "frameAfter": 1374,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 6.693,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 6.693,
-      "tEnd": 7.128,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 7.128,
-      "tEnd": 7.205,
-      "waitedS": 0.077,
-      "frame": 1374,
-      "frameAfter": 1378,
-      "type": "step",
-      "frames": 4,
-      "buttons": []
-    },
-    {
-      "t": 7.205,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 7.205,
-      "tEnd": 7.64,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 7.64,
-      "tEnd": 8.149,
-      "waitedS": 0.509,
-      "frame": 1378,
-      "frameAfter": 1408,
-      "type": "step",
-      "frames": 30,
-      "buttons": []
-    },
-    {
-      "t": 8.149,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 8.149,
-      "tEnd": 9.65,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 8.149,
-      "tEnd": 9.65,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a janela inteira fica parada depois do último step",
-      "whatEn": "In the recording, the whole window stays still after the last step",
-      "whatEs": "En la grabación, toda la ventana queda quieta después del último paso"
-    },
-    {
-      "t": 8.154,
-      "tEnd": 9.65,
-      "type": "state",
-      "state": "frozen"
+      "t": 12.558937952,
+      "frame": 1637,
+      "type": "note",
+      "what": "Registro da inspeção da janela do Flycast feita durante o avanço",
+      "whatEn": "Window inspection logged for the Flycast display sampled during the step",
+      "whatEs": "Registro de la inspección de la ventana de Flycast realizada durante el avance"
     }
   ]
 }
