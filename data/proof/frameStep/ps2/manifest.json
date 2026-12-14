@@ -1,542 +1,142 @@
 {
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "feature": "frameStep",
- "recordedUtc": "2026-12-07T19:56:08.683Z",
- "steps": [
-  {
-   "t": 1.184,
-   "frames": 1,
-   "guestFrameBefore": 2029,
-   "guestFrameAfter": 2030,
-   "requestUtc": "2026-12-07T19:56:09.867Z",
-   "ackUtc": "2026-12-07T19:56:09.983Z"
-  },
-  {
-   "t": 1.695,
-   "frames": 1,
-   "guestFrameBefore": 2030,
-   "guestFrameAfter": 2031,
-   "requestUtc": "2026-12-07T19:56:10.378Z",
-   "ackUtc": "2026-12-07T19:56:10.494Z"
-  },
-  {
-   "t": 2.193,
-   "frames": 1,
-   "guestFrameBefore": 2031,
-   "guestFrameAfter": 2032,
-   "requestUtc": "2026-12-07T19:56:10.876Z",
-   "ackUtc": "2026-12-07T19:56:10.994Z"
-  },
-  {
-   "t": 2.713,
-   "frames": 1,
-   "guestFrameBefore": 2032,
-   "guestFrameAfter": 2033,
-   "requestUtc": "2026-12-07T19:56:11.396Z",
-   "ackUtc": "2026-12-07T19:56:11.514Z"
-  },
-  {
-   "t": 3.197,
-   "frames": 1,
-   "guestFrameBefore": 2033,
-   "guestFrameAfter": 2034,
-   "requestUtc": "2026-12-07T19:56:11.880Z",
-   "ackUtc": "2026-12-07T19:56:12.003Z"
-  },
-  {
-   "t": 3.696,
-   "frames": 1,
-   "guestFrameBefore": 2034,
-   "guestFrameAfter": 2035,
-   "requestUtc": "2026-12-07T19:56:12.379Z",
-   "ackUtc": "2026-12-07T19:56:12.497Z"
-  },
-  {
-   "t": 4.2,
-   "frames": 1,
-   "guestFrameBefore": 2035,
-   "guestFrameAfter": 2036,
-   "requestUtc": "2026-12-07T19:56:12.883Z",
-   "ackUtc": "2026-12-07T19:56:13.000Z"
-  },
-  {
-   "t": 4.705,
-   "frames": 1,
-   "guestFrameBefore": 2036,
-   "guestFrameAfter": 2037,
-   "requestUtc": "2026-12-07T19:56:13.388Z",
-   "ackUtc": "2026-12-07T19:56:13.502Z"
-  },
-  {
-   "t": 5.233,
-   "frames": 1,
-   "guestFrameBefore": 2037,
-   "guestFrameAfter": 2038,
-   "requestUtc": "2026-12-07T19:56:13.916Z",
-   "ackUtc": "2026-12-07T19:56:14.032Z"
-  },
-  {
-   "t": 5.72,
-   "frames": 1,
-   "guestFrameBefore": 2038,
-   "guestFrameAfter": 2039,
-   "requestUtc": "2026-12-07T19:56:14.403Z",
-   "ackUtc": "2026-12-07T19:56:14.525Z"
-  },
-  {
-   "t": 6.222,
-   "frames": 1,
-   "guestFrameBefore": 2039,
-   "guestFrameAfter": 2040,
-   "requestUtc": "2026-12-07T19:56:14.905Z",
-   "ackUtc": "2026-12-07T19:56:15.026Z"
-  },
-  {
-   "t": 6.735,
-   "frames": 1,
-   "guestFrameBefore": 2040,
-   "guestFrameAfter": 2041,
-   "requestUtc": "2026-12-07T19:56:15.418Z",
-   "ackUtc": "2026-12-07T19:56:15.535Z"
-  },
-  {
-   "t": 7.738,
-   "frames": 30,
-   "guestFrameBefore": 2041,
-   "guestFrameAfter": 2071,
-   "requestUtc": "2026-12-07T19:56:16.421Z",
-   "ackUtc": "2026-12-07T19:56:17.357Z"
-  }
- ],
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 1.184,
-   "state": "frozen"
-  },
-  {
-   "t0": 1.184,
-   "t1": 1.3,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 1.3,
-   "t1": 1.695,
-   "state": "frozen"
-  },
-  {
-   "t0": 1.695,
-   "t1": 1.811,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 1.811,
-   "t1": 2.193,
-   "state": "frozen"
-  },
-  {
-   "t0": 2.193,
-   "t1": 2.311,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 2.311,
-   "t1": 2.713,
-   "state": "frozen"
-  },
-  {
-   "t0": 2.713,
-   "t1": 2.831,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 2.831,
-   "t1": 3.197,
-   "state": "frozen"
-  },
-  {
-   "t0": 3.197,
-   "t1": 3.32,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 3.32,
-   "t1": 3.696,
-   "state": "frozen"
-  },
-  {
-   "t0": 3.696,
-   "t1": 3.814,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 3.814,
-   "t1": 4.2,
-   "state": "frozen"
-  },
-  {
-   "t0": 4.2,
-   "t1": 4.317,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 4.317,
-   "t1": 4.705,
-   "state": "frozen"
-  },
-  {
-   "t0": 4.705,
-   "t1": 4.819,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 4.819,
-   "t1": 5.233,
-   "state": "frozen"
-  },
-  {
-   "t0": 5.233,
-   "t1": 5.349,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 5.349,
-   "t1": 5.72,
-   "state": "frozen"
-  },
-  {
-   "t0": 5.72,
-   "t1": 5.842,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 5.842,
-   "t1": 6.222,
-   "state": "frozen"
-  },
-  {
-   "t0": 6.222,
-   "t1": 6.343,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 6.343,
-   "t1": 6.735,
-   "state": "frozen"
-  },
-  {
-   "t0": 6.735,
-   "t1": 6.852,
-   "state": "stepping",
-   "frames": 1
-  },
-  {
-   "t0": 6.852,
-   "t1": 7.738,
-   "state": "frozen"
-  },
-  {
-   "t0": 7.738,
-   "t1": 8.674,
-   "state": "stepping",
-   "frames": 30
-  },
-  {
-   "t0": 8.674,
-   "t1": 9.867,
-   "state": "frozen"
-  }
- ],
- "videoStepCheck": {
-  "stepsIssued": 13,
-  "singleStepsIssued": 12,
-  "singleStepsWithImageChange": 12,
-  "imageChangesTotal": 42,
-  "imageChangesBeforeFirstStep": 0,
-  "changesLaterThanSettle": 0,
-  "identicalBetweenSteps": true,
-  "settleToleranceMs": 150.0,
-  "perStep": [
-   {
-    "tag": "single-1",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 83.0,
-    "lastChangeMsAfterAck": -33.0,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 26
-   },
-   {
-    "tag": "single-2",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 122.0,
-    "lastChangeMsAfterAck": 6.0,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 23
-   },
-   {
-    "tag": "single-3",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 107.3,
-    "lastChangeMsAfterAck": -10.7,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 25
-   },
-   {
-    "tag": "single-4",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 104.0,
-    "lastChangeMsAfterAck": -14.0,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 23
-   },
-   {
-    "tag": "single-5",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 103.3,
-    "lastChangeMsAfterAck": -19.7,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 24
-   },
-   {
-    "tag": "single-6",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 104.3,
-    "lastChangeMsAfterAck": -13.7,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 24
-   },
-   {
-    "tag": "single-7",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 83.7,
-    "lastChangeMsAfterAck": -33.3,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 26
-   },
-   {
-    "tag": "single-8",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 112.0,
-    "lastChangeMsAfterAck": -2.0,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 25
-   },
-   {
-    "tag": "single-9",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 117.3,
-    "lastChangeMsAfterAck": 1.3,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 23
-   },
-   {
-    "tag": "single-10",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 97.0,
-    "lastChangeMsAfterAck": -25.0,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 25
-   },
-   {
-    "tag": "single-11",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 95.0,
-    "lastChangeMsAfterAck": -26.0,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 26
-   },
-   {
-    "tag": "single-12",
-    "frames": 1,
-    "imageChanges": 1,
-    "firstChangeMsAfterRequest": 98.7,
-    "lastChangeMsAfterAck": -18.3,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 55
-   },
-   {
-    "tag": "step-30",
-    "frames": 30,
-    "imageChanges": 30,
-    "firstChangeMsAfterRequest": 129.0,
-    "lastChangeMsAfterAck": 9.7,
-    "changesLaterThanSettle": 0,
-    "identicalUntilNextStep": true,
-    "recordedFramesHeld": 72
-   }
+  "platform": "ps2",
+  "feature": "frameStep",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "88d6bd3e3e858a47d937fcc42e69911f404884a13afbd3df00ac4b83f9c51e2a",
+      "durationS": 16.08399987220764,
+      "fps": 59.99378302766553
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "97c7f1af1c3c02fff994d21d0b74e63543a154e5d306c1ae745c9ccc2832dc49",
+      "durationS": 16.08399987220764,
+      "fps": 59.99378302766553
+    }
   ],
-  "wholeWindowChanges": 59,
-  "method": "framemd5 of the lossless x11grab recording, game area crop=1050:618:1:44"
- },
- "caption": "Gravação real e contínua da janela do PCSX2 rodando o Demo Disc de PS2, com o jogo congelado por uma pausa real do emucap. Aos 1,2 s começam 12 comandos step reais, um a cada ~0,5 s: cada um avança exatamente 1 quadro do jogo (contador 2029 → 2041) e o cubo gira um pouco e para. Aos 7,7 s um step de 30 quadros (2041 → 2071) gira o cubo de uma vez; depois fica parado até o fim (9,9 s). Entre os steps a área do jogo não muda. O texto 'Update FPS' é do próprio jogo; a barra de baixo e o aviso 'Paused' são do PCSX2.",
- "captionEn": "Real continuous recording of the PCSX2 window running the PS2 Demo Disc, with the game frozen by a real emucap pause. From 1.2 s, 12 real step commands, one every ~0.5 s: each advances exactly 1 game frame (counter 2029 → 2041) and the cube turns a little and stops. At 7.7 s one 30-frame step (2041 → 2071) turns the cube at once; it then stays still to the end (9.9 s). Between steps the game area does not change. The 'Update FPS' text is drawn by the game itself; the bottom bar and the 'Paused' marker belong to PCSX2.",
- "captionEs": "Grabación real y continua de la ventana de PCSX2 ejecutando el Demo Disc de PS2, con el juego congelado por una pausa real de emucap. Desde 1,2 s, 12 comandos step reales, uno cada ~0,5 s: cada uno avanza exactamente 1 cuadro del juego (contador 2029 → 2041) y el cubo gira un poco y se detiene. A los 7,7 s un step de 30 cuadros (2041 → 2071) gira el cubo de una vez; luego queda quieto hasta el final (9,9 s). Entre steps el área del juego no cambia. El texto 'Update FPS' lo dibuja el propio juego; la barra inferior y el aviso 'Paused' son de PCSX2.",
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the decorated emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x400011 \"pcsx2-qt\": (\"pcsx2-qt\" \"pcsx2-qt\")  1050x619+0+22  +435+297",
-   "frame": "0x200175 (has no name): ()  1052x693+434+253  +434+253",
-   "decorated": true,
-   "x": 434,
-   "y": 253,
-   "w": 1052,
-   "h": 692,
-   "client_rel": {
-    "x": 1,
-    "y": 44,
-    "w": 1050,
-    "h": 619
-   }
-  },
-  "display": ":3"
- },
- "preRecordObservation": {
-  "label": "pre-record",
-  "host_ms": 1796673368206,
-  "state": "frozen",
-  "frame": 2029,
-  "registers_sha256": "2c38f5384d8e82019933af978c16ec7a8082493fe50b220f98a83ebdfa4ce3b3",
-  "ram": {
-   "ee.bin": {
-    "sha256": "6c019ad7bdf13a870f272affb4109ded79b6b0df8fa72cd1b7a6759c2337bcec",
-    "bytes": 33554432
-   }
-  },
-  "status_fields": {},
-  "state_after": "frozen",
-  "frame_after": 2029,
-  "dumped_files": [
-   "ee.bin",
-   "regions.json",
-   "state.json"
-  ]
- },
- "postRecordObservation": {
-  "label": "post-record",
-  "host_ms": 1796673379528,
-  "state": "frozen",
-  "frame": 2071,
-  "registers_sha256": "6c33a5145365c7b2d6a81af69d939924b0cf3d058eea289bc440f1e1138b06a8",
-  "ram": {
-   "ee.bin": {
-    "sha256": "07ec16415a3cafd7090dbbc85fbc02b778a686da912d8b05ce273dc81dc11d52",
-    "bytes": 33554432
-   }
-  },
-  "status_fields": {},
-  "state_after": "frozen",
-  "frame_after": 2071,
-  "dumped_files": [
-   "ee.bin",
-   "regions.json",
-   "state.json"
-  ]
- },
- "guestFramesAdvancedTotal": 42,
- "platform": "ps2",
- "adapter": "pcsx2 (emucap PINE bridge)",
- "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
- "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
- "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses",
- "notes": [
-  "PCSX2 Qt window (launch display:true) with openbox decorations on a private Xvfb display; the qualification used the same pcsx2-qt binary headless (-nogui).",
-  "A PCSX2 host dialog about the missing audio device (cubeb) was dismissed with one click before recording; audio is null output.",
-  "The emucap bridge in this clip includes today's uncommitted fix: step while the guest runs is now rejected with bad_state instead of retiring native control (frame-step-fixes.diff). The pause clip used the earlier bridge.",
-  "The 'Update FPS / Render FPS' text is drawn by the Demo Disc itself; PCSX2's own status bar and its 'Paused' marker are emulator chrome. The game-area check never changed between steps; the whole window changed 59 times vs 42 in the game area because of that chrome."
- ],
- "contentName": "current-rendering.iso",
- "clipSha256": "01f9540622667497f2c5d104836684f5c5039acb6f885df39416c53342e46b17",
- "clipH264Sha256": "d47beb932f0441ac129a568ab63fc855f3bcb490ae8e3820da3c5409c3aa5d74",
- "bytes": 99678,
- "fallbackBytes": 66940,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+  "recordedUtc": "2026-12-14T15:01:16.771860+00:00",
+  "bytes": 1014981,
+  "fallbackBytes": 681411,
+  "sha256": "88d6bd3e3e858a47d937fcc42e69911f404884a13afbd3df00ac4b83f9c51e2a",
+  "fallbackSha256": "97c7f1af1c3c02fff994d21d0b74e63543a154e5d306c1ae745c9ccc2832dc49",
+  "caption": "PS2 · Um comando avança 600 quadros e volta a parar",
+  "captionEn": "PS2 · One command advances 600 frames and stops again",
+  "captionEs": "PS2 · Una orden avanza 600 cuadros y vuelve a detenerse",
+  "captions": [
     {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 1094,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "592"
-    }
-   ],
-   "format": {
-    "duration": "9.866667",
-    "size": "99678"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+      "pt": "PCSX2 está parado no quadro 1.601.",
+      "en": "PCSX2 is frozen at frame 1,601.",
+      "es": "PCSX2 está detenido en el cuadro 1.601.",
+      "t": 0.0,
+      "tEnd": 2.506541048
+    },
     {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 1094,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "592"
+      "pt": "O teste pede 600 quadros de uma vez. O PCSX2 conta cada intervalo de apagamento vertical.",
+      "en": "The test requests 600 frames at once. PCSX2 counts each vertical blank.",
+      "es": "La prueba pide 600 cuadros de una vez. PCSX2 cuenta cada intervalo de borrado vertical.",
+      "t": 2.506541048,
+      "tEnd": 7.787541048
+    },
+    {
+      "pt": "O contador do jogo registra atualizações da cena. Pode haver várias em um quadro do emulador.",
+      "en": "The game counts scene updates. Several can occur in one emulator frame.",
+      "es": "El juego cuenta las actualizaciones de la escena. Puede haber varias en un cuadro del emulador.",
+      "t": 7.787541048,
+      "tEnd": 13.068541048
+    },
+    {
+      "pt": "A consulta após o avanço confirma o jogo parado no quadro 2.201.",
+      "en": "The next status check confirms a frozen game at frame 2,201.",
+      "es": "La consulta posterior confirma el juego detenido en el cuadro 2.201.",
+      "t": 13.068541048,
+      "tEnd": 16.083999872
     }
-   ],
-   "format": {
-    "duration": "9.866667",
-    "size": "66940"
-   }
+  ],
+  "subject": {
+    "adapter": "pcsx2",
+    "emulatorSha256": "a454ecc4652c774e48a36a0d5d4ccfb01b9122df29bb852ab692a8a44eb02678",
+    "contentName": "Demo Disc harness-pause R3 (PS2 ISO)",
+    "contentSha256": "304298efa594c019006e0d647d8f0d6e99b3aafb8f44343a4b63965e6ea846ba",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "PCSX2 Qt on Xvfb",
+    "serverProvenance": "Local server 3404292-dirty, bridge e660063-dirty, PCSX2 fd9d310 with local patchset 71ab94d9. PINE checks resume on the CPU thread. The frame counter increments at VSyncStart, the native frame-step boundary. Private R3 ISO with decimal parsing fallback, single-unit LTO and two optional file probes limited to disc paths.",
+    "capture": "Private Xvfb at nominal 60 Hz, lossless RGB master. The native PCSX2 audio warning, when present, stays below the display. The continuous excerpt shows the game crop only.",
+    "limits": "Single harness-pause scene. EE RAM and 35 exposed EE register fields only. No IOP, GS, VU, FPU or scratchpad comparison. One bound save, four branch comparisons and a Cross override on port zero. Audio is outside this test.",
+    "bios": "SCPH-70012 BIOS V12 USA 200",
+    "emulatorBuild": "e660063-dirty"
   },
-  "filter": "trim=start=0.366666:end=10.250000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     99678
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     66940
-    ]
-   ]
-  }
- }
+  "inWindowChecks": [
+    "scene-after-resume.step60.exact_and_frozen"
+  ],
+  "qualification": {
+    "runId": "ps2-frames-full-20261214-r1",
+    "singleRun": true,
+    "passed": 38,
+    "total": 38,
+    "clipWindow": {
+      "startS": 139.29999995231628,
+      "endS": 155.38399982452393
+    },
+    "masterSlots": [
+      8358,
+      9322
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 8358 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "6192c252202c512ffdc97abf97210add11ecbe342a7dc84a2e51f8cb08223e73",
+    "runTimelineSha256": "a9e5d3ac4f29d26088cf11b862275c89a7f92de4efb674c817fd2bb0ab7377e0",
+    "masterSha256": "7fed486602d6aeea722aa6a58a3e3df24577b546f91d07cb4831df5ad9693f00",
+    "logsSha256": [
+      "4513717dc9f95a7ba07a38d3d9a17d522cb00675a82102ab470b245b1c211829"
+    ],
+    "policyId": "ps2-ee-frames-single-run-v1",
+    "policySha256": "66c47e4e4aa654ffb53a7c1b59b209d6b0607f9d348a0b2d66280cf01a82716b",
+    "producerPinsSha256": "24d61c286f3f509d402011699ef9be5ce55b4e2e2cee753df3004fd955c24f36",
+    "capture": {
+      "rule": "B with B1 half-slot and one declared launch warm-up stretch (integer microseconds)",
+      "grabs": 12965,
+      "slots": 12965,
+      "packets": 12965,
+      "rateConversion": "none",
+      "judgedGrabs": 12591,
+      "maxLatenessOutsideStretchesS": 0.003468,
+      "maxLatenessInsideStretchesS": 0.003197,
+      "stretchesS": [
+        [
+          0.0,
+          6.239513
+        ]
+      ],
+      "maxGrabGapS": 0.019654,
+      "publicBoundsMs": {
+        "judgedUnderMs": 3.5,
+        "warmupUnderMs": 3.2,
+        "maxGapUnderMs": 19.7
+      },
+      "clipFramesEqualMasterGrabs": [
+        965,
+        965,
+        965
+      ]
+    },
+    "scope": "This run uses a private PCSX2 build with two fixes. The counter advances at the start of vertical sync, where the emulator counts steps. Resume is acknowledged on the CPU thread before a breakpoint can stop the game again. The original build left the counter at zero after the first step and could reject a resume that had already run. The R3 Demo Disc ISO runs one test scene. Comparisons cover 32 MiB of EE memory and 35 exposed registers. IOP, GS, VU internals and audio are outside scope. Input is sampled at the ends of two 30-frame blocks. The 216.0 s recording preserved 12,965 screen grabs. The game crop shows captured pictures, which may repeat. Measured lateness outside launch warm-up was under 3.5 ms.",
+    "scopePt": "A prova usa uma versão privada do PCSX2 com duas correções. O contador agora avança no início da sincronização vertical, no mesmo ponto em que o emulador conta os passos. A confirmação da retomada ocorre na thread da CPU antes que um breakpoint possa interromper o jogo de novo. A versão original mantinha o contador em zero após o primeiro passo e podia recusar uma retomada já executada. A ISO R3 do Demo Disc executa uma única cena de teste. O teste compara os 32 MiB da EE e os 35 registradores expostos, sem cobrir o estado interno do IOP, GS, VU ou áudio. Os testes de entrada leem o estado ao fim de dois blocos de 30 quadros. A gravação de 216,0 s preservou 12.965 capturas da tela. O recorte de jogo mostra as imagens capturadas, que podem se repetir. O atraso medido fora da inicialização ficou abaixo de 3,5 ms.",
+    "scopeEs": "La prueba usa una compilación privada de PCSX2 con dos correcciones. El contador avanza al inicio de la sincronización vertical, en el mismo punto en que el emulador cuenta los pasos. La reanudación se confirma en el hilo de la CPU antes de que un punto de interrupción pueda detener el juego de nuevo. La versión original mantenía el contador en cero tras el primer paso y podía rechazar una reanudación ya ejecutada. La ISO R3 de Demo Disc ejecuta una escena de prueba. La comparación abarca los 32 MiB de la EE y los 35 registros expuestos. Quedan fuera los estados internos del IOP, GS, VU y el audio. Las entradas se leen al final de dos bloques de 30 cuadros. La grabación de 216,0 s conservó 12.965 capturas de pantalla. El recorte del juego muestra imágenes capturadas que pueden repetirse. El retraso medido fuera de la inicialización fue inferior a 3,5 ms.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000271",
+    "e000272",
+    "e000273",
+    "e000274",
+    "e000275",
+    "e000276",
+    "e000277",
+    "e000278",
+    "e000279",
+    "e000280"
+  ]
 }
