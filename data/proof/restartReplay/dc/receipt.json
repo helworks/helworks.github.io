@@ -1,11 +1,224 @@
 {
- "platform": "dc",
- "feature": "restartReplay",
- "passed": 9,
- "total": 9,
- "date": "2026-12-07",
- "summary": "Reinício + replay qualificado no Demo Disc real (Flycast) via emucap. Uma primeira execução, a partir da partida congelada, rodou um roteiro de entradas (A no menu duas vezes, direcional para cima na cena do cubo) e guardou pontos de controle no boot, no menu, no submenu, na cena, depois da entrada na cena e mais adiante. O emulador foi encerrado e aberto de novo do zero, e o mesmo registro de entradas foi repetido: nos seis pontos o número do quadro, os registradores do SH-4, toda a memória (RAM, VRAM e RAM de som) e a imagem ficaram idênticos. As entradas chegam de fato ao jogo: a partir do mesmo ponto salvo, 60 quadros com o direcional apertado dão um estado diferente de 60 quadros sem entrada, e os toques no menu mudam imagem e memória. Uma repetição com uma entrada trocada (baixo em vez de cima) foi apontada como diferente exatamente no primeiro ponto depois da entrada, e igual antes. Ressalvas: o registro de entradas é guardado pelo cliente e repetido pelas chamadas normais do emucap (partida controlada + avanço exato + toque); as funções de análise do emucap que repetem a partir de um estado salvo não foram usadas; binário do Flycast reconstruído hoje com duas correções do emucap, ainda não commitadas.",
- "summaryEn": "Restart + replay qualified on the real Demo Disc (Flycast) through emucap. A first run, from the frozen start, played an input script (A twice in the menu, D-pad up in the cube scene) and recorded checkpoints at boot, in the menu, in the submenu, in the scene, after the scene input and later on. The emulator was shut down and started again from scratch, and the same input log was replayed: at all six checkpoints the frame number, the SH-4 registers, all memory (RAM, VRAM and sound RAM) and the picture were identical. The inputs really reach the game: from the same saved point, 60 frames with the D-pad held give a different state from 60 frames without input, and the menu presses change picture and memory. A replay with one changed input (down instead of up) was reported as different exactly at the first checkpoint after that input, and identical before it. Caveats: the input log is kept by the client and replayed through emucap's normal calls (controlled start + exact step + tap); emucap's analysis functions that replay from a saved state were not used; Flycast binary rebuilt today with two emucap fixes, not yet committed.",
- "summaryEs": "Reinicio + replay calificado en el Demo Disc real (Flycast) vía emucap. Una primera ejecución, desde el inicio congelado, ejecutó un guion de entradas (A dos veces en el menú, cruceta arriba en la escena del cubo) y guardó puntos de control en el arranque, el menú, el submenú, la escena, tras la entrada en la escena y más adelante. El emulador se cerró y se abrió de nuevo desde cero, y se repitió el mismo registro de entradas: en los seis puntos el número de cuadro, los registros del SH-4, toda la memoria (RAM, VRAM y RAM de sonido) y la imagen fueron idénticos. Las entradas llegan de verdad al juego: desde el mismo punto guardado, 60 cuadros con la cruceta pulsada dan un estado distinto de 60 cuadros sin entrada, y las pulsaciones del menú cambian imagen y memoria. Una repetición con una entrada cambiada (abajo en lugar de arriba) se señaló como distinta exactamente en el primer punto tras esa entrada, e igual antes. Salvedades: el registro de entradas lo guarda el cliente y se repite con las llamadas normales de emucap (inicio controlado + avance exacto + pulsación); no se usaron las funciones de análisis de emucap que repiten desde un estado guardado; binario de Flycast reconstruido hoy con dos correcciones de emucap, aún sin commit.",
- "fullReceiptSha256": "92ea33b1626abde93d6f35de853c9bda19ebd2b9d2c21be7e1caacb98c611243"
+  "platform": "dc",
+  "feature": "restartReplay",
+  "passed": 146,
+  "total": 146,
+  "date": "2026-12-14",
+  "runId": "dc-replay-full-20261214-1",
+  "singleRun": true,
+  "fullReceiptSha256": "28d56b9c5800aff5184e844dd5d0d190c096cbda698742cbd628abd88e2426bf",
+  "summary": "Dois arquivos de entradas reproduziram os 12 botões digitais em 36 pontos de comparação após reinício. Trocar A por B ou atrasar A em um quadro mudou o estado do jogo. Os 146 critérios passaram.",
+  "summaryEn": "Two input files reproduced 12 digital buttons at 36 comparison points after restart. Replacing A with B or delaying A by one frame changed the game state. All 146 checks passed.",
+  "summaryEs": "Dos archivos de entradas reprodujeron 12 botones digitales en 36 puntos de comparación tras reiniciar. Cambiar A por B o retrasar A un cuadro alteró el estado del juego. Se cumplieron los 146 criterios.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt.",
+  "digitalInput": {
+    "requiredKeys": [
+      "a",
+      "b",
+      "c",
+      "x",
+      "y",
+      "z",
+      "d",
+      "start",
+      "up",
+      "down",
+      "left",
+      "right"
+    ],
+    "checks": {
+      "a": {
+        "checkId": "button.a.observed_in_game_and_replayed",
+        "checkEvent": "e000865",
+        "held": {
+          "frame": 373,
+          "gameMask": 1,
+          "recordedEvent": "e000039",
+          "replayedEvent": "e000457"
+        },
+        "released": {
+          "frame": 385,
+          "gameMask": 0,
+          "recordedEvent": "e000052",
+          "replayedEvent": "e000470"
+        }
+      },
+      "b": {
+        "checkId": "button.b.observed_in_game_and_replayed",
+        "checkEvent": "e000868",
+        "held": {
+          "frame": 397,
+          "gameMask": 2,
+          "recordedEvent": "e000065",
+          "replayedEvent": "e000483"
+        },
+        "released": {
+          "frame": 409,
+          "gameMask": 0,
+          "recordedEvent": "e000078",
+          "replayedEvent": "e000496"
+        }
+      },
+      "c": {
+        "checkId": "button.c.observed_in_game_and_replayed",
+        "checkEvent": "e000871",
+        "held": {
+          "frame": 421,
+          "gameMask": 65536,
+          "recordedEvent": "e000091",
+          "replayedEvent": "e000509"
+        },
+        "released": {
+          "frame": 433,
+          "gameMask": 0,
+          "recordedEvent": "e000104",
+          "replayedEvent": "e000522"
+        }
+      },
+      "x": {
+        "checkId": "button.x.observed_in_game_and_replayed",
+        "checkEvent": "e000874",
+        "held": {
+          "frame": 445,
+          "gameMask": 4,
+          "recordedEvent": "e000117",
+          "replayedEvent": "e000535"
+        },
+        "released": {
+          "frame": 457,
+          "gameMask": 0,
+          "recordedEvent": "e000130",
+          "replayedEvent": "e000548"
+        }
+      },
+      "y": {
+        "checkId": "button.y.observed_in_game_and_replayed",
+        "checkEvent": "e000877",
+        "held": {
+          "frame": 469,
+          "gameMask": 8,
+          "recordedEvent": "e000143",
+          "replayedEvent": "e000561"
+        },
+        "released": {
+          "frame": 481,
+          "gameMask": 0,
+          "recordedEvent": "e000156",
+          "replayedEvent": "e000574"
+        }
+      },
+      "z": {
+        "checkId": "button.z.observed_in_game_and_replayed",
+        "checkEvent": "e000880",
+        "held": {
+          "frame": 493,
+          "gameMask": 131072,
+          "recordedEvent": "e000169",
+          "replayedEvent": "e000587"
+        },
+        "released": {
+          "frame": 505,
+          "gameMask": 0,
+          "recordedEvent": "e000182",
+          "replayedEvent": "e000600"
+        }
+      },
+      "d": {
+        "checkId": "button.d.observed_in_game_and_replayed",
+        "checkEvent": "e001115",
+        "held": {
+          "frame": 373,
+          "gameMask": 262144,
+          "recordedEvent": "e000937",
+          "replayedEvent": "e001042"
+        },
+        "released": {
+          "frame": 385,
+          "gameMask": 0,
+          "recordedEvent": "e000950",
+          "replayedEvent": "e001055"
+        }
+      },
+      "start": {
+        "checkId": "button.start.observed_in_game_and_replayed",
+        "checkEvent": "e000883",
+        "held": {
+          "frame": 517,
+          "gameMask": 16384,
+          "recordedEvent": "e000195",
+          "replayedEvent": "e000613"
+        },
+        "released": {
+          "frame": 529,
+          "gameMask": 0,
+          "recordedEvent": "e000208",
+          "replayedEvent": "e000626"
+        }
+      },
+      "up": {
+        "checkId": "button.up.observed_in_game_and_replayed",
+        "checkEvent": "e000886",
+        "held": {
+          "frame": 541,
+          "gameMask": 1024,
+          "recordedEvent": "e000221",
+          "replayedEvent": "e000639"
+        },
+        "released": {
+          "frame": 553,
+          "gameMask": 0,
+          "recordedEvent": "e000234",
+          "replayedEvent": "e000652"
+        }
+      },
+      "down": {
+        "checkId": "button.down.observed_in_game_and_replayed",
+        "checkEvent": "e000889",
+        "held": {
+          "frame": 565,
+          "gameMask": 2048,
+          "recordedEvent": "e000247",
+          "replayedEvent": "e000665"
+        },
+        "released": {
+          "frame": 577,
+          "gameMask": 0,
+          "recordedEvent": "e000260",
+          "replayedEvent": "e000678"
+        }
+      },
+      "left": {
+        "checkId": "button.left.observed_in_game_and_replayed",
+        "checkEvent": "e000892",
+        "held": {
+          "frame": 589,
+          "gameMask": 4096,
+          "recordedEvent": "e000273",
+          "replayedEvent": "e000691"
+        },
+        "released": {
+          "frame": 601,
+          "gameMask": 0,
+          "recordedEvent": "e000286",
+          "replayedEvent": "e000704"
+        }
+      },
+      "right": {
+        "checkId": "button.right.observed_in_game_and_replayed",
+        "checkEvent": "e000895",
+        "held": {
+          "frame": 613,
+          "gameMask": 8192,
+          "recordedEvent": "e000299",
+          "replayedEvent": "e000717"
+        },
+        "released": {
+          "frame": 625,
+          "gameMask": 0,
+          "recordedEvent": "e000312",
+          "replayedEvent": "e000730"
+        }
+      }
+    }
+  }
 }
