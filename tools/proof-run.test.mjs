@@ -140,20 +140,36 @@ test('rejects malformed declarations and duplicate checks or events without thro
     assert.ok(f.validate().errors.length > 0);
   }
 });
-test('accepts every Replay button only with a required passing game observation and rejects omitted coverage', t => {
+function replayFixture(t, platform, buttons) {
   const f = fixture(t);
+  f.run.platform = f.receipt.platform = f.policy.platform = platform;
   f.run.feature = f.receipt.feature = f.policy.feature = 'restartReplay';
-  f.run.criteria.digitalButtons = ['a', 'b'];
-  for (const [i, button] of ['a', 'b'].entries()) {
-    const event = { id: `button-${button}`, t: 16 + i, type: 'check', checkId: `button.${button}`, ok: true, ...text };
+  f.run.criteria.digitalButtons = buttons;
+  for (const [i, button] of buttons.entries()) {
+    const event = { id: `button-${button}`, t: 16 + i / 4, type: 'check', checkId: `button.${button}`, ok: true, ...text };
     event.evidence = { kind: 'digital-button', button, observedInGame: true };
     f.run.events.push(event); f.run.criteria.requiredChecks.push(event.checkId);
     f.receipt.checks.push({ id: event.checkId, eventId: event.id, runId: f.run.runId, ok: true, evidence: { kind: 'digital-button', button, observedInGame: true } });
   }
   f.receipt.criteria = clone(f.run.criteria); Object.assign(f.policy, clone(f.run.criteria));
-  f.sync(); assert.equal(f.validate().fullApproval, true);
+  f.sync();
+  return f;
+}
+test('accepts every Replay button only with a required passing game observation and rejects omitted coverage', t => {
+  const f = replayFixture(t, 'ps1', ['a', 'b']);
+  assert.equal(f.validate().fullApproval, true);
   f.receipt.checks.at(-1).evidence.observedInGame = false;
   f.sync(); assert.match(f.validate().errors.join(';'), /digital-button b/);
+});
+test('DS Replay requires all twelve buttons even when the receipt, policy and journal agree on a subset', t => {
+  const ten = ['a', 'b', 'l', 'r', 'start', 'select', 'up', 'down', 'left', 'right'];
+  for (const missing of [['x', 'y'], ['x'], ['y']]) {
+    const buttons = [...ten, 'x', 'y'].filter(button => !missing.includes(button));
+    const result = replayFixture(t, 'ds', buttons).validate();
+    assert.equal(result.fullApproval, false);
+    for (const button of missing) assert.ok(result.errors.includes(`DS Replay missing digital-button ${button}`));
+  }
+  assert.equal(replayFixture(t, 'ds', [...ten, 'y', 'x']).validate().fullApproval, true);
 });
 test('rejects missing/unreadable artifacts and a mixed-run JSONL record', t => {
   const f = fixture(t);

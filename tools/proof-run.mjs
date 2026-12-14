@@ -11,6 +11,8 @@ const object = x => x !== null && typeof x === 'object' && !Array.isArray(x);
 const states = ['running', 'frozen', 'loading', 'restarting'];
 const types = ['state', 'pause', 'resume', 'step', 'input', 'save', 'load', 'restart', 'seek', 'check', 'note'];
 const commands = ['pause', 'resume', 'step', 'input', 'save', 'load', 'restart', 'seek'];
+// The platform defines coverage independently of what a particular game build maps.
+const dsButtons = ['a', 'b', 'x', 'y', 'l', 'r', 'start', 'select', 'up', 'down', 'left', 'right'];
 const array = x => Array.isArray(x) ? x : [];
 const json = bytes => JSON.parse(bytes.toString('utf8').replace(/^\uFEFF/, ''));
 const seconds = n => Math.round(n * 1e9) / 1e9;
@@ -220,6 +222,9 @@ export function validateRunBundle({ manifest, timeline, receipt, baseDir, policy
     }
     if (run.feature === 'restartReplay') {
       need(Array.isArray(criteria.digitalButtons) && criteria.digitalButtons.length > 0, 'Replay digital-button declaration required');
+      if (run.platform === 'ds') {
+        for (const button of dsButtons) need(array(criteria.digitalButtons).includes(button), `DS Replay missing digital-button ${button}`);
+      }
       for (const button of array(criteria.digitalButtons)) need([...checks.values()].some(c => array(criteria.requiredChecks).includes(c.id) && c.ok === true && c.evidence?.kind === 'digital-button' && c.evidence.button === button && c.evidence.observedInGame === true), `digital-button ${button} missing game observation`);
     }
     if (policy) {
