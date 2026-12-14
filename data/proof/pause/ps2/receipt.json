@@ -1,11 +1,14 @@
 {
   "platform": "ps2",
   "feature": "pause",
-  "passed": 52,
-  "total": 52,
-  "date": "2026-12-07",
-  "summary": "Executado em 2026-12-07 no Demo Disc: 52/52 verificações em 2 execuções. Pausa confirmada, estado congelado (contador de frames, registradores e RAM completa idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Não observado: RAM do IOP, VRAM do GS e memória das VUs.",
-  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 52/52 checks over 2 launches. Pause acknowledged, state frozen (frame counter, registers and full RAM identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Not observed: IOP RAM, GS VRAM and VU memory.",
-  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 52/52 comprobaciones en 2 ejecuciones. Pausa confirmada, estado congelado (contador de fotogramas, registros y RAM completa idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. No observado: RAM del IOP, VRAM del GS y memoria de las VU.",
-  "fullReceiptSha256": "136620d14bcb600afc34478bd3a90586dfafc411f652aff4c70bac6ae678f0f8"
+  "passed": 48,
+  "total": 48,
+  "date": "2026-12-14",
+  "runId": "ps2-pause-full-20261214-r1",
+  "singleRun": true,
+  "fullReceiptSha256": "92abe6024241273edcae6586cd48a38d2315b06c227183b5eef9ad4a52c5c5d8",
+  "summary": "O PCSX2 passou nas 48 verificações de pausa em uma execução de uma cena de teste de PS2. Em três momentos, o teste pediu uma pausa e comparou cinco leituras completas, com pelo menos um segundo entre elas. O quadro, o contador do jogo, os 35 registradores expostos da CPU EE e os 32 MiB de memória coincidiram. Uma segunda pausa confirmou o mesmo estado. Depois de retomar, os quadros e o contador avançaram e a imagem mudou. Um novo pedido de retomada com o jogo em andamento manteve os quadros em avanço. O trecho contínuo mostra a última retomada avaliada. A gravação inteira preserva 7.744 capturas nos mesmos 7.744 intervalos, sem conversão de taxa. O atraso em relação à referência ficou abaixo de 3,6 ms fora da inicialização e de 3,6 ms durante ela. O maior intervalo entre capturas ficou abaixo de 19,7 ms.",
+  "summaryEn": "PCSX2 passed all 48 pause checks in a single run of a PS2 test scene. At three points the test requested a pause and compared five complete reads at least a second apart. The frame, game counter, 35 exposed EE CPU registers and 32 MiB of memory agreed. A second pause confirmed the same state. After resume, the frames and counter advanced and the picture changed. Frames continued advancing after another resume request while the game was running. The continuous excerpt shows the final scored resume. The full recording preserves 7,744 grabs in 7,744 slots without rate conversion. Lateness relative to the timing floor stayed under 3.6 ms outside launch warm-up and under 3.6 ms during warm-up. The largest gap between grabs was under 19.7 ms.",
+  "summaryEs": "PCSX2 superó las 48 comprobaciones de pausa en una ejecución de una escena de prueba de PS2. En tres momentos la prueba solicitó una pausa y comparó cinco lecturas completas separadas por al menos un segundo. Coincidieron el cuadro, el contador del juego, los 35 registros expuestos de la CPU EE y los 32 MiB de memoria. Una segunda pausa confirmó el mismo estado. Al reanudar, avanzaron los cuadros y el contador y cambió la imagen. Los cuadros siguieron avanzando después de otra solicitud de reanudación con el juego en marcha. El fragmento continuo muestra la última reanudación evaluada. La grabación completa conserva 7.744 capturas en 7.744 intervalos sin conversión de frecuencia. El retraso frente a la referencia quedó por debajo de 3,6 ms fuera del arranque y de 3,6 ms durante el arranque. El mayor intervalo entre capturas fue inferior a 19,7 ms.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
 }

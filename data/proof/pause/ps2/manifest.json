@@ -1,318 +1,166 @@
 {
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T16:14:01.666Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 3.003,
-   "state": "running"
-  },
-  {
-   "t0": 3.003,
-   "t1": 7.315,
-   "state": "paused"
-  },
-  {
-   "t0": 7.315,
-   "t1": 10.3,
-   "state": "running"
-  }
- ],
- "frames": [
-  {
-   "t": 0.091,
-   "guestFrame": 2191
-  },
-  {
-   "t": 0.308,
-   "guestFrame": 2204
-  },
-  {
-   "t": 0.525,
-   "guestFrame": 2217
-  },
-  {
-   "t": 0.749,
-   "guestFrame": 2231
-  },
-  {
-   "t": 0.974,
-   "guestFrame": 2244
-  },
-  {
-   "t": 1.2,
-   "guestFrame": 2258
-  },
-  {
-   "t": 1.425,
-   "guestFrame": 2271
-  },
-  {
-   "t": 1.643,
-   "guestFrame": 2284
-  },
-  {
-   "t": 1.861,
-   "guestFrame": 2297
-  },
-  {
-   "t": 2.077,
-   "guestFrame": 2310
-  },
-  {
-   "t": 2.3,
-   "guestFrame": 2324
-  },
-  {
-   "t": 2.531,
-   "guestFrame": 2338
-  },
-  {
-   "t": 2.757,
-   "guestFrame": 2351
-  },
-  {
-   "t": 2.977,
-   "guestFrame": 2364
-  },
-  {
-   "t": 3.008,
-   "guestFrame": 2365
-  },
-  {
-   "t": 3.13,
-   "guestFrame": 2365
-  },
-  {
-   "t": 3.64,
-   "guestFrame": 2365
-  },
-  {
-   "t": 4.15,
-   "guestFrame": 2365
-  },
-  {
-   "t": 4.659,
-   "guestFrame": 2365
-  },
-  {
-   "t": 5.169,
-   "guestFrame": 2365
-  },
-  {
-   "t": 5.678,
-   "guestFrame": 2365
-  },
-  {
-   "t": 6.188,
-   "guestFrame": 2365
-  },
-  {
-   "t": 6.698,
-   "guestFrame": 2365
-  },
-  {
-   "t": 7.307,
-   "guestFrame": 2365
-  },
-  {
-   "t": 7.334,
-   "guestFrame": 2367
-  },
-  {
-   "t": 7.563,
-   "guestFrame": 2380
-  },
-  {
-   "t": 7.781,
-   "guestFrame": 2393
-  },
-  {
-   "t": 7.997,
-   "guestFrame": 2406
-  },
-  {
-   "t": 8.214,
-   "guestFrame": 2419
-  },
-  {
-   "t": 8.43,
-   "guestFrame": 2432
-  },
-  {
-   "t": 8.647,
-   "guestFrame": 2445
-  },
-  {
-   "t": 8.865,
-   "guestFrame": 2458
-  },
-  {
-   "t": 9.082,
-   "guestFrame": 2471
-  },
-  {
-   "t": 9.3,
-   "guestFrame": 2484
-  },
-  {
-   "t": 9.518,
-   "guestFrame": 2497
-  },
-  {
-   "t": 9.734,
-   "guestFrame": 2510
-  },
-  {
-   "t": 9.951,
-   "guestFrame": 2523
-  },
-  {
-   "t": 10.168,
-   "guestFrame": 2536
-  }
- ],
- "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
- "caption": "Gravação real e contínua da janela do PCSX2 rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 4,3 s (pause real via emucap) e retoma por mais 3,0 s.",
- "captionEn": "Real continuous recording of the PCSX2 window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 4.3 s (a real emucap pause) and resumes for 3.0 more seconds.",
- "captionEs": "Grabación real y continua de la ventana de PCSX2 ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 4,3 s (pausa real vía emucap) y se reanuda 3,0 s más.",
- "pausedFrames": "recorded",
- "pause": {
-  "requestUtc": "2026-12-07T16:14:04.652Z",
-  "ackUtc": "2026-12-07T16:14:04.670Z",
-  "ackFrame": 2365,
-  "resumeRequestUtc": "2026-12-07T16:14:08.978Z",
-  "resumeAckUtc": "2026-12-07T16:14:08.982Z"
- },
- "freezeCheck": {
-  "observations": 2,
-  "frameCounterEqual": true,
-  "registersDigestEqual": true,
-  "ramDigestEqual": true,
-  "ramBytes": 33554432,
-  "observationUtc": [
-   "2026-12-07T16:14:04.781Z",
-   "2026-12-07T16:14:08.960Z"
+  "platform": "ps2",
+  "feature": "pause",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "cfa644f2cb8b8460574107bf9d3add55f28c39467e0dca3366f22cd1f915a32f",
+      "durationS": 8.58400011062622,
+      "fps": 59.99534016775396
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "ff6cf0ac2a1cfdc8b561ed9e29144ab3801cb0bf0ea98fb8aaa74ed846518474",
+      "durationS": 8.58400011062622,
+      "fps": 59.99534016775396
+    }
   ],
-  "frozenFrame": 2365,
-  "registersSha256": "21df006789bd63680219af47a1b666c1930d1a2e1cb611651929d5ac4b2dbae6",
-  "ram": {
-   "ee.bin": {
-    "sha256": "8abd2d465186135d32f42aef0ded1f015f09f0fe8f354279cb390ed25bcc7b4f",
-    "bytes": 33554432
-   }
-  }
- },
- "videoFreezeCheck": {
-  "pausedIntervalFramesIdentical": true,
-  "pausedIntervalRecordedFrames": 258,
-  "strictFromPauseAckIdentical": true,
-  "displaySettledMsAfterPauseAck": 13.3,
-  "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 258,
-  "distinctFramesBefore": 179,
-  "distinctFramesAfter": 178,
-  "recordedFramesBefore": 180,
-  "recordedFramesAfter": 180,
-  "lastImageChangeBeforeResumeMsAfterPauseAck": 13.3,
-  "firstImageChangeAfterResumeMsAfterResumeAck": 34.7,
-  "method": "framemd5 of the lossless x11grab recording, game area crop=1050:618:1:44 of the recorded window",
-  "wholeWindowIdenticalAfterSettle": true,
-  "wholeWindowChangesWhilePaused": 0
- },
- "captureRateFps": {
-  "before": 60.34,
-  "after": 60.34
- },
- "presentedFps": {
-  "before": 60.0,
-  "after": 59.66
- },
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x400011 \"pcsx2-qt\": (\"pcsx2-qt\" \"pcsx2-qt\")  1050x619+0+22  +435+297",
-   "frame": "0x200175 (has no name): ()  1052x693+434+253  +434+253",
-   "decorated": true,
-   "x": 434,
-   "y": 253,
-   "w": 1052,
-   "h": 692,
-   "client_rel": {
-    "x": 1,
-    "y": 44,
-    "w": 1050,
-    "h": 619
-   }
-  },
-  "display": ":171"
- },
- "platform": "ps2",
- "adapter": "pcsx2 (emucap PINE bridge)",
- "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
- "discSha256": "3ebae3f5c636d2eb12ccdb97b552a8a90befebd5655d1c70becf0723eabf2be1",
- "scene": "Rendering (rotating cube) reached from the main menu with two Cross presses",
- "notes": [
-  "PCSX2 Qt window (display mode) with openbox decorations on a private Xvfb display, run on the host as qualified.",
-  "A PCSX2 host dialog about the missing audio device (cubeb) was dismissed with one click before recording; audio is null output."
- ],
- "contentName": "current-rendering.iso",
- "clipSha256": "00b424f987acd666257131161564dc0e905b96e486a66ffbe7028bb07b5e6b31",
- "clipH264Sha256": "b2a141c28ae96c51c37e2d89d64dcaad8ef5a6525cef7ad1f55c47464d6e1a0b",
- "bytes": 163205,
- "fallbackBytes": 139598,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+  "recordedUtc": "2026-12-14T14:30:16.261325+00:00",
+  "bytes": 457684,
+  "fallbackBytes": 309212,
+  "sha256": "cfa644f2cb8b8460574107bf9d3add55f28c39467e0dca3366f22cd1f915a32f",
+  "fallbackSha256": "ff6cf0ac2a1cfdc8b561ed9e29144ab3801cb0bf0ea98fb8aaa74ed846518474",
+  "caption": "PS2 no PCSX2. A cena de teste começa pausada neste trecho contínuo. O pedido de retomada chega em 0:04.0. A gravação completa dura 129,0 s.",
+  "captionEn": "PS2 in PCSX2. This continuous excerpt opens with the test scene paused. The resume request comes at 0:04.0. The full recording lasts about 129.0 s.",
+  "captionEs": "PS2 en PCSX2. Este fragmento continuo empieza con la escena de prueba en pausa. La solicitud de reanudación llega en 0:04.0. La grabación completa dura 129,0 s.",
+  "captions": [
     {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 1094,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "620"
-    }
-   ],
-   "format": {
-    "duration": "10.333333",
-    "size": "163205"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+      "pt": "O jogo está pausado. A imagem permanece igual durante as leituras.",
+      "en": "The game is paused. The picture stays still during the reads.",
+      "es": "El juego está en pausa. La imagen permanece fija durante las lecturas.",
+      "t": 0.0,
+      "tEnd": 4.003355968
+    },
     {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 1094,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "620"
+      "pt": "O teste pede a retomada. O contador volta a avançar.",
+      "en": "The test requests a resume. The counter starts advancing again.",
+      "es": "La prueba solicita reanudar el juego. El contador vuelve a avanzar.",
+      "t": 4.003355968,
+      "tEnd": 6.654476968
+    },
+    {
+      "pt": "Um segundo pedido de retomada chega com o jogo em andamento.",
+      "en": "A second resume request arrives while the game is running.",
+      "es": "Llega otra solicitud de reanudación con el juego en marcha.",
+      "t": 6.654476968,
+      "tEnd": 8.403134968
+    },
+    {
+      "pt": "O teste pede outra pausa para preparar a verificação do código.",
+      "en": "The test requests another pause to prepare the code check.",
+      "es": "La prueba solicita otra pausa para preparar la comprobación del código.",
+      "t": 8.403134968,
+      "tEnd": 8.584000111
     }
-   ],
-   "format": {
-    "duration": "10.333333",
-    "size": "139598"
-   }
+  ],
+  "subject": {
+    "adapter": "pcsx2",
+    "emulatorSha256": "db201fd284e0a73ae87654ed898b756c8218fba89589775507d20da15151fa5f",
+    "contentName": "Demo Disc harness-pause R3 (PS2 ISO)",
+    "contentSha256": "304298efa594c019006e0d647d8f0d6e99b3aafb8f44343a4b63965e6ea846ba",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "PCSX2 Qt on Xvfb",
+    "serverProvenance": "Local emucap server 3404292-dirty with PCSX2 e660063-dirty and its PINE bridge. Native R3 ISO built privately with decimal parsing fallback, single-unit link-time optimization and two optional file probes limited to resolved disc paths. No audio assessment."
   },
-  "filter": "trim=start=0.750000:end=11.066667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     163205
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     139598
-    ]
-   ]
-  }
- }
+  "inWindowChecks": [],
+  "qualification": {
+    "runId": "ps2-pause-full-20261214-r1",
+    "singleRun": true,
+    "passed": 48,
+    "total": 48,
+    "clipWindow": {
+      "startS": 112.76600003242493,
+      "endS": 121.35000014305115
+    },
+    "masterSlots": [
+      6766,
+      7280
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 6766 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "92abe6024241273edcae6586cd48a38d2315b06c227183b5eef9ad4a52c5c5d8",
+    "runTimelineSha256": "83c14580ff29d64321c72b1937074d677f4794f659d80c577a0873058a42f252",
+    "masterSha256": "2b902a10c92b407879219f51741141cf4ef9881262b8c28efe14c09069cd2a07",
+    "logsSha256": [
+      "ff3925fdb461101843388f61b7e180dea0eea9eda15b29156ddd51711ad3d237"
+    ],
+    "policyId": "ps2-ee-pause-single-run-v1",
+    "policySha256": "40f62939fcf8fb7d8963fa49e1497897b186ff3ca54c92174a1796899d72d798",
+    "producerPinsSha256": "31f4e9f8fed5893f3d2ea1bee82f9042ef6cfd4284b9702e2ddf1ef398346e48",
+    "capture": {
+      "rule": "B with B1 half-slot and one declared launch warm-up stretch (integer microseconds)",
+      "grabs": 7744,
+      "slots": 7744,
+      "packets": 7744,
+      "rateConversion": "none",
+      "judgedGrabs": 7370,
+      "maxLatenessOutsideStretchesS": 0.003513,
+      "maxLatenessInsideStretchesS": 0.003577,
+      "stretchesS": [
+        [
+          0.0,
+          6.246142
+        ]
+      ],
+      "maxGrabGapS": 0.019675,
+      "publicBoundsMs": {
+        "judgedUnderMs": 3.6,
+        "warmupUnderMs": 3.6,
+        "maxGapUnderMs": 19.7
+      },
+      "clipFramesEqualMasterGrabs": [
+        515,
+        515,
+        515
+      ]
+    },
+    "scope": "This run covers three points in one harness-pause scene without controller input. PCSX2 e660063-dirty and server 3404292-dirty ran the R3 ISO with a US SCPH-70012 BIOS. This private build uses a decimal conversion fallback, link-time optimization and two optional file probes limited to disc paths. Two stops at Update entry per phase checked the executable .text section in EE RAM, the component address and the Tick counter with its input digest. These identity stops can occur within a frame. A repeated pause can change the stop identifier. The reads cover 32 MiB of EE memory and 35 register values exposed by the adapter. Progress requires a change outside the 40 bytes of HarnessState in RAM. GPU internals, IOP, vector units, audio and other games are outside scope. The master retains a Qt audio error dialog below the game. The 824 × 616 excerpt shows the game area without the bars. The timing check can miss a lost slot immediately after grabs more than half a slot later than all subsequent grabs.",
+    "scopePt": "A prova cobre três momentos da mesma cena harness-pause, sem comandos de controle. O PCSX2 e660063-dirty e o servidor 3404292-dirty executaram a ISO R3 com BIOS americana SCPH-70012. A compilação privada usa uma rotina alternativa de conversão decimal, otimização durante a ligação e duas consultas opcionais a arquivos restritas a caminhos do disco. Em cada fase, duas paradas na entrada de Update confirmaram o código executável da seção .text na RAM da EE, o endereço do componente e o contador Tick com seu resumo de entradas. Essas paradas identificam o jogo e podem ocorrer no meio de um quadro. A repetição da pausa pode mudar o identificador de parada. As leituras cobrem os 32 MiB da EE e os 35 valores de registradores expostos pelo adaptador. O avanço exige mudança na RAM fora dos 40 bytes de HarnessState. O teste não cobre o estado interno da GPU, IOP, unidades vetoriais, áudio ou outros jogos. O mestre mantém a caixa de erro de áudio do Qt abaixo do jogo. O trecho de 824 × 616 mostra a área do jogo, sem as barras. O teste de cadência pode deixar passar uma perda logo após capturas atrasadas em mais de meio intervalo em relação a todas as seguintes.",
+    "scopeEs": "La prueba abarca tres momentos de la misma escena harness-pause sin entradas del mando. PCSX2 e660063-dirty y el servidor 3404292-dirty ejecutaron la ISO R3 con la BIOS estadounidense SCPH-70012. Esta compilación privada usa una rutina alternativa de conversión decimal, optimización durante el enlace y dos consultas opcionales de archivos limitadas a rutas de disco. Dos paradas a la entrada de Update por fase verificaron la sección ejecutable .text en RAM de la EE, la dirección del componente y el contador Tick con su resumen de entradas. Estas paradas de identificación pueden ocurrir dentro de un cuadro. Repetir la pausa puede cambiar el identificador de parada. Las lecturas cubren los 32 MiB de la EE y 35 valores de registros expuestos por el adaptador. El avance requiere cambios en la RAM fuera de los 40 bytes de HarnessState. Quedan fuera el estado interno de la GPU, IOP, unidades vectoriales, audio y otros juegos. La grabación conserva el aviso de error de audio de Qt debajo del juego. El fragmento de 824 × 616 muestra el área de juego sin las barras. La prueba de cadencia puede omitir una pérdida justo después de capturas retrasadas más de medio intervalo respecto a todas las siguientes.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000262",
+    "e000263",
+    "e000264",
+    "e000265",
+    "e000266",
+    "e000267",
+    "e000268",
+    "e000269",
+    "e000270",
+    "e000271",
+    "e000272",
+    "e000273",
+    "e000274",
+    "e000275",
+    "e000276",
+    "e000277",
+    "e000278",
+    "e000279",
+    "e000280",
+    "e000281",
+    "e000282",
+    "e000283",
+    "e000284",
+    "e000285",
+    "e000286",
+    "e000287",
+    "e000288",
+    "e000289",
+    "e000290",
+    "e000291",
+    "e000292",
+    "e000293",
+    "e000294",
+    "e000295",
+    "e000296",
+    "e000297",
+    "e000298",
+    "e000299",
+    "e000300",
+    "e000301"
+  ]
 }
