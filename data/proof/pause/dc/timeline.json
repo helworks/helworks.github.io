@@ -5,103 +5,371 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 12.083,
+    "durationS": 8.53399992,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T16:15:14.216Z",
-  "subject": {
-    "adapter": "flycast (emucap)",
-    "emulatorSha256": "ddc4ba63ddb3c549631cf1df0478924336c01f8ff8e0477c9a28626e3ee2d6b3",
-    "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
-    "contentName": "current-rendering.runtime.elf",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses"
-  },
+  "recordedUtc": "2026-12-14T12:17:11.624581+00:00",
   "start": {
     "frame": null,
-    "state": "running"
+    "state": null
   },
   "completeness": "full",
-  "completenessNote": "Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
-  "source": "manifest.json",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "flycast",
+    "emulatorSha256": "ddc4ba63ddb3c549631cf1df0478924336c01f8ff8e0477c9a28626e3ee2d6b3",
+    "contentName": "helengine_dc.runtime.elf (dedicated harness-pause build)",
+    "contentSha256": "d2be5ea55a3d92d7339a8a3c5d4d06e122d05a625ec64253ba6849445035364c",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Flycast window (software OpenGL) on a private Xvfb display inside emucap-consoles:v1",
+    "serverProvenance": "Local emucap server build 3404292-dirty. The Flycast 2.7 host (5aa091fd) is a local build from emucap 332af9b-dirty with its native adapter and patches for SDL swap, timing and the renderer fence. It uses the interpreter and REIOS HLE BIOS."
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 2.999,
-      "type": "state",
-      "state": "running"
+      "t": 0.187314952,
+      "frame": 1045,
+      "type": "note",
+      "what": "Guest observation scene-after-resume-frozen-4",
+      "whatEn": "Guest observation scene-after-resume-frozen-4",
+      "whatEs": "Guest observation scene-after-resume-frozen-4"
     },
     {
-      "t": 2.987,
-      "tEnd": 3,
-      "waitedS": 0.013,
-      "frame": null,
-      "frameAfter": 1557,
+      "t": 0.196784952,
+      "frame": 1045,
+      "type": "note",
+      "what": "Second pause while paused (scene-after-resume): as the server answers it",
+      "whatEn": "Second pause while paused (scene-after-resume): as the server answers it",
+      "whatEs": "Second pause while paused (scene-after-resume): as the server answers it"
+    },
+    {
+      "t": 0.200341952,
+      "frame": 1045,
+      "type": "note",
+      "what": "MCP request dispatched: pause",
+      "whatEn": "MCP request dispatched: pause",
+      "whatEs": "MCP request dispatched: pause"
+    },
+    {
+      "t": 0.200341952,
+      "tEnd": 0.209700952,
+      "waitedS": 0.009359000000017659,
+      "frame": 1045,
       "type": "pause"
     },
     {
-      "t": 2.999,
-      "tEnd": 9.082,
-      "type": "state",
-      "state": "frozen"
+      "t": 3.991188952,
+      "frame": 1045,
+      "type": "note",
+      "what": "Guest observation scene-after-resume-after-second-pause",
+      "whatEn": "Guest observation scene-after-resume-after-second-pause",
+      "whatEs": "Guest observation scene-after-resume-after-second-pause"
     },
     {
-      "t": 3,
-      "tEnd": 9.077,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
-      "whatEn": "In the recording, the picture stays identical for the whole pause",
-      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
+      "t": 4.008445952,
+      "frame": 1045,
+      "type": "note",
+      "what": "Resume after the scored pause of scene-after-resume",
+      "whatEn": "Resume after the scored pause of scene-after-resume",
+      "whatEs": "Resume after the scored pause of scene-after-resume"
     },
     {
-      "t": 3,
-      "tEnd": 9.077,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
-      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
-      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+      "t": 4.012216952,
+      "frame": 1045,
+      "type": "note",
+      "what": "MCP request dispatched: resume",
+      "whatEn": "MCP request dispatched: resume",
+      "whatEs": "MCP request dispatched: resume"
     },
     {
-      "t": 6.156,
-      "tEnd": 9.069,
-      "type": "check",
-      "ok": true,
-      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
-      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
-      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
-    },
-    {
-      "t": 6.156,
-      "tEnd": 9.069,
-      "type": "check",
-      "ok": true,
-      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
-      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
-      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
-      "sha256": "42dedab5d992a00f960ad1b478dca6968ec413ee9c9755aab5294a9fff7addd4"
-    },
-    {
-      "t": 6.156,
-      "tEnd": 9.069,
-      "type": "check",
-      "ok": true,
-      "what": "A memória do console é idêntica no início e no fim da pausa",
-      "whatEn": "The console memory is identical at the start and at the end of the pause",
-      "whatEs": "La memoria de la consola es idéntica al inicio y al final de la pausa"
-    },
-    {
-      "t": 9.077,
-      "tEnd": 9.083,
-      "waitedS": 0.006,
-      "frame": 1557,
+      "t": 4.012216952,
+      "tEnd": 4.022310952,
+      "waitedS": 0.010093999999980952,
+      "frame": 1045,
       "type": "resume"
     },
     {
-      "t": 9.082,
-      "tEnd": 12.067,
-      "type": "state",
-      "state": "running"
+      "t": 4.827744952,
+      "frame": 1045,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 4.827744952,
+      "tEnd": 4.856334952,
+      "waitedS": 0.02858999999997991,
+      "frame": 1045,
+      "frameAfter": 1093,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.862901952,
+      "frame": 1093,
+      "type": "note",
+      "what": "X display sampled inside the running picture window of scene-after-resume",
+      "whatEn": "X display sampled inside the running picture window of scene-after-resume",
+      "whatEs": "X display sampled inside the running picture window of scene-after-resume"
+    },
+    {
+      "t": 5.666698952,
+      "frame": 1093,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 5.666698952,
+      "tEnd": 5.689965952,
+      "waitedS": 0.023266999999975724,
+      "frame": 1093,
+      "frameAfter": 1143,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.497646952,
+      "frame": 1143,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 6.497646952,
+      "tEnd": 6.520362952,
+      "waitedS": 0.022716000000002623,
+      "frame": 1143,
+      "frameAfter": 1194,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.524422952,
+      "frame": 1194,
+      "type": "note",
+      "what": "Resume while running (scene-after-resume): as the server answers it",
+      "whatEn": "Resume while running (scene-after-resume): as the server answers it",
+      "whatEs": "Resume while running (scene-after-resume): as the server answers it"
+    },
+    {
+      "t": 6.528333952,
+      "frame": 1194,
+      "type": "note",
+      "what": "MCP request dispatched: resume",
+      "whatEn": "MCP request dispatched: resume",
+      "whatEs": "MCP request dispatched: resume"
+    },
+    {
+      "t": 6.528333952,
+      "tEnd": 6.545403952,
+      "waitedS": 0.017070000000018126,
+      "frame": 1194,
+      "type": "resume"
+    },
+    {
+      "t": 7.049046952,
+      "frame": 1194,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 7.049046952,
+      "tEnd": 7.077998952,
+      "waitedS": 0.028952000000003864,
+      "frame": 1194,
+      "frameAfter": 1226,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.581827952,
+      "frame": 1226,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 7.581827952,
+      "tEnd": 7.599793952,
+      "waitedS": 0.01796600000000126,
+      "frame": 1226,
+      "frameAfter": 1258,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.103548952,
+      "frame": 1258,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 8.103548952,
+      "tEnd": 8.127930952,
+      "waitedS": 0.02438200000000279,
+      "frame": 1258,
+      "frameAfter": 1290,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.131804952,
+      "frame": 1290,
+      "type": "note",
+      "what": "Pause to arm identity stop scene-after-resume-B (not scored)",
+      "whatEn": "Pause to arm identity stop scene-after-resume-B (not scored)",
+      "whatEs": "Pause to arm identity stop scene-after-resume-B (not scored)"
+    },
+    {
+      "t": 8.135710952,
+      "frame": 1290,
+      "type": "note",
+      "what": "MCP request dispatched: pause",
+      "whatEn": "MCP request dispatched: pause",
+      "whatEs": "MCP request dispatched: pause"
+    },
+    {
+      "t": 8.135710952,
+      "tEnd": 8.154328952,
+      "waitedS": 0.018618000000003576,
+      "frame": 1290,
+      "type": "pause"
+    },
+    {
+      "t": 8.158295952,
+      "frame": 1290,
+      "type": "note",
+      "what": "Identity stop scene-after-resume-B: arm the exec breakpoint on HarnessSceneComponent::Update while frozen, resume to it (an identity stop, never a pause)",
+      "whatEn": "Identity stop scene-after-resume-B: arm the exec breakpoint on HarnessSceneComponent::Update while frozen, resume to it (an identity stop, never a pause)",
+      "whatEs": "Identity stop scene-after-resume-B: arm the exec breakpoint on HarnessSceneComponent::Update while frozen, resume to it (an identity stop, never a pause)"
+    },
+    {
+      "t": 8.161699952,
+      "frame": 1290,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 8.161699952,
+      "tEnd": 8.176101952,
+      "waitedS": 0.014401999999989812,
+      "frame": 1290,
+      "frameAfter": 1292,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.180139952,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 8.180139952,
+      "tEnd": 8.188280952,
+      "waitedS": 0.008140999999994847,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 8.192101952,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP request dispatched: set_breakpoint",
+      "whatEn": "MCP request dispatched: set_breakpoint",
+      "whatEs": "MCP request dispatched: set_breakpoint"
+    },
+    {
+      "t": 8.192101952,
+      "tEnd": 8.205636952,
+      "waitedS": 0.013535000000018726,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP set_breakpoint",
+      "whatEn": "MCP set_breakpoint",
+      "whatEs": "MCP set_breakpoint"
+    },
+    {
+      "t": 8.209625952,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP request dispatched: resume",
+      "whatEn": "MCP request dispatched: resume",
+      "whatEs": "MCP request dispatched: resume"
+    },
+    {
+      "t": 8.209625952,
+      "tEnd": 8.216421952,
+      "waitedS": 0.006796000000008462,
+      "frame": 1292,
+      "type": "resume"
+    },
+    {
+      "t": 8.220336952,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP request dispatched: poll_events",
+      "whatEn": "MCP request dispatched: poll_events",
+      "whatEs": "MCP request dispatched: poll_events"
+    },
+    {
+      "t": 8.220336952,
+      "tEnd": 8.228698952,
+      "waitedS": 0.00836200000000531,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 8.233210952,
+      "frame": 1292,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 8.233210952,
+      "tEnd": 8.240280952,
+      "waitedS": 0.0070699999999987995,
+      "frame": 1292,
+      "frameAfter": 1292,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
     }
   ]
 }

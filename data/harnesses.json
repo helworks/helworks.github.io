@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:03:58.398Z",
+  "updatedAt": "2026-12-14T12:24:00.436Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -2224,11 +2224,11 @@
       "environmentEn": "Linux matched native emulator + private generation profile; software display/GPU where required",
       "capabilities": {
         "pause": {
-          "status": "legacy",
-          "scope": "Executado em 2026-12-07 no Demo Disc: 25/25 verificações. Pausa confirmada e estado congelado (registradores do SH-4, RAM, VRAM e RAM do AICA completas e imagem idênticos em 6 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. O ARM7 do AICA só é coberto pelo digest da sua RAM.",
-          "scopeEn": "Run on 2026-12-07 on the Demo Disc: 25/25 checks. Pause acknowledged and state frozen (SH-4 registers, full RAM, VRAM and AICA RAM, and the image identical across 6 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. The AICA ARM7 is covered only through its RAM digest.",
-          "source": "helworks-emu/evidence/pause-20261207/dreamcast/receipt.json [sha256:6f0b6170217db0b1defc65fb8408f0a0891a1fc69aceb80d9145d9b65ea848ea]; emucap/adapters/flycast/README.md:39-87",
-          "scopeEs": "Ejecutado el 2026-12-07 en el Demo Disc: 25/25 comprobaciones. Pausa confirmada y estado congelado (registros del SH-4, RAM, VRAM y RAM del AICA completas e imagen idénticos en 6 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. El ARM7 del AICA solo queda cubierto por el digest de su RAM."
+          "status": "verified",
+          "scope": "O Flycast passou nas 48 verificações de pausa em uma execução de uma cena de teste de Dreamcast. Em três momentos, o teste pediu uma pausa e comparou cinco leituras completas, com pelo menos um segundo entre elas. O quadro, o contador do jogo, os 28 registradores SH-4 expostos e os 26 MiB de memória coincidiram. Uma segunda pausa confirmou o mesmo estado. Depois de retomar, os quadros e o contador avançaram e a imagem mudou. Um novo pedido de retomada com o jogo em andamento manteve os quadros em avanço. O trecho contínuo mostra a última retomada avaliada. A gravação inteira preserva 14.406 capturas nos mesmos 14.406 intervalos, sem conversão de taxa. O atraso em relação à referência ficou abaixo de 3,8 ms fora da inicialização e de 3,9 ms durante ela. O maior intervalo entre capturas ficou abaixo de 20,3 ms.",
+          "scopeEn": "Flycast passed all 48 pause checks in a single run of a Dreamcast test scene. At three points the test requested a pause and compared five complete reads at least a second apart. The frame, game counter, 28 exposed SH-4 registers and 26 MiB of memory agreed. A second pause confirmed the same state. After resume, the frames and counter advanced and the picture changed. Frames continued advancing after another resume request while the game was running. The continuous excerpt shows the final scored resume. The full recording preserves 14,406 grabs in 14,406 slots without rate conversion. Lateness relative to the timing floor stayed under 3.8 ms outside launch warm-up and under 3.9 ms during warm-up. The largest gap between grabs was under 20.3 ms.",
+          "source": "data/proof/pause/dc/receipt.json",
+          "scopeEs": "Flycast superó las 48 comprobaciones de pausa en una ejecución de una escena de prueba de Dreamcast. En tres momentos la prueba solicitó una pausa y comparó cinco lecturas completas separadas por al menos un segundo. Coincidieron el cuadro, el contador del juego, los 28 registros SH-4 expuestos y los 26 MiB de memoria. Una segunda pausa confirmó el mismo estado. Al reanudar, avanzaron los cuadros y el contador y cambió la imagen. Los cuadros siguieron avanzando después de otra solicitud de reanudación con el juego en marcha. El fragmento continuo muestra la última reanudación evaluada. La grabación completa conserva 14.406 capturas en 14.406 intervalos sin conversión de frecuencia. El retraso frente a la referencia quedó por debajo de 3,8 ms fuera del arranque y de 3,9 ms durante el arranque. El mayor intervalo entre capturas fue inferior a 20,3 ms."
         },
         "frameStep": {
           "status": "legacy",
