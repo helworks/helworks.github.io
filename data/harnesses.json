@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:49:16.709Z",
+  "updatedAt": "2026-12-14T14:54:52.044Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -2790,11 +2790,18 @@
           "scopeEs": "Tipos de memoria del core SNES activo; las regiones finitas exactas se descubren en la sesión. Escrituras solo en los espacios escribibles anunciados por la sesión; no es hot reload de código."
         },
         "saveLoad": {
-          "status": "supported",
-          "scope": "Exige parada comprovada na fronteira de uma instrução da CPU principal. Após avanço por frame, avançar uma instrução e verificar freeze_policy.savestate_safe; save/load não avança silenciosamente o tempo do jogo.",
-          "scopeEn": "Only proven main-CPU instruction-boundary halt. After frame step, step one instruction and verify freeze_policy.savestate_safe; state I/O never silently advances guest time.",
-          "source": "emucap/adapters/mesen2/README.md:142-146",
-          "scopeEs": "Requiere una detención comprobada en el límite de una instrucción de la CPU principal. Tras avanzar por fotograma, hay que avanzar una instrucción y comprobar freeze_policy.savestate_safe; save/load no hace avanzar silenciosamente el tiempo del juego."
+          "status": "verified",
+          "scope": "Na mesma gravação, dois estados salvos voltaram a produzir os mesmos registradores, memória e imagem estabilizada nas seis repetições, inclusive em um novo processo do Mesen. Oito cargas inválidas foram recusadas sem alterar as leituras.",
+          "scopeEn": "In one recording, two saves reproduced the same registers, memory and settled picture across six replays, including in a fresh Mesen process. Eight invalid loads were refused with unchanged readings.",
+          "source": "data/proof/saveLoad/snes/receipt.json",
+          "scopeEs": "En una sola grabación, dos estados guardados reprodujeron los mismos registros, memoria e imagen estabilizada en seis repeticiones, incluso en un proceso nuevo de Mesen. Se rechazaron ocho cargas inválidas sin cambios en las lecturas.",
+          "before": {
+            "status": "supported",
+            "scope": "Exige parada comprovada na fronteira de uma instrução da CPU principal. Após avanço por frame, avançar uma instrução e verificar freeze_policy.savestate_safe; save/load não avança silenciosamente o tempo do jogo.",
+            "scopeEn": "Only proven main-CPU instruction-boundary halt. After frame step, step one instruction and verify freeze_policy.savestate_safe; state I/O never silently advances guest time.",
+            "scopeEs": "Requiere una detención comprobada en el límite de una instrucción de la CPU principal. Tras avanzar por fotograma, hay que avanzar una instrucción y comprobar freeze_policy.savestate_safe; save/load no hace avanzar silenciosamente el tiempo del juego.",
+            "source": "emucap/adapters/mesen2/README.md:142-146"
+          }
         },
         "restartReplay": {
           "status": "unsupported",

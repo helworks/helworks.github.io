@@ -1,0 +1,197 @@
+{
+  "platform": "snes",
+  "feature": "saveLoad",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "42952462c3ae935246d370f0056e71793891a7cc2a6482499d9deea96e2c97e1",
+      "durationS": 19.884000062942505,
+      "fps": 59.99497108373146
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "3d6875081e46e39cb84348207bd990a3cbfc994e37f40c8ba9bbc2299d9b9fa1",
+      "durationS": 19.884000062942505,
+      "fps": 59.99497108373146
+    }
+  ],
+  "recordedUtc": "2026-12-14T14:52:04.270432+00:00",
+  "bytes": 873918,
+  "fallbackBytes": 843081,
+  "sha256": "42952462c3ae935246d370f0056e71793891a7cc2a6482499d9deea96e2c97e1",
+  "fallbackSha256": "3d6875081e46e39cb84348207bd990a3cbfc994e37f40c8ba9bbc2299d9b9fa1",
+  "caption": "O jogo volta ao ponto salvo na abertura. Depois de 60 quadros e uma instrução da CPU, o estado e a imagem estabilizada coincidem com a primeira passagem.",
+  "captionEn": "The game returns to the opening save. After 60 frames and one CPU instruction, the state and settled picture match the first pass.",
+  "captionEs": "El juego vuelve al punto guardado al inicio. Tras 60 cuadros y una instrucción de CPU, el estado y la imagen estabilizada coinciden con la primera pasada.",
+  "captions": [
+    {
+      "pt": "O servidor salva a abertura em uma parada segura e mede o arquivo. A primeira passagem serve de referência.",
+      "en": "The server saves at a safe halt during the opening and measures the file. The first pass is the reference.",
+      "es": "El servidor guarda la partida en una parada segura al inicio y mide el archivo. La primera pasada sirve de referencia.",
+      "t": 0,
+      "tEnd": 6.347594973
+    },
+    {
+      "pt": "Ao carregar, o relógio do SNES e o contador do jogo voltam ao ponto salvo. A linha do tempo mostra os callbacks do adaptador, que continuam em frente.",
+      "en": "Loading restores the SNES clock and game counter. The timeline shows the adapter’s frame callbacks, which keep counting forward.",
+      "es": "La carga restaura el reloj del SNES y el contador del juego. La línea de tiempo muestra los callbacks del adaptador, que siguen avanzando.",
+      "t": 6.347594973,
+      "tEnd": 13.140865973
+    },
+    {
+      "pt": "Uma segunda carga repete o percurso. Cada avanço de 60 quadros termina com uma instrução da CPU para alcançar uma parada segura.",
+      "en": "A second load repeats the sequence. Each 60-frame advance ends with one CPU instruction to reach a safe halt.",
+      "es": "Una segunda carga repite el recorrido. Cada avance de 60 cuadros termina con una instrucción de CPU para alcanzar una parada segura.",
+      "t": 13.140865973,
+      "tEnd": 19.884000063
+    }
+  ],
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "1e0b713f8a653ba959c1334d6e1313d06aeda97b6b8483e1e62aa9c1a0b4215d",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Private server build 36f5284-private-snes-binding-r2 with a local fix binding SNES instruction snapshots to the loaded ROM. MesenCE 2.2.1 at 20ba206c with 27 emucap patches (e242a2c4)."
+  },
+  "inWindowChecks": [
+    "boot.running_before_pause",
+    "boot.pause_ack",
+    "boot.save",
+    "boot.baseline",
+    "boot.identity.code",
+    "boot.identity.pc",
+    "boot.identity.counter",
+    "boot.first.restore",
+    "boot.first.replay",
+    "boot.repeat.restore",
+    "boot.repeat.replay"
+  ],
+  "qualification": {
+    "runId": "snes-saveload-full-20261214-r1",
+    "singleRun": true,
+    "passed": 57,
+    "total": 57,
+    "clipWindow": {
+      "startS": 9.19700002670288,
+      "endS": 29.081000089645386
+    },
+    "masterSlots": [
+      552,
+      1744
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 552 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "b53a43bd59c033c762ccb21bdb2ae38ab6dfebb9d678368b91329c7b34438f79",
+    "runTimelineSha256": "cfe30f769634e670646489046eecafb554745263efb358707a95ffa31ac3f687",
+    "masterSha256": "51372226d50f073107db9346db728fa5adfdd370dbccdd3196fb7ed29076516d",
+    "logsSha256": [
+      "f3e68829d20617bc2bb49668cb25f6279abd8380cad1325a3309c7ddce337d01"
+    ],
+    "policyId": "snes-saveload-single-run-v1",
+    "policySha256": "63bd20b98a9a5ef24f4a69ba4d8a58226bc391b4b2f13bd1d96a623576072693",
+    "producerPinsSha256": "3a1f16317fa0c412a4704b5782b079d4a80bd592b9d447f46a3f0ea54a908be2",
+    "capture": {
+      "rule": "B with B1 half-slot and two declared launch warm-up stretches (integer microseconds)",
+      "grabs": 6243,
+      "slots": 6243,
+      "packets": 6243,
+      "rateConversion": "none",
+      "judgedGrabs": 5422,
+      "maxLatenessOutsideStretchesS": 0.005821,
+      "maxLatenessInsideStretchesS": 0.003755,
+      "stretchesS": [
+        [
+          0,
+          7.617065
+        ],
+        [
+          59.800565,
+          65.872948
+        ]
+      ],
+      "maxGrabGapS": 0.022285,
+      "publicBoundsMs": {
+        "judgedUnderMs": 5.9,
+        "warmupUnderMs": 3.8,
+        "maxGapUnderMs": 22.3
+      },
+      "clipFramesEqualMasterGrabs": [
+        1193,
+        1193,
+        1193
+      ]
+    },
+    "scope": "SNES Demo Disc, patched MesenCE and a private server with a local fix binding the state to the ROM. This 19.8 s excerpt shows the opening. The 104.0 s recording includes another save point, two loads per point in the original process and one more in a fresh process. Each load restores the native frame and SNES clock. The displayed frame counts adapter callbacks. We compare registers, WRAM, VRAM, CGRAM, OAM and the first 128 KiB of the CPU bus. The first scanline alone does not guarantee a safe halt. After 60 frames, one CPU instruction reaches a safe halt confirmed by the adapter. We compare the settled picture at the end of each advance. No controller input or audio check. Capture preserved 6,243 samples over the same number of 16.667 ms slots. Lateness stayed under 5.9 ms outside the two launch intervals and under 3.8 ms during them.",
+    "scopePt": "SNES Demo Disc, MesenCE com patches e servidor privado com correção local que vincula o estado à ROM. O trecho de 19,8 s mostra a abertura. A gravação de 104,0 s inclui outro ponto, duas cargas por ponto no processo inicial e mais uma em um processo novo. Cada carga restaura o quadro nativo e o relógio do SNES. O número de quadro exibido conta callbacks do adaptador. Comparamos registradores, WRAM, VRAM, CGRAM, OAM e os primeiros 128 KiB do barramento da CPU. A primeira linha da tela por si só não garante uma parada segura. Após os 60 quadros, uma instrução da CPU leva a um ponto seguro confirmado pelo adaptador. Comparamos a imagem estabilizada ao final do avanço. Sem comandos de controle ou teste de áudio. A captura preservou 6.243 amostras em igual número de intervalos de 16,667 ms. O atraso ficou abaixo de 5,9 ms fora das duas inicializações e de 3,8 ms durante elas.",
+    "scopeEs": "SNES Demo Disc, MesenCE con parches y servidor privado con una corrección local que vincula el estado a la ROM. Este fragmento de 19,8 s muestra el inicio. La grabación de 104,0 s incluye otro punto, dos cargas por punto en el proceso inicial y una más en un proceso nuevo. Cada carga restaura el cuadro nativo y el reloj del SNES. El número de cuadro mostrado cuenta callbacks del adaptador. Comparamos registros, WRAM, VRAM, CGRAM, OAM y los primeros 128 KiB del bus de la CPU. La primera línea por sí sola no garantiza una parada segura. Tras 60 cuadros, una instrucción de CPU lleva a una parada segura confirmada por el adaptador. Comparamos la imagen estabilizada al final del avance. Sin entrada de mando ni prueba de audio. La captura conservó 6.243 muestras en igual número de intervalos de 16,667 ms. El retraso quedó por debajo de 5,9 ms fuera de los dos inicios y de 3,8 ms durante ellos.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000029",
+    "e000030",
+    "e000031",
+    "e000032",
+    "e000033",
+    "e000034",
+    "e000035",
+    "e000036",
+    "e000037",
+    "e000038",
+    "e000039",
+    "e000040",
+    "e000041",
+    "e000042",
+    "e000043",
+    "e000044",
+    "e000045",
+    "e000046",
+    "e000047",
+    "e000048",
+    "e000049",
+    "e000050",
+    "e000051",
+    "e000052",
+    "e000053",
+    "e000054",
+    "e000055",
+    "e000056",
+    "e000057",
+    "e000058",
+    "e000059",
+    "e000060",
+    "e000061",
+    "e000062",
+    "e000063",
+    "e000064",
+    "e000065",
+    "e000066",
+    "e000067",
+    "e000068",
+    "e000069",
+    "e000070",
+    "e000071",
+    "e000072",
+    "e000073",
+    "e000074",
+    "e000075",
+    "e000076",
+    "e000077",
+    "e000078",
+    "e000079",
+    "e000080",
+    "e000081",
+    "e000082",
+    "e000083",
+    "e000084",
+    "e000085",
+    "e000086",
+    "e000087"
+  ]
+}

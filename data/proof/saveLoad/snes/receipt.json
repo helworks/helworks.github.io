@@ -1,0 +1,14 @@
+{
+  "platform": "snes",
+  "feature": "saveLoad",
+  "passed": 57,
+  "total": 57,
+  "date": "2026-12-14",
+  "runId": "snes-saveload-full-20261214-r1",
+  "singleRun": true,
+  "fullReceiptSha256": "b53a43bd59c033c762ccb21bdb2ae38ab6dfebb9d678368b91329c7b34438f79",
+  "summary": "Na mesma gravação, dois estados salvos voltaram a produzir os mesmos registradores, memória e imagem estabilizada nas seis repetições, inclusive em um novo processo do Mesen. Oito cargas inválidas foram recusadas sem alterar as leituras.",
+  "summaryEn": "In one recording, two saves reproduced the same registers, memory and settled picture across six replays, including in a fresh Mesen process. Eight invalid loads were refused with unchanged readings.",
+  "summaryEs": "En una sola grabación, dos estados guardados reprodujeron los mismos registros, memoria e imagen estabilizada en seis repeticiones, incluso en un proceso nuevo de Mesen. Se rechazaron ocho cargas inválidas sin cambios en las lecturas.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
+}

@@ -1,0 +1,549 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "snes",
+  "feature": "saveLoad",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 19.884000063,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-14T14:52:04.270432+00:00",
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "1e0b713f8a653ba959c1334d6e1313d06aeda97b6b8483e1e62aa9c1a0b4215d",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Private server build 36f5284-private-snes-binding-r2 with a local fix binding SNES instruction snapshots to the loaded ROM. MesenCE 2.2.1 at 20ba206c with 27 emucap patches (e242a2c4)."
+  },
+  "events": [
+    {
+      "t": 0.460810973,
+      "frame": 18,
+      "type": "note",
+      "what": "Guest observation boot-paused-0",
+      "whatEn": "Guest observation boot-paused-0",
+      "whatEs": "Guest observation boot-paused-0"
+    },
+    {
+      "t": 0.465637973,
+      "frame": 18,
+      "type": "check",
+      "ok": true,
+      "what": "boot.running_before_pause",
+      "whatEn": "boot.running_before_pause",
+      "whatEs": "boot.running_before_pause"
+    },
+    {
+      "t": 0.469554973,
+      "frame": 18,
+      "type": "check",
+      "ok": true,
+      "what": "boot.pause_ack",
+      "whatEn": "boot.pause_ack",
+      "whatEs": "boot.pause_ack"
+    },
+    {
+      "t": 0.473667973,
+      "frame": 18,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.473667973,
+      "tEnd": 0.502209973,
+      "waitedS": 0.02854200000000162,
+      "frame": 18,
+      "frameAfter": 18,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.515010973,
+      "frame": 18,
+      "type": "note",
+      "what": "MCP request dispatched: save_state",
+      "whatEn": "MCP request dispatched: save_state",
+      "whatEs": "MCP request dispatched: save_state"
+    },
+    {
+      "t": 0.515010973,
+      "tEnd": 0.863095973,
+      "waitedS": 0.3480849999999993,
+      "frame": 18,
+      "type": "save",
+      "sha256": "81fde03ac103d3feb9c1efe4bb8e8c9078998941ef68fe2361adf6331de03830"
+    },
+    {
+      "t": 0.873701973,
+      "frame": 18,
+      "type": "note",
+      "what": "MCP request dispatched: snapshot_receipt",
+      "whatEn": "MCP request dispatched: snapshot_receipt",
+      "whatEs": "MCP request dispatched: snapshot_receipt"
+    },
+    {
+      "t": 0.873701973,
+      "tEnd": 0.896776973,
+      "waitedS": 0.023074999999998624,
+      "frame": 18,
+      "type": "note",
+      "what": "MCP snapshot_receipt",
+      "whatEn": "MCP snapshot_receipt",
+      "whatEs": "MCP snapshot_receipt"
+    },
+    {
+      "t": 2.340158973,
+      "frame": 18,
+      "type": "note",
+      "what": "Guest observation boot-saved",
+      "whatEn": "Guest observation boot-saved",
+      "whatEs": "Guest observation boot-saved"
+    },
+    {
+      "t": 2.345560973,
+      "frame": 18,
+      "type": "check",
+      "ok": true,
+      "what": "boot.save",
+      "whatEn": "boot.save",
+      "whatEs": "boot.save"
+    },
+    {
+      "t": 2.349257973,
+      "frame": 18,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 2.349257973,
+      "tEnd": 3.464592973,
+      "waitedS": 1.115335,
+      "frame": 18,
+      "frameAfter": 78,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 3.472252973,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 3.472252973,
+      "tEnd": 3.589153973,
+      "waitedS": 0.11690100000000037,
+      "frame": 78,
+      "frameAfter": 78,
+      "type": "note",
+      "what": "Avança uma instrução da CPU no mesmo quadro",
+      "whatEn": "Advance one CPU instruction in the same frame",
+      "whatEs": "Avanza una instrucción de la CPU en el mismo cuadro"
+    },
+    {
+      "t": 4.394284973,
+      "frame": 78,
+      "type": "note",
+      "what": "Guest observation boot-continued",
+      "whatEn": "Guest observation boot-continued",
+      "whatEs": "Guest observation boot-continued"
+    },
+    {
+      "t": 6.258614973,
+      "frame": 78,
+      "type": "note",
+      "what": "Guest observation boot-held",
+      "whatEn": "Guest observation boot-held",
+      "whatEs": "Guest observation boot-held"
+    },
+    {
+      "t": 6.263742973,
+      "frame": 78,
+      "type": "check",
+      "ok": true,
+      "what": "boot.baseline",
+      "whatEn": "boot.baseline",
+      "whatEs": "boot.baseline"
+    },
+    {
+      "t": 6.267674973,
+      "frame": 78,
+      "type": "check",
+      "ok": true,
+      "what": "boot.identity.code",
+      "whatEn": "boot.identity.code",
+      "whatEs": "boot.identity.code"
+    },
+    {
+      "t": 6.271554973,
+      "frame": 78,
+      "type": "check",
+      "ok": true,
+      "what": "boot.identity.pc",
+      "whatEn": "boot.identity.pc",
+      "whatEs": "boot.identity.pc"
+    },
+    {
+      "t": 6.275320973,
+      "frame": 78,
+      "type": "check",
+      "ok": true,
+      "what": "boot.identity.counter",
+      "whatEn": "boot.identity.counter",
+      "whatEs": "boot.identity.counter"
+    },
+    {
+      "t": 6.279988973,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP request dispatched: snapshot_receipt",
+      "whatEn": "MCP request dispatched: snapshot_receipt",
+      "whatEs": "MCP request dispatched: snapshot_receipt"
+    },
+    {
+      "t": 6.279988973,
+      "tEnd": 6.301377973,
+      "waitedS": 0.02138900000000099,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP snapshot_receipt",
+      "whatEn": "MCP snapshot_receipt",
+      "whatEs": "MCP snapshot_receipt"
+    },
+    {
+      "t": 6.309736973,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 6.309736973,
+      "tEnd": 6.339064973,
+      "waitedS": 0.029328000000001353,
+      "frame": 78,
+      "frameAfter": 78,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.347594973,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP request dispatched: load_state",
+      "whatEn": "MCP request dispatched: load_state",
+      "whatEs": "MCP request dispatched: load_state"
+    },
+    {
+      "t": 6.347594973,
+      "tEnd": 6.388844973,
+      "waitedS": 0.04125000000000156,
+      "frame": 78,
+      "type": "load",
+      "sha256": "81fde03ac103d3feb9c1efe4bb8e8c9078998941ef68fe2361adf6331de03830"
+    },
+    {
+      "t": 7.237763973,
+      "frame": 78,
+      "type": "note",
+      "what": "Guest observation boot.first-loaded",
+      "whatEn": "Guest observation boot.first-loaded",
+      "whatEs": "Guest observation boot.first-loaded"
+    },
+    {
+      "t": 9.073375973,
+      "frame": 78,
+      "type": "note",
+      "what": "Guest observation boot.first-delayed",
+      "whatEn": "Guest observation boot.first-delayed",
+      "whatEs": "Guest observation boot.first-delayed"
+    },
+    {
+      "t": 9.079473973,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP request dispatched: snapshot_receipt",
+      "whatEn": "MCP request dispatched: snapshot_receipt",
+      "whatEs": "MCP request dispatched: snapshot_receipt"
+    },
+    {
+      "t": 9.079473973,
+      "tEnd": 9.100682973,
+      "waitedS": 0.021208999999998923,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP snapshot_receipt",
+      "whatEn": "MCP snapshot_receipt",
+      "whatEs": "MCP snapshot_receipt"
+    },
+    {
+      "t": 9.110057973,
+      "frame": 78,
+      "type": "check",
+      "ok": true,
+      "what": "boot.first.restore",
+      "whatEn": "boot.first.restore",
+      "whatEs": "boot.first.restore"
+    },
+    {
+      "t": 9.113903973,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 9.113903973,
+      "tEnd": 10.225188973,
+      "waitedS": 1.1112849999999987,
+      "frame": 78,
+      "frameAfter": 138,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 10.232551973,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 10.232551973,
+      "tEnd": 10.393045973,
+      "waitedS": 0.16049399999999991,
+      "frame": 138,
+      "frameAfter": 138,
+      "type": "note",
+      "what": "Avança uma instrução da CPU no mesmo quadro",
+      "whatEn": "Advance one CPU instruction in the same frame",
+      "whatEs": "Avanza una instrucción de la CPU en el mismo cuadro"
+    },
+    {
+      "t": 11.233004973,
+      "frame": 138,
+      "type": "note",
+      "what": "Guest observation boot.first-continued",
+      "whatEn": "Guest observation boot.first-continued",
+      "whatEs": "Guest observation boot.first-continued"
+    },
+    {
+      "t": 13.061543973,
+      "frame": 138,
+      "type": "note",
+      "what": "Guest observation boot.first-held",
+      "whatEn": "Guest observation boot.first-held",
+      "whatEs": "Guest observation boot.first-held"
+    },
+    {
+      "t": 13.066607973,
+      "frame": 138,
+      "type": "check",
+      "ok": true,
+      "what": "boot.first.replay",
+      "whatEn": "boot.first.replay",
+      "whatEs": "boot.first.replay"
+    },
+    {
+      "t": 13.071709973,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP request dispatched: snapshot_receipt",
+      "whatEn": "MCP request dispatched: snapshot_receipt",
+      "whatEs": "MCP request dispatched: snapshot_receipt"
+    },
+    {
+      "t": 13.071709973,
+      "tEnd": 13.093343973,
+      "waitedS": 0.021634000000002374,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP snapshot_receipt",
+      "whatEn": "MCP snapshot_receipt",
+      "whatEs": "MCP snapshot_receipt"
+    },
+    {
+      "t": 13.101821973,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 13.101821973,
+      "tEnd": 13.132430973,
+      "waitedS": 0.030608999999998332,
+      "frame": 138,
+      "frameAfter": 138,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.140865973,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP request dispatched: load_state",
+      "whatEn": "MCP request dispatched: load_state",
+      "whatEs": "MCP request dispatched: load_state"
+    },
+    {
+      "t": 13.140865973,
+      "tEnd": 13.183255973,
+      "waitedS": 0.042389999999997485,
+      "frame": 138,
+      "type": "load",
+      "sha256": "81fde03ac103d3feb9c1efe4bb8e8c9078998941ef68fe2361adf6331de03830"
+    },
+    {
+      "t": 13.978228973,
+      "frame": 138,
+      "type": "note",
+      "what": "Guest observation boot.repeat-loaded",
+      "whatEn": "Guest observation boot.repeat-loaded",
+      "whatEs": "Guest observation boot.repeat-loaded"
+    },
+    {
+      "t": 15.850653973,
+      "frame": 138,
+      "type": "note",
+      "what": "Guest observation boot.repeat-delayed",
+      "whatEn": "Guest observation boot.repeat-delayed",
+      "whatEs": "Guest observation boot.repeat-delayed"
+    },
+    {
+      "t": 15.856817973,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP request dispatched: snapshot_receipt",
+      "whatEn": "MCP request dispatched: snapshot_receipt",
+      "whatEs": "MCP request dispatched: snapshot_receipt"
+    },
+    {
+      "t": 15.856817973,
+      "tEnd": 15.878247973,
+      "waitedS": 0.021429999999998728,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP snapshot_receipt",
+      "whatEn": "MCP snapshot_receipt",
+      "whatEs": "MCP snapshot_receipt"
+    },
+    {
+      "t": 15.888110973,
+      "frame": 138,
+      "type": "check",
+      "ok": true,
+      "what": "boot.repeat.restore",
+      "whatEn": "boot.repeat.restore",
+      "whatEs": "boot.repeat.restore"
+    },
+    {
+      "t": 15.891827973,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 15.891827973,
+      "tEnd": 17.001335973,
+      "waitedS": 1.1095080000000017,
+      "frame": 138,
+      "frameAfter": 198,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 17.016106973,
+      "frame": 198,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 17.016106973,
+      "tEnd": 17.136153973,
+      "waitedS": 0.12004699999999957,
+      "frame": 198,
+      "frameAfter": 198,
+      "type": "note",
+      "what": "Avança uma instrução da CPU no mesmo quadro",
+      "whatEn": "Advance one CPU instruction in the same frame",
+      "whatEs": "Avanza una instrucción de la CPU en el mismo cuadro"
+    },
+    {
+      "t": 17.942021973,
+      "frame": 198,
+      "type": "note",
+      "what": "Guest observation boot.repeat-continued",
+      "whatEn": "Guest observation boot.repeat-continued",
+      "whatEs": "Guest observation boot.repeat-continued"
+    },
+    {
+      "t": 19.836019973,
+      "frame": 198,
+      "type": "note",
+      "what": "Guest observation boot.repeat-held",
+      "whatEn": "Guest observation boot.repeat-held",
+      "whatEs": "Guest observation boot.repeat-held"
+    },
+    {
+      "t": 19.841372973,
+      "frame": 198,
+      "type": "check",
+      "ok": true,
+      "what": "boot.repeat.replay",
+      "whatEn": "boot.repeat.replay",
+      "whatEs": "boot.repeat.replay"
+    },
+    {
+      "t": 19.845124973,
+      "frame": 198,
+      "type": "note",
+      "what": "MCP request dispatched: resume",
+      "whatEn": "MCP request dispatched: resume",
+      "whatEs": "MCP request dispatched: resume"
+    },
+    {
+      "t": 19.845124973,
+      "tEnd": 19.876175973,
+      "waitedS": 0.031051000000001494,
+      "frame": 198,
+      "type": "resume"
+    }
+  ]
+}
