@@ -1,319 +1,146 @@
 {
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T17:31:33.116Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 3.04,
-   "state": "running"
-  },
-  {
-   "t0": 3.04,
-   "t1": 7.237,
-   "state": "paused"
-  },
-  {
-   "t0": 7.237,
-   "t1": 10.233,
-   "state": "running"
-  }
- ],
- "frames": [
-  {
-   "t": 0.213,
-   "guestFrame": 3120
-  },
-  {
-   "t": 0.426,
-   "guestFrame": 3129
-  },
-  {
-   "t": 0.637,
-   "guestFrame": 3138
-  },
-  {
-   "t": 0.849,
-   "guestFrame": 3148
-  },
-  {
-   "t": 1.063,
-   "guestFrame": 3160
-  },
-  {
-   "t": 1.276,
-   "guestFrame": 3170
-  },
-  {
-   "t": 1.492,
-   "guestFrame": 3181
-  },
-  {
-   "t": 1.709,
-   "guestFrame": 3192
-  },
-  {
-   "t": 1.922,
-   "guestFrame": 3203
-  },
-  {
-   "t": 2.136,
-   "guestFrame": 3212
-  },
-  {
-   "t": 2.35,
-   "guestFrame": 3222
-  },
-  {
-   "t": 2.562,
-   "guestFrame": 3232
-  },
-  {
-   "t": 2.774,
-   "guestFrame": 3242
-  },
-  {
-   "t": 2.986,
-   "guestFrame": 3252
-  },
-  {
-   "t": 3.046,
-   "guestFrame": 3252
-  },
-  {
-   "t": 3.094,
-   "guestFrame": 3252
-  },
-  {
-   "t": 3.609,
-   "guestFrame": 3252
-  },
-  {
-   "t": 4.124,
-   "guestFrame": 3252
-  },
-  {
-   "t": 4.636,
-   "guestFrame": 3252
-  },
-  {
-   "t": 5.149,
-   "guestFrame": 3252
-  },
-  {
-   "t": 5.659,
-   "guestFrame": 3252
-  },
-  {
-   "t": 6.169,
-   "guestFrame": 3252
-  },
-  {
-   "t": 6.682,
-   "guestFrame": 3252
-  },
-  {
-   "t": 7.224,
-   "guestFrame": 3252
-  },
-  {
-   "t": 7.265,
-   "guestFrame": 3254
-  },
-  {
-   "t": 7.497,
-   "guestFrame": 3262
-  },
-  {
-   "t": 7.708,
-   "guestFrame": 3270
-  },
-  {
-   "t": 7.921,
-   "guestFrame": 3278
-  },
-  {
-   "t": 8.134,
-   "guestFrame": 3288
-  },
-  {
-   "t": 8.348,
-   "guestFrame": 3296
-  },
-  {
-   "t": 8.562,
-   "guestFrame": 3307
-  },
-  {
-   "t": 8.775,
-   "guestFrame": 3316
-  },
-  {
-   "t": 8.988,
-   "guestFrame": 3326
-  },
-  {
-   "t": 9.198,
-   "guestFrame": 3336
-  },
-  {
-   "t": 9.41,
-   "guestFrame": 3346
-  },
-  {
-   "t": 9.623,
-   "guestFrame": 3356
-  },
-  {
-   "t": 9.837,
-   "guestFrame": 3366
-  },
-  {
-   "t": 10.049,
-   "guestFrame": 3377
-  }
- ],
- "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only, not one per video frame)",
- "caption": "Gravação real e contínua da janela do xemu rodando o Demo Disc. Roda por 3,0 s, pausa aos 3,0 s por 4,2 s (pause real via emucap) e retoma por mais 3,0 s. O xemu rodou a ~75–78% da velocidade real nesta máquina (renderização por software; contador de quadros do console a 45–47/s em vez de 60/s). Este clipe verifica o contador de quadros, os registradores da CPU e a própria imagem gravada durante a pausa; a verificação da memória completa está no recibo de qualificação.",
- "captionEn": "Real continuous recording of the xemu window running the Demo Disc. Runs for 3.0 s, pauses at 3.0 s for 4.2 s (a real emucap pause) and resumes for 3.0 more seconds. xemu ran at ~75–78% of real-time speed on this host (software rendering; console frame counter at 45–47/s instead of 60/s). This clip checks the frame counter, the CPU registers and the recorded image during the pause; the full-memory check is in the qualification receipt.",
- "captionEs": "Grabación real y continua de la ventana de xemu ejecutando el Demo Disc. Corre 3,0 s, se pausa a los 3,0 s durante 4,2 s (pausa real vía emucap) y se reanuda 3,0 s más. xemu corrió a ~75–78% de la velocidad real en esta máquina (renderizado por software; contador de cuadros de la consola a 45–47/s en lugar de 60/s). Este clip verifica el contador de cuadros, los registros de la CPU y la propia imagen grabada durante la pausa; la verificación de la memoria completa está en el recibo de calificación.",
- "pausedFrames": "recorded",
- "pause": {
-  "requestUtc": "2026-12-07T17:31:36.110Z",
-  "ackUtc": "2026-12-07T17:31:36.157Z",
-  "ackFrame": 3252,
-  "resumeRequestUtc": "2026-12-07T17:31:40.347Z",
-  "resumeAckUtc": "2026-12-07T17:31:40.354Z"
- },
- "freezeCheck": {
-  "observations": 2,
-  "frameCounterEqual": true,
-  "registersDigestEqual": true,
-  "ramDigest": "not taken in this clip",
-  "fullMemoryQualification": "docs/cpu-tracing-pause-20261207/xbox/receipt.json (sha256 32a4ff964eb53ad0691160f79945df11347446e0f3ab5f9f386d638eabb43f5b)",
-  "observationUtc": [
-   "2026-12-07T17:31:36.189Z",
-   "2026-12-07T17:31:40.324Z"
+  "platform": "xbox",
+  "feature": "pause",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "4e9ad695f7835a421b54941058f85bf5508216bb69ba3244aad258c11d10f302",
+      "durationS": 12.349999904632568,
+      "fps": 59.99514209375759
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "9f71eccd7f4a944bda58fb36de74e6d3569b62baac25e129030a627a6f2d025f",
+      "durationS": 12.349999904632568,
+      "fps": 59.99514209375759
+    }
   ],
-  "frozenFrame": 3252,
-  "registersSha256": "c83f671350aeebb896e7779264439e376e848bc01411b5489f3efdf6772eea0a",
-  "cpuTargets": [
-   "main"
+  "recordedUtc": "2026-12-14T19:23:47.635632+00:00",
+  "bytes": 101550,
+  "fallbackBytes": 82674,
+  "sha256": "4e9ad695f7835a421b54941058f85bf5508216bb69ba3244aad258c11d10f302",
+  "fallbackSha256": "9f71eccd7f4a944bda58fb36de74e6d3569b62baac25e129030a627a6f2d025f",
+  "caption": "O cubo fica parado até 0:04.0. Após retomar, o teste repete o comando enquanto o jogo avança e pede uma nova pausa.",
+  "captionEn": "The cube stays still until 0:04.0. After resuming, the test sends another resume request during play and pauses again.",
+  "captionEs": "El cubo permanece quieto hasta 0:04.0. Tras reanudar, la prueba repite la orden mientras avanza el juego y vuelve a pausarlo.",
+  "captions": [
+    {
+      "pt": "O cubo permanece parado na terceira pausa avaliada.",
+      "en": "The cube stays still during the third measured pause.",
+      "es": "El cubo permanece quieto durante la tercera pausa evaluada.",
+      "t": 0.0,
+      "tEnd": 4.013978924
+    },
+    {
+      "pt": "O teste retoma o jogo. O cubo volta a girar.",
+      "en": "The test resumes the game. The cube rotates again.",
+      "es": "La prueba reanuda el juego. El cubo vuelve a girar.",
+      "t": 4.013978924,
+      "tEnd": 7.154602924
+    },
+    {
+      "pt": "Uma segunda ordem de retomada mantém o jogo em movimento.",
+      "en": "A second resume request leaves the game running.",
+      "es": "Una segunda orden de reanudación mantiene el juego en marcha.",
+      "t": 7.154602924,
+      "tEnd": 10.281434924
+    },
+    {
+      "pt": "A pausa final permite conferir a memória e o tempo do jogo.",
+      "en": "The final pause lets the test check memory and game time.",
+      "es": "La pausa final permite comprobar la memoria y el tiempo del juego.",
+      "t": 10.281434924,
+      "tEnd": 12.349999905
+    }
   ],
-  "statusFieldsCompared": [
-   "qmp_status"
+  "subject": {
+    "adapter": "xemu",
+    "emulatorSha256": "3446eb2a03ac677cc803cb17c08c744fb94a2265834445cd766d54b0fdc00f36",
+    "contentName": "HelEngine Xbox Demo Disc, Cube Test",
+    "contentSha256": "b1987203976f00ea306a50de023d0950ffba131fab8603e71004841bf2aa2788",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "renderer": "xemu window on private Xvfb",
+    "serverProvenance": "Local emucap-mcp d1d301c-dirty with xemu and its private Xbox bridge, identified by SHA-256."
+  },
+  "inWindowChecks": [],
+  "qualification": {
+    "runId": "xb-full1",
+    "singleRun": true,
+    "passed": 48,
+    "total": 48,
+    "clipWindow": {
+      "startS": 306.42000007629395,
+      "endS": 318.7699999809265
+    },
+    "masterSlots": [
+      18385,
+      19125
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 18385 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "edced22d79176acce220f89bd5e085aefb31ad01d87c4a08f86a6b42fb52d63c",
+    "runTimelineSha256": "00c400182d802947898515b08b667332e4223f5749afc3df4ab811bf9c6a6ded",
+    "masterSha256": "bbc9574cc6880ca09a79bd98b00cade06b1321dca2205e794e7822ed8b345fac",
+    "logsSha256": [
+      "2583ae516125b6e4e7c258dd3f9fcd267191de3e273e4bbcc0c6acbf10c07b07"
+    ],
+    "policyId": "xbox-cube-pause-single-run-v1",
+    "policySha256": "6f76582f5745c9f89e29f93f639f0ffe52057480b255985b6a5cf9bd7776e0bc",
+    "producerPinsSha256": "c9fada30b601b8234374f09ba190b1c7255d3b1fb409bc9a2d20d66511141032",
+    "capture": {
+      "rule": "Strict B1 including launch, integer microseconds",
+      "grabs": 20352,
+      "slots": 20352,
+      "packets": 20352,
+      "rateConversion": "none",
+      "judgedGrabs": 20352,
+      "maxLatenessWholeCaptureS": 0.006462,
+      "maxLatenessDuringLaunchS": 0.003989,
+      "stretchesS": [],
+      "launchS": 7.014932,
+      "maxGrabGapS": 0.022424,
+      "publicBoundsMs": {
+        "judgedUnderMs": 6.5,
+        "warmupUnderMs": 4.0,
+        "maxGapUnderMs": 22.5
+      },
+      "clipFramesEqualMasterGrabs": [
+        741,
+        741,
+        741
+      ]
+    },
+    "scope": "At three points in the same scene, the test checked all 1,631,232 code bytes, the program counter and the object at entry to CubeTestSpinComponent::Update. Game time comes from Core. Each pause request was separate from the identity breakpoint. Repeating pause advanced the stop identifier while the observed data stayed unchanged. The test read main physical RAM and the 16 exposed x86 registers. Other CPU, device and audio state are outside scope. Each excerpt frame maps to an original grab at its own time to the millisecond. A slot loss can escape detection immediately after grabs delayed more than half a slot relative to all subsequent grabs.",
+    "scopePt": "Em três momentos da mesma cena, o teste conferiu os 1.631.232 bytes da seção de código, o endereço de execução e o objeto na entrada de CubeTestSpinComponent::Update. O tempo vem do Core do jogo. Cada pausa por comando ocorreu separadamente da parada para conferir a identidade. A segunda ordem de pausa avançou o identificador de parada sem alterar os dados observados. O teste leu a RAM física principal e os 16 registradores x86 expostos. Não cobre os demais estados de CPU, dispositivos nem áudio. Cada imagem do trecho corresponde ao instante de uma captura original ao milissegundo. Uma perda de intervalo pode escapar à detecção logo após capturas atrasadas mais de meio intervalo em relação a todas as seguintes.",
+    "scopeEs": "En tres momentos de la misma escena, la prueba comprobó los 1.631.232 bytes de código, el contador de programa y el objeto al entrar en CubeTestSpinComponent::Update. El tiempo procede del Core del juego. Cada pausa por orden se hizo por separado de la parada de identificación. Repetir la pausa avanzó el identificador de parada sin modificar los datos observados. La prueba leyó la RAM física principal y los 16 registros x86 expuestos. Quedan fuera los demás estados de CPU, dispositivos y audio. Cada fotograma del fragmento corresponde al instante de una captura original al milisegundo. Una pérdida de intervalo puede pasar inadvertida justo después de capturas retrasadas más de medio intervalo respecto a todas las siguientes.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000254",
+    "e000255",
+    "e000256",
+    "e000257",
+    "e000258",
+    "e000259",
+    "e000260",
+    "e000261",
+    "e000262",
+    "e000263",
+    "e000264",
+    "e000265",
+    "e000266",
+    "e000267",
+    "e000268",
+    "e000269",
+    "e000270",
+    "e000271",
+    "e000272",
+    "e000273",
+    "e000274",
+    "e000275",
+    "e000276",
+    "e000277"
   ]
- },
- "videoFreezeCheck": {
-  "pausedIntervalFramesIdentical": true,
-  "pausedIntervalRecordedFrames": 251,
-  "strictFromPauseAckIdentical": true,
-  "displaySettledMsAfterPauseAck": 0.0,
-  "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 251,
-  "distinctFramesBefore": 70,
-  "distinctFramesAfter": 68,
-  "recordedFramesBefore": 180,
-  "recordedFramesAfter": 180,
-  "lastImageChangeBeforeResumeMsAfterPauseAck": -40.3,
-  "firstImageChangeAfterResumeMsAfterResumeAck": 62.7,
-  "method": "framemd5 of the lossless x11grab recording, game area crop=1282:986:0:0 of the recorded window",
-  "wholeWindowIdenticalAfterSettle": true,
-  "wholeWindowChangesWhilePaused": 0
- },
- "captureRateFps": {
-  "before": 60.34,
-  "after": 60.34
- },
- "presentedFps": {
-  "before": 23.46,
-  "after": 22.79
- },
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x200175 (has no name): ()  1282x987+319+106  +319+106",
-   "frame": "0x200175 (has no name): ()  1282x987+319+106  +319+106",
-   "decorated": true,
-   "x": 319,
-   "y": 106,
-   "w": 1282,
-   "h": 986,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 1282,
-    "h": 987
-   }
-  },
-  "display": ":173"
- },
- "platform": "xbox",
- "adapter": "xemu (emucap bridge)",
- "emulatorSha256": "3da7cf5eb4ffe96ddbd2ec0a19fe301230aad38d9327e8007e2ec3d0bf494e1c",
- "discSha256": "b1987203976f00ea306a50de023d0950ffba131fab8603e71004841bf2aa2788",
- "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
- "notes": [
-  "xemu window (display:true instead of the qualification's display:false so there is a window) with openbox decorations on a private Xvfb display, software GL, emulator in the emucap-ps2-xbox:v1 container with 8 CPUs.",
-  "Light in-clip freeze check: at the start and the end of the pause, status (frame counter, state) and get_state of every advertised CPU target are read and digested; no memory is read inside the recorded pause. The full-memory freeze check of this platform is in its qualification receipt (fullMemoryQualification).",
-  "Speed: guest frame counter advanced 46.9/s before and 44.8/s after the pause (60/s is real time); the Demo Disc draws 30 frames/s of guest time on Xbox, so ~23 distinct frames/s were presented."
- ],
- "contentName": "current-rendering.iso",
- "clipSha256": "88cbbf67cf662fa91e8e2d2993168d1bb0e6989a245d60a8f0f6b70f0c7c5c1c",
- "clipH264Sha256": "8a9342417d3179701b22bbfd69f637233b5ad6d2b84218f6411f200448205d25",
- "bytes": 128124,
- "fallbackBytes": 109461,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 936,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "615"
-    }
-   ],
-   "format": {
-    "duration": "10.250000",
-    "size": "128124"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
-    {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 936,
-     "height": 720,
-     "r_frame_rate": "60/1",
-     "nb_frames": "615"
-    }
-   ],
-   "format": {
-    "duration": "10.250000",
-    "size": "109461"
-   }
-  },
-  "filter": "trim=start=0.800000:end=11.050000,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     128124
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     109461
-    ]
-   ]
-  }
- }
 }
