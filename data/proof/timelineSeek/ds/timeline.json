@@ -1,1416 +1,3831 @@
 {
- "format": "helworks-proof-timeline/1",
- "platform": "ds",
- "feature": "timelineSeek",
- "video": {
-  "file": "clip.mp4",
-  "fallback": "clip-h264.mp4",
-  "durationS": 54.79,
-  "fps": 60
- },
- "recordedUtc": "2026-12-08T20:25:50.179Z",
- "subject": {
-  "adapter": "melonDS (emucap host, frame stream)",
-  "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
-  "emulatorBuild": "1e8da4e251e7@melonds-b86390e4428b",
-  "mcpSha256": "fe27cd0e6aa17b21038da0d59ca6b74c780304c8339221d89d2ac1181a11e5f6",
-  "contentName": "helengine_ds-nullguard.nds (Helworks Demo Disc, DS)",
-  "contentSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
-  "scene": "Main menu navigation, the Rendering submenu and 1. Cube Test (a static grey square on DS)"
- },
- "start": {
-  "frame": 240,
-  "state": "frozen"
- },
- "completeness": "full",
- "completenessNote": "Every emucap request sent inside the clip is in calls.jsonl with its send and acknowledgement time. The 96 timeline_advance and 4 timeline_seek requests are listed one by one (as step and seek events). Frame numbers are TIMELINE frames: frames advanced through the timeline since timeline_start (counted by emucap), whose frame 0 is the controlled start (start_frozen). Read-only requests are not listed one by one: 125 status reads (one after every command; their frame is the frameAfter of the command before them) and 840 get_state / read_memory_batch reads that make up the driver's own observations, each group shown as one note or check spanning its time; 0 debug describe reads (capability revision) if any. Each of the 6 button taps is ONE timeline_advance request carrying a short input movie (button held for the press frames, then released for the after frames): its press is at the send time and its release time is the host presentation time of the last held guest frame (frame stream), because emucap releases inside the same request; frameAfter is the timeline frame after the whole request. Inputs before the clip (power-on to here) were recorded into the same timeline before the clip started. While a seek runs (state \"loading\") emucap loads the checkpoint and re-runs the recorded frames up to the target; the emulator shows those re-run frames. Clip time origin: t0 = 2026-12-08T20:25:50.179Z UTC (unix 1796761550.179138, CLOCK_REALTIME), logged by the driver before the first command; the video is the host frame stream (CLOCK_REALTIME present stamps) laid on a 60 fps grid whose slot k is t0 + k/60, so clip seconds = host time - t0.",
- "source": "recording",
- "events": [
-  {
-   "t": 0.0,
-   "tEnd": 1.502,
-   "type": "state",
-   "state": "frozen"
-  },
-  {
-   "t": 0.0,
-   "tEnd": 54.79,
-   "type": "check",
-   "ok": true,
-   "what": "Na gravação sem perdas, a imagem só muda enquanto um comando está fazendo o jogo avançar ou saltar; congelado, ela nunca muda (0 mudanças fora dos comandos, de 159)",
-   "whatEn": "In the lossless recording, the picture changes only while a command is advancing or seeking the game; while frozen it never changes (0 changes outside commands, of 159)",
-   "whatEs": "En la grabación sin pérdida, la imagen solo cambia mientras un comando hace avanzar o saltar el juego; congelado nunca cambia (0 cambios fuera de los comandos, de 159)"
-  },
-  {
-   "t": 0.0,
-   "tEnd": 54.79,
-   "type": "check",
-   "ok": true,
-   "what": "O emulador não mostrou nenhum quadro novo enquanto o jogo estava congelado (0 de 398 quadros mostrados)",
-   "whatEn": "The emulator showed no new frame while the game was frozen (0 of 398 frames shown)",
-   "whatEs": "El emulador no mostró ningún cuadro nuevo mientras el juego estaba congelado (0 de 398 cuadros mostrados)"
-  },
-  {
-   "t": 1.502,
-   "tEnd": 32.487,
-   "type": "note",
-   "what": "Gravação da linha do tempo: o jogo avança em passos exatos de 2 quadros e em toques de botão (timeline_advance), do quadro 240 ao 564; entre os passos fica congelado",
-   "whatEn": "Timeline recording: the game advances in exact 2-frame steps and button taps (timeline_advance), from frame 240 to 564; between steps it is frozen",
-   "whatEs": "Grabación de la línea de tiempo: el juego avanza en pasos exactos de 2 cuadros y en toques de botón (timeline_advance), del cuadro 240 al 564; entre pasos queda congelado"
-  },
-  {
-   "t": 1.502,
-   "tEnd": 2.003,
-   "waitedS": 0.5005,
-   "frame": 240,
-   "frameAfter": 264,
-   "type": "input",
-   "action": "press",
-   "buttons": [
-    "down"
-   ],
-   "frames": 4
-  },
-  {
-   "t": 1.659,
-   "frame": 244,
-   "type": "input",
-   "action": "release",
-   "buttons": [
-    "down"
-   ]
-  },
-  {
-   "t": 2.005,
-   "tEnd": 2.258,
-   "waitedS": 0.2533,
-   "frame": 264,
-   "frameAfter": 266,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 2.26,
-   "tEnd": 2.513,
-   "waitedS": 0.2533,
-   "frame": 266,
-   "frameAfter": 268,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 2.517,
-   "tEnd": 3.065,
-   "waitedS": 0.5486,
-   "frame": 268,
-   "frameAfter": 270,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 3.067,
-   "tEnd": 3.328,
-   "waitedS": 0.2611,
-   "frame": 270,
-   "frameAfter": 272,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 3.33,
-   "tEnd": 3.589,
-   "waitedS": 0.2591,
-   "frame": 272,
-   "frameAfter": 274,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 3.591,
-   "tEnd": 3.846,
-   "waitedS": 0.2554,
-   "frame": 274,
-   "frameAfter": 276,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 3.848,
-   "tEnd": 4.106,
-   "waitedS": 0.2577,
-   "frame": 276,
-   "frameAfter": 278,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 4.108,
-   "tEnd": 4.375,
-   "waitedS": 0.2674,
-   "frame": 278,
-   "frameAfter": 280,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 4.378,
-   "tEnd": 4.575,
-   "frame": 280,
-   "type": "note",
-   "what": "O jogo parado no quadro 280: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
-   "whatEn": "Game held at frame 280: our own read of every register and all memory, kept to compare after the seek",
-   "whatEs": "Juego detenido en el cuadro 280: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
-  },
-  {
-   "t": 4.576,
-   "tEnd": 4.877,
-   "waitedS": 0.3018,
-   "frame": 280,
-   "frameAfter": 282,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 4.881,
-   "tEnd": 5.152,
-   "waitedS": 0.2711,
-   "frame": 282,
-   "frameAfter": 284,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 5.154,
-   "tEnd": 5.416,
-   "waitedS": 0.2621,
-   "frame": 284,
-   "frameAfter": 286,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 5.418,
-   "tEnd": 5.691,
-   "waitedS": 0.2728,
-   "frame": 286,
-   "frameAfter": 288,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 5.692,
-   "tEnd": 5.991,
-   "waitedS": 0.2984,
-   "frame": 288,
-   "frameAfter": 290,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 5.993,
-   "tEnd": 6.261,
-   "waitedS": 0.2676,
-   "frame": 290,
-   "frameAfter": 292,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 6.263,
-   "tEnd": 6.547,
-   "waitedS": 0.2845,
-   "frame": 292,
-   "frameAfter": 294,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 6.549,
-   "tEnd": 7.433,
-   "waitedS": 0.8837,
-   "frame": 294,
-   "frameAfter": 318,
-   "type": "input",
-   "action": "press",
-   "buttons": [
-    "down"
-   ],
-   "frames": 4
-  },
-  {
-   "t": 6.7,
-   "frame": 298,
-   "type": "input",
-   "action": "release",
-   "buttons": [
-    "down"
-   ]
-  },
-  {
-   "t": 7.435,
-   "tEnd": 8.338,
-   "waitedS": 0.9027,
-   "frame": 318,
-   "frameAfter": 342,
-   "type": "input",
-   "action": "press",
-   "buttons": [
-    "up"
-   ],
-   "frames": 4
-  },
-  {
-   "t": 7.603,
-   "frame": 322,
-   "type": "input",
-   "action": "release",
-   "buttons": [
-    "up"
-   ]
-  },
-  {
-   "t": 8.34,
-   "tEnd": 9.288,
-   "waitedS": 0.9484,
-   "frame": 342,
-   "frameAfter": 366,
-   "type": "input",
-   "action": "press",
-   "buttons": [
-    "up"
-   ],
-   "frames": 4
-  },
-  {
-   "t": 8.516,
-   "frame": 346,
-   "type": "input",
-   "action": "release",
-   "buttons": [
-    "up"
-   ]
-  },
-  {
-   "t": 9.29,
-   "tEnd": 10.082,
-   "waitedS": 0.792,
-   "frame": 366,
-   "frameAfter": 390,
-   "type": "input",
-   "action": "press",
-   "buttons": [
-    "a"
-   ],
-   "frames": 4
-  },
-  {
-   "t": 9.457,
-   "frame": 370,
-   "type": "input",
-   "action": "release",
-   "buttons": [
-    "a"
-   ]
-  },
-  {
-   "t": 10.085,
-   "tEnd": 10.339,
-   "waitedS": 0.2544,
-   "frame": 390,
-   "frameAfter": 392,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 10.341,
-   "tEnd": 10.614,
-   "waitedS": 0.2732,
-   "frame": 392,
-   "frameAfter": 394,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 10.616,
-   "tEnd": 10.873,
-   "waitedS": 0.2566,
-   "frame": 394,
-   "frameAfter": 396,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 10.875,
-   "tEnd": 11.13,
-   "waitedS": 0.2551,
-   "frame": 396,
-   "frameAfter": 398,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 11.132,
-   "tEnd": 11.393,
-   "waitedS": 0.2613,
-   "frame": 398,
-   "frameAfter": 400,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 11.395,
-   "tEnd": 11.672,
-   "waitedS": 0.2769,
-   "frame": 400,
-   "frameAfter": 402,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 11.674,
-   "tEnd": 11.938,
-   "waitedS": 0.2643,
-   "frame": 402,
-   "frameAfter": 404,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 11.94,
-   "tEnd": 12.199,
-   "waitedS": 0.259,
-   "frame": 404,
-   "frameAfter": 406,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 12.201,
-   "tEnd": 12.459,
-   "waitedS": 0.258,
-   "frame": 406,
-   "frameAfter": 408,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 12.461,
-   "tEnd": 12.722,
-   "waitedS": 0.2605,
-   "frame": 408,
-   "frameAfter": 410,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 12.724,
-   "tEnd": 12.918,
-   "frame": 410,
-   "type": "note",
-   "what": "O jogo parado no quadro 410: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
-   "whatEn": "Game held at frame 410: our own read of every register and all memory, kept to compare after the seek",
-   "whatEs": "Juego detenido en el cuadro 410: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
-  },
-  {
-   "t": 12.918,
-   "tEnd": 13.162,
-   "waitedS": 0.2441,
-   "frame": 410,
-   "frameAfter": 412,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 13.164,
-   "tEnd": 13.419,
-   "waitedS": 0.2546,
-   "frame": 412,
-   "frameAfter": 414,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 13.421,
-   "tEnd": 13.684,
-   "waitedS": 0.2625,
-   "frame": 414,
-   "frameAfter": 416,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 13.686,
-   "tEnd": 13.931,
-   "waitedS": 0.2448,
-   "frame": 416,
-   "frameAfter": 418,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 13.932,
-   "tEnd": 14.458,
-   "waitedS": 0.5252,
-   "frame": 418,
-   "frameAfter": 420,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 14.46,
-   "tEnd": 15.038,
-   "waitedS": 0.5784,
-   "frame": 420,
-   "frameAfter": 444,
-   "type": "input",
-   "action": "press",
-   "buttons": [
-    "a"
-   ],
-   "frames": 4
-  },
-  {
-   "t": 14.636,
-   "frame": 424,
-   "type": "input",
-   "action": "release",
-   "buttons": [
-    "a"
-   ]
-  },
-  {
-   "t": 15.04,
-   "tEnd": 15.343,
-   "waitedS": 0.3035,
-   "frame": 444,
-   "frameAfter": 446,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 15.346,
-   "tEnd": 15.649,
-   "waitedS": 0.3033,
-   "frame": 446,
-   "frameAfter": 448,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 15.651,
-   "tEnd": 16.208,
-   "waitedS": 0.5567,
-   "frame": 448,
-   "frameAfter": 450,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 16.21,
-   "tEnd": 16.469,
-   "waitedS": 0.2591,
-   "frame": 450,
-   "frameAfter": 452,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 16.471,
-   "tEnd": 16.746,
-   "waitedS": 0.2757,
-   "frame": 452,
-   "frameAfter": 454,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 16.749,
-   "tEnd": 16.993,
-   "waitedS": 0.2446,
-   "frame": 454,
-   "frameAfter": 456,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 16.995,
-   "tEnd": 17.247,
-   "waitedS": 0.2516,
-   "frame": 456,
-   "frameAfter": 458,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 17.249,
-   "tEnd": 17.49,
-   "waitedS": 0.2415,
-   "frame": 458,
-   "frameAfter": 460,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 17.492,
-   "tEnd": 17.721,
-   "waitedS": 0.2286,
-   "frame": 460,
-   "frameAfter": 462,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 17.723,
-   "tEnd": 17.958,
-   "waitedS": 0.2356,
-   "frame": 462,
-   "frameAfter": 464,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 17.96,
-   "tEnd": 18.201,
-   "waitedS": 0.2407,
-   "frame": 464,
-   "frameAfter": 466,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 18.203,
-   "tEnd": 18.445,
-   "waitedS": 0.2424,
-   "frame": 466,
-   "frameAfter": 468,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 18.448,
-   "tEnd": 18.696,
-   "waitedS": 0.2479,
-   "frame": 468,
-   "frameAfter": 470,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 18.698,
-   "tEnd": 18.942,
-   "waitedS": 0.244,
-   "frame": 470,
-   "frameAfter": 472,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 18.944,
-   "tEnd": 19.19,
-   "waitedS": 0.2463,
-   "frame": 472,
-   "frameAfter": 474,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 19.192,
-   "tEnd": 19.449,
-   "waitedS": 0.2566,
-   "frame": 474,
-   "frameAfter": 476,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 19.451,
-   "tEnd": 19.738,
-   "waitedS": 0.2871,
-   "frame": 476,
-   "frameAfter": 478,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 19.74,
-   "tEnd": 20.291,
-   "waitedS": 0.5506,
-   "frame": 478,
-   "frameAfter": 480,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 20.293,
-   "tEnd": 20.564,
-   "waitedS": 0.2706,
-   "frame": 480,
-   "frameAfter": 482,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 20.566,
-   "tEnd": 20.833,
-   "waitedS": 0.2674,
-   "frame": 482,
-   "frameAfter": 484,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 20.836,
-   "tEnd": 21.089,
-   "waitedS": 0.2534,
-   "frame": 484,
-   "frameAfter": 486,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 21.091,
-   "tEnd": 21.341,
-   "waitedS": 0.2497,
-   "frame": 486,
-   "frameAfter": 488,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 21.343,
-   "tEnd": 21.575,
-   "waitedS": 0.232,
-   "frame": 488,
-   "frameAfter": 490,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 21.577,
-   "tEnd": 21.804,
-   "waitedS": 0.2276,
-   "frame": 490,
-   "frameAfter": 492,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 21.806,
-   "tEnd": 22.05,
-   "waitedS": 0.2439,
-   "frame": 492,
-   "frameAfter": 494,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 22.052,
-   "tEnd": 22.305,
-   "waitedS": 0.2529,
-   "frame": 494,
-   "frameAfter": 496,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 22.307,
-   "tEnd": 22.618,
-   "waitedS": 0.3104,
-   "frame": 496,
-   "frameAfter": 498,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 22.62,
-   "tEnd": 22.876,
-   "waitedS": 0.2554,
-   "frame": 498,
-   "frameAfter": 500,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 22.878,
-   "tEnd": 23.087,
-   "frame": 500,
-   "type": "note",
-   "what": "O jogo parado no quadro 500: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
-   "whatEn": "Game held at frame 500: our own read of every register and all memory, kept to compare after the seek",
-   "whatEs": "Juego detenido en el cuadro 500: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
-  },
-  {
-   "t": 23.088,
-   "tEnd": 23.359,
-   "waitedS": 0.2717,
-   "frame": 500,
-   "frameAfter": 502,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 23.362,
-   "tEnd": 23.668,
-   "waitedS": 0.3067,
-   "frame": 502,
-   "frameAfter": 504,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 23.671,
-   "tEnd": 23.973,
-   "waitedS": 0.3022,
-   "frame": 504,
-   "frameAfter": 506,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 23.975,
-   "tEnd": 24.262,
-   "waitedS": 0.2866,
-   "frame": 506,
-   "frameAfter": 508,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 24.264,
-   "tEnd": 24.835,
-   "waitedS": 0.5708,
-   "frame": 508,
-   "frameAfter": 510,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 24.838,
-   "tEnd": 25.114,
-   "waitedS": 0.2764,
-   "frame": 510,
-   "frameAfter": 512,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 25.116,
-   "tEnd": 25.38,
-   "waitedS": 0.2637,
-   "frame": 512,
-   "frameAfter": 514,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 25.382,
-   "tEnd": 25.648,
-   "waitedS": 0.2652,
-   "frame": 514,
-   "frameAfter": 516,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 25.65,
-   "tEnd": 25.906,
-   "waitedS": 0.2562,
-   "frame": 516,
-   "frameAfter": 518,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 25.908,
-   "tEnd": 26.161,
-   "waitedS": 0.2534,
-   "frame": 518,
-   "frameAfter": 520,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 26.163,
-   "tEnd": 26.418,
-   "waitedS": 0.2554,
-   "frame": 520,
-   "frameAfter": 522,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 26.421,
-   "tEnd": 26.695,
-   "waitedS": 0.2744,
-   "frame": 522,
-   "frameAfter": 524,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 26.697,
-   "tEnd": 26.961,
-   "waitedS": 0.2638,
-   "frame": 524,
-   "frameAfter": 526,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 26.963,
-   "tEnd": 27.242,
-   "waitedS": 0.2789,
-   "frame": 526,
-   "frameAfter": 528,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 27.244,
-   "tEnd": 27.53,
-   "waitedS": 0.2861,
-   "frame": 528,
-   "frameAfter": 530,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 27.532,
-   "tEnd": 27.796,
-   "waitedS": 0.2636,
-   "frame": 530,
-   "frameAfter": 532,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 27.798,
-   "tEnd": 28.08,
-   "waitedS": 0.2824,
-   "frame": 532,
-   "frameAfter": 534,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 28.082,
-   "tEnd": 28.359,
-   "waitedS": 0.2765,
-   "frame": 534,
-   "frameAfter": 536,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 28.361,
-   "tEnd": 28.645,
-   "waitedS": 0.2844,
-   "frame": 536,
-   "frameAfter": 538,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 28.648,
-   "tEnd": 29.24,
-   "waitedS": 0.5922,
-   "frame": 538,
-   "frameAfter": 540,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 29.242,
-   "tEnd": 29.555,
-   "waitedS": 0.3126,
-   "frame": 540,
-   "frameAfter": 542,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 29.557,
-   "tEnd": 29.825,
-   "waitedS": 0.2677,
-   "frame": 542,
-   "frameAfter": 544,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 29.827,
-   "tEnd": 30.106,
-   "waitedS": 0.2783,
-   "frame": 544,
-   "frameAfter": 546,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 30.108,
-   "tEnd": 30.406,
-   "waitedS": 0.2979,
-   "frame": 546,
-   "frameAfter": 548,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 30.408,
-   "tEnd": 30.714,
-   "waitedS": 0.3057,
-   "frame": 548,
-   "frameAfter": 550,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 30.718,
-   "tEnd": 30.989,
-   "waitedS": 0.2706,
-   "frame": 550,
-   "frameAfter": 552,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 30.991,
-   "tEnd": 31.269,
-   "waitedS": 0.2772,
-   "frame": 552,
-   "frameAfter": 554,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 31.271,
-   "tEnd": 31.521,
-   "waitedS": 0.2497,
-   "frame": 554,
-   "frameAfter": 556,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 31.523,
-   "tEnd": 31.763,
-   "waitedS": 0.2397,
-   "frame": 556,
-   "frameAfter": 558,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 31.764,
-   "tEnd": 32.004,
-   "waitedS": 0.2392,
-   "frame": 558,
-   "frameAfter": 560,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 32.006,
-   "tEnd": 32.241,
-   "waitedS": 0.2356,
-   "frame": 560,
-   "frameAfter": 562,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 32.244,
-   "tEnd": 32.487,
-   "waitedS": 0.2437,
-   "frame": 562,
-   "frameAfter": 564,
-   "type": "step",
-   "frames": 2,
-   "buttons": []
-  },
-  {
-   "t": 32.487,
-   "tEnd": 35.18,
-   "type": "state",
-   "state": "frozen"
-  },
-  {
-   "t": 32.489,
-   "tEnd": 32.68,
-   "frame": 564,
-   "type": "note",
-   "what": "O jogo parado no quadro 564: leitura própria de todos os registradores e de toda a memória, guardada para comparar depois do salto",
-   "whatEn": "Game held at frame 564: our own read of every register and all memory, kept to compare after the seek",
-   "whatEs": "Juego detenido en el cuadro 564: lectura propia de todos los registros y de toda la memoria, guardada para comparar después del salto"
-  },
-  {
-   "t": 35.18,
-   "tEnd": 36.226,
-   "type": "state",
-   "state": "loading"
-  },
-  {
-   "t": 35.18,
-   "tEnd": 36.226,
-   "waitedS": 1.0455,
-   "frame": 564,
-   "frameAfter": 280,
-   "type": "seek",
-   "target": 280,
-   "checkpoint": 270,
-   "framesRerun": 10
-  },
-  {
-   "t": 36.226,
-   "tEnd": 39.593,
-   "type": "state",
-   "state": "frozen"
-  },
-  {
-   "t": 36.226,
-   "frame": 280,
-   "type": "check",
-   "ok": true,
-   "what": "O salto para o quadro 280 terminou (completed), o jogo está no quadro 280 e congelado (ponto de retorno 270, 10 quadros refeitos)",
-   "whatEn": "The seek to frame 280 finished (completed); the game is at frame 280 and frozen (checkpoint 270, 10 frames re-run)",
-   "whatEs": "El salto al cuadro 280 terminó (completed); el juego está en el cuadro 280 y congelado (punto de retorno 270, 10 cuadros rehechos)"
-  },
-  {
-   "t": 36.226,
-   "frame": 280,
-   "type": "check",
-   "ok": true,
-   "sha256": "389bc4ac98f029d620e4680f8385f2af10c363860625e4810afc7de8506ba959",
-   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 280",
-   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 280",
-   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 280"
-  },
-  {
-   "t": 36.226,
-   "frame": 280,
-   "type": "check",
-   "ok": true,
-   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 280",
-   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 280",
-   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 280"
-  },
-  {
-   "t": 36.228,
-   "tEnd": 37.093,
-   "frame": 280,
-   "type": "check",
-   "ok": true,
-   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 280 durante a gravação",
-   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 280 during the recording",
-   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 280 durante la grabación"
-  },
-  {
-   "t": 37.093,
-   "frame": 280,
-   "type": "check",
-   "ok": true,
-   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
-   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
-   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
-  },
-  {
-   "t": 39.593,
-   "tEnd": 41.171,
-   "type": "state",
-   "state": "loading"
-  },
-  {
-   "t": 39.593,
-   "tEnd": 41.171,
-   "waitedS": 1.5775,
-   "frame": 280,
-   "frameAfter": 500,
-   "type": "seek",
-   "target": 500,
-   "checkpoint": 480,
-   "framesRerun": 20
-  },
-  {
-   "t": 41.171,
-   "tEnd": 44.553,
-   "type": "state",
-   "state": "frozen"
-  },
-  {
-   "t": 41.171,
-   "frame": 500,
-   "type": "check",
-   "ok": true,
-   "what": "O salto para o quadro 500 terminou (completed), o jogo está no quadro 500 e congelado (ponto de retorno 480, 20 quadros refeitos)",
-   "whatEn": "The seek to frame 500 finished (completed); the game is at frame 500 and frozen (checkpoint 480, 20 frames re-run)",
-   "whatEs": "El salto al cuadro 500 terminó (completed); el juego está en el cuadro 500 y congelado (punto de retorno 480, 20 cuadros rehechos)"
-  },
-  {
-   "t": 41.171,
-   "frame": 500,
-   "type": "check",
-   "ok": true,
-   "sha256": "f6839c361d0daaf50b30d9f2f2ba7cab62645ad2b5094ff13bd00a1ace9a7f7f",
-   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 500",
-   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 500",
-   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 500"
-  },
-  {
-   "t": 41.171,
-   "frame": 500,
-   "type": "check",
-   "ok": true,
-   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 500",
-   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 500",
-   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 500"
-  },
-  {
-   "t": 41.172,
-   "tEnd": 42.053,
-   "frame": 500,
-   "type": "check",
-   "ok": true,
-   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 500 durante a gravação",
-   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 500 during the recording",
-   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 500 durante la grabación"
-  },
-  {
-   "t": 42.053,
-   "frame": 500,
-   "type": "check",
-   "ok": true,
-   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
-   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
-   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
-  },
-  {
-   "t": 44.553,
-   "tEnd": 46.237,
-   "type": "state",
-   "state": "loading"
-  },
-  {
-   "t": 44.553,
-   "tEnd": 46.237,
-   "waitedS": 1.6838,
-   "frame": 500,
-   "frameAfter": 410,
-   "type": "seek",
-   "target": 410,
-   "checkpoint": 390,
-   "framesRerun": 20
-  },
-  {
-   "t": 46.237,
-   "tEnd": 49.608,
-   "type": "state",
-   "state": "frozen"
-  },
-  {
-   "t": 46.237,
-   "frame": 410,
-   "type": "check",
-   "ok": true,
-   "what": "O salto para o quadro 410 terminou (completed), o jogo está no quadro 410 e congelado (ponto de retorno 390, 20 quadros refeitos)",
-   "whatEn": "The seek to frame 410 finished (completed); the game is at frame 410 and frozen (checkpoint 390, 20 frames re-run)",
-   "whatEs": "El salto al cuadro 410 terminó (completed); el juego está en el cuadro 410 y congelado (punto de retorno 390, 20 cuadros rehechos)"
-  },
-  {
-   "t": 46.237,
-   "frame": 410,
-   "type": "check",
-   "ok": true,
-   "sha256": "3d068ddb72d0fa4bdbbdcc6e546b44a135ba507207531f1d4328232c4f93f5fb",
-   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 410",
-   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 410",
-   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 410"
-  },
-  {
-   "t": 46.237,
-   "frame": 410,
-   "type": "check",
-   "ok": true,
-   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 410",
-   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 410",
-   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 410"
-  },
-  {
-   "t": 46.239,
-   "tEnd": 47.108,
-   "frame": 410,
-   "type": "check",
-   "ok": true,
-   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 410 durante a gravação",
-   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 410 during the recording",
-   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 410 durante la grabación"
-  },
-  {
-   "t": 47.108,
-   "frame": 410,
-   "type": "check",
-   "ok": true,
-   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
-   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
-   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
-  },
-  {
-   "t": 49.608,
-   "tEnd": 51.418,
-   "type": "state",
-   "state": "loading"
-  },
-  {
-   "t": 49.608,
-   "tEnd": 51.418,
-   "waitedS": 1.8101,
-   "frame": 410,
-   "frameAfter": 564,
-   "type": "seek",
-   "target": 564,
-   "checkpoint": 540,
-   "framesRerun": 24
-  },
-  {
-   "t": 51.418,
-   "tEnd": 54.79,
-   "type": "state",
-   "state": "frozen"
-  },
-  {
-   "t": 51.418,
-   "frame": 564,
-   "type": "check",
-   "ok": true,
-   "what": "O salto para o quadro 564 terminou (completed), o jogo está no quadro 564 e congelado (ponto de retorno 540, 24 quadros refeitos)",
-   "whatEn": "The seek to frame 564 finished (completed); the game is at frame 564 and frozen (checkpoint 540, 24 frames re-run)",
-   "whatEs": "El salto al cuadro 564 terminó (completed); el juego está en el cuadro 564 y congelado (punto de retorno 540, 24 cuadros rehechos)"
-  },
-  {
-   "t": 51.418,
-   "frame": 564,
-   "type": "check",
-   "ok": true,
-   "sha256": "571dd889186eceb8f3f4ce392258200a4efb7449d45942ca2f86a0dce403d2c4",
-   "what": "O resumo do estado (registradores e memória) que o emucap devolve depois do salto é igual ao registrado quando a gravação passou pelo quadro 564",
-   "whatEn": "The state digest (registers and memory) emucap returns after the seek equals the one recorded when the recording passed frame 564",
-   "whatEs": "El resumen del estado (registros y memoria) que emucap devuelve después del salto es igual al registrado cuando la grabación pasó por el cuadro 564"
-  },
-  {
-   "t": 51.418,
-   "frame": 564,
-   "type": "check",
-   "ok": true,
-   "what": "A imagem depois do salto é idêntica, pixel a pixel, à que o emulador mostrou quando a gravação chegou ao quadro 564",
-   "whatEn": "The picture after the seek is pixel-identical to the one the emulator showed when the recording reached frame 564",
-   "whatEs": "La imagen después del salto es idéntica, píxel a píxel, a la que el emulador mostró cuando la grabación llegó al cuadro 564"
-  },
-  {
-   "t": 51.421,
-   "tEnd": 52.289,
-   "frame": 564,
-   "type": "check",
-   "ok": true,
-   "what": "Leitura própria depois do salto: todos os registradores e todos os bytes de toda a memória são iguais aos lidos no quadro 564 durante a gravação",
-   "whatEn": "Our own read after the seek: every register and every byte of all memory equal what was read at frame 564 during the recording",
-   "whatEs": "Lectura propia después del salto: todos los registros y todos los bytes de toda la memoria son iguales a los leídos en el cuadro 564 durante la grabación"
-  },
-  {
-   "t": 52.289,
-   "frame": 564,
-   "type": "check",
-   "ok": true,
-   "what": "Duas leituras seguidas, com meio segundo de intervalo, são idênticas: o jogo continua congelado depois do salto",
-   "whatEn": "Two reads in a row, half a second apart, are identical: the game stays frozen after the seek",
-   "whatEs": "Dos lecturas seguidas, con medio segundo de intervalo, son idénticas: el juego sigue congelado después del salto"
-  }
- ]
+  "format": "helworks-proof-timeline/1",
+  "platform": "ds",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 59.883333333,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-14T12:38:29.057831+00:00",
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "melonds",
+    "system": "nds",
+    "contentName": "dedicated Nintendo DS ROM holding only the Demo Disc Save/load test scene harness-save-load (module Harness) plus the engine routing helper GeneratedBootScene (the DS Save/load front's pinned build, reused)",
+    "contentSha256": "3c8627b1810de4ef317455bfae47298e51e92596415c9b3cfc7a13a0180d84f0",
+    "emulatorSha256": "a37c376ad892cf233b40f415d6a9d5ca6b235da84f66db14a50fceaec6de4f43",
+    "emulatorBuild": "36f5284b0d30@melonds-b86390e4428b",
+    "emulatorProvenance": "emucap melonDS producer, private candidate 36f5284 (local commits 7e37823, 378f61c, 36f5284; not pushed, not official): melonDS 1.1 (b86390e4428b) with one emucap patch, a pre-instruction exec hook for ARM9 breakpoints; JIT off (interpreter); save_state writes melonDS DoSavestate plus the held-input mask; load_state restores into a freshly booted machine (the frame counter is part of the state); steps run flat out (no real-time pacing)",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "serverBuild": "d1d301c-dirty",
+    "serverProvenance": "emucap-mcp private candidate d1d301c (local, not pushed, not official); the timeline (execution.timeline-seek) is composed by the server from adapter calls: checkpoints are save states with emucap-state-binding v1 records, a seek loads one and re-runs the recorded rows",
+    "renderer": "melonDS software renderer, headless producer (no window); the picture is the producer's own presented-frame stream, top screen over bottom screen (256x384)",
+    "bios": "melonDS FreeBIOS (open replacement BIOS, ARM9 and ARM7), firmware generated by melonDS, direct boot; no Nintendo BIOS or firmware files",
+    "input": "Recorded buttons follow timeline offsets. A from 30 to 45, B from 60 to 90, L from 90 to 95, R from 105 to 110, Up from 135 to 180 and Left from 240 to 280. End offsets are exclusive. Other recorded rows have no button. The alternate continuation holds Down in place of Up.",
+    "timelineSeek": "The emucap server saves a checkpoint every 60 frames within a single launch. A seek restores the latest one at or before the target and replays recorded inputs up to the target. During those steps the server checks a register digest every frame and a full digest at retained observations. The timeline starts at emulator frame 48. The clip shows the recording, seeks, continuations, refusals and cleanup.",
+    "limits": "Seek is emucap's timeline: a checkpoint load plus re-run frames inside one launch, not a native melonDS rewind; the timeline ends at stop. Registers: only the current-mode bank of each CPU. Not readable and not compared: VRAM, palettes, OAM, I/O registers, the 3D engine and sound; they are seen only through the continuations and the picture. Inside a re-run emucap compares a register digest per frame and the full digest only at kept frames; a divergence that heals between two of them is not seen. Frame 181 was never observed while recording: compared with the game-state prediction and 59 frames later. The observations at 280 and 300 were recorded after seeks. The first picture after a load may differ in the first line of each screen; a seek that re-runs no frame presents no picture. The game counters' offsets (frame - Tick = 46, frame - VBlankCount = 7) are measured. The integrity record has no key (a hand-made record over altered bytes is not tested); the corrupted checkpoint was changed by the proof's driver. Asking for a new timeline at a stop inside a frame throws the current timeline away and then fails (the server says so); this run never does that. The breakpoint seek's refusal comes from melonDS through the server's checkpoint load, without the server's dispatched/guest details; after it the server reports the timeline position as unknown. After steps taken outside the timeline the server keeps reporting the old timeline position (an advance after a seek to 135 and outside steps is refused as at timeline frame 135, not as an outside change); this run sends its advance off the end straight after the seek lands, so its refusal does not rest on that position. Timeline frame 0 is the origin, one frame after the stop at the game's first Update. A divergence inside a re-run is not shown: the corrupted checkpoint is refused by its integrity record before any load. The seeks re-run held rows, the presses of A, B and Left and one release (Up at timeline frame 180); none re-runs the L and R rows of the per-frame list or another release. \"Differs\" masks only the game's HarnessState and VBlankCount; any other per-frame counter in main RAM still counts as a difference. Server and host are private candidates.",
+    "capture": "The video is rebuilt after the run from the frames melonDS presented during it (the producer's own frame stream), not from a window, lossless (libx264rgb qp 0). The stream rule decides that every frame in the stream file is shown once, in order by stream position, none dropped (the producer's own drop counter is zero; that it counts every frame it could not write is the producer's premise); the file holds every frame counted live just before the stop, and that no frame was lost at the stop rests on one premise: a frozen emulator presents no frame between that last read and the kill (the stop does not flush). A frame number repeats only where a seek loaded a checkpoint (melonDS's frame counter is part of a state). A frame presented while the game runs freely is shown at most 3/60 s (50 ms) after it was presented. The frames of a step, a timeline advance or a seek re-run are shown at their own presentation times, never early: the k-th at most 3/60 s + (k-1)/60 s after it was presented, and before the next advancing request. While emucap compares a full digest or writes a checkpoint during a re-run or an advance, the emulator pauses (up to about half a second) and the video holds the previous picture; after a step, an advance or a seek the video can keep showing its frames for a while when the emulator is already frozen. A seek that re-runs no frame presents no picture: the video keeps the picture from before the seek until the next frame. Black before the first presented frame and after the launch exited. The master includes all 1034 presented frames. The maximum display delay across all frames, including bursts, was at most 703 ms. The public videos are compressed 60 fps excerpts, scaled to 512×768 with nearest-neighbour sampling."
+  },
+  "events": [
+    {
+      "t": 0.008171333,
+      "tEnd": 0.390390333,
+      "frame": 0,
+      "type": "note",
+      "what": "Observação inicial no quadro 0, antes da primeira instrução. Os contadores do jogo ainda não estão disponíveis.",
+      "whatEn": "Initial observation at frame 0 before the first instruction. Game counters are not yet available.",
+      "whatEs": "Observación inicial en el cuadro 0 antes de la primera instrucción. Los contadores del juego aún no están disponibles."
+    },
+    {
+      "t": 0.394810333,
+      "frame": null,
+      "type": "check",
+      "ok": true,
+      "what": "lançamento do melonDS fixado (hash do executável em execução e build iguais aos fixados nas regras) com a ROM fixada, JIT desligado, FreeBIOS, pelo servidor emucap-mcp fixado (hash do executável em execução e build d1d301c-dirty), métodos de timeline anunciados, congelado antes da primeira instrução",
+      "whatEn": "launch of the pinned melonDS (running executable hash and build equal to the ones pinned in the rules) with the pinned ROM, JIT off, FreeBIOS, by the pinned emucap-mcp server (running executable hash and build d1d301c-dirty), timeline methods advertised, frozen before the first instruction",
+      "whatEs": "lanzamiento del melonDS fijado (hash del ejecutable en ejecución y build iguales a los fijados en las reglas) con la ROM fijada, JIT apagado, FreeBIOS, por el servidor emucap-mcp fijado (hash del ejecutable en ejecución y build d1d301c-dirty), métodos de timeline anunciados, congelado antes de la primera instrucción"
+    },
+    {
+      "t": 0.394908333,
+      "tEnd": 0.395437333,
+      "waitedS": 0.000529,
+      "frame": null,
+      "type": "note",
+      "what": "MCP debug describe",
+      "whatEn": "MCP debug describe",
+      "whatEs": "MCP debug describe"
+    },
+    {
+      "t": 0.395929333,
+      "tEnd": 0.397285333,
+      "waitedS": 0.001356,
+      "frame": null,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.397620333,
+      "tEnd": 0.398804333,
+      "waitedS": 0.001184,
+      "frame": null,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 0.398989333,
+      "tEnd": 0.400034333,
+      "waitedS": 0.001045,
+      "frame": null,
+      "type": "note",
+      "what": "MCP set_breakpoint",
+      "whatEn": "MCP set_breakpoint",
+      "whatEs": "MCP set_breakpoint"
+    },
+    {
+      "t": 0.400353333,
+      "tEnd": 0.401375333,
+      "waitedS": 0.001022,
+      "frame": null,
+      "type": "resume"
+    },
+    {
+      "t": 1.201571333,
+      "frame": null,
+      "type": "note",
+      "what": "Espera pelo breakpoint em HarnessSceneComponent::Update",
+      "whatEn": "Waiting for the HarnessSceneComponent::Update breakpoint",
+      "whatEs": "Espera del breakpoint en HarnessSceneComponent::Update"
+    },
+    {
+      "t": 1.201638333,
+      "tEnd": 1.573171333,
+      "frame": 47,
+      "type": "note",
+      "what": "Observação completa startup-A: quadro 47 (exec_breakpoint), RAM sem contadores 2ca9b8f0fb69, Tick 0, Held 0, Seen 0, VBlankCount 40",
+      "whatEn": "Full observation startup-A: frame 47 (exec_breakpoint), RAM without counters 2ca9b8f0fb69, Tick 0, Held 0, Seen 0, VBlankCount 40",
+      "whatEs": "Observación completa startup-A: cuadro 47 (exec_breakpoint), RAM sin contadores 2ca9b8f0fb69, Tick 0, Held 0, Seen 0, VBlankCount 40"
+    },
+    {
+      "t": 1.577536333,
+      "tEnd": 1.578747333,
+      "waitedS": 0.001211,
+      "frame": null,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 1.578915333,
+      "tEnd": 1.579849333,
+      "waitedS": 0.000934,
+      "frame": null,
+      "type": "note",
+      "what": "MCP clear_breakpoint",
+      "whatEn": "MCP clear_breakpoint",
+      "whatEs": "MCP clear_breakpoint"
+    },
+    {
+      "t": 1.579989333,
+      "tEnd": 1.581256333,
+      "waitedS": 0.001267,
+      "frame": null,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.581585333,
+      "tEnd": 1.592921333,
+      "waitedS": 0.011336,
+      "frame": null,
+      "frameAfter": 48,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.643575333,
+      "tEnd": 1.657484333,
+      "waitedS": 0.013909,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.658902333,
+      "tEnd": 2.054479333,
+      "frame": 48,
+      "type": "note",
+      "what": "Observação completa origin: quadro 48 (frame_boundary), RAM sem contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEn": "Full observation origin: frame 48 (frame_boundary), RAM without counters 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEs": "Observación completa origin: cuadro 48 (frame_boundary), RAM sin contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41"
+    },
+    {
+      "t": 2.058552333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "parada no primeiro HarnessSceneComponent::Update: Tick 0, nenhum botão visto",
+      "whatEn": "stop at the first HarnessSceneComponent::Update: Tick 0, no button seen",
+      "whatEs": "parada en el primer HarnessSceneComponent::Update: Tick 0, ningún botón visto"
+    },
+    {
+      "t": 2.058728333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "um quadro depois: a origem, num limite de quadro; contadores do jogo batem com o quadro",
+      "whatEn": "one frame later: the origin, at a frame boundary; the game's counters tie the frame",
+      "whatEs": "un cuadro después: el origen, en un límite de cuadro; los contadores del juego coinciden con el cuadro"
+    },
+    {
+      "t": 2.058819333,
+      "tEnd": 2.060351333,
+      "waitedS": 0.001532,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.060721333,
+      "tEnd": 2.061766333,
+      "waitedS": 0.001045,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 2.062067333,
+      "tEnd": 2.063451333,
+      "waitedS": 0.001384,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.063707333,
+      "tEnd": 2.457913333,
+      "frame": 48,
+      "type": "note",
+      "what": "Observação completa after-seek_without_timeline: quadro 48 (frame_boundary), RAM sem contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEn": "Full observation after-seek_without_timeline: frame 48 (frame_boundary), RAM without counters 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEs": "Observación completa after-seek_without_timeline: cuadro 48 (frame_boundary), RAM sin contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41"
+    },
+    {
+      "t": 2.462025333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "pulo antes de timeline_start (o mesmo texto do servidor que o pulo e a gravação antes de timeline_start e o pulo depois de timeline_end; distinguidos pela ordem dos pedidos start/end aceitos na execução): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek before timeline_start (the same server text as the seek and the recording before timeline_start and the seek after timeline_end; told apart by the run's own order of accepted start/end requests): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto antes de timeline_start (el mismo texto del servidor que el salto y la grabación antes de timeline_start y el salto tras timeline_end; distinguidos por el orden de los pedidos start/end aceptados en la ejecución): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 2.462123333,
+      "tEnd": 2.463673333,
+      "waitedS": 0.00155,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.464104333,
+      "tEnd": 2.465563333,
+      "waitedS": 0.001459,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP debug timeline_advance (recusado)",
+      "whatEn": "MCP debug timeline_advance (refused)",
+      "whatEs": "MCP debug timeline_advance (rechazado)"
+    },
+    {
+      "t": 2.465782333,
+      "tEnd": 2.467054333,
+      "waitedS": 0.001272,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.467328333,
+      "tEnd": 2.856331333,
+      "frame": 48,
+      "type": "note",
+      "what": "Observação completa after-advance_without_timeline: quadro 48 (frame_boundary), RAM sem contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEn": "Full observation after-advance_without_timeline: frame 48 (frame_boundary), RAM without counters 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEs": "Observación completa after-advance_without_timeline: cuadro 48 (frame_boundary), RAM sin contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41"
+    },
+    {
+      "t": 2.860817333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "gravação antes de timeline_start (o mesmo texto do servidor que o pulo e a gravação antes de timeline_start e o pulo depois de timeline_end; distinguidos pela ordem dos pedidos start/end aceitos na execução): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "recording before timeline_start (the same server text as the seek and the recording before timeline_start and the seek after timeline_end; told apart by the run's own order of accepted start/end requests): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "grabación antes de timeline_start (el mismo texto del servidor que el salto y la grabación antes de timeline_start y el salto tras timeline_end; distinguidos por el orden de los pedidos start/end aceptados en la ejecución): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 2.860920333,
+      "tEnd": 2.862453333,
+      "waitedS": 0.001533,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.862798333,
+      "tEnd": 2.864128333,
+      "waitedS": 0.00133,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP debug timeline_end (recusado)",
+      "whatEn": "MCP debug timeline_end (refused)",
+      "whatEs": "MCP debug timeline_end (rechazado)"
+    },
+    {
+      "t": 2.864331333,
+      "tEnd": 2.865552333,
+      "waitedS": 0.001221,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.865855333,
+      "tEnd": 3.239560333,
+      "frame": 48,
+      "type": "note",
+      "what": "Observação completa after-end_without_timeline: quadro 48 (frame_boundary), RAM sem contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEn": "Full observation after-end_without_timeline: frame 48 (frame_boundary), RAM without counters 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEs": "Observación completa after-end_without_timeline: cuadro 48 (frame_boundary), RAM sin contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41"
+    },
+    {
+      "t": 3.246412333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "timeline_end antes de timeline_start (o mesmo texto do servidor antes de timeline_start e depois de timeline_end; distinguidos pela ordem dos pedidos start/end aceitos na execução): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "timeline_end before timeline_start (the same server text before timeline_start and after timeline_end; told apart by the run's own order of accepted start/end requests): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "timeline_end antes de timeline_start (el mismo texto del servidor antes de timeline_start y tras timeline_end; distinguidos por el orden de los pedidos start/end aceptados en la ejecución): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 3.246797333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "timeline anunciada: quatro métodos, contrato validado, nenhuma exceção sobre a timeline (as três exceções ativas: melonds.execution.instruction-step-absent, melonds.input-hold.port-zero-only, melonds.state-load.external-media), janelas = as cinco do resumo do emucap",
+      "whatEn": "timeline advertised: four methods, contract validated, no timeline exception (the three active exceptions: melonds.execution.instruction-step-absent, melonds.input-hold.port-zero-only, melonds.state-load.external-media), windows = the five of emucap's digest",
+      "whatEs": "timeline anunciada: cuatro métodos, contrato validado, ninguna excepción sobre la timeline (las tres excepciones activas: melonds.execution.instruction-step-absent, melonds.input-hold.port-zero-only, melonds.state-load.external-media), ventanas = las cinco del resumen de emucap"
+    },
+    {
+      "t": 3.246943333,
+      "tEnd": 3.249500333,
+      "waitedS": 0.002557,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.249879333,
+      "tEnd": 3.708506333,
+      "waitedS": 0.458627,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP debug timeline_start",
+      "whatEn": "MCP debug timeline_start",
+      "whatEs": "MCP debug timeline_start"
+    },
+    {
+      "t": 3.708938333,
+      "tEnd": 3.710804333,
+      "waitedS": 0.001866,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.711416333,
+      "tEnd": 4.076182333,
+      "frame": 48,
+      "type": "note",
+      "what": "Observação completa recording-t0: quadro 48 (frame_boundary), RAM sem contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEn": "Full observation recording-t0: frame 48 (frame_boundary), RAM without counters 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEs": "Observación completa recording-t0: cuadro 48 (frame_boundary), RAM sin contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41"
+    },
+    {
+      "t": 4.080894333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "timeline_start na origem: quadro 0 da timeline, ponto de retorno 0, resumo do emucap recalculado dos bytes lidos, jogo inalterado",
+      "whatEn": "timeline_start at the origin: timeline frame 0, checkpoint 0, emucap's digest recomputed from the bytes read, game unchanged",
+      "whatEs": "timeline_start en el origen: cuadro 0 de la timeline, punto de retorno 0, resumen de emucap recalculado de los bytes leídos, juego sin cambios"
+    },
+    {
+      "t": 4.080994333,
+      "tEnd": 4.082631333,
+      "waitedS": 0.001637,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.082987333,
+      "tEnd": 4.362475333,
+      "waitedS": 0.279488,
+      "frame": 48,
+      "frameAfter": 49,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.413098333,
+      "tEnd": 4.415271333,
+      "waitedS": 0.002173,
+      "frame": 49,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.416918333,
+      "tEnd": 4.785972333,
+      "frame": 49,
+      "type": "note",
+      "what": "Observação completa recording-t1: quadro 49 (frame_boundary), RAM sem contadores 2443192cb802, Tick 3, Held 0, Seen 0, VBlankCount 42",
+      "whatEn": "Full observation recording-t1: frame 49 (frame_boundary), RAM without counters 2443192cb802, Tick 3, Held 0, Seen 0, VBlankCount 42",
+      "whatEs": "Observación completa recording-t1: cuadro 49 (frame_boundary), RAM sin contadores 2443192cb802, Tick 3, Held 0, Seen 0, VBlankCount 42"
+    },
+    {
+      "t": 4.790467333,
+      "frame": 49,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r01: quadros 0 a 1 da timeline (nenhum botão); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r01: timeline frames 0 to 1 (no button); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r01: cuadros 0 a 1 de la timeline (ningún botón); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 4.790678333,
+      "tEnd": 4.792293333,
+      "waitedS": 0.001615,
+      "frame": 49,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.792708333,
+      "tEnd": 5.521242333,
+      "waitedS": 0.728534,
+      "frame": 49,
+      "frameAfter": 78,
+      "type": "step",
+      "frames": 29,
+      "buttons": []
+    },
+    {
+      "t": 5.571987333,
+      "tEnd": 5.573679333,
+      "waitedS": 0.001692,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 5.588313333,
+      "tEnd": 5.938555333,
+      "frame": 78,
+      "type": "note",
+      "what": "Observação completa recording-t30: quadro 78 (frame_boundary), RAM sem contadores a49d0b43d195, Tick 32, Held 0, Seen 0, VBlankCount 71",
+      "whatEn": "Full observation recording-t30: frame 78 (frame_boundary), RAM without counters a49d0b43d195, Tick 32, Held 0, Seen 0, VBlankCount 71",
+      "whatEs": "Observación completa recording-t30: cuadro 78 (frame_boundary), RAM sin contadores a49d0b43d195, Tick 32, Held 0, Seen 0, VBlankCount 71"
+    },
+    {
+      "t": 5.945403333,
+      "frame": 78,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r02: quadros 1 a 30 da timeline (nenhum botão); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r02: timeline frames 1 to 30 (no button); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r02: cuadros 1 a 30 de la timeline (ningún botón); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 5.945797333,
+      "tEnd": 5.948215333,
+      "waitedS": 0.002418,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 5.948739333,
+      "tEnd": 6.455671333,
+      "waitedS": 0.506932,
+      "frame": 78,
+      "frameAfter": 93,
+      "type": "step",
+      "frames": 15,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "t": 6.506267333,
+      "tEnd": 6.508273333,
+      "waitedS": 0.002006,
+      "frame": 93,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.516654333,
+      "tEnd": 6.894990333,
+      "frame": 93,
+      "type": "note",
+      "what": "Observação completa recording-t45: quadro 93 (frame_boundary), RAM sem contadores 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86",
+      "whatEn": "Full observation recording-t45: frame 93 (frame_boundary), RAM without counters 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86",
+      "whatEs": "Observación completa recording-t45: cuadro 93 (frame_boundary), RAM sin contadores 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86"
+    },
+    {
+      "t": 6.899212333,
+      "frame": 93,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r03: quadros 30 a 45 da timeline (a); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r03: timeline frames 30 to 45 (a); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r03: cuadros 30 a 45 de la timeline (a); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 6.899315333,
+      "tEnd": 6.901115333,
+      "waitedS": 0.0018,
+      "frame": 93,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 6.901581333,
+      "tEnd": 7.742377333,
+      "waitedS": 0.840796,
+      "frame": 93,
+      "frameAfter": 108,
+      "type": "step",
+      "frames": 15,
+      "buttons": []
+    },
+    {
+      "t": 7.793489333,
+      "tEnd": 7.795076333,
+      "waitedS": 0.001587,
+      "frame": 108,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 7.802599333,
+      "tEnd": 8.211108333,
+      "frame": 108,
+      "type": "note",
+      "what": "Observação completa recording-t60: quadro 108 (frame_boundary), RAM sem contadores 41a4dd040942, Tick 62, Held 0, Seen 1, VBlankCount 101",
+      "whatEn": "Full observation recording-t60: frame 108 (frame_boundary), RAM without counters 41a4dd040942, Tick 62, Held 0, Seen 1, VBlankCount 101",
+      "whatEs": "Observación completa recording-t60: cuadro 108 (frame_boundary), RAM sin contadores 41a4dd040942, Tick 62, Held 0, Seen 1, VBlankCount 101"
+    },
+    {
+      "t": 8.215695333,
+      "frame": 108,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r04: quadros 45 a 60 da timeline (nenhum botão); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r04: timeline frames 45 to 60 (no button); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r04: cuadros 45 a 60 de la timeline (ningún botón); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 8.215803333,
+      "tEnd": 8.217406333,
+      "waitedS": 0.001603,
+      "frame": 108,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 8.217796333,
+      "tEnd": 9.005382333,
+      "waitedS": 0.787586,
+      "frame": 108,
+      "frameAfter": 138,
+      "type": "step",
+      "frames": 30,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "t": 9.056021333,
+      "tEnd": 9.057847333,
+      "waitedS": 0.001826,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.072829333,
+      "tEnd": 9.462798333,
+      "frame": 138,
+      "type": "note",
+      "what": "Observação completa recording-t90: quadro 138 (frame_boundary), RAM sem contadores 197278f4b2d7, Tick 92, Held 2, Seen 3, VBlankCount 131",
+      "whatEn": "Full observation recording-t90: frame 138 (frame_boundary), RAM without counters 197278f4b2d7, Tick 92, Held 2, Seen 3, VBlankCount 131",
+      "whatEs": "Observación completa recording-t90: cuadro 138 (frame_boundary), RAM sin contadores 197278f4b2d7, Tick 92, Held 2, Seen 3, VBlankCount 131"
+    },
+    {
+      "t": 9.467353333,
+      "frame": 138,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r05: quadros 60 a 90 da timeline (b); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r05: timeline frames 60 to 90 (b); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r05: cuadros 60 a 90 de la timeline (b); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 9.467550333,
+      "tEnd": 9.469114333,
+      "waitedS": 0.001564,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 9.469488333,
+      "tEnd": 10.964413333,
+      "waitedS": 1.494925,
+      "frame": 138,
+      "frameAfter": 183,
+      "type": "step",
+      "frames": 45,
+      "buttons": []
+    },
+    {
+      "t": 11.015014333,
+      "tEnd": 11.016632333,
+      "waitedS": 0.001618,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 11.041286333,
+      "tEnd": 11.398516333,
+      "frame": 183,
+      "type": "note",
+      "what": "Observação completa recording-t135: quadro 183 (frame_boundary), RAM sem contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEn": "Full observation recording-t135: frame 183 (frame_boundary), RAM without counters 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEs": "Observación completa recording-t135: cuadro 183 (frame_boundary), RAM sin contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176"
+    },
+    {
+      "t": 11.403033333,
+      "frame": 183,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r06: quadros 90 a 135 da timeline (lista por quadro: L 5, nada 10, R 5, nada 25); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r06: timeline frames 90 to 135 (per-frame list: L 5, none 10, R 5, none 25); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r06: cuadros 90 a 135 de la timeline (lista por cuadro: L 5, nada 10, R 5, nada 25); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 11.403139333,
+      "tEnd": 11.404960333,
+      "waitedS": 0.001821,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 11.405447333,
+      "tEnd": 12.792764333,
+      "waitedS": 1.387317,
+      "frame": 183,
+      "frameAfter": 228,
+      "type": "step",
+      "frames": 45,
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 12.843910333,
+      "tEnd": 12.846443333,
+      "waitedS": 0.002533,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 12.868152333,
+      "tEnd": 13.232026333,
+      "frame": 228,
+      "type": "note",
+      "what": "Observação completa recording-t180: quadro 228 (frame_boundary), RAM sem contadores aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221",
+      "whatEn": "Full observation recording-t180: frame 228 (frame_boundary), RAM without counters aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221",
+      "whatEs": "Observación completa recording-t180: cuadro 228 (frame_boundary), RAM sin contadores aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221"
+    },
+    {
+      "t": 13.238012333,
+      "frame": 228,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r07: quadros 135 a 180 da timeline (up); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r07: timeline frames 135 to 180 (up); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r07: cuadros 135 a 180 de la timeline (up); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 13.238293333,
+      "tEnd": 13.242463333,
+      "waitedS": 0.00417,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 13.243897333,
+      "tEnd": 14.553631333,
+      "waitedS": 1.309734,
+      "frame": 228,
+      "frameAfter": 287,
+      "type": "step",
+      "frames": 59,
+      "buttons": []
+    },
+    {
+      "t": 14.604294333,
+      "tEnd": 14.606134333,
+      "waitedS": 0.00184,
+      "frame": 287,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 14.638877333,
+      "tEnd": 14.993552333,
+      "frame": 287,
+      "type": "note",
+      "what": "Observação completa recording-t239: quadro 287 (frame_boundary), RAM sem contadores b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280",
+      "whatEn": "Full observation recording-t239: frame 287 (frame_boundary), RAM without counters b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280",
+      "whatEs": "Observación completa recording-t239: cuadro 287 (frame_boundary), RAM sin contadores b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280"
+    },
+    {
+      "t": 14.998296333,
+      "frame": 287,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r08: quadros 180 a 239 da timeline (nenhum botão); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r08: timeline frames 180 to 239 (no button); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r08: cuadros 180 a 239 de la timeline (ningún botón); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 14.998445333,
+      "tEnd": 14.999914333,
+      "waitedS": 0.001469,
+      "frame": 287,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 15.000279333,
+      "tEnd": 15.600967333,
+      "waitedS": 0.600688,
+      "frame": 287,
+      "frameAfter": 288,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 15.651532333,
+      "tEnd": 15.653105333,
+      "waitedS": 0.001573,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 15.654397333,
+      "tEnd": 16.028169333,
+      "frame": 288,
+      "type": "note",
+      "what": "Observação completa recording-t240: quadro 288 (frame_boundary), RAM sem contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEn": "Full observation recording-t240: frame 288 (frame_boundary), RAM without counters add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEs": "Observación completa recording-t240: cuadro 288 (frame_boundary), RAM sin contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281"
+    },
+    {
+      "t": 16.034646333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r09: quadros 239 a 240 da timeline (nenhum botão); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r09: timeline frames 239 to 240 (no button); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r09: cuadros 239 a 240 de la timeline (ningún botón); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento",
+      "requirement": "record"
+    },
+    {
+      "t": 16.093465333,
+      "tEnd": 16.095050333,
+      "waitedS": 0.001585,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 16.095637333,
+      "tEnd": 17.669114333,
+      "waitedS": 1.573477,
+      "frame": 288,
+      "frameAfter": 93,
+      "type": "seek",
+      "target": 45,
+      "checkpoint": 0,
+      "framesRerun": 45
+    },
+    {
+      "t": 17.719943333,
+      "tEnd": 17.721843333,
+      "waitedS": 0.0019,
+      "frame": 93,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 17.748070333,
+      "tEnd": 18.111967333,
+      "frame": 93,
+      "type": "note",
+      "what": "Observação completa landing-s01-t45: quadro 93 (frame_boundary), RAM sem contadores 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86",
+      "whatEn": "Full observation landing-s01-t45: frame 93 (frame_boundary), RAM without counters 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86",
+      "whatEs": "Observación completa landing-s01-t45: cuadro 93 (frame_boundary), RAM sin contadores 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86"
+    },
+    {
+      "t": 18.116904333,
+      "frame": 93,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 45 a partir do ponto 0. Quadros refeitos: 45. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 45 from checkpoint 0. Frames re-run: 45. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 45 desde el punto 0. Cuadros repetidos: 45. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 18.117079333,
+      "tEnd": 18.119039333,
+      "waitedS": 0.00196,
+      "frame": 93,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 18.119660333,
+      "tEnd": 18.552224333,
+      "waitedS": 0.432564,
+      "frame": 93,
+      "frameAfter": 228,
+      "type": "seek",
+      "target": 180,
+      "checkpoint": 180,
+      "framesRerun": 0
+    },
+    {
+      "t": 18.552656333,
+      "tEnd": 18.553956333,
+      "waitedS": 0.0013,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 18.554361333,
+      "tEnd": 18.907018333,
+      "frame": 228,
+      "type": "note",
+      "what": "Observação completa landing-s02-t180: quadro 228 (frame_boundary), RAM sem contadores aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221",
+      "whatEn": "Full observation landing-s02-t180: frame 228 (frame_boundary), RAM without counters aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221",
+      "whatEs": "Observación completa landing-s02-t180: cuadro 228 (frame_boundary), RAM sin contadores aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221"
+    },
+    {
+      "t": 18.913005333,
+      "frame": 228,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 180 a partir do ponto 180. Carga direta, sem imagem nova. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 180 from checkpoint 180. Direct load with no new picture. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 180 desde el punto 180. Carga directa, sin imagen nueva. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 18.913183333,
+      "tEnd": 18.916617333,
+      "waitedS": 0.003434,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 18.917302333,
+      "tEnd": 19.355540333,
+      "waitedS": 0.438238,
+      "frame": 228,
+      "frameAfter": 48,
+      "type": "seek",
+      "target": 0,
+      "checkpoint": 0,
+      "framesRerun": 0
+    },
+    {
+      "t": 19.355974333,
+      "tEnd": 19.357556333,
+      "waitedS": 0.001582,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 19.358139333,
+      "tEnd": 19.692318333,
+      "frame": 48,
+      "type": "note",
+      "what": "Observação completa landing-s03-t0: quadro 48 (frame_boundary), RAM sem contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEn": "Full observation landing-s03-t0: frame 48 (frame_boundary), RAM without counters 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41",
+      "whatEs": "Observación completa landing-s03-t0: cuadro 48 (frame_boundary), RAM sin contadores 713f474270f4, Tick 2, Held 0, Seen 0, VBlankCount 41"
+    },
+    {
+      "t": 19.696763333,
+      "frame": 48,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 0 a partir do ponto 0. Carga direta, sem imagem nova. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 0 from checkpoint 0. Direct load with no new picture. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 0 desde el punto 0. Carga directa, sin imagen nueva. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 19.696861333,
+      "tEnd": 19.698852333,
+      "waitedS": 0.001991,
+      "frame": 48,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 19.699291333,
+      "tEnd": 20.485202333,
+      "waitedS": 0.785911,
+      "frame": 48,
+      "frameAfter": 183,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 20.535806333,
+      "tEnd": 20.537292333,
+      "waitedS": 0.001486,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 20.545420333,
+      "tEnd": 20.896688333,
+      "frame": 183,
+      "type": "note",
+      "what": "Observação completa landing-s04-t135: quadro 183 (frame_boundary), RAM sem contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEn": "Full observation landing-s04-t135: frame 183 (frame_boundary), RAM without counters 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEs": "Observación completa landing-s04-t135: cuadro 183 (frame_boundary), RAM sin contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176"
+    },
+    {
+      "t": 20.901091333,
+      "frame": 183,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 135 a partir do ponto 120. Quadros refeitos: 15. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 135 from checkpoint 120. Frames re-run: 15. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 135 desde el punto 120. Cuadros repetidos: 15. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación.",
+      "requirement": "stateMatch"
+    },
+    {
+      "t": 20.901191333,
+      "tEnd": 20.902939333,
+      "waitedS": 0.001748,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 20.903347333,
+      "tEnd": 21.328759333,
+      "waitedS": 0.425412,
+      "frame": 183,
+      "frameAfter": 288,
+      "type": "seek",
+      "target": 240,
+      "checkpoint": 240,
+      "framesRerun": 0
+    },
+    {
+      "t": 21.329109333,
+      "tEnd": 21.331495333,
+      "waitedS": 0.002386,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 21.331843333,
+      "tEnd": 21.691361333,
+      "frame": 288,
+      "type": "note",
+      "what": "Observação completa landing-s05-t240: quadro 288 (frame_boundary), RAM sem contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEn": "Full observation landing-s05-t240: frame 288 (frame_boundary), RAM without counters add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEs": "Observación completa landing-s05-t240: cuadro 288 (frame_boundary), RAM sin contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281"
+    },
+    {
+      "t": 21.696394333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 240 a partir do ponto 240. Carga direta, sem imagem nova. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 240 from checkpoint 240. Direct load with no new picture. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 240 desde el punto 240. Carga directa, sin imagen nueva. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 21.696496333,
+      "tEnd": 21.698026333,
+      "waitedS": 0.00153,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 21.698506333,
+      "tEnd": 22.246415333,
+      "waitedS": 0.547909,
+      "frame": 288,
+      "frameAfter": 49,
+      "type": "seek",
+      "target": 1,
+      "checkpoint": 0,
+      "framesRerun": 1
+    },
+    {
+      "t": 22.297105333,
+      "tEnd": 22.298684333,
+      "waitedS": 0.001579,
+      "frame": 49,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 22.299994333,
+      "tEnd": 22.644711333,
+      "frame": 49,
+      "type": "note",
+      "what": "Observação completa landing-s06-t1: quadro 49 (frame_boundary), RAM sem contadores 2443192cb802, Tick 3, Held 0, Seen 0, VBlankCount 42",
+      "whatEn": "Full observation landing-s06-t1: frame 49 (frame_boundary), RAM without counters 2443192cb802, Tick 3, Held 0, Seen 0, VBlankCount 42",
+      "whatEs": "Observación completa landing-s06-t1: cuadro 49 (frame_boundary), RAM sin contadores 2443192cb802, Tick 3, Held 0, Seen 0, VBlankCount 42"
+    },
+    {
+      "t": 22.649206333,
+      "frame": 49,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 1 a partir do ponto 0. Quadros refeitos: 1. Na única imagem, só a primeira linha de cada tela pôde variar. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 1 from checkpoint 0. Frames re-run: 1. The only picture matched outside the first row of each screen. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 1 desde el punto 0. Cuadros repetidos: 1. En la única imagen solo podía variar la primera fila de cada pantalla. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 22.649316333,
+      "tEnd": 22.651059333,
+      "waitedS": 0.001743,
+      "frame": 49,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 22.651509333,
+      "tEnd": 23.069838333,
+      "waitedS": 0.418329,
+      "frame": 49,
+      "frameAfter": 108,
+      "type": "seek",
+      "target": 60,
+      "checkpoint": 60,
+      "framesRerun": 0
+    },
+    {
+      "t": 23.070182333,
+      "tEnd": 23.071809333,
+      "waitedS": 0.001627,
+      "frame": 108,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 23.072094333,
+      "tEnd": 23.401937333,
+      "frame": 108,
+      "type": "note",
+      "what": "Observação completa landing-s07-t60: quadro 108 (frame_boundary), RAM sem contadores 41a4dd040942, Tick 62, Held 0, Seen 1, VBlankCount 101",
+      "whatEn": "Full observation landing-s07-t60: frame 108 (frame_boundary), RAM without counters 41a4dd040942, Tick 62, Held 0, Seen 1, VBlankCount 101",
+      "whatEs": "Observación completa landing-s07-t60: cuadro 108 (frame_boundary), RAM sin contadores 41a4dd040942, Tick 62, Held 0, Seen 1, VBlankCount 101"
+    },
+    {
+      "t": 23.406343333,
+      "frame": 108,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 60 a partir do ponto 60. Carga direta, sem imagem nova. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 60 from checkpoint 60. Direct load with no new picture. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 60 desde el punto 60. Carga directa, sin imagen nueva. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 23.406448333,
+      "tEnd": 23.409539333,
+      "waitedS": 0.003091,
+      "frame": 108,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 23.410067333,
+      "tEnd": 24.415679333,
+      "waitedS": 1.005612,
+      "frame": 108,
+      "frameAfter": 138,
+      "type": "seek",
+      "target": 90,
+      "checkpoint": 60,
+      "framesRerun": 30
+    },
+    {
+      "t": 24.466417333,
+      "tEnd": 24.467981333,
+      "waitedS": 0.001564,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 24.484165333,
+      "tEnd": 24.822811333,
+      "frame": 138,
+      "type": "note",
+      "what": "Observação completa landing-s08-t90: quadro 138 (frame_boundary), RAM sem contadores 197278f4b2d7, Tick 92, Held 2, Seen 3, VBlankCount 131",
+      "whatEn": "Full observation landing-s08-t90: frame 138 (frame_boundary), RAM without counters 197278f4b2d7, Tick 92, Held 2, Seen 3, VBlankCount 131",
+      "whatEs": "Observación completa landing-s08-t90: cuadro 138 (frame_boundary), RAM sin contadores 197278f4b2d7, Tick 92, Held 2, Seen 3, VBlankCount 131"
+    },
+    {
+      "t": 24.827232333,
+      "frame": 138,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 90 a partir do ponto 60. Quadros refeitos: 30. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 90 from checkpoint 60. Frames re-run: 30. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 90 desde el punto 60. Cuadros repetidos: 30. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 24.827347333,
+      "tEnd": 24.829813333,
+      "waitedS": 0.002466,
+      "frame": 138,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 24.830195333,
+      "tEnd": 25.943901333,
+      "waitedS": 1.113706,
+      "frame": 138,
+      "frameAfter": 78,
+      "type": "seek",
+      "target": 30,
+      "checkpoint": 0,
+      "framesRerun": 30
+    },
+    {
+      "t": 25.994549333,
+      "tEnd": 25.996104333,
+      "waitedS": 0.001555,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 26.014835333,
+      "tEnd": 26.357888333,
+      "frame": 78,
+      "type": "note",
+      "what": "Observação completa landing-s09-t30: quadro 78 (frame_boundary), RAM sem contadores a49d0b43d195, Tick 32, Held 0, Seen 0, VBlankCount 71",
+      "whatEn": "Full observation landing-s09-t30: frame 78 (frame_boundary), RAM without counters a49d0b43d195, Tick 32, Held 0, Seen 0, VBlankCount 71",
+      "whatEs": "Observación completa landing-s09-t30: cuadro 78 (frame_boundary), RAM sin contadores a49d0b43d195, Tick 32, Held 0, Seen 0, VBlankCount 71"
+    },
+    {
+      "t": 26.362794333,
+      "frame": 78,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 30 a partir do ponto 0. Quadros refeitos: 30. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 30 from checkpoint 0. Frames re-run: 30. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 30 desde el punto 0. Cuadros repetidos: 30. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 26.362973333,
+      "tEnd": 26.364487333,
+      "waitedS": 0.001514,
+      "frame": 78,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 26.365418333,
+      "tEnd": 27.875117333,
+      "waitedS": 1.509699,
+      "frame": 78,
+      "frameAfter": 287,
+      "type": "seek",
+      "target": 239,
+      "checkpoint": 180,
+      "framesRerun": 59
+    },
+    {
+      "t": 27.925972333,
+      "tEnd": 27.927522333,
+      "waitedS": 0.00155,
+      "frame": 287,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 27.955300333,
+      "tEnd": 28.290889333,
+      "frame": 287,
+      "type": "note",
+      "what": "Observação completa landing-s10-t239: quadro 287 (frame_boundary), RAM sem contadores b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280",
+      "whatEn": "Full observation landing-s10-t239: frame 287 (frame_boundary), RAM without counters b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280",
+      "whatEs": "Observación completa landing-s10-t239: cuadro 287 (frame_boundary), RAM sin contadores b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280"
+    },
+    {
+      "t": 28.295658333,
+      "frame": 287,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 239 a partir do ponto 180. Quadros refeitos: 59. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 239 from checkpoint 180. Frames re-run: 59. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 239 desde el punto 180. Cuadros repetidos: 59. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 28.295786333,
+      "frame": 287,
+      "type": "check",
+      "ok": true,
+      "what": "dez pulos (s01-s10) aprovados, pelo menos quatro para trás e quatro para frente, incluindo 0, 1, 239 e 240",
+      "whatEn": "ten seeks (s01-s10) passed, at least four backward and four forward, including 0, 1, 239 and 240",
+      "whatEs": "diez saltos (s01-s10) aprobados, al menos cuatro hacia atrás y cuatro hacia adelante, incluyendo 0, 1, 239 y 240",
+      "requirement": "seekBoth"
+    },
+    {
+      "t": 28.295864333,
+      "tEnd": 28.298162333,
+      "waitedS": 0.002298,
+      "frame": 287,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 28.298634333,
+      "tEnd": 29.061290333,
+      "waitedS": 0.762656,
+      "frame": 287,
+      "frameAfter": 183,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 29.111938333,
+      "tEnd": 29.113643333,
+      "waitedS": 0.001705,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.121687333,
+      "tEnd": 29.487829333,
+      "frame": 183,
+      "type": "note",
+      "what": "Observação completa landing-s11-t135: quadro 183 (frame_boundary), RAM sem contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEn": "Full observation landing-s11-t135: frame 183 (frame_boundary), RAM without counters 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEs": "Observación completa landing-s11-t135: cuadro 183 (frame_boundary), RAM sin contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176"
+    },
+    {
+      "t": 29.493222333,
+      "frame": 183,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 135 a partir do ponto 120. Quadros refeitos: 15. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 135 from checkpoint 120. Frames re-run: 15. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 135 desde el punto 120. Cuadros repetidos: 15. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 29.493365333,
+      "tEnd": 29.495027333,
+      "waitedS": 0.001662,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.495459333,
+      "tEnd": 29.497751333,
+      "waitedS": 0.002292,
+      "frame": 183,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 29.498017333,
+      "tEnd": 29.507516333,
+      "waitedS": 0.009499,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.508009333,
+      "tEnd": 29.511581333,
+      "waitedS": 0.003572,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.512390333,
+      "tEnd": 29.520547333,
+      "waitedS": 0.008157,
+      "frame": 183,
+      "frameAfter": 184,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 29.571240333,
+      "tEnd": 29.580767333,
+      "waitedS": 0.009527,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.584148333,
+      "tEnd": 29.917790333,
+      "frame": 184,
+      "type": "note",
+      "what": "Observação completa leg-s11-t136: quadro 184 (frame_boundary), RAM sem contadores b45868a60f99, Tick 138, Held 1024, Seen 1075, VBlankCount 177",
+      "whatEn": "Full observation leg-s11-t136: frame 184 (frame_boundary), RAM without counters b45868a60f99, Tick 138, Held 1024, Seen 1075, VBlankCount 177",
+      "whatEs": "Observación completa leg-s11-t136: cuadro 184 (frame_boundary), RAM sin contadores b45868a60f99, Tick 138, Held 1024, Seen 1075, VBlankCount 177"
+    },
+    {
+      "t": 29.923474333,
+      "tEnd": 29.925309333,
+      "waitedS": 0.001835,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.925873333,
+      "tEnd": 29.928000333,
+      "waitedS": 0.002127,
+      "frame": 184,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 29.928253333,
+      "tEnd": 29.929925333,
+      "waitedS": 0.001672,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.930366333,
+      "tEnd": 29.931788333,
+      "waitedS": 0.001422,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 29.932184333,
+      "tEnd": 29.939316333,
+      "waitedS": 0.007132,
+      "frame": 184,
+      "frameAfter": 185,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 29.989942333,
+      "tEnd": 30.010139333,
+      "waitedS": 0.020197,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 30.013740333,
+      "tEnd": 30.361361333,
+      "frame": 185,
+      "type": "note",
+      "what": "Observação completa leg-s11-t137: quadro 185 (frame_boundary), RAM sem contadores 08ace39e4423, Tick 139, Held 1024, Seen 1075, VBlankCount 178",
+      "whatEn": "Full observation leg-s11-t137: frame 185 (frame_boundary), RAM without counters 08ace39e4423, Tick 139, Held 1024, Seen 1075, VBlankCount 178",
+      "whatEs": "Observación completa leg-s11-t137: cuadro 185 (frame_boundary), RAM sin contadores 08ace39e4423, Tick 139, Held 1024, Seen 1075, VBlankCount 178"
+    },
+    {
+      "t": 30.366428333,
+      "tEnd": 30.368356333,
+      "waitedS": 0.001928,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 30.368827333,
+      "tEnd": 30.371394333,
+      "waitedS": 0.002567,
+      "frame": 185,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 30.371673333,
+      "tEnd": 30.374056333,
+      "waitedS": 0.002383,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 30.374532333,
+      "tEnd": 30.376595333,
+      "waitedS": 0.002063,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 30.377103333,
+      "tEnd": 30.625494333,
+      "waitedS": 0.248391,
+      "frame": 185,
+      "frameAfter": 228,
+      "type": "step",
+      "frames": 43,
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 30.676208333,
+      "tEnd": 30.686449333,
+      "waitedS": 0.010241,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 30.713048333,
+      "tEnd": 31.055250333,
+      "frame": 228,
+      "type": "note",
+      "what": "Observação completa leg-s11-t180: quadro 228 (frame_boundary), RAM sem contadores aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221",
+      "whatEn": "Full observation leg-s11-t180: frame 228 (frame_boundary), RAM without counters aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221",
+      "whatEs": "Observación completa leg-s11-t180: cuadro 228 (frame_boundary), RAM sin contadores aade66032bf2, Tick 182, Held 1024, Seen 1075, VBlankCount 221"
+    },
+    {
+      "t": 31.201090333,
+      "tEnd": 31.202664333,
+      "waitedS": 0.001574,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 31.203085333,
+      "tEnd": 31.205371333,
+      "waitedS": 0.002286,
+      "frame": 228,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "up"
+      ]
+    },
+    {
+      "t": 31.205743333,
+      "tEnd": 31.215062333,
+      "waitedS": 0.009319,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 31.215536333,
+      "tEnd": 31.216874333,
+      "waitedS": 0.001338,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 31.217252333,
+      "tEnd": 31.515409333,
+      "waitedS": 0.298157,
+      "frame": 228,
+      "frameAfter": 288,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 31.566217333,
+      "tEnd": 31.575030333,
+      "waitedS": 0.008813,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 31.605355333,
+      "tEnd": 31.954568333,
+      "frame": 288,
+      "type": "note",
+      "what": "Observação completa leg-s11-t240: quadro 288 (frame_boundary), RAM sem contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEn": "Full observation leg-s11-t240: frame 288 (frame_boundary), RAM without counters add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEs": "Observación completa leg-s11-t240: cuadro 288 (frame_boundary), RAM sin contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281"
+    },
+    {
+      "t": 31.960740333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "depois do pulo a 135, Up segurado fora da timeline: estado do jogo previsto em 136 e 137; em 180 e 240 igual à gravação",
+      "whatEn": "after the seek to 135, Up held outside the timeline: game state as predicted at 136 and 137; at 180 and 240 equal to the recording",
+      "whatEs": "tras el salto a 135, Up mantenido fuera de la timeline: estado del juego previsto en 136 y 137; en 180 y 240 igual a la grabación",
+      "requirement": "resume"
+    },
+    {
+      "t": 32.323526333,
+      "tEnd": 32.325478333,
+      "waitedS": 0.001952,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 32.325988333,
+      "tEnd": 33.082270333,
+      "waitedS": 0.756282,
+      "frame": 288,
+      "frameAfter": 183,
+      "type": "seek",
+      "target": 135,
+      "checkpoint": 120,
+      "framesRerun": 15
+    },
+    {
+      "t": 33.132958333,
+      "tEnd": 33.134481333,
+      "waitedS": 0.001523,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 33.143194333,
+      "tEnd": 33.459707333,
+      "frame": 183,
+      "type": "note",
+      "what": "Observação completa landing-s12-t135: quadro 183 (frame_boundary), RAM sem contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEn": "Full observation landing-s12-t135: frame 183 (frame_boundary), RAM without counters 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEs": "Observación completa landing-s12-t135: cuadro 183 (frame_boundary), RAM sin contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176"
+    },
+    {
+      "t": 33.464173333,
+      "frame": 183,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 135 a partir do ponto 120. Quadros refeitos: 15. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 135 from checkpoint 120. Frames re-run: 15. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 135 desde el punto 120. Cuadros repetidos: 15. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 33.464278333,
+      "tEnd": 33.465729333,
+      "waitedS": 0.001451,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 33.466069333,
+      "tEnd": 33.469403333,
+      "waitedS": 0.003334,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP debug timeline_advance (recusado)",
+      "whatEn": "MCP debug timeline_advance (refused)",
+      "whatEs": "MCP debug timeline_advance (rechazado)"
+    },
+    {
+      "t": 33.469612333,
+      "tEnd": 33.471013333,
+      "waitedS": 0.001401,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 33.471344333,
+      "tEnd": 33.793078333,
+      "frame": 183,
+      "type": "note",
+      "what": "Observação completa after-advance_off_recording_end: quadro 183 (frame_boundary), RAM sem contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEn": "Full observation after-advance_off_recording_end: frame 183 (frame_boundary), RAM without counters 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176",
+      "whatEs": "Observación completa after-advance_off_recording_end: cuadro 183 (frame_boundary), RAM sin contadores 6f177ec26ed4, Tick 137, Held 0, Seen 51, VBlankCount 176"
+    },
+    {
+      "t": 33.797719333,
+      "frame": 183,
+      "type": "check",
+      "ok": true,
+      "what": "gravar a partir de 135 logo depois do pulo s12 até lá, fora do fim (240): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "recording from 135 straight after seek s12 landed there, off the end (240): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "grabar desde 135 justo después de que el salto s12 aterrizó allí, fuera del final (240): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 33.797834333,
+      "tEnd": 33.799307333,
+      "waitedS": 0.001473,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 33.799680333,
+      "tEnd": 33.801480333,
+      "waitedS": 0.0018,
+      "frame": 183,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 33.801701333,
+      "tEnd": 33.817189333,
+      "waitedS": 0.015488,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 33.817745333,
+      "tEnd": 33.819681333,
+      "waitedS": 0.001936,
+      "frame": 183,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 33.820286333,
+      "tEnd": 33.828569333,
+      "waitedS": 0.008283,
+      "frame": 183,
+      "frameAfter": 184,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 33.879128333,
+      "tEnd": 33.888068333,
+      "waitedS": 0.00894,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 33.891137333,
+      "tEnd": 34.227601333,
+      "frame": 184,
+      "type": "note",
+      "what": "Observação completa leg-s12-t136: quadro 184 (frame_boundary), RAM sem contadores 81ea719544ca, Tick 138, Held 2048, Seen 2099, VBlankCount 177",
+      "whatEn": "Full observation leg-s12-t136: frame 184 (frame_boundary), RAM without counters 81ea719544ca, Tick 138, Held 2048, Seen 2099, VBlankCount 177",
+      "whatEs": "Observación completa leg-s12-t136: cuadro 184 (frame_boundary), RAM sin contadores 81ea719544ca, Tick 138, Held 2048, Seen 2099, VBlankCount 177"
+    },
+    {
+      "t": 34.232127333,
+      "tEnd": 34.234152333,
+      "waitedS": 0.002025,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.234656333,
+      "tEnd": 34.236728333,
+      "waitedS": 0.002072,
+      "frame": 184,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 34.236962333,
+      "tEnd": 34.238441333,
+      "waitedS": 0.001479,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.238816333,
+      "tEnd": 34.240827333,
+      "waitedS": 0.002011,
+      "frame": 184,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.241894333,
+      "tEnd": 34.250820333,
+      "waitedS": 0.008926,
+      "frame": 184,
+      "frameAfter": 185,
+      "type": "step",
+      "frames": 1,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 34.301430333,
+      "tEnd": 34.312071333,
+      "waitedS": 0.010641,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.315682333,
+      "tEnd": 34.651913333,
+      "frame": 185,
+      "type": "note",
+      "what": "Observação completa leg-s12-t137: quadro 185 (frame_boundary), RAM sem contadores ce09a9105ba1, Tick 139, Held 2048, Seen 2099, VBlankCount 178",
+      "whatEn": "Full observation leg-s12-t137: frame 185 (frame_boundary), RAM without counters ce09a9105ba1, Tick 139, Held 2048, Seen 2099, VBlankCount 178",
+      "whatEs": "Observación completa leg-s12-t137: cuadro 185 (frame_boundary), RAM sin contadores ce09a9105ba1, Tick 139, Held 2048, Seen 2099, VBlankCount 178"
+    },
+    {
+      "t": 34.656237333,
+      "tEnd": 34.658709333,
+      "waitedS": 0.002472,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.659106333,
+      "tEnd": 34.661426333,
+      "waitedS": 0.00232,
+      "frame": 185,
+      "type": "input",
+      "action": "press",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 34.661832333,
+      "tEnd": 34.663429333,
+      "waitedS": 0.001597,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.663772333,
+      "tEnd": 34.665180333,
+      "waitedS": 0.001408,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.665621333,
+      "tEnd": 34.886430333,
+      "waitedS": 0.220809,
+      "frame": 185,
+      "frameAfter": 228,
+      "type": "step",
+      "frames": 43,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 34.937008333,
+      "tEnd": 34.949739333,
+      "waitedS": 0.012731,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 34.971953333,
+      "tEnd": 35.302178333,
+      "frame": 228,
+      "type": "note",
+      "what": "Observação completa leg-s12-t180: quadro 228 (frame_boundary), RAM sem contadores a5286460ab3c, Tick 182, Held 2048, Seen 2099, VBlankCount 221",
+      "whatEn": "Full observation leg-s12-t180: frame 228 (frame_boundary), RAM without counters a5286460ab3c, Tick 182, Held 2048, Seen 2099, VBlankCount 221",
+      "whatEs": "Observación completa leg-s12-t180: cuadro 228 (frame_boundary), RAM sin contadores a5286460ab3c, Tick 182, Held 2048, Seen 2099, VBlankCount 221"
+    },
+    {
+      "t": 35.489652333,
+      "tEnd": 35.491664333,
+      "waitedS": 0.002012,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 35.492283333,
+      "tEnd": 35.494726333,
+      "waitedS": 0.002443,
+      "frame": 228,
+      "type": "input",
+      "action": "release",
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "t": 35.495040333,
+      "tEnd": 35.508489333,
+      "waitedS": 0.013449,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 35.509131333,
+      "tEnd": 35.511096333,
+      "waitedS": 0.001965,
+      "frame": 228,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 35.511794333,
+      "tEnd": 35.817634333,
+      "waitedS": 0.30584,
+      "frame": 228,
+      "frameAfter": 288,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 35.868166333,
+      "tEnd": 35.882901333,
+      "waitedS": 0.014735,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 35.914267333,
+      "tEnd": 36.247140333,
+      "frame": 288,
+      "type": "note",
+      "what": "Observação completa leg-s12-t240: quadro 288 (frame_boundary), RAM sem contadores 3767143862e3, Tick 242, Held 0, Seen 2099, VBlankCount 281",
+      "whatEn": "Full observation leg-s12-t240: frame 288 (frame_boundary), RAM without counters 3767143862e3, Tick 242, Held 0, Seen 2099, VBlankCount 281",
+      "whatEs": "Observación completa leg-s12-t240: cuadro 288 (frame_boundary), RAM sin contadores 3767143862e3, Tick 242, Held 0, Seen 2099, VBlankCount 281"
+    },
+    {
+      "t": 36.252420333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "depois do pulo a 135 e da gravação recusada logo após, Down em vez de Up: em 136 e 137 o Held difere; em 180 e 240 mesmo quadro e Tick, Seen, Digest e a RAM sem os contadores diferem da gravação",
+      "whatEn": "after the seek to 135 and the recording refused right after it, Down instead of Up: at 136 and 137 Held differs; at 180 and 240 same frame and Tick, while Seen, Digest and RAM without the counters differ from the recording",
+      "whatEs": "tras el salto a 135 y la grabación rechazada justo después, Down en vez de Up: en 136 y 137 Held difiere; en 180 y 240 mismo cuadro y Tick, y Seen, Digest y la RAM sin los contadores difieren de la grabación"
+    },
+    {
+      "t": 36.618823333,
+      "tEnd": 36.620877333,
+      "waitedS": 0.002054,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 36.621396333,
+      "tEnd": 36.980617333,
+      "waitedS": 0.359221,
+      "frame": 288,
+      "frameAfter": 288,
+      "type": "seek",
+      "target": 240,
+      "checkpoint": 240,
+      "framesRerun": 0
+    },
+    {
+      "t": 36.981016333,
+      "tEnd": 36.982332333,
+      "waitedS": 0.001316,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 36.982658333,
+      "tEnd": 37.332655333,
+      "frame": 288,
+      "type": "note",
+      "what": "Observação completa landing-s13-t240: quadro 288 (frame_boundary), RAM sem contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEn": "Full observation landing-s13-t240: frame 288 (frame_boundary), RAM without counters add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEs": "Observación completa landing-s13-t240: cuadro 288 (frame_boundary), RAM sin contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281"
+    },
+    {
+      "t": 37.337407333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 240 a partir do ponto 240. Carga direta, sem imagem nova. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 240 from checkpoint 240. Direct load with no new picture. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 240 desde el punto 240. Carga directa, sin imagen nueva. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 37.337521333,
+      "tEnd": 37.340351333,
+      "waitedS": 0.00283,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 37.340948333,
+      "tEnd": 37.349519333,
+      "waitedS": 0.008571,
+      "frame": 288,
+      "frameAfter": 289,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 37.400496333,
+      "tEnd": 37.410918333,
+      "waitedS": 0.010422,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 37.412567333,
+      "tEnd": 37.759447333,
+      "frame": 289,
+      "type": "note",
+      "what": "Observação completa outside-step: quadro 289 (frame_boundary), RAM sem contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEn": "Full observation outside-step: frame 289 (frame_boundary), RAM without counters 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEs": "Observación completa outside-step: cuadro 289 (frame_boundary), RAM sin contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282"
+    },
+    {
+      "t": 37.763440333,
+      "tEnd": 37.765279333,
+      "waitedS": 0.001839,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 37.765670333,
+      "tEnd": 37.886523333,
+      "waitedS": 0.120853,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP debug timeline_advance (recusado)",
+      "whatEn": "MCP debug timeline_advance (refused)",
+      "whatEs": "MCP debug timeline_advance (rechazado)"
+    },
+    {
+      "t": 37.887010333,
+      "tEnd": 37.888334333,
+      "waitedS": 0.001324,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 37.888696333,
+      "tEnd": 38.243585333,
+      "frame": 289,
+      "type": "note",
+      "what": "Observação completa after-advance_after_outside_change: quadro 289 (frame_boundary), RAM sem contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEn": "Full observation after-advance_after_outside_change: frame 289 (frame_boundary), RAM without counters 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEs": "Observación completa after-advance_after_outside_change: cuadro 289 (frame_boundary), RAM sin contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282"
+    },
+    {
+      "t": 38.249175333,
+      "frame": 289,
+      "type": "check",
+      "ok": true,
+      "what": "gravar depois de um avanço fora da timeline: recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "recording after a step outside the timeline: refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "grabar tras un avance fuera de la timeline: rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 38.249403333,
+      "tEnd": 38.251182333,
+      "waitedS": 0.001779,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 38.251662333,
+      "tEnd": 38.790930333,
+      "waitedS": 0.539268,
+      "frame": 289,
+      "frameAfter": 229,
+      "type": "seek",
+      "target": 181,
+      "checkpoint": 180,
+      "framesRerun": 1
+    },
+    {
+      "t": 38.841799333,
+      "tEnd": 38.844072333,
+      "waitedS": 0.002273,
+      "frame": 229,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 38.845453333,
+      "tEnd": 39.170601333,
+      "frame": 229,
+      "type": "note",
+      "what": "Observação completa landing-s14-t181: quadro 229 (frame_boundary), RAM sem contadores f57bdf6139f4, Tick 183, Held 0, Seen 1075, VBlankCount 222",
+      "whatEn": "Full observation landing-s14-t181: frame 229 (frame_boundary), RAM without counters f57bdf6139f4, Tick 183, Held 0, Seen 1075, VBlankCount 222",
+      "whatEs": "Observación completa landing-s14-t181: cuadro 229 (frame_boundary), RAM sin contadores f57bdf6139f4, Tick 183, Held 0, Seen 1075, VBlankCount 222"
+    },
+    {
+      "t": 39.176267333,
+      "frame": 229,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 181 a partir do ponto 180. Quadros refeitos: 1. Na única imagem, só a primeira linha de cada tela pôde variar. Sem observação gravada em 181. O estado do jogo coincidiu com a previsão, os contadores bateram e a RAM mudou.",
+      "whatEn": "Target 181 from checkpoint 180. Frames re-run: 1. The only picture matched outside the first row of each screen. No recorded observation at 181. The game state matched the prediction, counters agreed and RAM changed.",
+      "whatEs": "Destino 181 desde el punto 180. Cuadros repetidos: 1. En la única imagen solo podía variar la primera fila de cada pantalla. Sin observación grabada en 181. El estado del juego coincidió con la predicción, los contadores coincidieron y la RAM cambió."
+    },
+    {
+      "t": 39.176417333,
+      "tEnd": 39.178193333,
+      "waitedS": 0.001776,
+      "frame": 229,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 39.178606333,
+      "tEnd": 39.180420333,
+      "waitedS": 0.001814,
+      "frame": 229,
+      "type": "note",
+      "what": "MCP debug set_input (nada pressionado)",
+      "whatEn": "MCP debug set_input (nothing held)",
+      "whatEs": "MCP debug set_input (nada pulsado)"
+    },
+    {
+      "t": 39.180641333,
+      "tEnd": 39.182744333,
+      "waitedS": 0.002103,
+      "frame": 229,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 39.183069333,
+      "tEnd": 39.184289333,
+      "waitedS": 0.00122,
+      "frame": 229,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 39.184659333,
+      "tEnd": 39.507504333,
+      "waitedS": 0.322845,
+      "frame": 229,
+      "frameAfter": 288,
+      "type": "step",
+      "frames": 59,
+      "buttons": []
+    },
+    {
+      "t": 39.558390333,
+      "tEnd": 39.567243333,
+      "waitedS": 0.008853,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 39.598127333,
+      "tEnd": 39.929681333,
+      "frame": 288,
+      "type": "note",
+      "what": "Observação completa leg-s14-t240: quadro 288 (frame_boundary), RAM sem contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEn": "Full observation leg-s14-t240: frame 288 (frame_boundary), RAM without counters add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEs": "Observación completa leg-s14-t240: cuadro 288 (frame_boundary), RAM sin contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281"
+    },
+    {
+      "t": 39.935029333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "de 181 (nunca observado), 59 quadros sem botão chegam igual à gravação em 240",
+      "whatEn": "from 181 (never observed), 59 frames with no button arrive equal to the recording at 240",
+      "whatEs": "desde 181 (nunca observado), 59 cuadros sin botón llegan igual a la grabación en 240"
+    },
+    {
+      "t": 40.277330333,
+      "tEnd": 40.279243333,
+      "waitedS": 0.001913,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 40.279873333,
+      "tEnd": 40.287352333,
+      "waitedS": 0.007479,
+      "frame": 288,
+      "frameAfter": 289,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 40.337922333,
+      "tEnd": 40.348738333,
+      "waitedS": 0.010816,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 40.350010333,
+      "tEnd": 40.690668333,
+      "frame": 289,
+      "type": "note",
+      "what": "Observação completa before-bad-interval: quadro 289 (frame_boundary), RAM sem contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEn": "Full observation before-bad-interval: frame 289 (frame_boundary), RAM without counters 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEs": "Observación completa before-bad-interval: cuadro 289 (frame_boundary), RAM sin contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282"
+    },
+    {
+      "t": 40.750749333,
+      "tEnd": 40.752268333,
+      "waitedS": 0.001519,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 40.752653333,
+      "tEnd": 40.754827333,
+      "waitedS": 0.002174,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP debug timeline_start (recusado)",
+      "whatEn": "MCP debug timeline_start (refused)",
+      "whatEs": "MCP debug timeline_start (rechazado)"
+    },
+    {
+      "t": 40.755097333,
+      "tEnd": 40.756363333,
+      "waitedS": 0.001266,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 40.756643333,
+      "tEnd": 41.084015333,
+      "frame": 289,
+      "type": "note",
+      "what": "Observação completa after-start_bad_interval: quadro 289 (frame_boundary), RAM sem contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEn": "Full observation after-start_bad_interval: frame 289 (frame_boundary), RAM without counters 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282",
+      "whatEs": "Observación completa after-start_bad_interval: cuadro 289 (frame_boundary), RAM sin contadores 48681c57b0f5, Tick 243, Held 0, Seen 1075, VBlankCount 282"
+    },
+    {
+      "t": 41.143770333,
+      "tEnd": 41.145347333,
+      "waitedS": 0.001577,
+      "frame": 289,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 41.145733333,
+      "tEnd": 41.528513333,
+      "waitedS": 0.38278,
+      "frame": 289,
+      "frameAfter": 288,
+      "type": "seek",
+      "target": 240,
+      "checkpoint": 240,
+      "framesRerun": 0
+    },
+    {
+      "t": 41.528969333,
+      "tEnd": 41.531488333,
+      "waitedS": 0.002519,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 41.531804333,
+      "tEnd": 41.887706333,
+      "frame": 288,
+      "type": "note",
+      "what": "Observação completa landing-s15-t240: quadro 288 (frame_boundary), RAM sem contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEn": "Full observation landing-s15-t240: frame 288 (frame_boundary), RAM without counters add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281",
+      "whatEs": "Observación completa landing-s15-t240: cuadro 288 (frame_boundary), RAM sin contadores add82712417a, Tick 242, Held 0, Seen 1075, VBlankCount 281"
+    },
+    {
+      "t": 41.892984333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "timeline_start com intervalo 0 (a timeline ativa foi mantida: arquivos idênticos e o pulo seguinte aterrissou): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "timeline_start with interval 0 (the active timeline was kept: files identical and the next seek landed): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "timeline_start con intervalo 0 (la timeline activa se mantuvo: archivos idénticos y el salto siguiente aterrizó): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 41.893433333,
+      "frame": 288,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 240 a partir do ponto 240. Carga direta, sem imagem nova. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 240 from checkpoint 240. Direct load with no new picture. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 240 desde el punto 240. Carga directa, sin imagen nueva. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 41.893531333,
+      "tEnd": 41.895090333,
+      "waitedS": 0.001559,
+      "frame": 288,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 41.895449333,
+      "tEnd": 42.790939333,
+      "waitedS": 0.89549,
+      "frame": 288,
+      "frameAfter": 328,
+      "type": "step",
+      "frames": 40,
+      "buttons": [
+        "left"
+      ]
+    },
+    {
+      "t": 42.841718333,
+      "tEnd": 42.843833333,
+      "waitedS": 0.002115,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 42.863314333,
+      "tEnd": 43.203800333,
+      "frame": 328,
+      "type": "note",
+      "what": "Observação completa recording-t280: quadro 328 (frame_boundary), RAM sem contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEn": "Full observation recording-t280: frame 328 (frame_boundary), RAM without counters 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEs": "Observación completa recording-t280: cuadro 328 (frame_boundary), RAM sin contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321"
+    },
+    {
+      "t": 43.211971333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r10: quadros 240 a 280 da timeline (left); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r10: timeline frames 240 to 280 (left); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r10: cuadros 240 a 280 de la timeline (left); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 43.212176333,
+      "tEnd": 43.214852333,
+      "waitedS": 0.002676,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 43.215380333,
+      "tEnd": 44.040357333,
+      "waitedS": 0.824977,
+      "frame": 328,
+      "frameAfter": 348,
+      "type": "step",
+      "frames": 20,
+      "buttons": []
+    },
+    {
+      "t": 44.091098333,
+      "tEnd": 44.095002333,
+      "waitedS": 0.003904,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 44.105177333,
+      "tEnd": 44.441515333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa recording-t300: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation recording-t300: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa recording-t300: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 44.446775333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "gravação r11: quadros 280 a 300 da timeline (nenhum botão); estado do jogo = previsão do roteiro; resumo do emucap recalculado; quadros apresentados = os do segmento",
+      "whatEn": "recording r11: timeline frames 280 to 300 (no button); game state = the schedule's prediction; emucap's digest recomputed; frames presented = the segment's",
+      "whatEs": "grabación r11: cuadros 280 a 300 de la timeline (ningún botón); estado del juego = predicción del guion; resumen de emucap recalculado; cuadros presentados = los del segmento"
+    },
+    {
+      "t": 44.516416333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "as observações da gravação diferem duas a duas na RAM principal sem os contadores do jogo",
+      "whatEn": "the recording's observations differ pairwise in main RAM without the game's counters",
+      "whatEs": "las observaciones de la grabación difieren dos a dos en la RAM principal sin los contadores del juego"
+    },
+    {
+      "t": 44.516579333,
+      "tEnd": 44.518670333,
+      "waitedS": 0.002091,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 44.519342333,
+      "tEnd": 45.685022333,
+      "waitedS": 1.16568,
+      "frame": 348,
+      "frameAfter": 328,
+      "type": "seek",
+      "target": 280,
+      "checkpoint": 240,
+      "framesRerun": 40
+    },
+    {
+      "t": 45.735619333,
+      "tEnd": 45.737373333,
+      "waitedS": 0.001754,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 45.758200333,
+      "tEnd": 46.085448333,
+      "frame": 328,
+      "type": "note",
+      "what": "Observação completa landing-s16-t280: quadro 328 (frame_boundary), RAM sem contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEn": "Full observation landing-s16-t280: frame 328 (frame_boundary), RAM without counters 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEs": "Observación completa landing-s16-t280: cuadro 328 (frame_boundary), RAM sin contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321"
+    },
+    {
+      "t": 46.090937333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 280 a partir do ponto 240. Quadros refeitos: 40. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 280 from checkpoint 240. Frames re-run: 40. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 280 desde el punto 240. Cuadros repetidos: 40. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 46.091142333,
+      "tEnd": 46.092927333,
+      "waitedS": 0.001785,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 46.093315333,
+      "tEnd": 47.576443333,
+      "waitedS": 1.483128,
+      "frame": 328,
+      "frameAfter": 287,
+      "type": "seek",
+      "target": 239,
+      "checkpoint": 180,
+      "framesRerun": 59
+    },
+    {
+      "t": 47.627180333,
+      "tEnd": 47.629711333,
+      "waitedS": 0.002531,
+      "frame": 287,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 47.660965333,
+      "tEnd": 48.012507333,
+      "frame": 287,
+      "type": "note",
+      "what": "Observação completa landing-s17-t239: quadro 287 (frame_boundary), RAM sem contadores b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280",
+      "whatEn": "Full observation landing-s17-t239: frame 287 (frame_boundary), RAM without counters b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280",
+      "whatEs": "Observación completa landing-s17-t239: cuadro 287 (frame_boundary), RAM sin contadores b292bc86a190, Tick 241, Held 0, Seen 1075, VBlankCount 280"
+    },
+    {
+      "t": 48.017984333,
+      "frame": 287,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 239 a partir do ponto 180. Quadros refeitos: 59. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 239 from checkpoint 180. Frames re-run: 59. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 239 desde el punto 180. Cuadros repetidos: 59. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 48.018127333,
+      "tEnd": 48.020365333,
+      "waitedS": 0.002238,
+      "frame": 287,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 48.021004333,
+      "tEnd": 49.478610333,
+      "waitedS": 1.457606,
+      "frame": 287,
+      "frameAfter": 93,
+      "type": "seek",
+      "target": 45,
+      "checkpoint": 0,
+      "framesRerun": 45
+    },
+    {
+      "t": 49.529241333,
+      "tEnd": 49.531070333,
+      "waitedS": 0.001829,
+      "frame": 93,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 49.554188333,
+      "tEnd": 49.894487333,
+      "frame": 93,
+      "type": "note",
+      "what": "Observação completa landing-s18-t45: quadro 93 (frame_boundary), RAM sem contadores 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86",
+      "whatEn": "Full observation landing-s18-t45: frame 93 (frame_boundary), RAM without counters 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86",
+      "whatEs": "Observación completa landing-s18-t45: cuadro 93 (frame_boundary), RAM sin contadores 9d946a170d0a, Tick 47, Held 1, Seen 1, VBlankCount 86"
+    },
+    {
+      "t": 49.900063333,
+      "frame": 93,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 45 a partir do ponto 0. Quadros refeitos: 45. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 45 from checkpoint 0. Frames re-run: 45. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 45 desde el punto 0. Cuadros repetidos: 45. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 49.900180333,
+      "tEnd": 49.901831333,
+      "waitedS": 0.001651,
+      "frame": 93,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 49.902262333,
+      "tEnd": 50.286098333,
+      "waitedS": 0.383836,
+      "frame": 93,
+      "frameAfter": 348,
+      "type": "seek",
+      "target": 300,
+      "checkpoint": 300,
+      "framesRerun": 0
+    },
+    {
+      "t": 50.286549333,
+      "tEnd": 50.288038333,
+      "waitedS": 0.001489,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 50.288335333,
+      "tEnd": 50.614208333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa landing-s19-t300: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation landing-s19-t300: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa landing-s19-t300: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 50.619489333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 300 a partir do ponto 300. Carga direta, sem imagem nova. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 300 from checkpoint 300. Direct load with no new picture. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 300 desde el punto 300. Carga directa, sin imagen nueva. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 50.619803333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "movie.txt do emucap = o roteiro, depois da primeira passada e da extensão",
+      "whatEn": "emucap's movie.txt = the schedule, after the first pass and after the extension",
+      "whatEs": "movie.txt de emucap = el guion, tras la primera pasada y la extensión"
+    },
+    {
+      "t": 50.620133333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "um ponto de retorno a cada 60 quadros, cada um com registro de integridade (sem chave) desta ROM, deste lançamento e dos bytes exatos",
+      "whatEn": "one checkpoint every 60 frames, each with an integrity record (no key) naming this ROM, this launch and the exact bytes",
+      "whatEs": "un punto de retorno cada 60 cuadros, cada uno con registro de integridad (sin clave) de esta ROM, este lanzamiento y los bytes exactos"
+    },
+    {
+      "t": 50.620236333,
+      "tEnd": 50.622219333,
+      "waitedS": 0.001983,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 50.622714333,
+      "tEnd": 50.623885333,
+      "waitedS": 0.001171,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 50.624139333,
+      "tEnd": 50.625755333,
+      "waitedS": 0.001616,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 50.626070333,
+      "tEnd": 50.947430333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa after-seek_past_end: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation after-seek_past_end: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa after-seek_past_end: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 50.952711333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "pulo ao quadro 301, depois do fim (300): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek to frame 301, past the end (300): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto al cuadro 301, después del final (300): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 50.952822333,
+      "tEnd": 50.954294333,
+      "waitedS": 0.001472,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 50.954659333,
+      "tEnd": 50.956241333,
+      "waitedS": 0.001582,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 50.956702333,
+      "tEnd": 50.958332333,
+      "waitedS": 0.00163,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 50.958650333,
+      "tEnd": 51.281287333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa after-seek_negative_frame: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation after-seek_negative_frame: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa after-seek_negative_frame: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 51.286064333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "pulo ao quadro -1 (recusado ao ler os argumentos, um inteiro sem sinal; não por uma regra da timeline): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek to frame -1 (refused while the arguments are parsed, an unsigned integer; not by a timeline rule): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto al cuadro -1 (rechazado al leer los argumentos, un entero sin signo; no por una regla de la timeline): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 51.286162333,
+      "tEnd": 51.287690333,
+      "waitedS": 0.001528,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 51.288146333,
+      "tEnd": 51.289443333,
+      "waitedS": 0.001297,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 51.289716333,
+      "tEnd": 51.291439333,
+      "waitedS": 0.001723,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 51.291787333,
+      "tEnd": 51.612697333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa after-seek_not_an_integer: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation after-seek_not_an_integer: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa after-seek_not_an_integer: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 51.618031333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "pulo a um quadro que é texto: recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek to a frame given as text: refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto a un cuadro dado como texto: rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 51.618246333,
+      "tEnd": 51.620407333,
+      "waitedS": 0.002161,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 51.620788333,
+      "tEnd": 51.622212333,
+      "waitedS": 0.001424,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 51.622473333,
+      "tEnd": 51.623794333,
+      "waitedS": 0.001321,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 51.624188333,
+      "tEnd": 51.939311333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa after-seek_fractional_frame: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation after-seek_fractional_frame: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa after-seek_fractional_frame: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 51.944732333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "pulo ao quadro 12,5: recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek to frame 12.5: refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto al cuadro 12,5: rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 51.944876333,
+      "tEnd": 51.946702333,
+      "waitedS": 0.001826,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 51.947064333,
+      "tEnd": 51.948529333,
+      "waitedS": 0.001465,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 51.948715333,
+      "tEnd": 51.950103333,
+      "waitedS": 0.001388,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 51.950505333,
+      "tEnd": 52.262928333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa after-seek_missing_frame: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation after-seek_missing_frame: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa after-seek_missing_frame: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 52.267674333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "pulo sem quadro: recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek without a frame: refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto sin cuadro: rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 52.267779333,
+      "tEnd": 52.269278333,
+      "waitedS": 0.001499,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 52.269632333,
+      "tEnd": 52.270718333,
+      "waitedS": 0.001086,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_advance (recusado)",
+      "whatEn": "MCP debug timeline_advance (refused)",
+      "whatEs": "MCP debug timeline_advance (rechazado)"
+    },
+    {
+      "t": 52.270922333,
+      "tEnd": 52.272271333,
+      "waitedS": 0.001349,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 52.272749333,
+      "tEnd": 52.603876333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa after-advance_zero_frames: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation after-advance_zero_frames: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa after-advance_zero_frames: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 52.608913333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "gravar 0 quadros: recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "recording 0 frames: refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "grabar 0 cuadros: rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 52.609062333,
+      "tEnd": 52.611519333,
+      "waitedS": 0.002457,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 52.612370333,
+      "tEnd": 52.614416333,
+      "waitedS": 0.002046,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_advance (recusado)",
+      "whatEn": "MCP debug timeline_advance (refused)",
+      "whatEs": "MCP debug timeline_advance (rechazado)"
+    },
+    {
+      "t": 52.614838333,
+      "tEnd": 52.616725333,
+      "waitedS": 0.001887,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 52.617251333,
+      "tEnd": 52.965514333,
+      "frame": 348,
+      "type": "note",
+      "what": "Observação completa after-advance_malformed_movie: quadro 348 (frame_boundary), RAM sem contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEn": "Full observation after-advance_malformed_movie: frame 348 (frame_boundary), RAM without counters 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341",
+      "whatEs": "Observación completa after-advance_malformed_movie: cuadro 348 (frame_boundary), RAM sin contadores 3b17aedb4a67, Tick 302, Held 0, Seen 5171, VBlankCount 341"
+    },
+    {
+      "t": 52.970217333,
+      "frame": 348,
+      "type": "check",
+      "ok": true,
+      "what": "gravar uma lista de entradas malformada: recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "recording a malformed input list: refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "grabar una lista de entradas malformada: rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 53.037010333,
+      "tEnd": 53.039481333,
+      "waitedS": 0.002471,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.040139333,
+      "tEnd": 53.041774333,
+      "waitedS": 0.001635,
+      "frame": 348,
+      "type": "resume"
+    },
+    {
+      "t": 53.042305333,
+      "tEnd": 53.058346333,
+      "waitedS": 0.016041,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.058776333,
+      "tEnd": 53.067694333,
+      "waitedS": 0.008918,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.068151333,
+      "tEnd": 53.077460333,
+      "waitedS": 0.009309,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_advance (recusado)",
+      "whatEn": "MCP debug timeline_advance (refused)",
+      "whatEs": "MCP debug timeline_advance (rechazado)"
+    },
+    {
+      "t": 53.077837333,
+      "tEnd": 53.079094333,
+      "waitedS": 0.001257,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.081126333,
+      "tEnd": 53.082473333,
+      "waitedS": 0.001347,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.082803333,
+      "tEnd": 53.095906333,
+      "waitedS": 0.013103,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 53.096229333,
+      "tEnd": 53.104697333,
+      "waitedS": 0.008468,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.212689333,
+      "tEnd": 53.227265333,
+      "waitedS": 0.014576,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.227818333,
+      "tEnd": 53.247946333,
+      "waitedS": 0.020128,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_start (recusado)",
+      "whatEn": "MCP debug timeline_start (refused)",
+      "whatEs": "MCP debug timeline_start (rechazado)"
+    },
+    {
+      "t": 53.248306333,
+      "tEnd": 53.257195333,
+      "waitedS": 0.008889,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.258644333,
+      "tEnd": 53.260411333,
+      "waitedS": 0.001767,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.310853333,
+      "tEnd": 53.320440333,
+      "waitedS": 0.009587,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.320861333,
+      "tEnd": 53.330305333,
+      "waitedS": 0.009444,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.330768333,
+      "tEnd": 53.348302333,
+      "waitedS": 0.017534,
+      "frame": 348,
+      "type": "pause"
+    },
+    {
+      "t": 53.348634333,
+      "tEnd": 53.361169333,
+      "waitedS": 0.012535,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.429096333,
+      "tEnd": 53.430869333,
+      "waitedS": 0.001773,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.431291333,
+      "tEnd": 53.433337333,
+      "waitedS": 0.002046,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 53.433515333,
+      "tEnd": 53.435548333,
+      "waitedS": 0.002033,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP set_breakpoint",
+      "whatEn": "MCP set_breakpoint",
+      "whatEs": "MCP set_breakpoint"
+    },
+    {
+      "t": 53.464228333,
+      "tEnd": 53.465546333,
+      "waitedS": 0.001318,
+      "frame": 348,
+      "type": "resume"
+    },
+    {
+      "t": 53.479013333,
+      "frame": 348,
+      "type": "note",
+      "what": "Espera pelo breakpoint em HarnessSceneComponent::Update",
+      "whatEn": "Waiting for the HarnessSceneComponent::Update breakpoint",
+      "whatEs": "Espera del breakpoint en HarnessSceneComponent::Update"
+    },
+    {
+      "t": 53.479111333,
+      "tEnd": 53.794748333,
+      "frame": 367,
+      "type": "note",
+      "what": "Observação completa timeline-B: quadro 367 (exec_breakpoint), RAM sem contadores 8c32eed9df85, Tick 321, Held 0, Seen 5171, VBlankCount 361",
+      "whatEn": "Full observation timeline-B: frame 367 (exec_breakpoint), RAM without counters 8c32eed9df85, Tick 321, Held 0, Seen 5171, VBlankCount 361",
+      "whatEs": "Observación completa timeline-B: cuadro 367 (exec_breakpoint), RAM sin contadores 8c32eed9df85, Tick 321, Held 0, Seen 5171, VBlankCount 361"
+    },
+    {
+      "t": 53.798697333,
+      "tEnd": 53.800189333,
+      "waitedS": 0.001492,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP poll_events",
+      "whatEn": "MCP poll_events",
+      "whatEs": "MCP poll_events"
+    },
+    {
+      "t": 53.801164333,
+      "tEnd": 53.802718333,
+      "waitedS": 0.001554,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.803175333,
+      "tEnd": 53.827451333,
+      "waitedS": 0.024276,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 53.827861333,
+      "tEnd": 53.838751333,
+      "waitedS": 0.01089,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 53.839228333,
+      "tEnd": 54.171507333,
+      "frame": 367,
+      "type": "note",
+      "what": "Observação completa after-seek_at_breakpoint_stop: quadro 367 (exec_breakpoint), RAM sem contadores 8c32eed9df85, Tick 321, Held 0, Seen 5171, VBlankCount 361",
+      "whatEn": "Full observation after-seek_at_breakpoint_stop: frame 367 (exec_breakpoint), RAM without counters 8c32eed9df85, Tick 321, Held 0, Seen 5171, VBlankCount 361",
+      "whatEs": "Observación completa after-seek_at_breakpoint_stop: cuadro 367 (exec_breakpoint), RAM sin contadores 8c32eed9df85, Tick 321, Held 0, Seen 5171, VBlankCount 361"
+    },
+    {
+      "t": 54.176637333,
+      "tEnd": 54.179132333,
+      "waitedS": 0.002495,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP clear_breakpoint",
+      "whatEn": "MCP clear_breakpoint",
+      "whatEs": "MCP clear_breakpoint"
+    },
+    {
+      "t": 54.179431333,
+      "tEnd": 54.180942333,
+      "waitedS": 0.001511,
+      "frame": 348,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 54.181366333,
+      "tEnd": 54.185966333,
+      "waitedS": 0.0046,
+      "frame": 348,
+      "frameAfter": 368,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 54.236436333,
+      "tEnd": 54.249337333,
+      "waitedS": 0.012901,
+      "frame": 368,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 54.250637333,
+      "tEnd": 54.573448333,
+      "frame": 368,
+      "type": "note",
+      "what": "Observação completa after-breakpoint-step: quadro 368 (frame_boundary), RAM sem contadores ab61463660f3, Tick 322, Held 0, Seen 5171, VBlankCount 361",
+      "whatEn": "Full observation after-breakpoint-step: frame 368 (frame_boundary), RAM without counters ab61463660f3, Tick 322, Held 0, Seen 5171, VBlankCount 361",
+      "whatEs": "Observación completa after-breakpoint-step: cuadro 368 (frame_boundary), RAM sin contadores ab61463660f3, Tick 322, Held 0, Seen 5171, VBlankCount 361"
+    },
+    {
+      "t": 54.620829333,
+      "tEnd": 54.622508333,
+      "waitedS": 0.001679,
+      "frame": 368,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 54.623010333,
+      "tEnd": 54.635941333,
+      "waitedS": 0.012931,
+      "frame": 368,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 54.636355333,
+      "tEnd": 54.637748333,
+      "waitedS": 0.001393,
+      "frame": 368,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 54.638082333,
+      "tEnd": 54.967779333,
+      "frame": 368,
+      "type": "note",
+      "what": "Observação completa after-corrupted_checkpoint: quadro 368 (frame_boundary), RAM sem contadores ab61463660f3, Tick 322, Held 0, Seen 5171, VBlankCount 361",
+      "whatEn": "Full observation after-corrupted_checkpoint: frame 368 (frame_boundary), RAM without counters ab61463660f3, Tick 322, Held 0, Seen 5171, VBlankCount 361",
+      "whatEs": "Observación completa after-corrupted_checkpoint: cuadro 368 (frame_boundary), RAM sin contadores ab61463660f3, Tick 322, Held 0, Seen 5171, VBlankCount 361"
+    },
+    {
+      "t": 54.991906333,
+      "tEnd": 54.993532333,
+      "waitedS": 0.001626,
+      "frame": 368,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 54.993957333,
+      "tEnd": 56.198134333,
+      "waitedS": 1.204177,
+      "frame": 368,
+      "frameAfter": 328,
+      "type": "seek",
+      "target": 280,
+      "checkpoint": 240,
+      "framesRerun": 40
+    },
+    {
+      "t": 56.248809333,
+      "tEnd": 56.250493333,
+      "waitedS": 0.001684,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 56.269381333,
+      "tEnd": 56.596343333,
+      "frame": 328,
+      "type": "note",
+      "what": "Observação completa landing-s20-t280: quadro 328 (frame_boundary), RAM sem contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEn": "Full observation landing-s20-t280: frame 328 (frame_boundary), RAM without counters 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEs": "Observación completa landing-s20-t280: cuadro 328 (frame_boundary), RAM sin contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321"
+    },
+    {
+      "t": 56.600755333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "gravar com o jogo rodando: recusado com o código e o motivo do servidor; o jogo continuou rodando",
+      "whatEn": "recording while the game runs: refused with the server's code and reason; the game kept running",
+      "whatEs": "grabar con el juego corriendo: rechazado con el código y el motivo del servidor; el juego siguió corriendo"
+    },
+    {
+      "t": 56.600890333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "pulo com o jogo rodando: recusado com o código e o motivo do servidor; o jogo continuou rodando",
+      "whatEn": "seek while the game runs: refused with the server's code and reason; the game kept running",
+      "whatEs": "salto con el juego corriendo: rechazado con el código y el motivo del servidor; el juego siguió corriendo"
+    },
+    {
+      "t": 56.601407333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "timeline_start com o jogo rodando (a timeline ativa foi mantida): recusado com o código e o motivo do servidor; o jogo continuou rodando",
+      "whatEn": "timeline_start while the game runs (the active timeline was kept): refused with the server's code and reason; the game kept running",
+      "whatEs": "timeline_start con el juego corriendo (la timeline activa se mantuvo): rechazado con el código y el motivo del servidor; el juego siguió corriendo"
+    },
+    {
+      "t": 56.601535333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "identidade: código ARM9 lido = ELF fixado",
+      "whatEn": "identity: ARM9 code read = the pinned ELF",
+      "whatEs": "identidad: código ARM9 leído = ELF fijado"
+    },
+    {
+      "t": 56.601655333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "identidade: parada no breakpoint em HarnessSceneComponent::Update",
+      "whatEn": "identity: stop at the HarnessSceneComponent::Update breakpoint",
+      "whatEs": "identidad: parada en el breakpoint en HarnessSceneComponent::Update"
+    },
+    {
+      "t": 56.601806333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "identidade: o Tick do jogo cresceu; entre as observações só resume, pause, o breakpoint e três pedidos de timeline recusados",
+      "whatEn": "identity: the game's Tick grew; between the observations only resume, pause, the breakpoint and three refused timeline requests",
+      "whatEs": "identidad: el Tick del juego creció; entre las observaciones solo resume, pause, el breakpoint y tres pedidos de timeline rechazados"
+    },
+    {
+      "t": 56.601967333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "pulo numa parada de breakpoint dentro de um quadro (o melonDS recusou o load do servidor; nada carregado; sem os detalhes dispatched/guest; depois o servidor diz que a posição na timeline é desconhecida): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek at a breakpoint stop inside a frame (melonDS refused the server's load; nothing loaded; without the dispatched/guest details; afterwards the server reports the timeline position as unknown): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto en una parada de breakpoint dentro de un cuadro (melonDS rechazó el load del servidor; nada cargado; sin los detalles dispatched/guest; después el servidor dice que la posición en la timeline es desconocida): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 57.266497333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "pulo com 1 byte do ponto de retorno 240 trocado pelo driver da prova: recusado pelo registro de integridade do emucap antes do melonDS; byte restaurado: recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek with 1 byte of checkpoint 240 changed by the proof's driver: refused by emucap's integrity record before melonDS; byte restored: refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto con 1 byte del punto de retorno 240 cambiado por el driver de la prueba: rechazado por el registro de integridad de emucap antes de melonDS; byte restaurado: rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 57.267588333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "Destino 280 a partir do ponto 240. Quadros refeitos: 40. Só a primeira linha de cada tela pôde variar na primeira imagem. As demais imagens coincidiram. A RAM de partida diferia mesmo sem os contadores. O destino coincidiu com a observação completa da gravação.",
+      "whatEn": "Target 280 from checkpoint 240. Frames re-run: 40. Only the first row of each screen could differ in the first picture. All later pictures matched. Starting RAM differed even with counters masked. The landing matched the full recorded observation.",
+      "whatEs": "Destino 280 desde el punto 240. Cuadros repetidos: 40. Solo podía variar la primera fila de cada pantalla en la primera imagen. Las demás imágenes coincidieron. La RAM de partida difería incluso sin los contadores. El destino coincidió con la observación completa de la grabación."
+    },
+    {
+      "t": 57.267714333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "vinte pulos aprovados (19 iguais à observação da gravação; 181, nunca observado, igual à previsão do estado do jogo), cinco ou mais em cada sentido; 135 três vezes de estados diferentes",
+      "whatEn": "twenty seeks passed (19 equal to the recording's observation; 181, never observed, equal to the game-state prediction), five or more each way; 135 three times from different states",
+      "whatEs": "veinte saltos aprobados (19 iguales a la observación de la grabación; 181, nunca observado, igual a la predicción del estado del juego), cinco o más en cada sentido; 135 tres veces desde estados distintos"
+    },
+    {
+      "t": 57.334905333,
+      "tEnd": 57.336510333,
+      "waitedS": 0.001605,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 57.336889333,
+      "tEnd": 57.346520333,
+      "waitedS": 0.009631,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP debug timeline_end",
+      "whatEn": "MCP debug timeline_end",
+      "whatEs": "MCP debug timeline_end"
+    },
+    {
+      "t": 57.346886333,
+      "tEnd": 57.348435333,
+      "waitedS": 0.001549,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 57.348900333,
+      "tEnd": 57.678941333,
+      "frame": 328,
+      "type": "note",
+      "what": "Observação completa after-end: quadro 328 (frame_boundary), RAM sem contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEn": "Full observation after-end: frame 328 (frame_boundary), RAM without counters 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEs": "Observación completa after-end: cuadro 328 (frame_boundary), RAM sin contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321"
+    },
+    {
+      "t": 57.682235333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "timeline_end removeu todos os pontos de retorno e a pasta; houve exatamente três timeline_start (um aceito, dois recusados)",
+      "whatEn": "timeline_end removed every checkpoint and the folder; there were exactly three timeline_start requests (one accepted, two refused)",
+      "whatEs": "timeline_end eliminó todos los puntos de retorno y la carpeta; hubo exactamente tres timeline_start (uno aceptado, dos rechazados)"
+    },
+    {
+      "t": 57.682339333,
+      "tEnd": 57.683978333,
+      "waitedS": 0.001639,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 57.684383333,
+      "tEnd": 57.685979333,
+      "waitedS": 0.001596,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP debug timeline_seek (recusado)",
+      "whatEn": "MCP debug timeline_seek (refused)",
+      "whatEs": "MCP debug timeline_seek (rechazado)"
+    },
+    {
+      "t": 57.686198333,
+      "tEnd": 57.687770333,
+      "waitedS": 0.001572,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 57.688066333,
+      "tEnd": 58.013787333,
+      "frame": 328,
+      "type": "note",
+      "what": "Observação completa after-seek_after_end: quadro 328 (frame_boundary), RAM sem contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEn": "Full observation after-seek_after_end: frame 328 (frame_boundary), RAM without counters 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEs": "Observación completa after-seek_after_end: cuadro 328 (frame_boundary), RAM sin contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321"
+    },
+    {
+      "t": 58.019534333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "pulo depois de timeline_end (o mesmo texto do servidor que o pulo e a gravação antes de timeline_start e o pulo depois de timeline_end; distinguidos pela ordem dos pedidos start/end aceitos na execução): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "seek after timeline_end (the same server text as the seek and the recording before timeline_start and the seek after timeline_end; told apart by the run's own order of accepted start/end requests): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "salto tras timeline_end (el mismo texto del servidor que el salto y la grabación antes de timeline_start y el salto tras timeline_end; distinguidos por el orden de los pedidos start/end aceptados en la ejecución): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 58.019694333,
+      "tEnd": 58.022263333,
+      "waitedS": 0.002569,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 58.022808333,
+      "tEnd": 58.024338333,
+      "waitedS": 0.00153,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP debug timeline_end (recusado)",
+      "whatEn": "MCP debug timeline_end (refused)",
+      "whatEs": "MCP debug timeline_end (rechazado)"
+    },
+    {
+      "t": 58.024592333,
+      "tEnd": 58.026125333,
+      "waitedS": 0.001533,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 58.026556333,
+      "tEnd": 58.351387333,
+      "frame": 328,
+      "type": "note",
+      "what": "Observação completa after-end_after_end: quadro 328 (frame_boundary), RAM sem contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEn": "Full observation after-end_after_end: frame 328 (frame_boundary), RAM without counters 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321",
+      "whatEs": "Observación completa after-end_after_end: cuadro 328 (frame_boundary), RAM sin contadores 0b804d49ed4a, Tick 282, Held 4096, Seen 5171, VBlankCount 321"
+    },
+    {
+      "t": 58.356004333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "timeline_end depois de timeline_end (o mesmo texto do servidor antes de timeline_start e depois de timeline_end; distinguidos pela ordem dos pedidos start/end aceitos na execução): recusado com o código e o motivo do servidor; observação completa antes e depois igual, nenhum quadro apresentado",
+      "whatEn": "timeline_end after timeline_end (the same server text before timeline_start and after timeline_end; told apart by the run's own order of accepted start/end requests): refused with the server's code and reason; the full observation before and after equal, no frame presented",
+      "whatEs": "timeline_end tras timeline_end (el mismo texto del servidor antes de timeline_start y tras timeline_end; distinguidos por el orden de los pedidos start/end aceptados en la ejecución): rechazado con el código y el motivo del servidor; observación completa antes y después igual, ningún cuadro presentado"
+    },
+    {
+      "t": 58.363455333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "um só lançamento; toda observação completa, estável e com contadores do jogo batendo com o quadro",
+      "whatEn": "one launch; every observation complete, stable, and with the game's counters tying the frame",
+      "whatEs": "un solo lanzamiento; toda observación completa, estable y con los contadores del juego coincidiendo con el cuadro"
+    },
+    {
+      "t": 58.364064333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "os 13 avanços fora da timeline (todos os step do registro de pedidos) exatos, e cada um apresentou exatamente seus quadros",
+      "whatEn": "the 13 steps outside the timeline (every step in the request log) exact, and each presented exactly its frames",
+      "whatEs": "los 13 avances fuera de la timeline (todos los step del registro de pedidos) exactos, y cada uno presentó exactamente sus cuadros"
+    },
+    {
+      "t": 58.866997333,
+      "frame": 328,
+      "type": "note",
+      "what": "Último total vivo do fluxo de quadros antes do stop",
+      "whatEn": "Last live frame-stream count before the stop",
+      "whatEs": "Último total vivo del flujo de cuadros antes del stop"
+    },
+    {
+      "t": 58.867133333,
+      "tEnd": 58.911400333,
+      "waitedS": 0.044267,
+      "frame": 328,
+      "type": "note",
+      "what": "MCP stop",
+      "whatEn": "MCP stop",
+      "whatEs": "MCP stop"
+    },
+    {
+      "t": 58.911924333,
+      "frame": 328,
+      "type": "note",
+      "what": "Processo do emulador depois do stop",
+      "whatEn": "Emulator process check after stop",
+      "whatEs": "Proceso del emulador tras el stop"
+    },
+    {
+      "t": 58.912047333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "stop do lançamento concluído; processo encerrado",
+      "whatEn": "the launch's stop completed; process gone",
+      "whatEs": "stop del lanzamiento completado; proceso terminado"
+    },
+    {
+      "t": 59.394739333,
+      "frame": 328,
+      "type": "check",
+      "ok": true,
+      "what": "fluxo de quadros por posição: nenhum descartado, contém todo quadro contado logo antes do stop (que nenhum se perdeu no stop depende de uma premissa: um emulador congelado não apresenta quadro entre essa leitura e o kill), número de quadro repetido só onde um pulo carregou seu ponto de retorno (um load por pulo aceito, ligado ao seu pedido)",
+      "whatEn": "frame stream by position: none dropped, it holds every frame counted just before the stop (that none was lost at the stop rests on one premise: a frozen emulator presents no frame between that read and the kill), a frame number repeating only where a seek loaded its checkpoint (one load per accepted seek, bound to its request)",
+      "whatEs": "flujo de cuadros por posición: ninguno descartado, contiene todo cuadro contado justo antes del stop (que ninguno se perdió en el stop depende de una premisa: un emulador congelado no presenta cuadro entre esa lectura y el kill), número de cuadro repetido solo donde un salto cargó su punto de retorno (un load por salto aceptado, ligado a su pedido)"
+    },
+    {
+      "t": 59.406634333,
+      "frame": 328,
+      "type": "note",
+      "what": "Verificação encerrada",
+      "whatEn": "Qualification ended",
+      "whatEs": "Verificación terminada"
+    }
+  ]
 }

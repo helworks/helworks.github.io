@@ -1,497 +1,705 @@
 {
- "feature": "timelineSeek",
- "platform": "ds",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-08T20:25:50.179Z",
- "durationS": 54.79,
- "timelineSource": "recording",
- "timeline": "timeline.json",
- "timelineSha256": "330ef0b2e84f2b05b440d6512e2555673820f0f019fecc69d4fd7eebe1d8f989",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 1.502,
-   "state": "frozen"
-  },
-  {
-   "t0": 1.502,
-   "t1": 32.487,
-   "state": "recording",
-   "note": "timeline_advance in exact 2-frame steps and taps, timeline frames 240 to 564"
-  },
-  {
-   "t0": 32.487,
-   "t1": 35.18,
-   "state": "frozen"
-  },
-  {
-   "t0": 35.18,
-   "t1": 36.226,
-   "state": "seeking",
-   "to": 280,
-   "checkpointUsed": 270,
-   "framesRerun": 10
-  },
-  {
-   "t0": 36.226,
-   "t1": 39.593,
-   "state": "frozen"
-  },
-  {
-   "t0": 39.593,
-   "t1": 41.171,
-   "state": "seeking",
-   "to": 500,
-   "checkpointUsed": 480,
-   "framesRerun": 20
-  },
-  {
-   "t0": 41.171,
-   "t1": 44.553,
-   "state": "frozen"
-  },
-  {
-   "t0": 44.553,
-   "t1": 46.237,
-   "state": "seeking",
-   "to": 410,
-   "checkpointUsed": 390,
-   "framesRerun": 20
-  },
-  {
-   "t0": 46.237,
-   "t1": 49.608,
-   "state": "frozen"
-  },
-  {
-   "t0": 49.608,
-   "t1": 51.418,
-   "state": "seeking",
-   "to": 564,
-   "checkpointUsed": 540,
-   "framesRerun": 24
-  },
-  {
-   "t0": 51.418,
-   "t1": 54.79,
-   "state": "frozen"
-  }
- ],
- "seeks": [
-  {
-   "t": 35.18,
-   "tAck": 36.226,
-   "ackUtc": "2026-12-08T20:26:26.405Z",
-   "target": 280,
-   "timelineFrameBefore": 564,
-   "timelineFrameAfter": 280,
-   "emulatorFrameAfter": 280,
-   "stateAfter": "frozen",
-   "checkpointUsed": 270,
-   "framesRerun": 10,
-   "cost": {
-    "frames_stepped": 10,
-    "full_digests": 6,
-    "host_ms_informational": 1042,
-    "loads": 1
-   },
-   "load": {
-    "frame": 270,
-    "frame_before": 564,
-    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000270.state",
-    "sha256": "c1d668744dbdc690c430cfa2cb48d84ab61a50ec1f6de0ef763854ac571b305b",
-    "state": "frozen",
-    "status": "completed"
-   },
-   "digest": "389bc4ac98f029d620e4680f8385f2af10c363860625e4810afc7de8506ba959",
-   "digestEqualsRecorded": true,
-   "driverObservationEqualsRecording": true,
-   "frozenAfter": true
-  },
-  {
-   "t": 39.593,
-   "tAck": 41.171,
-   "ackUtc": "2026-12-08T20:26:31.349Z",
-   "target": 500,
-   "timelineFrameBefore": 280,
-   "timelineFrameAfter": 500,
-   "emulatorFrameAfter": 500,
-   "stateAfter": "frozen",
-   "checkpointUsed": 480,
-   "framesRerun": 20,
-   "cost": {
-    "frames_stepped": 20,
-    "full_digests": 11,
-    "host_ms_informational": 1574,
-    "loads": 1
-   },
-   "load": {
-    "frame": 480,
-    "frame_before": 280,
-    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000480.state",
-    "sha256": "cc6f596d50ee368cef6e77ad6370386cb9fb97f79486930566b01ab7edc10c6a",
-    "state": "frozen",
-    "status": "completed"
-   },
-   "digest": "f6839c361d0daaf50b30d9f2f2ba7cab62645ad2b5094ff13bd00a1ace9a7f7f",
-   "digestEqualsRecorded": true,
-   "driverObservationEqualsRecording": true,
-   "frozenAfter": true
-  },
-  {
-   "t": 44.553,
-   "tAck": 46.237,
-   "ackUtc": "2026-12-08T20:26:36.416Z",
-   "target": 410,
-   "timelineFrameBefore": 500,
-   "timelineFrameAfter": 410,
-   "emulatorFrameAfter": 410,
-   "stateAfter": "frozen",
-   "checkpointUsed": 390,
-   "framesRerun": 20,
-   "cost": {
-    "frames_stepped": 20,
-    "full_digests": 11,
-    "host_ms_informational": 1680,
-    "loads": 1
-   },
-   "load": {
-    "frame": 390,
-    "frame_before": 500,
-    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000390.state",
-    "sha256": "ee596e44f670125eaa05760ca6133e1b4d9d70cf8ce25705dada7dcdeb86bb5a",
-    "state": "frozen",
-    "status": "completed"
-   },
-   "digest": "3d068ddb72d0fa4bdbbdcc6e546b44a135ba507207531f1d4328232c4f93f5fb",
-   "digestEqualsRecorded": true,
-   "driverObservationEqualsRecording": true,
-   "frozenAfter": true
-  },
-  {
-   "t": 49.608,
-   "tAck": 51.418,
-   "ackUtc": "2026-12-08T20:26:41.597Z",
-   "target": 564,
-   "timelineFrameBefore": 410,
-   "timelineFrameAfter": 564,
-   "emulatorFrameAfter": 564,
-   "stateAfter": "frozen",
-   "checkpointUsed": 540,
-   "framesRerun": 24,
-   "cost": {
-    "frames_stepped": 24,
-    "full_digests": 13,
-    "host_ms_informational": 1806,
-    "loads": 1
-   },
-   "load": {
-    "frame": 540,
-    "frame_before": 410,
-    "path": "/home/helena/dev/helworks-emu/scratch/timeline-ds/runs/clip/emu-home/sessions/52207/generations/launch-01m9bnaqb8zxg7p9h65fbc05wr/timeline/checkpoint-000000540.state",
-    "sha256": "bbb2d6f485fb28b6ff03d1cfa22c3a25f3a55b5c0f4ddd205411ba786a6b1699",
-    "state": "frozen",
-    "status": "completed"
-   },
-   "digest": "571dd889186eceb8f3f4ce392258200a4efb7449d45942ca2f86a0dce403d2c4",
-   "digestEqualsRecorded": true,
-   "driverObservationEqualsRecording": true,
-   "frozenAfter": true
-  }
- ],
- "recording": {
-  "checkpointInterval": 30,
-  "chunk": 2,
-  "beforeClip": [
-   [
-    "frames",
-    240
-   ]
-  ],
-  "inClip": [
-   [
-    "tap",
-    "down",
-    4,
-    20
-   ],
-   [
-    "frames",
-    30
-   ],
-   [
-    "tap",
-    "down",
-    4,
-    20
-   ],
-   [
-    "tap",
-    "up",
-    4,
-    20
-   ],
-   [
-    "tap",
-    "up",
-    4,
-    20
-   ],
-   [
-    "tap",
-    "a",
-    4,
-    20
-   ],
-   [
-    "frames",
-    30
-   ],
-   [
-    "tap",
-    "a",
-    4,
-    20
-   ],
-   [
-    "frames",
-    120
-   ]
-  ],
-  "timelineStart": {
-   "frame": 0,
-   "emulator_frame": 0,
-   "checkpoint": {
-    "bytes": 19235977,
-    "frame": 0
-   },
-   "checkpoint_interval": 30,
-   "frame_numbering": "frames advanced through the timeline since timeline_start (counted by emucap, not by the emulator)"
-  },
-  "advanceCallsInClip": 96,
-  "recordedEnd": 564
- },
- "videoCheck": {
-  "stream": {
-   "frameSize": [
-    256,
-    384
-   ],
-   "framesPresentedInRecordedWindow": 398,
-   "framesDroppedByHost": 0,
-   "framesPresentedWhileFrozen": 0
-  },
-  "seekPictureChecks": [
-   {
-    "target": 280,
-    "t_ack_s": 1796761586.4050486,
-    "checkpointUsed": 270,
-    "framesRerun": 10,
-    "framesPresented": 10,
-    "presentedEqualsRerun": true,
-    "lastPictureEqualsRecordedPictureAtTarget": true,
-    "recordedPictureKnown": true,
-    "pictureBeforeSeekDiffers": true,
-    "hostTagsPresented": [
-     271,
-     280
-    ]
-   },
-   {
-    "target": 500,
-    "t_ack_s": 1796761591.349706,
-    "checkpointUsed": 480,
-    "framesRerun": 20,
-    "framesPresented": 20,
-    "presentedEqualsRerun": true,
-    "lastPictureEqualsRecordedPictureAtTarget": true,
-    "recordedPictureKnown": true,
-    "pictureBeforeSeekDiffers": true,
-    "hostTagsPresented": [
-     481,
-     500
-    ]
-   },
-   {
-    "target": 410,
-    "t_ack_s": 1796761596.416304,
-    "checkpointUsed": 390,
-    "framesRerun": 20,
-    "framesPresented": 20,
-    "presentedEqualsRerun": true,
-    "lastPictureEqualsRecordedPictureAtTarget": true,
-    "recordedPictureKnown": true,
-    "pictureBeforeSeekDiffers": true,
-    "hostTagsPresented": [
-     391,
-     410
-    ]
-   },
-   {
-    "target": 564,
-    "t_ack_s": 1796761601.5971613,
-    "checkpointUsed": 540,
-    "framesRerun": 24,
-    "framesPresented": 24,
-    "presentedEqualsRerun": true,
-    "lastPictureEqualsRecordedPictureAtTarget": true,
-    "recordedPictureKnown": true,
-    "pictureBeforeSeekDiffers": true,
-    "hostTagsPresented": [
-     541,
-     564
-    ]
-   }
-  ],
-  "videoCheck": {
-   "method": "framemd5 of the lossless 60 fps timeline (recording.mkv)",
-   "recordedFrames": 3288,
-   "imageChanges": 159,
-   "imageChangesWhileFrozen": [],
-   "frozenIntervalsIdentical": true
-  },
-  "durationS": 54.79
- },
- "capture": null,
- "window": [
-  [
-   "tap",
-   "down",
-   4,
-   20
-  ],
-  [
-   "frames",
-   30
-  ],
-  [
-   "tap",
-   "down",
-   4,
-   20
-  ],
-  [
-   "tap",
-   "up",
-   4,
-   20
-  ],
-  [
-   "tap",
-   "up",
-   4,
-   20
-  ],
-  [
-   "tap",
-   "a",
-   4,
-   20
-  ],
-  [
-   "frames",
-   30
-  ],
-  [
-   "tap",
-   "a",
-   4,
-   20
-  ],
-  [
-   "frames",
-   120
-  ]
- ],
- "emulatorSha256": "9e753d8d687d8e86aef7ba105fb1cadf011fba59114799b9405e85c3b25c5ebf",
- "discSha256": "f0a4111467fb853eb73e6875f75259d42742dd97234dcbafd68b26c5021dbd21",
- "mcpSha256": "fe27cd0e6aa17b21038da0d59ca6b74c780304c8339221d89d2ac1181a11e5f6",
- "recorderSha256": "97100d0243249a90bbf71edfb40d879957cae9d9137d1f5af7d0a165fa02ea75",
- "emulatorBuild": "1e8da4e251e7@melonds-b86390e4428b",
- "launchArgs": {
-  "content_path": "/home/helena/dev/helworks-emu/harness/continuation/ds-menu-fix/rom/helengine_ds-nullguard.nds",
-  "name": "nds_session",
-  "nds_backend": "melonds",
-  "start_frozen": true,
-  "system": "nds"
- },
- "env": null,
- "caption": "Gravação real e contínua da imagem do melonDS (host emucap sem janela, as duas telas) com o Demo Disc nullguard. O jogo já estava no menu principal (quadro 240 da linha do tempo). De 1,5 s a 32,5 s a linha do tempo é gravada: o jogo avança em passos exatos de 2 quadros e recebe toques reais (baixo, baixo, cima, cima, A no submenu Rendering, A no Cube Test, que no DS é um quadrado cinza parado) até o quadro 564. Em quatro quadros (280, 410, 500, 564) o jogo para um instante para uma leitura própria de toda a memória. Depois vêm quatro saltos: aos 35,2 s para o quadro 280 (a imagem volta ao menu principal), aos 39,6 s para o 500 (Cube Test), aos 44,6 s para o 410 (submenu Rendering) e aos 49,6 s para o 564 (fim). Durante cada salto (1,0 a 1,8 s) o emucap carrega o ponto de retorno mais próximo e refaz 10 a 24 quadros, que o emulador mostra rapidamente; depois o jogo fica congelado. Em cada salto, a resposta do emucap, a leitura própria de registradores e de toda a memória, e a imagem ficaram idênticas às do momento em que a gravação passou por aquele quadro.",
- "captionEn": "Real continuous recording of the melonDS picture (windowless emucap host, both screens) with the nullguard Demo Disc. The game was already at the main menu (timeline frame 240). From 1.5 s to 32.5 s the timeline is recorded: the game advances in exact 2-frame steps and gets real taps (Down, Down, Up, Up, A into the Rendering submenu, A into Cube Test, which on DS is a still grey square) up to frame 564. At four frames (280, 410, 500, 564) the game holds briefly for our own read of all memory. Then come four seeks: at 35.2 s to frame 280 (the picture goes back to the main menu), at 39.6 s to 500 (Cube Test), at 44.6 s to 410 (Rendering submenu) and at 49.6 s to 564 (the end). During each seek (1.0 to 1.8 s) emucap loads the nearest checkpoint and re-runs 10 to 24 frames, which the emulator shows quickly; then the game stays frozen. At every seek, emucap's reply, our own read of the registers and all memory, and the picture were identical to the moment the recording passed that frame.",
- "captionEs": "Grabación real y continua de la imagen de melonDS (host emucap sin ventana, las dos pantallas) con el Demo Disc nullguard. El juego ya estaba en el menú principal (cuadro 240 de la línea de tiempo). De 1,5 s a 32,5 s se graba la línea de tiempo: el juego avanza en pasos exactos de 2 cuadros y recibe toques reales (abajo, abajo, arriba, arriba, A al submenú Rendering, A al Cube Test, que en DS es un cuadrado gris quieto) hasta el cuadro 564. En cuatro cuadros (280, 410, 500, 564) el juego se detiene un instante para una lectura propia de toda la memoria. Después vienen cuatro saltos: a los 35,2 s al cuadro 280 (la imagen vuelve al menú principal), a los 39,6 s al 500 (Cube Test), a los 44,6 s al 410 (submenú Rendering) y a los 49,6 s al 564 (el final). Durante cada salto (1,0 a 1,8 s) emucap carga el punto de retorno más cercano y rehace de 10 a 24 cuadros, que el emulador muestra rápidamente; después el juego queda congelado. En cada salto, la respuesta de emucap, la lectura propia de registros y de toda la memoria, y la imagen fueron idénticas a las del momento en que la grabación pasó por ese cuadro.",
- "clipSha256": "d14fc61f74f7c692e3b1a948aadb97ecc3456bdc8f4b6c9617816843a19e686f",
- "clipH264Sha256": "ec562fbe42811fc3ffaa6c5931707d5be89df3beb14fd76806ba9ae7a908578f",
- "recordingLosslessSha256": "b3277ad69de437ed28753f15c6548c2bab0f47d4315f0438c99e334aa7d5424e",
- "bytes": 543535,
- "fallbackBytes": 462359,
- "encode": {
-  "filter": "fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     543535
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     462359
-    ]
-   ]
-  },
-  "probe": {
-   "clip.mp4": {
-    "programs": [],
-    "stream_groups": [],
-    "streams": [
-     {
-      "codec_name": "hevc",
-      "codec_tag_string": "hvc1",
-      "width": 480,
-      "height": 720,
-      "pix_fmt": "yuv420p",
-      "r_frame_rate": "60/1",
-      "nb_frames": "3288"
-     }
-    ],
-    "format": {
-     "duration": "54.800000",
-     "size": "543535"
+  "platform": "ds",
+  "feature": "timelineSeek",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "ae7b980e6f6b4e375354930cea44e466fcbbf72d22cfb628404ec407c348ec2e",
+      "durationS": 59.88333333333333,
+      "fps": 60
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "f1e13b78a2c575d07298744c9d8d600178f8eb366792a23cba345b156195dbdd",
+      "durationS": 59.88333333333333,
+      "fps": 60
     }
-   },
-   "clip-h264.mp4": {
-    "programs": [],
-    "stream_groups": [],
-    "streams": [
-     {
-      "codec_name": "h264",
-      "codec_tag_string": "avc1",
-      "width": 480,
-      "height": 720,
-      "pix_fmt": "yuv420p",
-      "r_frame_rate": "60/1",
-      "nb_frames": "3288"
-     }
+  ],
+  "recordedUtc": "2026-12-14T12:38:29.057831+00:00",
+  "bytes": 569045,
+  "fallbackBytes": 505360,
+  "sha256": "ae7b980e6f6b4e375354930cea44e466fcbbf72d22cfb628404ec407c348ec2e",
+  "fallbackSha256": "f1e13b78a2c575d07298744c9d8d600178f8eb366792a23cba345b156195dbdd",
+  "subject": {
+    "adapter": "melonds",
+    "system": "nds",
+    "contentName": "dedicated Nintendo DS ROM holding only the Demo Disc Save/load test scene harness-save-load (module Harness) plus the engine routing helper GeneratedBootScene (the DS Save/load front's pinned build, reused)",
+    "contentSha256": "3c8627b1810de4ef317455bfae47298e51e92596415c9b3cfc7a13a0180d84f0",
+    "emulatorSha256": "a37c376ad892cf233b40f415d6a9d5ca6b235da84f66db14a50fceaec6de4f43",
+    "emulatorBuild": "36f5284b0d30@melonds-b86390e4428b",
+    "emulatorProvenance": "emucap melonDS producer, private candidate 36f5284 (local commits 7e37823, 378f61c, 36f5284; not pushed, not official): melonDS 1.1 (b86390e4428b) with one emucap patch, a pre-instruction exec hook for ARM9 breakpoints; JIT off (interpreter); save_state writes melonDS DoSavestate plus the held-input mask; load_state restores into a freshly booted machine (the frame counter is part of the state); steps run flat out (no real-time pacing)",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "serverBuild": "d1d301c-dirty",
+    "serverProvenance": "emucap-mcp private candidate d1d301c (local, not pushed, not official); the timeline (execution.timeline-seek) is composed by the server from adapter calls: checkpoints are save states with emucap-state-binding v1 records, a seek loads one and re-runs the recorded rows",
+    "renderer": "melonDS software renderer, headless producer (no window); the picture is the producer's own presented-frame stream, top screen over bottom screen (256x384)",
+    "bios": "melonDS FreeBIOS (open replacement BIOS, ARM9 and ARM7), firmware generated by melonDS, direct boot; no Nintendo BIOS or firmware files",
+    "input": "Recorded buttons follow timeline offsets. A from 30 to 45, B from 60 to 90, L from 90 to 95, R from 105 to 110, Up from 135 to 180 and Left from 240 to 280. End offsets are exclusive. Other recorded rows have no button. The alternate continuation holds Down in place of Up.",
+    "timelineSeek": "The emucap server saves a checkpoint every 60 frames within a single launch. A seek restores the latest one at or before the target and replays recorded inputs up to the target. During those steps the server checks a register digest every frame and a full digest at retained observations. The timeline starts at emulator frame 48. The clip shows the recording, seeks, continuations, refusals and cleanup.",
+    "limits": "Seek is emucap's timeline: a checkpoint load plus re-run frames inside one launch, not a native melonDS rewind; the timeline ends at stop. Registers: only the current-mode bank of each CPU. Not readable and not compared: VRAM, palettes, OAM, I/O registers, the 3D engine and sound; they are seen only through the continuations and the picture. Inside a re-run emucap compares a register digest per frame and the full digest only at kept frames; a divergence that heals between two of them is not seen. Frame 181 was never observed while recording: compared with the game-state prediction and 59 frames later. The observations at 280 and 300 were recorded after seeks. The first picture after a load may differ in the first line of each screen; a seek that re-runs no frame presents no picture. The game counters' offsets (frame - Tick = 46, frame - VBlankCount = 7) are measured. The integrity record has no key (a hand-made record over altered bytes is not tested); the corrupted checkpoint was changed by the proof's driver. Asking for a new timeline at a stop inside a frame throws the current timeline away and then fails (the server says so); this run never does that. The breakpoint seek's refusal comes from melonDS through the server's checkpoint load, without the server's dispatched/guest details; after it the server reports the timeline position as unknown. After steps taken outside the timeline the server keeps reporting the old timeline position (an advance after a seek to 135 and outside steps is refused as at timeline frame 135, not as an outside change); this run sends its advance off the end straight after the seek lands, so its refusal does not rest on that position. Timeline frame 0 is the origin, one frame after the stop at the game's first Update. A divergence inside a re-run is not shown: the corrupted checkpoint is refused by its integrity record before any load. The seeks re-run held rows, the presses of A, B and Left and one release (Up at timeline frame 180); none re-runs the L and R rows of the per-frame list or another release. \"Differs\" masks only the game's HarnessState and VBlankCount; any other per-frame counter in main RAM still counts as a difference. Server and host are private candidates.",
+    "capture": "The video is rebuilt after the run from the frames melonDS presented during it (the producer's own frame stream), not from a window, lossless (libx264rgb qp 0). The stream rule decides that every frame in the stream file is shown once, in order by stream position, none dropped (the producer's own drop counter is zero; that it counts every frame it could not write is the producer's premise); the file holds every frame counted live just before the stop, and that no frame was lost at the stop rests on one premise: a frozen emulator presents no frame between that last read and the kill (the stop does not flush). A frame number repeats only where a seek loaded a checkpoint (melonDS's frame counter is part of a state). A frame presented while the game runs freely is shown at most 3/60 s (50 ms) after it was presented. The frames of a step, a timeline advance or a seek re-run are shown at their own presentation times, never early: the k-th at most 3/60 s + (k-1)/60 s after it was presented, and before the next advancing request. While emucap compares a full digest or writes a checkpoint during a re-run or an advance, the emulator pauses (up to about half a second) and the video holds the previous picture; after a step, an advance or a seek the video can keep showing its frames for a while when the emulator is already frozen. A seek that re-runs no frame presents no picture: the video keeps the picture from before the seek until the next frame. Black before the first presented frame and after the launch exited. The master includes all 1034 presented frames. The maximum display delay across all frames, including bursts, was at most 703 ms. The public videos are compressed 60 fps excerpts, scaled to 512×768 with nearest-neighbour sampling."
+  },
+  "qualification": {
+    "runId": "dst-full-r1",
+    "singleRun": true,
+    "passed": 72,
+    "total": 72,
+    "clipWindow": {
+      "startS": 1.0666666666666667,
+      "endS": 60.95
+    },
+    "masterSlots": [
+      64,
+      3656
     ],
-    "format": {
-     "duration": "54.800000",
-     "size": "462359"
+    "fullReceiptSha256": "00acbbac3dec5ee4ed79801a1ae82f339e5e96ebf222bb070347f400b5614033",
+    "clipFrameIsMasterSlot": "Clip frame i = master slot 64 + i in decode order. Both one-frame shifts fail the comparison on distinguishable frames.",
+    "runTimelineSha256": "cf4f07a7e10c4827da0bff1a510ef8e0a0146e77db497f90e5646905f2ef65f7",
+    "masterSha256": "ed1f13674705cb3a1b602c0e26b74722ba2b4e01dc22cb774761752aa32098eb",
+    "logsSha256": [
+      "1ba6be9ac81c7c4026cd6d64e7133acbcf4715d0f4b221c2bd0f4c103aae7c61"
+    ],
+    "policyId": "ds-harness-timeline-single-run-v1",
+    "policySha256": "1b4094d332fbb2cf7384dc727850388f586917998829d7d53fc0a7a59a5ece4c",
+    "producerPinsSha256": "6866932c45485849d68c6140c373cc3250139f5adbee1d211214b1bef07391c1",
+    "preservation": "The full recording, canonical timeline, qualification journal, raw RPC log, frame stream and observations are preserved privately. The excerpt is continuous.",
+    "scopePt": "Só a cena de teste Save/load do Demo Disc em uma ROM dedicada, com as duas telas. A timeline do emucap gravou até 240, depois avançou até 300. Cada salto carrega o ponto salvo mais próximo até o destino. Sete saltos foram diretos, sem imagem nova. Nos outros 13, o emucap refez 395 quadros ao todo. Na primeira imagem de cada retomada, a comparação admite diferenças na primeira linha de cada tela. A comparação completa cobre o quadro do emulador, os registradores no modo atual das duas CPUs, cinco regiões de memória legíveis (4.341.760 bytes), HarnessState e VBlankCount. Pulo da timeline do emucap: load de um ponto de retorno e quadros refeitos dentro de um lançamento, não um rebobinar nativo do melonDS; a timeline termina no stop. Registradores: só o banco do modo atual de cada CPU. Não legíveis e não comparados: VRAM, paletas, OAM, registradores de E/S, o motor 3D e o som; só os vemos pelas continuações e pela imagem. Dentro de um refazer o emucap compara um resumo dos registradores por quadro e o resumo completo só nos quadros guardados; uma divergência que se desfaz entre dois deles não é vista. O quadro 181 nunca foi observado na gravação: comparado com a previsão do estado do jogo e 59 quadros depois. As observações de 280 e 300 foram gravadas depois de pulos. A primeira imagem depois de um load pode diferir na primeira linha de cada tela; um pulo que não refaz quadros não apresenta imagem. Os contadores do jogo (quadro - Tick = 46, quadro - VBlankCount = 7) são medidos. O registro de integridade não tem chave (um registro feito à mão sobre bytes alterados não é testado); o ponto de retorno corrompido foi alterado pelo driver da prova. Pedir uma timeline nova numa parada dentro de um quadro descarta a timeline atual e depois falha (o servidor diz isso); esta execução não faz isso. A recusa do pulo na parada de breakpoint vem do melonDS pelo load do ponto de retorno feito pelo servidor, sem os detalhes dispatched/guest do servidor; depois dela o servidor diz que a posição na timeline é desconhecida. Depois de avanços fora da timeline o servidor continua informando a posição antiga na timeline (uma gravação depois de um pulo a 135 e de avanços fora dela é recusada como no quadro 135 da timeline, não como mudança fora dela); esta execução envia a gravação fora do fim logo depois de o pulo aterrissar, então essa recusa não depende daquela posição. O quadro 0 da timeline é a origem, um quadro depois da parada no primeiro Update do jogo. Uma divergência dentro de um refazer não é mostrada: o ponto de retorno corrompido é recusado pelo seu registro de integridade antes de qualquer load. Os pulos refazem linhas com botão segurado, os apertos de A, B e Left e uma soltura (Up no quadro 180 da timeline); nenhum refaz as linhas de L e R da lista por quadro nem outra soltura. \"Difere\" mascara só o HarnessState e o VBlankCount do jogo; qualquer outro contador por quadro na RAM principal ainda conta como diferença. Servidor e host são candidatos privados.",
+    "scope": "Only the Demo Disc Save/load test scene in a dedicated ROM, with both screens. The emucap timeline recorded to 240 and later extended to 300. Each seek loads the nearest checkpoint at or before the target. Seven seeks loaded directly without a new picture. The other 13 re-ran 395 frames in total. Only the first row of each screen may differ in the first picture of each re-run. A full comparison covers the emulator frame, the current-mode registers of both CPUs, five readable memory regions (4,341,760 bytes), HarnessState and VBlankCount. Seek is emucap's timeline: a checkpoint load plus re-run frames inside one launch, not a native melonDS rewind; the timeline ends at stop. Registers: only the current-mode bank of each CPU. Not readable and not compared: VRAM, palettes, OAM, I/O registers, the 3D engine and sound; they are seen only through the continuations and the picture. Inside a re-run emucap compares a register digest per frame and the full digest only at kept frames; a divergence that heals between two of them is not seen. Frame 181 was never observed while recording: compared with the game-state prediction and 59 frames later. The observations at 280 and 300 were recorded after seeks. The first picture after a load may differ in the first line of each screen; a seek that re-runs no frame presents no picture. The game counters' offsets (frame - Tick = 46, frame - VBlankCount = 7) are measured. The integrity record has no key (a hand-made record over altered bytes is not tested); the corrupted checkpoint was changed by the proof's driver. Asking for a new timeline at a stop inside a frame throws the current timeline away and then fails (the server says so); this run never does that. The breakpoint seek's refusal comes from melonDS through the server's checkpoint load, without the server's dispatched/guest details; after it the server reports the timeline position as unknown. After steps taken outside the timeline the server keeps reporting the old timeline position (an advance after a seek to 135 and outside steps is refused as at timeline frame 135, not as an outside change); this run sends its advance off the end straight after the seek lands, so its refusal does not rest on that position. Timeline frame 0 is the origin, one frame after the stop at the game's first Update. A divergence inside a re-run is not shown: the corrupted checkpoint is refused by its integrity record before any load. The seeks re-run held rows, the presses of A, B and Left and one release (Up at timeline frame 180); none re-runs the L and R rows of the per-frame list or another release. \"Differs\" masks only the game's HarnessState and VBlankCount; any other per-frame counter in main RAM still counts as a difference. Server and host are private candidates.",
+    "scopeEs": "Solo la escena de prueba Save/load de Demo Disc en una ROM dedicada, con ambas pantallas. La línea de tiempo de emucap grabó hasta 240 y después se amplió hasta 300. Cada salto carga el punto guardado más cercano que no sobrepasa el destino. Siete saltos fueron directos, sin imagen nueva. Los otros 13 volvieron a ejecutar 395 cuadros en total. Solo la primera fila de cada pantalla puede variar en la primera imagen de cada repetición. La comparación completa abarca el cuadro del emulador, los registros en el modo actual de ambas CPU, cinco regiones de memoria legibles (4.341.760 bytes), HarnessState y VBlankCount. El salto es la timeline de emucap: un load de un punto de retorno y cuadros rehechos dentro de un lanzamiento, no un rebobinado nativo de melonDS; la timeline termina en el stop. Registros: solo el banco del modo actual de cada CPU. No legibles y no comparados: VRAM, paletas, OAM, registros de E/S, el motor 3D y el sonido; solo se ven por las continuaciones y por la imagen. Dentro de un rehacer emucap compara un resumen de registros por cuadro y el resumen completo solo en los cuadros guardados; una divergencia que se deshace entre dos de ellos no se ve. El cuadro 181 nunca se observó en la grabación: comparado con la predicción del estado del juego y 59 cuadros después. Las observaciones de 280 y 300 se grabaron tras saltos. La primera imagen tras un load puede diferir en la primera línea de cada pantalla; un salto que no rehace cuadros no presenta imagen. Los desfases de los contadores del juego (cuadro - Tick = 46, cuadro - VBlankCount = 7) son medidos. El registro de integridad no tiene clave (un registro hecho a mano sobre bytes alterados no se prueba); el punto de retorno corrupto lo alteró el driver de la prueba. Pedir una timeline nueva en una parada dentro de un cuadro descarta la timeline actual y luego falla (el servidor lo dice); esta ejecución no lo hace. El rechazo del salto en la parada de breakpoint viene de melonDS por el load del punto de retorno hecho por el servidor, sin los detalles dispatched/guest del servidor; después de él el servidor dice que la posición en la timeline es desconocida. Tras avances fuera de la timeline el servidor sigue informando la posición antigua en la timeline (una grabación tras un salto a 135 y avances fuera de ella se rechaza como en el cuadro 135 de la timeline, no como cambio fuera de ella); esta ejecución envía la grabación fuera del final justo después de que el salto aterriza, así que ese rechazo no depende de esa posición. El cuadro 0 de la timeline es el origen, un cuadro después de la parada en el primer Update del juego. Una divergencia dentro de un rehacer no se muestra: el punto de retorno corrupto lo rechaza su registro de integridad antes de cualquier load. Los saltos rehacen filas con botón mantenido, las pulsaciones de A, B y Left y una liberación (Up en el cuadro 180 de la timeline); ninguno rehace las filas de L y R de la lista por cuadro ni otra liberación. \"Difiere\" enmascara solo el HarnessState y el VBlankCount del juego; cualquier otro contador por cuadro en la RAM principal sigue contando como diferencia. Servidor y host son candidatos privados."
+  },
+  "captions": [
+    {
+      "t": 0,
+      "pt": "A ROM abre direto na cena de teste. A tela de cima aparece sobre a de baixo.",
+      "en": "The ROM boots into the test scene. The top screen appears above the lower one.",
+      "es": "La ROM arranca en la escena de prueba. La pantalla superior aparece sobre la inferior."
+    },
+    {
+      "t": 2.059,
+      "pt": "O quadro 48 do emulador será o zero da timeline. Ainda sem gravação, três pedidos são recusados.",
+      "en": "Emulator frame 48 will be timeline frame 0. Three requests fail before recording starts.",
+      "es": "El cuadro 48 del emulador será el cero de la línea de tiempo. Se rechazan tres peticiones antes de grabar."
+    },
+    {
+      "t": 4.081,
+      "pt": "O emucap salva um ponto a cada 60 quadros. Os primeiros 30 avançam sem botões.",
+      "en": "emucap saves a checkpoint every 60 frames. The first 30 advance with no buttons held.",
+      "es": "emucap guarda un punto cada 60 cuadros. Los primeros 30 avanzan sin pulsar botones."
+    },
+    {
+      "t": 5.949,
+      "pt": "A por 15 quadros. Depois, mais 15 sem botões até o ponto 60.",
+      "en": "Hold A for 15 frames, then release for 15 more up to checkpoint 60.",
+      "es": "Se mantiene A durante 15 cuadros y se suelta durante otros 15 hasta el punto 60."
+    },
+    {
+      "t": 8.218,
+      "pt": "B por 30 quadros. Depois vêm L e R, cinco quadros cada, com uma pausa entre eles.",
+      "en": "Hold B for 30 frames. L and R follow for five frames each, with a gap between them.",
+      "es": "Se mantiene B durante 30 cuadros. Luego L y R durante cinco cuadros cada uno, con una pausa entre ambos."
+    },
+    {
+      "t": 11.405,
+      "pt": "Cima por 45 quadros a partir de 135. Vamos repetir esse trecho com outra direção.",
+      "en": "Hold Up for 45 frames from 135. A later pass will try another direction.",
+      "es": "Arriba durante 45 cuadros desde 135. Más adelante se probará otra dirección."
+    },
+    {
+      "t": 13.244,
+      "pt": "Sem botões de 180 até 240. A imagem se mantém enquanto o emucap salva ou compara o estado.",
+      "en": "No buttons from 180 to 240. The picture holds while emucap saves or compares state.",
+      "es": "Sin botones de 180 a 240. La imagen se mantiene mientras emucap guarda o compara el estado."
+    },
+    {
+      "t": 16.096,
+      "pt": "De 240 para 45. O emucap carrega o ponto zero e refaz 45 quadros com os botões gravados.",
+      "en": "From 240 back to 45. emucap loads checkpoint zero and re-runs 45 frames with recorded inputs.",
+      "es": "De 240 a 45. emucap carga el punto cero y repite 45 cuadros con las entradas grabadas."
+    },
+    {
+      "t": 18.12,
+      "pt": "180 e zero são pontos salvos. A carga não produz imagem e o vídeo mantém a anterior.",
+      "en": "180 and zero are checkpoints. A direct load produces no picture, so the previous one stays on screen.",
+      "es": "180 y cero son puntos guardados. La carga directa no genera una imagen y se conserva la anterior."
+    },
+    {
+      "t": 19.699,
+      "pt": "Até 135 são 15 quadros a partir de 120. Depois vem a carga direta de 240.",
+      "en": "Reaching 135 takes 15 frames from 120. A direct load of 240 follows.",
+      "es": "Se llega a 135 en 15 cuadros desde 120. Después se carga 240 directamente."
+    },
+    {
+      "t": 21.699,
+      "pt": "O salto até 1 refaz um único quadro. A primeira linha de cada tela pode variar após a carga.",
+      "en": "The seek to 1 re-runs just one frame. The first row of each screen may differ after a load.",
+      "es": "El salto a 1 repite un solo cuadro. La primera fila de cada pantalla puede variar tras la carga."
+    },
+    {
+      "t": 23.41,
+      "pt": "Para chegar a 90, o emucap refaz 30 quadros com B. Para chegar a 30, refaz 30 sem botões.",
+      "en": "Reaching 90 replays 30 frames with B. Reaching 30 replays 30 with no buttons.",
+      "es": "Para llegar a 90 se repiten 30 cuadros con B. Para llegar a 30 se repiten 30 sin botones."
+    },
+    {
+      "t": 26.365,
+      "pt": "O décimo salto vai até 239, um quadro antes do ponto 240. São 59 quadros refeitos.",
+      "en": "Seek ten lands at 239, one frame short of checkpoint 240. It re-runs 59 frames.",
+      "es": "El décimo salto llega a 239, un cuadro antes del punto 240. Se repiten 59 cuadros."
+    },
+    {
+      "t": 28.299,
+      "pt": "De volta a 135. Agora o teste segue fora da timeline com os mesmos comandos da gravação.",
+      "en": "Back to 135. The test now continues outside the timeline with the original inputs.",
+      "es": "De vuelta a 135. La prueba continúa fuera de la línea de tiempo con las entradas originales."
+    },
+    {
+      "t": 30.377,
+      "pt": "Depois de Cima até 180, o teste solta o botão e compara outra vez em 240.",
+      "en": "After holding Up to 180, the test releases the button and compares again at 240.",
+      "es": "Tras mantener Arriba hasta 180, se suelta el botón y se compara de nuevo en 240."
+    },
+    {
+      "t": 32.326,
+      "pt": "As duas comparações bateram. Novo salto para 135. O servidor recusa gravar no meio do trecho.",
+      "en": "Both comparisons matched. Back to 135 again. The server refuses to record midway through the sequence.",
+      "es": "Ambas comparaciones coincidieron. Se vuelve a 135. El servidor rechaza grabar en mitad del tramo."
+    },
+    {
+      "t": 33.82,
+      "pt": "Baixo no lugar de Cima. Em 180 e 240, o quadro e Tick coincidem, mas Seen, Digest e a RAM diferem.",
+      "en": "Down replaces Up. At 180 and 240 the frame and Tick match, but Seen, Digest and RAM differ.",
+      "es": "Abajo en lugar de Arriba. En 180 y 240 coinciden el cuadro y Tick, pero difieren Seen, Digest y la RAM."
+    },
+    {
+      "t": 36.621,
+      "pt": "Retorno a 240. Um passo fora da timeline impede continuar a gravação.",
+      "en": "Back to 240. After an external step the server refuses to extend the recording.",
+      "es": "Se vuelve a 240. Tras un paso externo el servidor rechaza ampliar la grabación."
+    },
+    {
+      "t": 38.252,
+      "pt": "Não houve observação completa em 181 durante a gravação. O teste compara o estado previsto e avança 59 quadros.",
+      "en": "Recording had no full observation at 181. The test checks the predicted state and advances 59 frames.",
+      "es": "No hubo observación completa en 181 al grabar. Se comprueba el estado previsto y se avanza 59 cuadros."
+    },
+    {
+      "t": 39.935,
+      "pt": "A comparação completa bate em 240. Um intervalo inválido é recusado e a timeline continua acessível.",
+      "en": "The full comparison matches at 240. An invalid interval is rejected and the timeline remains accessible.",
+      "es": "La comparación completa coincide en 240. Se rechaza un intervalo inválido y la línea de tiempo sigue accesible."
+    },
+    {
+      "t": 41.895,
+      "pt": "A gravação se estende até 300. Esquerda por 40 quadros, depois 20 sem botões.",
+      "en": "Recording extends to 300. Hold Left for 40 frames, then release for 20.",
+      "es": "La grabación se amplía hasta 300. Izquierda durante 40 cuadros y luego 20 sin botones."
+    },
+    {
+      "t": 44.519,
+      "pt": "O salto para 280 repete Esquerda. O próximo volta a 239, antes da extensão.",
+      "en": "The seek to 280 repeats Left. The next seek returns to 239, before the extension.",
+      "es": "El salto a 280 repite Izquierda. El siguiente vuelve a 239, antes de la ampliación."
+    },
+    {
+      "t": 48.021,
+      "pt": "De 239 para 45, depois direto a 300. O teste confere os botões gravados e os pontos salvos.",
+      "en": "From 239 to 45, then straight to 300. The test checks the recorded inputs and checkpoints.",
+      "es": "De 239 a 45 y luego directamente a 300. Se verifican las entradas grabadas y los puntos guardados."
+    },
+    {
+      "t": 50.62,
+      "pt": "Pedidos inválidos são recusados. O valor −1 já falha na leitura dos argumentos.",
+      "en": "Invalid requests are rejected. The value −1 fails during argument parsing.",
+      "es": "Se rechazan las peticiones inválidas. El valor −1 falla al analizar los argumentos."
+    },
+    {
+      "t": 53.04,
+      "pt": "Com o jogo rodando, três pedidos são recusados. No ponto de interrupção, a carga também falha.",
+      "en": "Three requests fail while the game runs. At the breakpoint, the load also fails.",
+      "es": "Se rechazan tres peticiones mientras el juego sigue en marcha. En el punto de interrupción también falla la carga."
+    },
+    {
+      "t": 54.994,
+      "pt": "A verificação de integridade recusou um ponto com um byte alterado. Com o original restaurado, o último salto vai a 280.",
+      "en": "The integrity check rejected a checkpoint with one changed byte. With the original restored, the final seek goes to 280.",
+      "es": "La comprobación de integridad rechazó un punto con un byte alterado. Restaurado el original, el último salto va a 280."
+    },
+    {
+      "t": 57.682,
+      "pt": "O fim da timeline remove os pontos salvos. Sem timeline, o servidor recusa outro salto e outro encerramento.",
+      "en": "Ending the timeline removes its checkpoints. With no timeline, the server rejects another seek and another end request.",
+      "es": "Al finalizar la línea de tiempo se eliminan los puntos guardados. El servidor rechaza otro salto y otra petición de cierre."
     }
-   }
-  }
- },
- "adapter": "melonds (emucap-melonds-host, frame stream)",
- "contentName": "helengine_ds-nullguard.nds (nullguard-patched Demo Disc)",
- "scene": "Main menu navigation, the Rendering submenu and 1. Cube Test (a still grey square on DS)",
- "qualification": "docs/cpu-tracing-timeline-20261207/ds/receipt.json (sha256 3a058e2a4d5c91e52d366cc9e092b8fdaa77dd2a60b8d067b1a82602ada2dda6): 68/68 scored checks, run with the earlier server build (emucap-mcp sha256 fb3088fa..., a5a1c64-dirty)",
- "notes": [
-  "The clip was recorded with the current server build (emucap-mcp sha256 fe27cd0e..., built from e1f3104); the 68 qualification checks ran on the earlier build fb3088fa (a5a1c64-dirty). Same melonDS host (9e753d8d...) and disc.",
-  "No window: the host has no GUI; the picture is every frame the host presented, with its own timestamps, laid on a 60 fps wall-clock grid. While frozen the host presents nothing, so the last frame repeats.",
-  "No screenshot calls inside the recorded window. Checkpoint interval 30 frames for the clip (60 in the qualification).",
-  "Frame numbers are timeline frames (counted by emucap since timeline_start at the controlled start). On DS the emulator's own counter equals the timeline frame during recording and after every seek.",
-  "Known limit: between two full checks the seek compares CPU registers on every frame, and all memory only at checkpoints and at the target."
- ],
- "rawLogs": "docs/cpu-tracing-timeline-20261207/ds/clip-20261208/ (calls.jsonl, capture.json, requests.jsonl, clip.log, build.log, recording.mkv, tools)"
+  ],
+  "sourceEvents": [
+    "e000009",
+    "e000010",
+    "e000011",
+    "e000012",
+    "e000013",
+    "e000014",
+    "e000015",
+    "e000016",
+    "e000017",
+    "e000018",
+    "e000019",
+    "e000020",
+    "e000021",
+    "e000022",
+    "e000023",
+    "e000024",
+    "e000025",
+    "e000026",
+    "e000027",
+    "e000028",
+    "e000029",
+    "e000030",
+    "e000031",
+    "e000032",
+    "e000033",
+    "e000034",
+    "e000035",
+    "e000036",
+    "e000037",
+    "e000038",
+    "e000039",
+    "e000040",
+    "e000041",
+    "e000042",
+    "e000043",
+    "e000044",
+    "e000045",
+    "e000046",
+    "e000047",
+    "e000048",
+    "e000049",
+    "e000050",
+    "e000051",
+    "e000052",
+    "e000053",
+    "e000054",
+    "e000055",
+    "e000056",
+    "e000057",
+    "e000058",
+    "e000059",
+    "e000060",
+    "e000061",
+    "e000062",
+    "e000063",
+    "e000064",
+    "e000065",
+    "e000066",
+    "e000067",
+    "e000068",
+    "e000069",
+    "e000070",
+    "e000071",
+    "e000072",
+    "e000073",
+    "e000074",
+    "e000075",
+    "e000076",
+    "e000077",
+    "e000078",
+    "e000079",
+    "e000080",
+    "e000081",
+    "e000082",
+    "e000083",
+    "e000084",
+    "e000085",
+    "e000086",
+    "e000087",
+    "e000088",
+    "e000089",
+    "e000090",
+    "e000091",
+    "e000092",
+    "e000093",
+    "e000094",
+    "e000095",
+    "e000096",
+    "e000097",
+    "e000098",
+    "e000099",
+    "e000100",
+    "e000101",
+    "e000102",
+    "e000103",
+    "e000104",
+    "e000105",
+    "e000106",
+    "e000107",
+    "e000108",
+    "e000109",
+    "e000110",
+    "e000111",
+    "e000112",
+    "e000113",
+    "e000114",
+    "e000115",
+    "e000116",
+    "e000117",
+    "e000118",
+    "e000119",
+    "e000120",
+    "e000121",
+    "e000122",
+    "e000123",
+    "e000124",
+    "e000125",
+    "e000126",
+    "e000127",
+    "e000128",
+    "e000129",
+    "e000130",
+    "e000131",
+    "e000132",
+    "e000133",
+    "e000134",
+    "e000135",
+    "e000136",
+    "e000137",
+    "e000138",
+    "e000139",
+    "e000140",
+    "e000141",
+    "e000142",
+    "e000143",
+    "e000144",
+    "e000145",
+    "e000146",
+    "e000147",
+    "e000148",
+    "e000149",
+    "e000150",
+    "e000151",
+    "e000152",
+    "e000153",
+    "e000154",
+    "e000155",
+    "e000156",
+    "e000157",
+    "e000158",
+    "e000159",
+    "e000160",
+    "e000161",
+    "e000162",
+    "e000163",
+    "e000164",
+    "e000165",
+    "e000166",
+    "e000167",
+    "e000168",
+    "e000169",
+    "e000170",
+    "e000171",
+    "e000172",
+    "e000173",
+    "e000174",
+    "e000175",
+    "e000176",
+    "e000177",
+    "e000178",
+    "e000179",
+    "e000180",
+    "e000181",
+    "e000182",
+    "e000183",
+    "e000184",
+    "e000185",
+    "e000186",
+    "e000187",
+    "e000188",
+    "e000189",
+    "e000190",
+    "e000191",
+    "e000192",
+    "e000193",
+    "e000194",
+    "e000195",
+    "e000196",
+    "e000197",
+    "e000198",
+    "e000199",
+    "e000200",
+    "e000201",
+    "e000202",
+    "e000203",
+    "e000204",
+    "e000205",
+    "e000206",
+    "e000207",
+    "e000208",
+    "e000209",
+    "e000210",
+    "e000211",
+    "e000212",
+    "e000213",
+    "e000214",
+    "e000215",
+    "e000216",
+    "e000217",
+    "e000218",
+    "e000219",
+    "e000220",
+    "e000221",
+    "e000222",
+    "e000223",
+    "e000224",
+    "e000225",
+    "e000226",
+    "e000227",
+    "e000228",
+    "e000229",
+    "e000230",
+    "e000231",
+    "e000232",
+    "e000233",
+    "e000234",
+    "e000235",
+    "e000236",
+    "e000237",
+    "e000238",
+    "e000239",
+    "e000240",
+    "e000241",
+    "e000242",
+    "e000243",
+    "e000244",
+    "e000245",
+    "e000246",
+    "e000247",
+    "e000248",
+    "e000249",
+    "e000250",
+    "e000251",
+    "e000252",
+    "e000253",
+    "e000254",
+    "e000255",
+    "e000256",
+    "e000257",
+    "e000258",
+    "e000259",
+    "e000260",
+    "e000261",
+    "e000262",
+    "e000263",
+    "e000264",
+    "e000265",
+    "e000266",
+    "e000267",
+    "e000268",
+    "e000269",
+    "e000270",
+    "e000271",
+    "e000272",
+    "e000273",
+    "e000274",
+    "e000275",
+    "e000276",
+    "e000277",
+    "e000278",
+    "e000279",
+    "e000280",
+    "e000281",
+    "e000282",
+    "e000283",
+    "e000284",
+    "e000285",
+    "e000286",
+    "e000287",
+    "e000288",
+    "e000289",
+    "e000290",
+    "e000291",
+    "e000292",
+    "e000293",
+    "e000294",
+    "e000295",
+    "e000296",
+    "e000297",
+    "e000298",
+    "e000299",
+    "e000300",
+    "e000301",
+    "e000302",
+    "e000303",
+    "e000304",
+    "e000305",
+    "e000306",
+    "e000307",
+    "e000308",
+    "e000309",
+    "e000310",
+    "e000311",
+    "e000312",
+    "e000313",
+    "e000314",
+    "e000315",
+    "e000316",
+    "e000317",
+    "e000318",
+    "e000319",
+    "e000320",
+    "e000321",
+    "e000322",
+    "e000323",
+    "e000324",
+    "e000325",
+    "e000326",
+    "e000327",
+    "e000328",
+    "e000329",
+    "e000330",
+    "e000331",
+    "e000332",
+    "e000333",
+    "e000334",
+    "e000335",
+    "e000336",
+    "e000337",
+    "e000338",
+    "e000339",
+    "e000340",
+    "e000341",
+    "e000342",
+    "e000343",
+    "e000344",
+    "e000345",
+    "e000346",
+    "e000347",
+    "e000348",
+    "e000349",
+    "e000350",
+    "e000351",
+    "e000352",
+    "e000353",
+    "e000354",
+    "e000355",
+    "e000356",
+    "e000357",
+    "e000358",
+    "e000359",
+    "e000360",
+    "e000361",
+    "e000362",
+    "e000363",
+    "e000364",
+    "e000365",
+    "e000366",
+    "e000367",
+    "e000368",
+    "e000369",
+    "e000370",
+    "e000371",
+    "e000372",
+    "e000373",
+    "e000374",
+    "e000375",
+    "e000376",
+    "e000377",
+    "e000378",
+    "e000379",
+    "e000380",
+    "e000381",
+    "e000382",
+    "e000383",
+    "e000384",
+    "e000385",
+    "e000386",
+    "e000387",
+    "e000388",
+    "e000389",
+    "e000390",
+    "e000391",
+    "e000392",
+    "e000393",
+    "e000394",
+    "e000395",
+    "e000396",
+    "e000397",
+    "e000398"
+  ],
+  "inWindowChecks": [
+    "launch.pinned_process",
+    "startup.reached_first_update",
+    "timeline.origin_at_frame_boundary",
+    "refuse.seek_without_timeline",
+    "refuse.advance_without_timeline",
+    "refuse.end_without_timeline",
+    "timeline.advertised",
+    "timeline.start_at_origin",
+    "record.segment.r01",
+    "record.segment.r02",
+    "record.segment.r03",
+    "record.segment.r04",
+    "record.segment.r05",
+    "record.segment.r06",
+    "record.segment.r07",
+    "record.segment.r08",
+    "record.segment.r09",
+    "seek.s01.t045",
+    "seek.s02.t180",
+    "seek.s03.t000",
+    "seek.s04.t135",
+    "seek.s05.t240",
+    "seek.s06.t001",
+    "seek.s07.t060",
+    "seek.s08.t090",
+    "seek.s09.t030",
+    "seek.s10.t239",
+    "seek.both_directions_first_ten",
+    "seek.s11.t135",
+    "continue.same_inputs.reproduce_recording",
+    "seek.s12.t135",
+    "refuse.advance_off_recording_end",
+    "continue.other_inputs.diverge",
+    "seek.s13.t240",
+    "refuse.advance_after_outside_change",
+    "seek.s14.t181",
+    "continue.unobserved_frame.reaches_recorded_end",
+    "refuse.start_bad_interval",
+    "seek.s15.t240",
+    "record.extend.r10",
+    "record.extend.r11",
+    "record.observations_distinct",
+    "seek.s16.t280",
+    "seek.s17.t239",
+    "seek.s18.t045",
+    "seek.s19.t300",
+    "record.movie_matches_schedule",
+    "record.checkpoints_bound_to_content",
+    "refuse.seek_past_end",
+    "refuse.seek_negative_frame",
+    "refuse.seek_not_an_integer",
+    "refuse.seek_fractional_frame",
+    "refuse.seek_missing_frame",
+    "refuse.advance_zero_frames",
+    "refuse.advance_malformed_movie",
+    "refuse.advance_while_running",
+    "refuse.seek_while_running",
+    "refuse.start_while_running",
+    "timeline.identity.code",
+    "timeline.identity.pc",
+    "timeline.identity.counter",
+    "refuse.seek_at_breakpoint_stop",
+    "refuse.corrupted_checkpoint",
+    "seek.s20.t280",
+    "seek.all_twenty_both_directions",
+    "timeline.end_removes_checkpoints",
+    "refuse.seek_after_end",
+    "refuse.end_after_end",
+    "run.every_observation_complete",
+    "run.outside_steps_exact",
+    "cleanup.stop",
+    "capture.stream_complete"
+  ],
+  "caption": "Nintendo DS · 20 saltos na timeline do emucap, em uma execução do melonDS",
+  "captionEn": "Nintendo DS · 20 seeks on the emucap timeline in one melonDS run",
+  "captionEs": "Nintendo DS · 20 saltos en la línea de tiempo de emucap en una ejecución de melonDS"
 }
