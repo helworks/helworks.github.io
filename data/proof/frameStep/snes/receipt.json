@@ -1,0 +1,14 @@
+{
+  "platform": "snes",
+  "feature": "frameStep",
+  "passed": 50,
+  "total": 50,
+  "date": "2026-12-14",
+  "runId": "snes-frames-full-20261214-r1",
+  "singleRun": true,
+  "fullReceiptSha256": "24e8455f4e6dd4c40679ba3e6ba76860a56e84ba31d8d44944a570040fb80de5",
+  "summary": "Em uma execução de 145,0 s, o SNES passou em 50 verificações. Duas sequências de 15 passos avançaram 84 quadros cada. O contador do jogo, o contador do Mesen e o relógio do PPU confirmaram cada avanço. Após cada passo, duas leituras separadas por pelo menos um segundo coincidiram.",
+  "summaryEn": "SNES passed 50 checks in one 145.0 s run. Two sequences of 15 steps advanced 84 frames each. The game counter, Mesen frame count and PPU clock confirmed each advance. After each step, two readings taken at least one second apart matched.",
+  "summaryEs": "SNES superó 50 comprobaciones en una ejecución de 145,0 s. Dos secuencias de 15 pasos avanzaron 84 cuadros cada una. El contador del juego, el de Mesen y el reloj de la PPU confirmaron cada avance. Tras cada paso coincidieron dos lecturas separadas por al menos un segundo.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
+}

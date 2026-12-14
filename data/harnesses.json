@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:55:07.050Z",
+  "updatedAt": "2026-12-14T14:00:54.974Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -2755,11 +2755,18 @@
           }
         },
         "frameStep": {
-          "status": "supported",
-          "scope": "O avanço por frame do Mesen pode parar dentro de uma instrução incompleta; essa parada não é automaticamente segura para savestate.",
-          "scopeEn": "Mesen frame-unit stepping may halt inside an unfinished instruction; this is not automatically a savestate-safe halt.",
-          "source": "emucap/adapters/mesen2/emucap-core.lua:688-705",
-          "scopeEs": "El avance por fotograma de Mesen puede detenerse dentro de una instrucción incompleta; esa detención no es automáticamente segura para un savestate."
+          "status": "verified",
+          "scope": "Em uma execução de 145,0 s, o SNES passou em 50 verificações. Duas sequências de 15 passos avançaram 84 quadros cada. O contador do jogo, o contador do Mesen e o relógio do PPU confirmaram cada avanço. Após cada passo, duas leituras separadas por pelo menos um segundo coincidiram.",
+          "scopeEn": "SNES passed 50 checks in one 145.0 s run. Two sequences of 15 steps advanced 84 frames each. The game counter, Mesen frame count and PPU clock confirmed each advance. After each step, two readings taken at least one second apart matched.",
+          "source": "data/proof/frameStep/snes/receipt.json",
+          "scopeEs": "SNES superó 50 comprobaciones en una ejecución de 145,0 s. Dos secuencias de 15 pasos avanzaron 84 cuadros cada una. El contador del juego, el de Mesen y el reloj de la PPU confirmaron cada avance. Tras cada paso coincidieron dos lecturas separadas por al menos un segundo.",
+          "before": {
+            "status": "supported",
+            "scope": "O avanço por frame do Mesen pode parar dentro de uma instrução incompleta; essa parada não é automaticamente segura para savestate.",
+            "scopeEn": "Mesen frame-unit stepping may halt inside an unfinished instruction; this is not automatically a savestate-safe halt.",
+            "scopeEs": "El avance por fotograma de Mesen puede detenerse dentro de una instrucción incompleta; esa detención no es automáticamente segura para un savestate.",
+            "source": "emucap/adapters/mesen2/emucap-core.lua:688-705"
+          }
         },
         "input": {
           "status": "supported",

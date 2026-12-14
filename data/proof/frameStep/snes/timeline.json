@@ -1,0 +1,687 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "snes",
+  "feature": "frameStep",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 41.151000023,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-14T13:56:31.812116+00:00",
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Private emucap server candidate 3404292, build string 3404292-dirty. The mesen2 adapter files from checkout 36f5284 match 3404292. Private local MesenCE 2.2.1 build 20ba206c with 27 emucap patches e242a2c4."
+  },
+  "events": [
+    {
+      "t": 0.741589006,
+      "frame": 17,
+      "type": "note",
+      "what": "Guest observation boot-unit",
+      "whatEn": "Guest observation boot-unit",
+      "whatEs": "Guest observation boot-unit"
+    },
+    {
+      "t": 0.746751006,
+      "frame": 17,
+      "type": "check",
+      "ok": true,
+      "what": "refuse.unit",
+      "whatEn": "refuse.unit",
+      "whatEs": "refuse.unit"
+    },
+    {
+      "t": 0.750787006,
+      "frame": 17,
+      "type": "check",
+      "ok": true,
+      "what": "boot.identity.code",
+      "whatEn": "boot.identity.code",
+      "whatEs": "boot.identity.code"
+    },
+    {
+      "t": 0.754397006,
+      "frame": 17,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 0.754397006,
+      "tEnd": 0.866500006,
+      "waitedS": 0.1121029999999994,
+      "frame": 17,
+      "frameAfter": 18,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 1.620342006,
+      "frame": 18,
+      "type": "note",
+      "what": "Guest observation boot.step_01-a",
+      "whatEn": "Guest observation boot.step_01-a",
+      "whatEs": "Guest observation boot.step_01-a"
+    },
+    {
+      "t": 3.357149006,
+      "frame": 18,
+      "type": "note",
+      "what": "Guest observation boot.step_01-b",
+      "whatEn": "Guest observation boot.step_01-b",
+      "whatEs": "Guest observation boot.step_01-b"
+    },
+    {
+      "t": 3.362499006,
+      "frame": 18,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_01",
+      "whatEn": "boot.step_01",
+      "whatEs": "boot.step_01"
+    },
+    {
+      "t": 3.366228006,
+      "frame": 18,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 3.366228006,
+      "tEnd": 3.483592006,
+      "waitedS": 0.11736400000000025,
+      "frame": 18,
+      "frameAfter": 19,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 4.262185006,
+      "frame": 19,
+      "type": "note",
+      "what": "Guest observation boot.step_02-a",
+      "whatEn": "Guest observation boot.step_02-a",
+      "whatEs": "Guest observation boot.step_02-a"
+    },
+    {
+      "t": 6.112514006,
+      "frame": 19,
+      "type": "note",
+      "what": "Guest observation boot.step_02-b",
+      "whatEn": "Guest observation boot.step_02-b",
+      "whatEs": "Guest observation boot.step_02-b"
+    },
+    {
+      "t": 6.119018006,
+      "frame": 19,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_02",
+      "whatEn": "boot.step_02",
+      "whatEs": "boot.step_02"
+    },
+    {
+      "t": 6.123051006,
+      "frame": 19,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 6.123051006,
+      "tEnd": 6.237088006,
+      "waitedS": 0.11403699999999972,
+      "frame": 19,
+      "frameAfter": 20,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 6.976734006,
+      "frame": 20,
+      "type": "note",
+      "what": "Guest observation boot.step_03-a",
+      "whatEn": "Guest observation boot.step_03-a",
+      "whatEs": "Guest observation boot.step_03-a"
+    },
+    {
+      "t": 8.820320006,
+      "frame": 20,
+      "type": "note",
+      "what": "Guest observation boot.step_03-b",
+      "whatEn": "Guest observation boot.step_03-b",
+      "whatEs": "Guest observation boot.step_03-b"
+    },
+    {
+      "t": 8.825387006,
+      "frame": 20,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_03",
+      "whatEn": "boot.step_03",
+      "whatEs": "boot.step_03"
+    },
+    {
+      "t": 8.829164006,
+      "frame": 20,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 8.829164006,
+      "tEnd": 8.946117006,
+      "waitedS": 0.11695299999999875,
+      "frame": 20,
+      "frameAfter": 21,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 9.720883006,
+      "frame": 21,
+      "type": "note",
+      "what": "Guest observation boot.step_04-a",
+      "whatEn": "Guest observation boot.step_04-a",
+      "whatEs": "Guest observation boot.step_04-a"
+    },
+    {
+      "t": 11.513587006,
+      "frame": 21,
+      "type": "note",
+      "what": "Guest observation boot.step_04-b",
+      "whatEn": "Guest observation boot.step_04-b",
+      "whatEs": "Guest observation boot.step_04-b"
+    },
+    {
+      "t": 11.518958006,
+      "frame": 21,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_04",
+      "whatEn": "boot.step_04",
+      "whatEs": "boot.step_04"
+    },
+    {
+      "t": 11.527182006,
+      "frame": 21,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 11.527182006,
+      "tEnd": 11.649224006,
+      "waitedS": 0.12204200000000043,
+      "frame": 21,
+      "frameAfter": 22,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 12.417669006,
+      "frame": 22,
+      "type": "note",
+      "what": "Guest observation boot.step_05-a",
+      "whatEn": "Guest observation boot.step_05-a",
+      "whatEs": "Guest observation boot.step_05-a"
+    },
+    {
+      "t": 14.202054006,
+      "frame": 22,
+      "type": "note",
+      "what": "Guest observation boot.step_05-b",
+      "whatEn": "Guest observation boot.step_05-b",
+      "whatEs": "Guest observation boot.step_05-b"
+    },
+    {
+      "t": 14.207729006,
+      "frame": 22,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_05",
+      "whatEn": "boot.step_05",
+      "whatEs": "boot.step_05"
+    },
+    {
+      "t": 14.211488006,
+      "frame": 22,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 14.211488006,
+      "tEnd": 14.326232006,
+      "waitedS": 0.11474399999999818,
+      "frame": 22,
+      "frameAfter": 23,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 15.137798006,
+      "frame": 23,
+      "type": "note",
+      "what": "Guest observation boot.step_06-a",
+      "whatEn": "Guest observation boot.step_06-a",
+      "whatEs": "Guest observation boot.step_06-a"
+    },
+    {
+      "t": 16.957979006,
+      "frame": 23,
+      "type": "note",
+      "what": "Guest observation boot.step_06-b",
+      "whatEn": "Guest observation boot.step_06-b",
+      "whatEs": "Guest observation boot.step_06-b"
+    },
+    {
+      "t": 16.963409006,
+      "frame": 23,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_06",
+      "whatEn": "boot.step_06",
+      "whatEs": "boot.step_06"
+    },
+    {
+      "t": 16.966979006,
+      "frame": 23,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 16.966979006,
+      "tEnd": 17.086639006,
+      "waitedS": 0.11965999999999966,
+      "frame": 23,
+      "frameAfter": 24,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 17.825316006,
+      "frame": 24,
+      "type": "note",
+      "what": "Guest observation boot.step_07-a",
+      "whatEn": "Guest observation boot.step_07-a",
+      "whatEs": "Guest observation boot.step_07-a"
+    },
+    {
+      "t": 19.605142006,
+      "frame": 24,
+      "type": "note",
+      "what": "Guest observation boot.step_07-b",
+      "whatEn": "Guest observation boot.step_07-b",
+      "whatEs": "Guest observation boot.step_07-b"
+    },
+    {
+      "t": 19.612207006,
+      "frame": 24,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_07",
+      "whatEn": "boot.step_07",
+      "whatEs": "boot.step_07"
+    },
+    {
+      "t": 19.616099006,
+      "frame": 24,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 19.616099006,
+      "tEnd": 19.740520006,
+      "waitedS": 0.12442100000000167,
+      "frame": 24,
+      "frameAfter": 25,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 20.553592006,
+      "frame": 25,
+      "type": "note",
+      "what": "Guest observation boot.step_08-a",
+      "whatEn": "Guest observation boot.step_08-a",
+      "whatEs": "Guest observation boot.step_08-a"
+    },
+    {
+      "t": 22.316916006,
+      "frame": 25,
+      "type": "note",
+      "what": "Guest observation boot.step_08-b",
+      "whatEn": "Guest observation boot.step_08-b",
+      "whatEs": "Guest observation boot.step_08-b"
+    },
+    {
+      "t": 22.322010006,
+      "frame": 25,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_08",
+      "whatEn": "boot.step_08",
+      "whatEs": "boot.step_08"
+    },
+    {
+      "t": 22.326093006,
+      "frame": 25,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 22.326093006,
+      "tEnd": 22.445168006,
+      "waitedS": 0.11907500000000226,
+      "frame": 25,
+      "frameAfter": 26,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 23.132290006,
+      "frame": 26,
+      "type": "note",
+      "what": "Guest observation boot.step_09-a",
+      "whatEn": "Guest observation boot.step_09-a",
+      "whatEs": "Guest observation boot.step_09-a"
+    },
+    {
+      "t": 24.964639006,
+      "frame": 26,
+      "type": "note",
+      "what": "Guest observation boot.step_09-b",
+      "whatEn": "Guest observation boot.step_09-b",
+      "whatEs": "Guest observation boot.step_09-b"
+    },
+    {
+      "t": 24.970773006,
+      "frame": 26,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_09",
+      "whatEn": "boot.step_09",
+      "whatEs": "boot.step_09"
+    },
+    {
+      "t": 24.974677006,
+      "frame": 26,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 24.974677006,
+      "tEnd": 25.088138006,
+      "waitedS": 0.11346100000000092,
+      "frame": 26,
+      "frameAfter": 27,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 25.958720006,
+      "frame": 27,
+      "type": "note",
+      "what": "Guest observation boot.step_10-a",
+      "whatEn": "Guest observation boot.step_10-a",
+      "whatEs": "Guest observation boot.step_10-a"
+    },
+    {
+      "t": 27.821375006,
+      "frame": 27,
+      "type": "note",
+      "what": "Guest observation boot.step_10-b",
+      "whatEn": "Guest observation boot.step_10-b",
+      "whatEs": "Guest observation boot.step_10-b"
+    },
+    {
+      "t": 27.826961006,
+      "frame": 27,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_10",
+      "whatEn": "boot.step_10",
+      "whatEs": "boot.step_10"
+    },
+    {
+      "t": 27.831385006,
+      "frame": 27,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 27.831385006,
+      "tEnd": 27.946385006,
+      "waitedS": 0.11499999999999488,
+      "frame": 27,
+      "frameAfter": 28,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 28.659598006,
+      "frame": 28,
+      "type": "note",
+      "what": "Guest observation boot.step_11-a",
+      "whatEn": "Guest observation boot.step_11-a",
+      "whatEs": "Guest observation boot.step_11-a"
+    },
+    {
+      "t": 30.482189006,
+      "frame": 28,
+      "type": "note",
+      "what": "Guest observation boot.step_11-b",
+      "whatEn": "Guest observation boot.step_11-b",
+      "whatEs": "Guest observation boot.step_11-b"
+    },
+    {
+      "t": 30.487362006,
+      "frame": 28,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_11",
+      "whatEn": "boot.step_11",
+      "whatEs": "boot.step_11"
+    },
+    {
+      "t": 30.491549006,
+      "frame": 28,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 30.491549006,
+      "tEnd": 30.608042006,
+      "waitedS": 0.11649300000000551,
+      "frame": 28,
+      "frameAfter": 29,
+      "type": "step",
+      "frames": 1,
+      "buttons": []
+    },
+    {
+      "t": 31.324895006,
+      "frame": 29,
+      "type": "note",
+      "what": "Guest observation boot.step_12-a",
+      "whatEn": "Guest observation boot.step_12-a",
+      "whatEs": "Guest observation boot.step_12-a"
+    },
+    {
+      "t": 33.098859006,
+      "frame": 29,
+      "type": "note",
+      "what": "Guest observation boot.step_12-b",
+      "whatEn": "Guest observation boot.step_12-b",
+      "whatEs": "Guest observation boot.step_12-b"
+    },
+    {
+      "t": 33.106909006,
+      "frame": 29,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_12",
+      "whatEn": "boot.step_12",
+      "whatEs": "boot.step_12"
+    },
+    {
+      "t": 33.110713006,
+      "frame": 29,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 33.110713006,
+      "tEnd": 33.243282006,
+      "waitedS": 0.1325689999999966,
+      "frame": 29,
+      "frameAfter": 31,
+      "type": "step",
+      "frames": 2,
+      "buttons": []
+    },
+    {
+      "t": 34.035918006,
+      "frame": 31,
+      "type": "note",
+      "what": "Guest observation boot.step_13-a",
+      "whatEn": "Guest observation boot.step_13-a",
+      "whatEs": "Guest observation boot.step_13-a"
+    },
+    {
+      "t": 35.861854006,
+      "frame": 31,
+      "type": "note",
+      "what": "Guest observation boot.step_13-b",
+      "whatEn": "Guest observation boot.step_13-b",
+      "whatEs": "Guest observation boot.step_13-b"
+    },
+    {
+      "t": 35.868230006,
+      "frame": 31,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_13",
+      "whatEn": "boot.step_13",
+      "whatEs": "boot.step_13"
+    },
+    {
+      "t": 35.872372006,
+      "frame": 31,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 35.872372006,
+      "tEnd": 36.140347006,
+      "waitedS": 0.26797499999999985,
+      "frame": 31,
+      "frameAfter": 41,
+      "type": "step",
+      "frames": 10,
+      "buttons": []
+    },
+    {
+      "t": 36.973564006,
+      "frame": 41,
+      "type": "note",
+      "what": "Guest observation boot.step_14-a",
+      "whatEn": "Guest observation boot.step_14-a",
+      "whatEs": "Guest observation boot.step_14-a"
+    },
+    {
+      "t": 38.788486006,
+      "frame": 41,
+      "type": "note",
+      "what": "Guest observation boot.step_14-b",
+      "whatEn": "Guest observation boot.step_14-b",
+      "whatEs": "Guest observation boot.step_14-b"
+    },
+    {
+      "t": 38.794261006,
+      "frame": 41,
+      "type": "check",
+      "ok": true,
+      "what": "boot.step_14",
+      "whatEn": "boot.step_14",
+      "whatEs": "boot.step_14"
+    },
+    {
+      "t": 38.798069006,
+      "frame": 41,
+      "type": "note",
+      "what": "MCP request dispatched: step",
+      "whatEn": "MCP request dispatched: step",
+      "whatEs": "MCP request dispatched: step"
+    },
+    {
+      "t": 38.798069006,
+      "tEnd": 39.896756006,
+      "waitedS": 1.0986869999999982,
+      "frame": 41,
+      "frameAfter": 101,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 40.642333006,
+      "frame": 101,
+      "type": "note",
+      "what": "Guest observation boot.step_15-a",
+      "whatEn": "Guest observation boot.step_15-a",
+      "whatEs": "Guest observation boot.step_15-a"
+    }
+  ]
+}
