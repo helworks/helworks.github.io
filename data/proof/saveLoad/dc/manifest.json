@@ -1,220 +1,192 @@
 {
- "feature": "saveLoad",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-07T20:07:36.859Z",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 2.262,
-   "state": "frozen"
-  },
-  {
-   "t0": 2.262,
-   "t1": 4.953,
-   "state": "running"
-  },
-  {
-   "t0": 4.953,
-   "t1": 7.588,
-   "state": "frozen"
-  },
-  {
-   "t0": 7.588,
-   "t1": 10.267,
-   "state": "running"
-  },
-  {
-   "t0": 10.267,
-   "t1": 11.178,
-   "state": "frozen"
-  }
- ],
- "events": [
-  {
-   "event": "save",
-   "t": 0.733,
-   "requestUtc": "2026-12-07T20:07:37.489Z",
-   "ackUtc": "2026-12-07T20:07:37.592Z",
-   "guestFrameAfter": 1331,
-   "stateAfter": "frozen",
-   "ack": {
-    "status": "completed"
-   }
-  },
-  {
-   "event": "resume1",
-   "t": 2.262,
-   "requestUtc": "2026-12-07T20:07:39.117Z",
-   "ackUtc": "2026-12-07T20:07:39.121Z",
-   "guestFrameAfter": 1331,
-   "stateAfter": "running",
-   "ack": null
-  },
-  {
-   "event": "pause1",
-   "t": 4.953,
-   "requestUtc": "2026-12-07T20:07:41.777Z",
-   "ackUtc": "2026-12-07T20:07:41.812Z",
-   "guestFrameAfter": 1481,
-   "stateAfter": "frozen",
-   "ack": null
-  },
-  {
-   "event": "load",
-   "t": 6.038,
-   "requestUtc": "2026-12-07T20:07:42.836Z",
-   "ackUtc": "2026-12-07T20:07:42.897Z",
-   "guestFrameAfter": 1481,
-   "stateAfter": "frozen",
-   "ack": {
-    "frame": 1481,
-    "frame_counter": "session vblank count; not restored by load_state",
-    "frame_counter_continuous": false,
-    "state": "frozen",
-    "status": "completed"
-   }
-  },
-  {
-   "event": "resume2",
-   "t": 7.588,
-   "requestUtc": "2026-12-07T20:07:44.431Z",
-   "ackUtc": "2026-12-07T20:07:44.447Z",
-   "guestFrameAfter": 1481,
-   "stateAfter": "running",
-   "ack": null
-  },
-  {
-   "event": "pause2",
-   "t": 10.267,
-   "requestUtc": "2026-12-07T20:07:47.115Z",
-   "ackUtc": "2026-12-07T20:07:47.126Z",
-   "guestFrameAfter": 1627,
-   "stateAfter": "frozen",
-   "ack": null
-  }
- ],
- "caption": "Gravação real e contínua da janela do Flycast rodando o Demo Disc na cena do cubo. Com o jogo congelado, o emucap salva o estado (save_state); o jogo roda ~2,5 s e o cubo gira; pausa; o emucap carrega o estado salvo (load_state) e o jogo roda de novo ~2,5 s: o cubo volta para a posição do momento salvo e repete exatamente o mesmo giro. Logo depois do load a janela ainda mostra a última imagem desenhada (o Flycast só redesenha quando o jogo apresenta um quadro novo), então o salto para trás aparece na primeira imagem depois de retomar. Depois do load o número do quadro continua contando para a frente; registradores e memória voltam. Binário do Flycast reconstruído hoje com duas correções do emucap (avanço de 0 quadros recusado; resposta do load declara o contador de quadros), diferente do usado no vídeo de pausa.",
- "captionEn": "Real continuous recording of the Flycast window running the Demo Disc in the cube scene. With the game frozen, emucap saves the state (save_state); the game runs ~2.5 s and the cube turns; pause; emucap loads the saved state (load_state) and the game runs again ~2.5 s: the cube goes back to where it was at the save and repeats exactly the same turn. Right after the load the window still shows its last drawn picture (Flycast only redraws when the game presents a new frame), so the jump back appears at the first picture after resuming. After a load the frame number keeps counting forward; registers and memory go back. Flycast binary rebuilt today with two emucap fixes (0-frame step rejected; load reply declares the frame counter), different from the one in the pause clip.",
- "captionEs": "Grabación real y continua de la ventana de Flycast ejecutando el Demo Disc en la escena del cubo. Con el juego congelado, emucap guarda el estado (save_state); el juego corre ~2,5 s y el cubo gira; pausa; emucap carga el estado guardado (load_state) y el juego corre otra vez ~2,5 s: el cubo vuelve a la posición del momento guardado y repite exactamente el mismo giro. Justo después del load la ventana aún muestra la última imagen dibujada (Flycast solo redibuja cuando el juego presenta un cuadro nuevo), así que el salto atrás aparece en la primera imagen tras reanudar. Tras un load el número de cuadro sigue contando hacia adelante; registros y memoria vuelven. Binario de Flycast reconstruido hoy con dos correcciones de emucap (avance de 0 cuadros rechazado; la respuesta del load declara el contador de cuadros), distinto del del video de pausa.",
- "videoSaveLoadCheck": {
-  "frozenIntervalsIdentical": {
-   "before_save_to_resume1": true,
-   "pause1_to_load": true,
-   "load_to_resume2": true,
-   "after_pause2": true
-  },
-  "frozenIntervalRecordedFrames": {
-   "before_save_to_resume1": 135,
-   "pause1_to_load": 53,
-   "load_to_resume2": 83,
-   "after_pause2": 46
-  },
-  "pictureAtSave": "edff643ee70bd1b153e2a96a8fd16074",
-  "pictureAfterRunOn": "60635793f5e6fa443d3cb8743fc9545e",
-  "pictureAfterLoad": "60635793f5e6fa443d3cb8743fc9545e",
-  "pictureAfterLoadEqualsSave": false,
-  "pictureAfterRunOnDiffersFromSave": true,
-  "distinctPicturesRun1": 58,
-  "distinctPicturesRun2": 48,
-  "picturesComparedAfterLoad": 47,
-  "replayPicturesInSameOrder": true,
-  "firstNewPictureAfterSaveResume": "b5ed32a9c237d932b070d6b4fa959339",
-  "firstNewPictureAfterLoadResume": "b5ed32a9c237d932b070d6b4fa959339",
-  "replayAfterLoadMatchesRunAfterSave": true,
-  "method": "framemd5 of the lossless x11grab recording, game area crop=642:506:0:0",
-  "loadPictureNote": "Flycast's window keeps its last presented picture after a load until the guest presents again; the jump back is visible at the first picture after resume."
- },
- "registersRestoredLightCheck": true,
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the emulator window on a private Xvfb display; lossless intermediate; per-frame host wall-clock timestamps",
-  "window": {
-   "client": "0x200175 (has no name): ()  642x507+639+338  +639+338",
-   "frame": "0x200175 (has no name): ()  642x507+639+338  +639+338",
-   "decorated": true,
-   "x": 639,
-   "y": 338,
-   "w": 642,
-   "h": 506,
-   "client_rel": {
-    "x": 0,
-    "y": 0,
-    "w": 642,
-    "h": 507
-   }
-  },
-  "display": ":3"
- },
- "platform": "dc",
- "adapter": "flycast (native emucap adapter)",
- "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
- "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
- "contentName": "current-rendering.runtime.elf",
- "scene": "Rendering (rotating cube) reached from the main menu with two A presses",
- "qualification": "docs/cpu-tracing-saveload-20261207/dreamcast/receipt.json",
- "notes": [
-  "Flycast window with openbox decorations on a private Xvfb display, software GL, emulator in the emucap-consoles:v1 container.",
-  "Video check: every picture shown after load+resume was also shown after save+resume, in the same order, starting with the same first new picture; x11grab at 60 fps can miss single presented pictures of a 20 fps title, so the check is an ordered-subsequence match, not frame-by-frame equality.",
-  "Inside the recorded window only status and one get_state (registers equal to the saved point after load) are read; full-memory save/load checks are in the qualification receipt."
- ],
- "durationS": 11.178,
- "clipSha256": "5803fc504ebee8d2609c965f4b8ca2dda277ce94cc23d149c80d002b24afe73e",
- "clipH264Sha256": "26037ed44af95fa4431339adccf8845af6fa529a6dcd989303883b246606e0b0",
- "bytes": 154006,
- "fallbackBytes": 130494,
- "encode": {
-  "clip.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+  "platform": "dc",
+  "feature": "saveLoad",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
     {
-     "codec_name": "hevc",
-     "codec_tag_string": "hvc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "671"
-    }
-   ],
-   "format": {
-    "duration": "11.183333",
-    "size": "154006"
-   }
-  },
-  "clip-h264.mp4": {
-   "programs": [],
-   "stream_groups": [],
-   "streams": [
+      "path": "clip.mp4",
+      "sha256": "b30b7f4f84a4dcbfc0fcbc963cd3d11aa15cfaa784da412fadc4fdfed2c5e06c",
+      "durationS": 49.91799998283386,
+      "fps": 59.99839737168957
+    },
     {
-     "codec_name": "h264",
-     "codec_tag_string": "avc1",
-     "width": 914,
-     "height": 720,
-     "pix_fmt": "yuv420p",
-     "r_frame_rate": "60/1",
-     "nb_frames": "671"
+      "path": "clip-h264.mp4",
+      "sha256": "57ec950a5d9faec07926931f86aa9eaea5b760ae762f5a310d3df357b7b81ae5",
+      "durationS": 49.91799998283386,
+      "fps": 59.99839737168957
     }
-   ],
-   "format": {
-    "duration": "11.183333",
-    "size": "130494"
-   }
+  ],
+  "recordedUtc": "2026-12-14T14:42:46.488509+00:00",
+  "bytes": 620545,
+  "fallbackBytes": 452585,
+  "sha256": "b30b7f4f84a4dcbfc0fcbc963cd3d11aa15cfaa784da412fadc4fdfed2c5e06c",
+  "fallbackSha256": "57ec950a5d9faec07926931f86aa9eaea5b760ae762f5a310d3df357b7b81ae5",
+  "caption": "Dreamcast · Salvar e carregar a cena",
+  "captionEn": "Dreamcast · Saving and loading the scene",
+  "captionEs": "Dreamcast · Guardar y cargar la escena",
+  "captions": [
+    {
+      "pt": "Após pressionar e soltar A, salvamos a cena com o Tick em 166.",
+      "en": "After pressing and releasing A, we save the scene at Tick 166.",
+      "es": "Tras pulsar y soltar A, guardamos la escena en el Tick 166.",
+      "t": 0.0,
+      "tEnd": 5.029698181
+    },
+    {
+      "pt": "Avançamos 60 vblanks do Flycast e registramos o estado e a imagem para comparar depois.",
+      "en": "We advance 60 Flycast vblanks and record the state and picture for comparison.",
+      "es": "Avanzamos 60 vblanks de Flycast y registramos el estado y la imagen para compararlos después.",
+      "t": 5.029698181,
+      "tEnd": 18.710453181
+    },
+    {
+      "pt": "Mais 120 vblanks levam a cena a outro ponto. O Tick chega a 262.",
+      "en": "Another 120 vblanks take the scene further. Tick reaches 262.",
+      "es": "Otros 120 vblanks llevan la escena a otro punto. El Tick llega a 262.",
+      "t": 18.710453181,
+      "tEnd": 35.447395181
+    },
+    {
+      "pt": "Ao carregar, o Tick volta a 166. O contador da sessão fica em 843. A imagem anterior pode permanecer até o próximo avanço.",
+      "en": "Loading restores Tick to 166. The session counter stays at 843. The previous picture may remain until execution advances.",
+      "es": "Al cargar, el Tick vuelve a 166. El contador de la sesión queda en 843. La imagen anterior puede permanecer hasta el próximo avance.",
+      "t": 35.447395181,
+      "tEnd": 44.104016181
+    },
+    {
+      "pt": "Repetimos os 60 vblanks. Os registradores, a memória e a imagem final coincidem com os da primeira vez.",
+      "en": "We repeat the 60 vblanks. Registers, memory and the final picture match the first pass.",
+      "es": "Repetimos los 60 vblanks. Los registros, la memoria y la imagen final coinciden con la primera vez.",
+      "t": 44.104016181,
+      "tEnd": 49.917999983
+    }
+  ],
+  "subject": {
+    "adapter": "flycast",
+    "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
+    "contentName": "helengine_dc.runtime.elf (dedicated harness-pause build)",
+    "contentSha256": "d2be5ea55a3d92d7339a8a3c5d4d06e122d05a625ec64253ba6849445035364c",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Flycast window (software OpenGL) on a private Xvfb display inside emucap-consoles:v1",
+    "serverProvenance": "Local emucap server build 3404292-dirty. The Flycast 2.7 host (5aa091fd) is a local build from emucap 1e8da4e-dirty with its native adapter and patches for SDL swap, timing and the renderer fence. It uses the interpreter and REIOS HLE BIOS.",
+    "capture": "The entire private X display was sampled at nominal 60 Hz with its own capture timestamps and no rate conversion. Continuation pictures are decoded from the master. A grab is a sample of the display. Multiple grabs may show the same picture.",
+    "limits": "Dedicated harness-pause ELF with the Demo Disc test scene. No retail game or menu. Frames count Flycast vblanks, including across loads. Game updates and displayed pictures can occur less often. The state comparison covers the 28 exposed SH-4 registers and 26 MiB of RAM, VRAM and AICA memory. It omits unexposed registers including floating-point registers, device internals and hidden state. Both saves follow observed frame boundaries. The visual comparisons concern stable pictures after 60 vblanks of continuation, as Flycast can retain the previous image immediately on load. A press and release precede the scene save. Binding checks use an unkeyed digest. They detect the tested mistakes and do not authenticate hostile input. The server refuses saving at the observed breakpoint. A valid load is supported after this stop.",
+    "bios": "Flycast HLE BIOS (REIOS); no Dreamcast BIOS file",
+    "emulatorBuild": "1e8da4e-dirty@flycast-5aa091fde632+sdl-d46b1a9ed10036cc18794e7fb643af5de353831fafd0176c6c0a4a0939a329c7+timing-d40fc36a1ad072a470b04726c4914bf27d1b1396b3fb059661ba33b0bbeb3654+fence-dde8a0278db45a09d00c28d55902cce9130294eafe2878a17edc332443e29d1f"
   },
-  "filter": "trim=start=0.300000:end=11.477678,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=lanczos,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     154006
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     20,
-     130494
-    ]
-   ]
-  }
- }
+  "inWindowChecks": [
+    "scene.input",
+    "scene.save.completed_bound",
+    "scene.save.guest_unchanged",
+    "scene.continuation.original_60",
+    "scene.run_on.state_differs",
+    "scene.load.completed_frozen",
+    "scene.load.state_equal_saved_point",
+    "scene.load.frozen_and_stable"
+  ],
+  "qualification": {
+    "runId": "dc-saveload-full-20261214-1",
+    "singleRun": true,
+    "passed": 62,
+    "total": 62,
+    "clipWindow": {
+      "startS": 95.81499981880188,
+      "endS": 145.73299980163574
+    },
+    "masterSlots": [
+      5749,
+      8743
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 5749 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "17f9c07fff8240dafa52ff1d8fefe4433527e34d3e14ade50882bdcba711024f",
+    "runTimelineSha256": "17cf65033e9c3f2327dac9f1cc70c0bed01b29fcdc3c8115715b768fd420214a",
+    "masterSha256": "261ae0923d215c282e1ac8e68559bae3cd02c7048030b934d394953aadd309df",
+    "logsSha256": [
+      "19f5567a745ddd38653cd43eac333cf981b48b5e876647bdb18ec3f5af8f2762"
+    ],
+    "policyId": "dc-harness-save-load-single-run-v1",
+    "policySha256": "186bdd54061a35e343ea3e42107cdc9ed7269cea8abd7b940ee8da093d9a070e",
+    "producerPinsSha256": "9031dd004b4a2302dc0b09173ff5185112cb0ac827b2c2cc9c315a92ea04b52e",
+    "capture": {
+      "rule": "B with B1 half-slot and two declared launch intervals (integer microseconds)",
+      "grabs": 15606,
+      "slots": 15606,
+      "packets": 15606,
+      "rateConversion": "none",
+      "judgedGrabs": 15221,
+      "maxLatenessOutsideStretchesS": 0.00467,
+      "maxLatenessInsideStretchesS": 0.003595,
+      "stretchesS": [
+        [
+          0.0,
+          3.384708
+        ],
+        [
+          207.761625,
+          210.791488
+        ]
+      ],
+      "maxGrabGapS": 0.021195,
+      "publicBoundsMs": {
+        "judgedUnderMs": 4.7,
+        "warmupUnderMs": 3.6,
+        "maxGapUnderMs": 21.2
+      },
+      "clipFramesEqualMasterGrabs": [
+        2995,
+        2995,
+        2995
+      ]
+    },
+    "scope": "The 49.9 s excerpt shows the second save after pressing and releasing A. The continuous 260.1 s recording also covers the first save, refusals, shutdown and new process. Each of four phases verifies code, PC in Update and Tick progress. The 40 observations cover 28 exposed SH-4 registers, 16 MiB of RAM, 8 MiB of VRAM and 2 MiB of AICA memory. Tick returns to the saved value while the session vblank count continues. The picture is compared at the end of the continuation. This test uses a Demo Disc test scene and excludes floating-point registers and internal device data. The unkeyed binding detects the cases tested. The capture retained 15,606 screen samples with their original timing. Outside the two launch intervals, measured lateness stayed below 4.7 ms.",
+    "scopePt": "O trecho de 49,9 s mostra o segundo ponto salvo, após pressionar e soltar A. A gravação contínua de 260,1 s também cobre o primeiro ponto, as recusas, o encerramento e o novo processo. Em cada uma das quatro fases verificamos o código, o PC em Update e o avanço do Tick. São 40 observações dos 28 registradores SH-4 expostos, 16 MiB de RAM, 8 MiB de VRAM e 2 MiB de memória AICA. O Tick volta ao valor salvo enquanto a contagem de vblanks da sessão continua. A imagem é comparada ao fim da continuação. A prova usa uma cena de teste do Demo Disc e exclui registradores de ponto flutuante e dados internos dos dispositivos. O vínculo sem chave detecta os casos testados. A captura preservou 15.606 amostras de tela com os tempos originais. Fora dos dois intervalos de inicialização, o atraso medido ficou abaixo de 4,7 ms.",
+    "scopeEs": "El fragmento de 49,9 s muestra el segundo punto guardado tras pulsar y soltar A. La grabación continua de 260,1 s también incluye el primer punto, los rechazos, el cierre y el nuevo proceso. En cada una de las cuatro fases verificamos el código, el PC en Update y el avance del Tick. Las 40 observaciones abarcan los 28 registros SH-4 expuestos, 16 MiB de RAM, 8 MiB de VRAM y 2 MiB de memoria AICA. El Tick vuelve al valor guardado mientras continúa el recuento de vblanks de la sesión. La imagen se compara al final de la continuación. La prueba usa una escena de prueba del Demo Disc y excluye registros de coma flotante y datos internos de los dispositivos. El vínculo sin clave detecta los casos probados. La captura conservó 15.606 muestras de pantalla con su tiempo original. Fuera de los dos intervalos de inicio, el retraso medido quedó por debajo de 4,7 ms.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000288",
+    "e000289",
+    "e000290",
+    "e000291",
+    "e000292",
+    "e000293",
+    "e000294",
+    "e000295",
+    "e000296",
+    "e000297",
+    "e000298",
+    "e000299",
+    "e000300",
+    "e000301",
+    "e000302",
+    "e000303",
+    "e000304",
+    "e000305",
+    "e000306",
+    "e000307",
+    "e000308",
+    "e000309",
+    "e000310",
+    "e000311",
+    "e000312",
+    "e000313",
+    "e000314",
+    "e000315",
+    "e000316",
+    "e000317",
+    "e000318",
+    "e000319",
+    "e000320",
+    "e000321",
+    "e000322",
+    "e000323",
+    "e000324",
+    "e000325",
+    "e000326",
+    "e000327",
+    "e000328",
+    "e000329"
+  ]
 }

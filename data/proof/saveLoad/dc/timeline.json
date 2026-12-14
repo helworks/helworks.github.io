@@ -5,171 +5,397 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 11.178,
+    "durationS": 49.917999983,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T20:07:36.859Z",
-  "subject": {
-    "adapter": "flycast (native emucap adapter)",
-    "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
-    "discSha256": "dea29c445ed47532aa3ff23188ebcaa1f04e521ff4d1556556f9c6691cdffeb8",
-    "contentName": "current-rendering.runtime.elf",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses"
-  },
+  "recordedUtc": "2026-12-14T14:42:46.488509+00:00",
   "start": {
-    "frame": 1331,
-    "state": "frozen"
+    "frame": null,
+    "state": null
   },
   "completeness": "full",
-  "completenessNote": "\"frame\" is the frame the guest was frozen at after the previous command. The register read after the load has no logged time; its check is shown at the load acknowledgement.",
-  "source": "manifest.json",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "flycast",
+    "emulatorSha256": "f251976ce1f46fa320a060130f97c443a6de15533337df05adf4f8b2c42cfbe5",
+    "contentName": "helengine_dc.runtime.elf (dedicated harness-pause build)",
+    "contentSha256": "d2be5ea55a3d92d7339a8a3c5d4d06e122d05a625ec64253ba6849445035364c",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Flycast window (software OpenGL) on a private Xvfb display inside emucap-consoles:v1",
+    "serverProvenance": "Local emucap server build 3404292-dirty. The Flycast 2.7 host (5aa091fd) is a local build from emucap 1e8da4e-dirty with its native adapter and patches for SDL swap, timing and the renderer fence. It uses the interpreter and REIOS HLE BIOS.",
+    "capture": "The entire private X display was sampled at nominal 60 Hz with its own capture timestamps and no rate conversion. Continuation pictures are decoded from the master. A grab is a sample of the display. Multiple grabs may show the same picture.",
+    "limits": "Dedicated harness-pause ELF with the Demo Disc test scene. No retail game or menu. Frames count Flycast vblanks, including across loads. Game updates and displayed pictures can occur less often. The state comparison covers the 28 exposed SH-4 registers and 26 MiB of RAM, VRAM and AICA memory. It omits unexposed registers including floating-point registers, device internals and hidden state. Both saves follow observed frame boundaries. The visual comparisons concern stable pictures after 60 vblanks of continuation, as Flycast can retain the previous image immediately on load. A press and release precede the scene save. Binding checks use an unkeyed digest. They detect the tested mistakes and do not authenticate hostile input. The server refuses saving at the observed breakpoint. A valid load is supported after this stop.",
+    "bios": "Flycast HLE BIOS (REIOS); no Dreamcast BIOS file",
+    "emulatorBuild": "1e8da4e-dirty@flycast-5aa091fde632+sdl-d46b1a9ed10036cc18794e7fb643af5de353831fafd0176c6c0a4a0939a329c7+timing-d40fc36a1ad072a470b04726c4914bf27d1b1396b3fb059661ba33b0bbeb3654+fence-dde8a0278db45a09d00c28d55902cce9130294eafe2878a17edc332443e29d1f"
+  },
   "events": [
     {
-      "t": 0,
-      "tEnd": 2.262,
-      "type": "state",
-      "state": "frozen"
+      "t": 0.990168181,
+      "frame": 663,
+      "type": "note",
+      "what": "Estado após soltar A",
+      "whatEn": "State after releasing A",
+      "whatEs": "Estado tras soltar A"
     },
     {
-      "t": 0,
-      "tEnd": 2.258,
+      "t": 1.001929181,
+      "frame": 663,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do save",
-      "whatEn": "In the recording, the picture stays still before the save",
-      "whatEs": "En la grabación, la imagen queda quieta antes del save"
+      "what": "O jogo registrou A pressionado e solto",
+      "whatEn": "The game registered the press and release of A",
+      "whatEs": "El juego registró la pulsación y la liberación de A"
     },
     {
-      "t": 0.63,
-      "tEnd": 0.733,
-      "waitedS": 0.103,
-      "frame": null,
-      "frameAfter": 1331,
+      "t": 1.005857181,
+      "frame": 663,
+      "type": "note",
+      "what": "Pedido para salvar enviado",
+      "whatEn": "Save requested",
+      "whatEs": "Petición para guardar enviada"
+    },
+    {
+      "t": 1.005857181,
+      "tEnd": 1.148532181,
+      "waitedS": 0.142674999999997,
+      "frame": 663,
       "type": "save"
     },
     {
-      "t": 2.258,
-      "tEnd": 2.262,
-      "waitedS": 0.004,
-      "frame": 1331,
-      "frameAfter": 1331,
-      "type": "resume"
+      "t": 5.001681181,
+      "frame": 663,
+      "type": "note",
+      "what": "Leitura completa após salvar",
+      "whatEn": "Full reading after saving",
+      "whatEs": "Lectura completa tras guardar"
     },
     {
-      "t": 2.262,
-      "tEnd": 4.953,
-      "type": "state",
-      "state": "running"
-    },
-    {
-      "t": 4.918,
-      "tEnd": 4.953,
-      "waitedS": 0.035,
-      "frame": null,
-      "frameAfter": 1481,
-      "type": "pause"
-    },
-    {
-      "t": 4.953,
-      "tEnd": 7.588,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 4.953,
-      "tEnd": 5.977,
+      "t": 5.012672181,
+      "frame": 663,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
-      "whatEn": "In the recording, the picture stays still between the pause and the load",
-      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+      "what": "Estado salvo e vinculado ao conteúdo",
+      "whatEn": "State saved and bound to the content",
+      "whatEs": "Estado guardado y vinculado al contenido"
     },
     {
-      "t": 4.953,
+      "t": 5.016387181,
+      "frame": 663,
       "type": "check",
       "ok": true,
-      "what": "Depois de rodar, a imagem é diferente da do momento salvo (o jogo andou)",
-      "whatEn": "After running, the picture differs from the saved moment (the game moved on)",
-      "whatEs": "Después de correr, la imagen es distinta de la del momento guardado (el juego avanzó)"
+      "what": "O estado medido permaneceu igual ao salvar",
+      "whatEn": "The measured state was unchanged by saving",
+      "whatEs": "El estado medido no cambió al guardar"
     },
     {
-      "t": 5.977,
-      "tEnd": 6.038,
-      "waitedS": 0.061,
-      "frame": 1481,
-      "frameAfter": 1481,
+      "t": 5.019851181,
+      "frame": 663,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 5.019851181,
+      "tEnd": 5.025842181,
+      "waitedS": 0.0059909999999945285,
+      "frame": 663,
+      "frameAfter": 663,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 5.029698181,
+      "frame": 663,
+      "type": "note",
+      "what": "Pedido de avanço enviado",
+      "whatEn": "Frame step requested",
+      "whatEs": "Petición de avance enviada"
+    },
+    {
+      "t": 5.029698181,
+      "tEnd": 6.079975181,
+      "waitedS": 1.0502770000000083,
+      "frame": 663,
+      "frameAfter": 723,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 6.083752181,
+      "frame": 723,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 6.083752181,
+      "tEnd": 6.103320181,
+      "waitedS": 0.01956799999999248,
+      "frame": 723,
+      "frameAfter": 723,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 6.765049181,
+      "frame": 723,
+      "type": "note",
+      "what": "Janela do Flycast verificada no primeiro avanço",
+      "whatEn": "Flycast window checked after the first advance",
+      "whatEs": "Ventana de Flycast verificada tras el primer avance"
+    },
+    {
+      "t": 10.619525181,
+      "frame": 723,
+      "type": "note",
+      "what": "Leitura completa no primeiro avanço",
+      "whatEn": "Full reading after the first advance",
+      "whatEs": "Lectura completa tras el primer avance"
+    },
+    {
+      "t": 18.685531181,
+      "frame": 723,
+      "type": "note",
+      "what": "Imagens decodificadas no primeiro avanço",
+      "whatEn": "Pictures decoded after the first advance",
+      "whatEs": "Imágenes decodificadas tras el primer avance"
+    },
+    {
+      "t": 18.696160181,
+      "frame": 723,
+      "type": "check",
+      "ok": true,
+      "what": "Primeiro avanço de 60 vblanks verificado",
+      "whatEn": "First 60-vblank advance verified",
+      "whatEs": "Primer avance de 60 vblanks verificado"
+    },
+    {
+      "t": 18.699600181,
+      "frame": 723,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 18.699600181,
+      "tEnd": 18.706199181,
+      "waitedS": 0.006598999999994248,
+      "frame": 723,
+      "frameAfter": 723,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 18.710453181,
+      "frame": 723,
+      "type": "note",
+      "what": "Pedido de avanço enviado",
+      "whatEn": "Frame step requested",
+      "whatEs": "Petición de avance enviada"
+    },
+    {
+      "t": 18.710453181,
+      "tEnd": 20.729064181,
+      "waitedS": 2.018611000000007,
+      "frame": 723,
+      "frameAfter": 843,
+      "type": "step",
+      "frames": 120,
+      "buttons": []
+    },
+    {
+      "t": 20.733601181,
+      "frame": 843,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 20.733601181,
+      "tEnd": 20.748016181,
+      "waitedS": 0.014414999999999623,
+      "frame": 843,
+      "frameAfter": 843,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 21.405955181,
+      "frame": 843,
+      "type": "note",
+      "what": "Janela do Flycast verificada após mais 120 vblanks",
+      "whatEn": "Flycast window checked after another 120 vblanks",
+      "whatEs": "Ventana de Flycast verificada tras otros 120 vblanks"
+    },
+    {
+      "t": 25.220416181,
+      "frame": 843,
+      "type": "note",
+      "what": "Leitura completa após mais 120 vblanks",
+      "whatEn": "Full reading after another 120 vblanks",
+      "whatEs": "Lectura completa tras otros 120 vblanks"
+    },
+    {
+      "t": 35.412772181,
+      "frame": 843,
+      "type": "note",
+      "what": "Imagens decodificadas após mais 120 vblanks",
+      "whatEn": "Pictures decoded after another 120 vblanks",
+      "whatEs": "Imágenes decodificadas tras otros 120 vblanks"
+    },
+    {
+      "t": 35.418403181,
+      "frame": 843,
+      "type": "check",
+      "ok": true,
+      "what": "O Tick e a RAM mudaram",
+      "whatEn": "Tick and RAM changed",
+      "whatEs": "El Tick y la RAM cambiaron"
+    },
+    {
+      "t": 35.447395181,
+      "frame": 843,
+      "type": "note",
+      "what": "Pedido para carregar enviado",
+      "whatEn": "Load requested",
+      "whatEs": "Petición para cargar enviada"
+    },
+    {
+      "t": 35.447395181,
+      "tEnd": 35.511706181,
+      "waitedS": 0.06431100000000356,
+      "frame": 843,
+      "frameAfter": 843,
       "type": "load"
     },
     {
-      "t": 6.038,
-      "tEnd": 7.572,
+      "t": 39.295491181,
+      "frame": 843,
+      "type": "note",
+      "what": "Leitura completa após carregar",
+      "whatEn": "Full reading after loading",
+      "whatEs": "Lectura completa tras cargar"
+    },
+    {
+      "t": 39.325858181,
+      "frame": 843,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
-      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
-      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
+      "what": "Estado carregado com a execução parada",
+      "whatEn": "State loaded with execution frozen",
+      "whatEs": "Estado cargado con la ejecución detenida"
     },
     {
-      "t": 6.038,
-      "type": "check",
-      "ok": false,
-      "what": "Logo depois do load a janela mostra a imagem do momento salvo",
-      "whatEn": "Right after the load the window shows the saved-moment picture",
-      "whatEs": "Justo después del load la ventana muestra la imagen del momento guardado"
-    },
-    {
-      "t": 6.038,
+      "t": 39.329836181,
+      "frame": 843,
       "type": "check",
       "ok": true,
-      "what": "Depois do load os registradores da CPU são iguais aos do momento salvo",
-      "whatEn": "After the load the CPU registers equal those of the saved moment",
-      "whatEs": "Después del load los registros de la CPU son iguales a los del momento guardado"
+      "what": "Os dados lidos coincidem com os do ponto salvo",
+      "whatEn": "Readings match the save point",
+      "whatEs": "Las lecturas coinciden con el punto guardado"
     },
     {
-      "t": 7.572,
-      "tEnd": 7.588,
-      "waitedS": 0.016,
-      "frame": 1481,
-      "frameAfter": 1481,
-      "type": "resume"
+      "t": 44.067922181,
+      "frame": 843,
+      "type": "note",
+      "what": "Leitura completa com a cena ainda parada",
+      "whatEn": "Full reading while still frozen",
+      "whatEs": "Lectura completa con la escena aún detenida"
     },
     {
-      "t": 7.572,
-      "tEnd": 10.267,
+      "t": 44.084085181,
+      "frame": 843,
       "type": "check",
       "ok": true,
-      "what": "Depois do load o jogo repete as mesmas imagens que mostrou depois do save, na mesma ordem e a partir da mesma primeira imagem",
-      "whatEn": "After the load the game repeats the pictures it showed after the save, in the same order and from the same first picture",
-      "whatEs": "Después del load el juego repite las mismas imágenes que mostró después del save, en el mismo orden y desde la misma primera imagen"
+      "what": "Duas leituras completas iguais com a execução parada",
+      "whatEn": "Two matching full readings while frozen",
+      "whatEs": "Dos lecturas completas iguales con la ejecución detenida"
     },
     {
-      "t": 7.588,
-      "tEnd": 10.267,
-      "type": "state",
-      "state": "running"
+      "t": 44.088115181,
+      "frame": 843,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
     },
     {
-      "t": 10.256,
-      "tEnd": 10.267,
-      "waitedS": 0.011,
-      "frame": null,
-      "frameAfter": 1627,
-      "type": "pause"
+      "t": 44.088115181,
+      "tEnd": 44.099612181,
+      "waitedS": 0.01149699999999143,
+      "frame": 843,
+      "frameAfter": 843,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
     },
     {
-      "t": 10.267,
-      "tEnd": 11.178,
-      "type": "state",
-      "state": "frozen"
+      "t": 44.104016181,
+      "frame": 843,
+      "type": "note",
+      "what": "Pedido de avanço enviado",
+      "whatEn": "Frame step requested",
+      "whatEs": "Petición de avance enviada"
     },
     {
-      "t": 10.267,
-      "tEnd": 11.178,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois da última pausa",
-      "whatEn": "In the recording, the picture stays still after the last pause",
-      "whatEs": "En la grabación, la imagen queda quieta después de la última pausa"
+      "t": 44.104016181,
+      "tEnd": 45.157569181,
+      "waitedS": 1.0535529999999937,
+      "frame": 843,
+      "frameAfter": 903,
+      "type": "step",
+      "frames": 60,
+      "buttons": []
+    },
+    {
+      "t": 45.169713181,
+      "frame": 903,
+      "type": "note",
+      "what": "Consulta de estado enviada",
+      "whatEn": "Status requested",
+      "whatEs": "Consulta de estado enviada"
+    },
+    {
+      "t": 45.169713181,
+      "tEnd": 45.186514181,
+      "waitedS": 0.016800999999986743,
+      "frame": 903,
+      "frameAfter": 903,
+      "type": "note",
+      "what": "Estado recebido",
+      "whatEn": "Status received",
+      "whatEs": "Estado recibido"
+    },
+    {
+      "t": 45.843472181,
+      "frame": 903,
+      "type": "note",
+      "what": "Janela do Flycast verificada ao repetir o avanço",
+      "whatEn": "Flycast window checked after repeating the advance",
+      "whatEs": "Ventana de Flycast verificada tras repetir el avance"
+    },
+    {
+      "t": 49.599258181,
+      "frame": 903,
+      "type": "note",
+      "what": "Leitura completa ao repetir o avanço",
+      "whatEn": "Full reading after repeating the advance",
+      "whatEs": "Lectura completa tras repetir el avance"
     }
   ]
 }
