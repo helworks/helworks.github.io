@@ -115,6 +115,15 @@ for (const entry of data.platforms) {
     } else if (!target && material.receipt) {
       held.push(`${entry.platform} ${column}: ${reasons.join('; ')}`);
     }
+    // The public URL is reused when a proof is replaced. Coverage belongs to one reviewed recording.
+    const coverage = column === 'restartReplay' && cell.progress?.inputCoverage;
+    if (coverage && (!target || target === 'legacy' || coverage.proof !== cell.source ||
+        !coverage.runId || coverage.runId !== material.receipt.runId ||
+        !coverage.fullReceiptSha256 || coverage.fullReceiptSha256 !== material.receipt.fullReceiptSha256)) {
+      delete cell.progress.inputCoverage;
+      if (!Object.keys(cell.progress).length) delete cell.progress;
+      changes.push(`expired button coverage for ${entry.platform}`);
+    }
     previousUnlocked = MANAGED.includes(cell.status);
   }
 }

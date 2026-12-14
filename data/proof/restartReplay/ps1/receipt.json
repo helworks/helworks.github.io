@@ -10,5 +10,249 @@
   "summary": "Reiniciar e repetir (Replay) provado numa única execução gravada do Demo Disc de PS1 completo no Mednafen: 229 de 229 verificações (política ps1-harness-replay-single-run-v3), das quais 5 são autotestes do reprodutor desta prova; as 32 verificações de borda se sobrepõem às 16 de botão e de combinação. Replay, aqui, é gravar as entradas aplicadas ao jogo a partir de um início controlado, encerrar o emulador, abri-lo de novo com o mesmo disco e reaplicar só o que foi gravado, chegando ao mesmo estado nos mesmos quadros. A execução tem quatro aberturas do mesmo disco. Passada gravada: a partir de um início controlado no quadro 0, parado antes da primeira instrução, o OpenBIOS dá o boot no jogo, o menu é navegado com X até o Cube Test e os 14 botões do controle digital padrão são apertados um a um, por 8 quadros cada, e em duas combinações de 7 que cobrem todos; cada entrada aceita pelo emucap é anotada num registro com o seu quadro. Depois o emulador é encerrado (a resposta de encerramento do emucap mostra o processo terminado, e ele não existe mais) e aberto de novo com o mesmo disco e os mesmos argumentos, com um novo número de lançamento e de processo e de novo parado no quadro 0; o servidor emucap e a sessão MCP continuam os mesmos. A passada reproduzida lê só esse registro e reaplica as mesmas entradas pelos mesmos comandos do emucap (set_input e step, cada um aceito e registrado); nos 107 pontos de controle, o quadro, todos os registradores que o get_state expõe (CPU, timers e controlador de interrupções, unidade de som), a RAM principal, a VRAM, a RAM de som, o scratchpad e o contador do próprio jogo são idênticos aos da gravação. Todos os botões digitais do controle digital padrão (Select, Start, Cima, Direita, Baixo, Esquerda, L2, R2, L1, R1, Triângulo, Círculo, X e Quadrado) foram apertados e soltos nos mesmos quadros na gravação e na repetição depois do reinício: em cada um, o buffer do controle muda exatamente o bit daquele botão 1 quadro depois da entrada, e o estado de entrada que o próprio jogo captura mostra exatamente esse bit e o perde nos mesmos quadros nas duas passadas. Latência registrada até o estado do jogo: 1 quadro no aperto e na soltura de Select, Start, Baixo, Esquerda, L1, R1, X, Quadrado e das duas combinações; 2 quadros em Cima, Direita, L2, R2, Triângulo e no aperto do Círculo (conforme o quadro em que o jogo lê o controle); 7 na soltura do Círculo, quando o jogo sai do Cube Test. O controle é o digital padrão na primeira porta (ID 0x41); sticks analógicos, o botão Analog, L3/R3 e a vibração ficam fora, e a segunda porta só é verificada ociosa. Nos botões apertados no Cube Test a prova usada é o estado de entrada capturado pelo próprio jogo mais a igualdade do estado comparado, sem efeito duradouro mostrado; o Triângulo também muda a cena de forma visível (a luz e o cubo ficam amarelos nas duas passadas), o que não é usado como prova; X, Quadrado e as duas combinações são apertados depois que o Círculo fez o jogo sair do Cube Test; efeitos duradouros de entrada só aparecem na navegação do menu, no Círculo e na passada de controle. Controles negativos na mesma execução (no mesmo vídeo integral e no mesmo recibo, fora do trecho publicado), cada um numa nova abertura a partir do mesmo quadro 0: na passada de controle o segundo X do menu é trocado por Baixo; todos os pontos de controle antes da troca são idênticos à gravação, a primeira diferença é o primeiro ponto depois dela e daí em diante todos os 102 pontos (o primeiro diferente e os 101 seguintes) diferem na RAM principal, e o jogo fica no menu em vez do Cube Test. Na passada deslocada um único aperto de L1 vem 1 quadro atrasado: tudo é idêntico até ele, e a primeira diferença está exatamente no ponto 1 quadro depois do aperto gravado, onde o jogo gravado já tem L1 no seu próprio estado e o deslocado ainda não; 1 quadro depois o buffer do controle deslocado tem L1 enquanto o jogo ainda não o capturou, e no ponto de L1 segurado o jogo o tem; daí em diante todos os 52 pontos diferem (registrado; essa verificação não o exige). Esses controles mostram que a comparação enxerga uma única entrada trocada e um único deslocamento de um quadro, e que ela nunca compara uma passada consigo mesma (toda comparação é entre duas aberturas diferentes). No trecho publicado estão o reinício, a igualdade de estado e todos os botões, com as suas verificações; a divergência (os controles negativos) fica fora dele. Lacuna do produto: o emucap (candidato 3404292) não tem gravação de entradas de PS1 que sobreviva a um reinício nem replay de PS1; sua única captura de entradas é o input movie do debug.record_window, limitado a 300 quadros dentro de um lançamento, e nada vincula uma sequência de entradas ao conteúdo em que foi gravada. Aqui a gravação, o vínculo ao conteúdo, o resumo de integridade (sem chave) e o replay são feitos pelo próprio driver desta prova sobre o set_input e o step do emucap; ele recusou cinco registros inválidos (vazio, lixo, truncado, editado e de outro conteúdo), cada um com o seu código, antes de enviar qualquer comando, com os registradores, a RAM principal, a VRAM, a RAM de som e o scratchpad observados sem mudança (ainda no quadro 0, antes da primeira instrução); essas recusas são autotestes desse driver, não do emucap. A igualdade vale para esta execução, nos seus pontos de controle; não é uma garantia geral de determinismo do emucap ou do Mednafen, e o adaptador não promete o mesmo estado de ligar entre lançamentos. Uma divergência que se desfaça entre dois pontos (até 1.400 quadros no boot e 900 na carga da cena) não seria vista. GTE (COP2), HI/LO, o estado de comando e de exibição da GPU, CD, DMA e MDEC não são lidos nem comparados (só os seus efeitos na memória e nos registradores comparados seriam vistos), e a ROM do BIOS não é lida. A RAM de som não muda do quadro 30 em diante (no quadro 0 é diferente, igual nas duas passadas) e o vídeo não tem áudio. A identidade de cada passada é o código do jogo residente, o PC parado no código do jogo e o contador do jogo; ela não autentica o emulador nem a captura. O ritmo do emulador foi pedido em limited a 100 % em todos os passos, com cada pedido aceito; nada é afirmado sobre o tempo do host. Captura: o vídeo integral guarda cada captura que o capturador de tela fez, no seu próprio instante, com nada acrescentado ou tirado pelo ffmpeg: uma captura para cada intervalo de 16,667 ms da sua agenda, da primeira captura ao fim (18.878 de 18.878); fora dos quatro trechos de abertura declarados, cada captura está menos de um intervalo depois da mais adiantada do capturador (menos de 4,8 ms); o primeiro guarda a primeira abertura e cada um dos outros três o encerramento do Mednafen anterior e a abertura do seguinte, e neles as capturas podem atrasar até 3 s (menos de 3,6 ms nesta execução; o primeiro de 3,9 s, os outros de 3,6 s cada) sem nunca parar por mais de 25 ms; além desse encerramento e dessa abertura, nenhum pedido que muda o jogo e nenhuma verificação cai neles. Nenhuma captura ficou a mais de 25 ms da anterior (a maior distância foi de 21,116 ms, em 137,2 s do vídeo integral). Ressalva: \"uma captura para cada intervalo\" é decidida pelos instantes das capturas; uma captura perdida ainda passaria por essa regra se a captura anterior a ela estivesse cerca de 8,3 ms ou mais atrasada, em relação à agenda, do que a captura seguinte. Os contadores do próprio ffmpeg (números de quadro seguidos, nenhum quadro descartado ou duplicado, contador de quadros = linhas do registro de capturas = pacotes do vídeo integral = 18.878) excluem uma captura perdida dentro do ffmpeg depois que o capturador a entregou, não uma captura que o capturador nunca fez; esse caso só é excluído pelo modo como o capturador funciona (ele avança a agenda um intervalo por captura e nunca pula um), não por algo medido nesta execução. O capturador não é sincronizado com o emulador: o vídeo integral mostra a tela 60 vezes por segundo, não cada imagem emulada. As verificações de estado desta prova vêm dos registros de comandos e das leituras de memória, não do vídeo. O vídeo de 118,4 s é um trecho contínuo do vídeo integral de 314,6 s, sem conversão de taxa: cada um dos seus 7.110 quadros é uma captura do vídeo integral, mostrada no instante em que foi capturada (59,997 por segundo em média); ele mostra a janela do Mednafen sem a barra de título, com a imagem do PS1 ampliada e com faixas laterais pelo próprio Mednafen, não a saída exata em pixels do PS1. São usados um servidor emucap candidato (commit local 3404292, não publicado nem oficial) e um Mednafen 1.32.1 candidato com o conjunto de patches de adaptador do emucap que inclui o patch 0038, ambos compilações privadas; o OpenBIOS (nunca um BIOS da Sony); e o Demo Disc completo (a cena dedicada não compila para PS1) reempacotado em MODE2/2352. Histórico: esta execução substitui a publicada em 2026-12-11 (ps1-replay-v2-full-20261211-r1, 229/229 pela política v2), cujo vídeo passou por um filtro que reamostrava a imagem para 60 quadros por segundo (o registro do filtro aponta 1.476 quadros descartados e 1.476 duplicados) e cuja verificação de captura não podia ver isso; nenhuma das suas 229 verificações era calculada a partir desse vídeo. A política v3 muda uma verificação (a do deslocamento de um quadro agora exige também o estado capturado pelo próprio jogo) e o boot não corre mais sem limite de velocidade. Antes desta execução: seis ensaios só de captura, não pontuados; os quatro com o ritmo da v2 (dois deles conhecidos só pela saída guardada na época) falharam a regra de captura (capturas de 19,5 a 65,9 ms atrasadas e, num deles, 81,9 ms entre duas capturas), porque o limite de CPU do trabalho segurava o capturador, e os dois com todos os passos a 100 % passaram. Depois, um ensaio privado sob uma política de admissão que não pode valer para esta prova passou 229 de 229 com a captura aprovada; as regras do produtor foram refixadas mais duas vezes na revisão (cada condição das verificações de borda como termo próprio; o termo de intervalo de 25 ms), e as 229 verificações desse ensaio foram recalculadas offline com as novas regras sem nenhuma diferença, e a sua captura, decidida de novo com o termo de intervalo, passou (maior intervalo 24,411 ms). Esta é a primeira e única execução completa com estas regras; nenhuma tentativa completa foi rejeitada. Vídeo integral, registros, despejos de memória e linha do tempo completos preservados e ligados por hashes.",
   "summaryEn": "Restart and replay proven in one recorded run of the full PS1 Demo Disc on Mednafen: 229 of 229 checks (policy ps1-harness-replay-single-run-v3), 5 of them self-checks of this proof's own replayer; the 32 edge checks overlap the 16 button and combination checks. Replay here means recording the inputs applied to the game from a controlled start, stopping the emulator, launching it again with the same disc and re-applying only what was recorded, reaching the same state on the same frames. The run has four launches of the same disc. Recorded pass: from a controlled start at frame 0, halted before the first instruction, OpenBIOS boots the game, the menu is navigated with Cross into Cube Test and the 14 buttons of the standard digital pad are pressed one by one, for 8 frames each, and in two 7-button combinations that cover them all; every input emucap acknowledged is written to a record with its frame. Then the emulator is stopped (emucap's stop reply shows the process exited, and it no longer exists) and launched again with the same disc and arguments, with a new launch ID and process ID and again halted at frame 0; the emucap server and the MCP session stay the same. The replayed pass reads only that record and re-applies the same inputs through the same emucap commands (set_input and step, each acknowledged and logged); at all 107 checkpoints the frame, every register get_state exposes (CPU, timers and interrupt controller, sound unit), main RAM, VRAM, sound RAM, scratchpad and the game's own counter are identical to the recording. All digital buttons of the standard digital pad (Select, Start, Up, Right, Down, Left, L2, R2, L1, R1, Triangle, Circle, Cross and Square) were pressed and released on the same frames in the recording and in the replay after the restart: for each one, the pad buffer changes exactly that button's bit 1 frame after the input, and the input state the game itself captures shows exactly that bit and loses it on the same frames in both passes. Recorded latency to the game's state: 1 frame on press and release for Select, Start, Down, Left, L1, R1, Cross, Square and both combinations; 2 frames for Up, Right, L2, R2, Triangle and Circle's press (by the frame on which the game reads the pad); 7 for Circle's release, when the game leaves Cube Test. The controller is the standard digital pad on the first port (ID 0x41); analog sticks, the Analog button, L3/R3 and vibration are out of scope, and the second port is only checked idle. For the buttons pressed in Cube Test the evidence used is the input state captured by the game itself plus equality of the compared state, with no lasting effect shown; Triangle also visibly changes the scene (the light and the cube turn yellow in both passes), which is not used as evidence; Cross, Square and both combinations are pressed after Circle has made the game leave Cube Test; lasting input effects are shown only by the menu navigation, Circle and the control pass. Negative controls in the same run (in the same full video and receipt, outside the published excerpt), each in its own new launch from the same frame 0: in the control pass the second menu Cross is replaced by Down; every checkpoint before the change is identical to the recording, the first difference is the first checkpoint after it, and from there on all 102 checkpoints (the first different one and the 101 after it) differ in main RAM, and the game stays in the menu instead of Cube Test. In the shifted pass a single L1 press comes 1 frame late: everything is identical up to it, and the first difference is exactly at the checkpoint 1 frame after the recorded press, where the recorded game already holds L1 in its own state and the shifted one does not yet; 1 frame later the shifted pad buffer holds L1 while the game has not captured it yet, and at the L1 held checkpoint the game holds it; from there on all 52 checkpoints differ (recorded; that check does not require it). These controls show that the comparison sees a single changed input and a single one-frame shift, and that it never compares a pass with itself (every comparison is between two different launches). The published excerpt holds the restart, the state match and all buttons, with their checks; the divergence (the negative controls) is outside it. Product gap: emucap (candidate 3404292) has no PS1 input recording that survives a restart and no replay for PS1; its only input capture is debug.record_window's input movie, limited to 300 frames inside one launch, and nothing binds an input sequence to the content it was recorded on. Here the recording, its content binding, its integrity digest (no key) and the replay are done by this proof's own driver on top of emucap's set_input and step; it refused five invalid records (empty, garbage, truncated, edited and for other content), each with its code, before sending any command, with the registers, main RAM, VRAM, sound RAM and scratchpad observed unchanged (still at frame 0, before the first instruction); these refusals are self-checks of that driver, not of emucap. Equality is shown for this run, at its checkpoints; it is not a general determinism guarantee of emucap or Mednafen, and the adapter does not promise equal power-on state across launches. A divergence that heals between two checkpoints (up to 1,400 frames during boot and 900 during the scene load) would not be seen. GTE (COP2), HI/LO, GPU command and display state, CD, DMA and MDEC are not read or compared (only their effects on the compared memory and registers would be seen), and the BIOS ROM is not read. Sound RAM does not change from frame 30 on (at frame 0 it differs, equal in both passes) and the video has no audio. Each pass's identity is the resident game code, the PC stopped in game code and the game's counter; it does not authenticate the emulator or the capture. The emulator's pacing was requested as limited at 100 % for every step, each request acknowledged; nothing is claimed about host time. Capture: the master holds every grab the screen grabber took, at its own time, with nothing added or removed by ffmpeg: one grab for each 16.667 ms slot of its schedule from the first grab to the end (18,878 of 18,878); outside the four declared launch stretches every grab is less than one slot later than the grabber's earliest (under 4.8 ms); the first holds the first launch and each of the other three the stop of the previous Mednafen and the launch of the next, and in them grabs may fall behind by up to 3 s (under 3.6 ms in this run; the first 3.9 s, the others 3.6 s each) but never pause for more than 25 ms; apart from that stop and that launch, no request that changes the game and no check falls in them. No grab was more than 25 ms after the one before it (the largest gap was 21.116 ms, at 137.2 s of the master). Limit: \"one grab for each slot\" is decided from the grab timestamps; a lost grab would still pass that rule if the grab before it were about 8.3 ms or more later, against the schedule, than the grab after it. ffmpeg's own counters (consecutive frame numbers, no frame dropped or duplicated, frame counter = grab log lines = master packets = 18,878) exclude a grab lost inside ffmpeg after the grabber delivered it, not a grab the grabber never took; that case is excluded only by how the grabber works (it advances its schedule one slot per grab and never skips one), not by anything measured in this run. The grabber is not synchronised with the emulator: the master shows the screen 60 times a second, not every emulated picture. The state checks of this proof come from the command logs and memory reads, not from the video. The 118.4 s video is a continuous excerpt of the 314.6 s master with no rate conversion: each of its 7,110 frames is one master grab, shown at the time it was captured (59.997 per second on average); it shows the Mednafen window without its title bar, with the PS1 picture scaled and given side bars by Mednafen itself, not a pixel-exact picture of the PS1's own output. It uses a candidate emucap server (local commit 3404292, not pushed or official) and a candidate Mednafen 1.32.1 build with the emucap adapter patch set that includes patch 0038, both private builds; OpenBIOS (never a Sony BIOS); and the full Demo Disc (the dedicated scene does not build for PS1) re-wrapped as MODE2/2352. History: this run replaces the one published on 2026-12-11 (ps1-replay-v2-full-20261211-r1, 229/229 under policy v2), whose video went through a filter that resampled the picture to 60 frames per second (the filter's log shows 1,476 frames dropped and 1,476 duplicated) and whose capture check could not see that; none of its 229 checks was computed from that video. Policy v3 changes one check (the one-frame shift now also requires the state captured by the game itself), and the boot no longer runs without a speed limit. Before this run: six capture-only trials, never scored; the four at the v2 pacing (two of them known only from the output kept at the time) failed the capture rule (grabs 19.5 to 65.9 ms late and, in one of them, 81.9 ms between two grabs) because the job's CPU limit held the grabber, and the two with every step at 100 % passed. Then a private rehearsal under an admission policy that cannot count for this proof passed 229 of 229 with its capture approved; the producer's rules were re-pinned twice more in review (every condition of the edge checks as its own term; the 25 ms gap term), and that rehearsal's 229 checks were recomputed offline with the new rules with no difference, and its capture, decided again with the gap term, passed (largest gap 24.411 ms). This is the first and only full run under these rules; no full attempt was rejected. Full master, logs, memory dumps and timeline preserved and linked by hashes.",
   "summaryEs": "Reiniciar y repetir (Replay) probado en una única ejecución grabada del Demo Disc de PS1 completo en Mednafen: 229 de 229 comprobaciones (política ps1-harness-replay-single-run-v3), 5 de ellas autocomprobaciones del reproductor de esta prueba; las 32 comprobaciones de borde se solapan con las 16 de botón y de combinación. Replay, aquí, es grabar las entradas aplicadas al juego desde un inicio controlado, cerrar el emulador, abrirlo de nuevo con el mismo disco y volver a aplicar solo lo grabado, llegando al mismo estado en los mismos cuadros. La ejecución tiene cuatro aperturas del mismo disco. Pasada grabada: desde un inicio controlado en el cuadro 0, detenido antes de la primera instrucción, OpenBIOS arranca el juego, se navega el menú con X hasta Cube Test y se pulsan uno a uno los 14 botones del mando digital estándar, 8 cuadros cada uno, y en dos combinaciones de 7 que los cubren todos; cada entrada aceptada por emucap se anota en un registro con su cuadro. Después el emulador se cierra (la respuesta de cierre de emucap muestra el proceso terminado, y ya no existe) y se abre de nuevo con el mismo disco y los mismos argumentos, con un nuevo número de lanzamiento y de proceso y otra vez detenido en el cuadro 0; el servidor emucap y la sesión MCP siguen siendo los mismos. La pasada reproducida lee solo ese registro y vuelve a aplicar las mismas entradas con los mismos comandos de emucap (set_input y step, cada uno aceptado y registrado); en los 107 puntos de control, el cuadro, todos los registros que expone get_state (CPU, temporizadores y controlador de interrupciones, unidad de sonido), la RAM principal, la VRAM, la RAM de sonido, el scratchpad y el contador propio del juego son idénticos a la grabación. Todos los botones digitales del mando digital estándar (Select, Start, Arriba, Derecha, Abajo, Izquierda, L2, R2, L1, R1, Triángulo, Círculo, X y Cuadrado) se pulsaron y soltaron en los mismos cuadros en la grabación y en la repetición después del reinicio: en cada uno, el buffer del mando cambia exactamente el bit de ese botón 1 cuadro después de la entrada, y el estado de entrada que captura el propio juego muestra exactamente ese bit y lo pierde en los mismos cuadros en ambas pasadas. Latencia registrada hasta el estado del juego: 1 cuadro en la pulsación y la liberación de Select, Start, Abajo, Izquierda, L1, R1, X, Cuadrado y las dos combinaciones; 2 cuadros en Arriba, Derecha, L2, R2, Triángulo y la pulsación de Círculo (según el cuadro en que el juego lee el mando); 7 en la liberación de Círculo, cuando el juego sale de Cube Test. El mando es el digital estándar en el primer puerto (ID 0x41); los sticks analógicos, el botón Analog, L3/R3 y la vibración quedan fuera, y el segundo puerto solo se comprueba inactivo. Para los botones pulsados en Cube Test la prueba usada es el estado de entrada que captura el propio juego más la igualdad del estado comparado, sin efecto duradero mostrado; Triángulo además cambia la escena de forma visible (la luz y el cubo se vuelven amarillos en ambas pasadas), lo que no se usa como prueba; X, Cuadrado y las dos combinaciones se pulsan después de que Círculo hiciera salir al juego de Cube Test; los efectos duraderos de entrada solo aparecen en la navegación del menú, en Círculo y en la pasada de control. Controles negativos en la misma ejecución (en el mismo video completo y el mismo recibo, fuera del fragmento publicado), cada uno en una nueva apertura desde el mismo cuadro 0: en la pasada de control la segunda X del menú se cambia por Abajo; todos los puntos de control antes del cambio son idénticos a la grabación, la primera diferencia es el primer punto después de él y desde ahí todos los 102 puntos (el primero distinto y los 101 siguientes) difieren en la RAM principal, y el juego se queda en el menú en vez de Cube Test. En la pasada desplazada una única pulsación de L1 llega 1 cuadro tarde: todo es idéntico hasta ella, y la primera diferencia está exactamente en el punto 1 cuadro después de la pulsación grabada, donde el juego grabado ya tiene L1 en su propio estado y el desplazado todavía no; 1 cuadro después el buffer del mando desplazado tiene L1 mientras el juego aún no lo ha capturado, y en el punto de L1 mantenido el juego lo tiene; desde ahí todos los 52 puntos difieren (registrado; esa comprobación no lo exige). Estos controles muestran que la comparación ve una única entrada cambiada y un único desplazamiento de un cuadro, y que nunca compara una pasada consigo misma (toda comparación es entre dos aperturas distintas). En el fragmento publicado están el reinicio, la igualdad de estado y todos los botones, con sus comprobaciones; la divergencia (los controles negativos) queda fuera de él. Carencia del producto: emucap (candidato 3404292) no tiene grabación de entradas de PS1 que sobreviva a un reinicio ni replay de PS1; su única captura de entradas es el input movie de debug.record_window, limitado a 300 cuadros dentro de un lanzamiento, y nada vincula una secuencia de entradas al contenido en que se grabó. Aquí la grabación, su vínculo al contenido, su resumen de integridad (sin clave) y el replay los hace el propio driver de esta prueba sobre set_input y step de emucap; rechazó cinco registros inválidos (vacío, basura, truncado, editado y de otro contenido), cada uno con su código, antes de enviar ningún comando, con los registros, la RAM principal, la VRAM, la RAM de sonido y el scratchpad observados sin cambios (aún en el cuadro 0, antes de la primera instrucción); esos rechazos son autocomprobaciones de ese driver, no de emucap. La igualdad vale para esta ejecución, en sus puntos de control; no es una garantía general de determinismo de emucap o Mednafen, y el adaptador no promete el mismo estado de encendido entre lanzamientos. Una divergencia que se deshaga entre dos puntos (hasta 1.400 cuadros en el arranque y 900 en la carga de la escena) no se vería. GTE (COP2), HI/LO, el estado de comandos y de pantalla de la GPU, CD, DMA y MDEC no se leen ni se comparan (solo se verían sus efectos en la memoria y los registros comparados), y la ROM de la BIOS no se lee. La RAM de sonido no cambia desde el cuadro 30 (en el cuadro 0 difiere, igual en ambas pasadas) y el vídeo no tiene audio. La identidad de cada pasada es el código del juego residente, el PC detenido en el código del juego y el contador del juego; no autentica al emulador ni la captura. El ritmo del emulador se pidió en limited al 100 % en todos los pasos, con cada pedido aceptado; no se afirma nada sobre el tiempo del host. Captura: el video completo guarda cada captura que hizo el capturador de pantalla, en su propio instante, sin nada añadido ni quitado por ffmpeg: una captura por cada intervalo de 16,667 ms de su agenda, de la primera captura al final (18.878 de 18.878); fuera de los cuatro tramos de apertura declarados, cada captura está menos de un intervalo después de la más temprana del capturador (menos de 4,8 ms); el primero guarda la primera apertura y cada uno de los otros tres el cierre del Mednafen anterior y la apertura del siguiente, y en ellos las capturas pueden retrasarse hasta 3 s (menos de 3,6 ms en esta ejecución; el primero de 3,9 s, los otros de 3,6 s cada uno) sin detenerse nunca más de 25 ms; aparte de ese cierre y esa apertura, ningún pedido que cambie el juego y ninguna comprobación cae en ellos. Ninguna captura quedó a más de 25 ms de la anterior (la mayor distancia fue de 21,116 ms, en 137,2 s del video completo). Salvedad: \"una captura por cada intervalo\" se decide por los instantes de las capturas; una captura perdida aún pasaría esa regla si la captura anterior a ella estuviera unos 8,3 ms o más retrasada, respecto a la agenda, que la captura siguiente. Los contadores del propio ffmpeg (números de cuadro seguidos, ningún cuadro descartado ni duplicado, contador de cuadros = líneas del registro de capturas = paquetes del video completo = 18.878) excluyen una captura perdida dentro de ffmpeg después de que el capturador la entregó, no una captura que el capturador nunca hizo; ese caso solo lo excluye el modo en que funciona el capturador (avanza la agenda un intervalo por captura y nunca salta uno), no algo medido en esta ejecución. El capturador no está sincronizado con el emulador: el video completo muestra la pantalla 60 veces por segundo, no cada imagen emulada. Las comprobaciones de estado de esta prueba provienen de los registros de comandos y de las lecturas de memoria, no del video. El video de 118,4 s es un fragmento continuo del video completo de 314,6 s, sin conversión de tasa: cada uno de sus 7.110 cuadros es una captura del video completo, mostrada en el instante en que se capturó (59,997 por segundo de media); muestra la ventana de Mednafen sin la barra de título, con la imagen de la PS1 ampliada y con franjas laterales por el propio Mednafen, no la salida exacta en píxeles de la PS1. Se usan un servidor emucap candidato (commit local 3404292, no publicado ni oficial) y un Mednafen 1.32.1 candidato con el conjunto de parches de adaptador de emucap que incluye el parche 0038, ambos compilaciones privadas; OpenBIOS (nunca una BIOS de Sony); y el Demo Disc completo (la escena dedicada no compila para PS1) reempaquetado en MODE2/2352. Historial: esta ejecución sustituye a la publicada el 2026-12-11 (ps1-replay-v2-full-20261211-r1, 229/229 con la política v2), cuyo video pasó por un filtro que remuestreaba la imagen a 60 cuadros por segundo (el registro del filtro indica 1.476 cuadros descartados y 1.476 duplicados) y cuya verificación de captura no podía verlo; ninguna de sus 229 comprobaciones se calculaba a partir de ese video. La política v3 cambia una comprobación (la del desplazamiento de un cuadro ahora exige también el estado capturado por el propio juego), y el arranque ya no corre sin límite de velocidad. Antes de esta ejecución: seis ensayos solo de captura, nunca puntuados; los cuatro con el ritmo de la v2 (dos de ellos conocidos solo por la salida guardada entonces) fallaron la regla de captura (capturas de 19,5 a 65,9 ms retrasadas y, en uno de ellos, 81,9 ms entre dos capturas), porque el límite de CPU del trabajo retenía al capturador, y los dos con todos los pasos al 100 % pasaron. Después, un ensayo privado con una política de admisión que no puede contar para esta prueba pasó 229 de 229 con la captura aprobada; las reglas del productor se fijaron de nuevo dos veces más en la revisión (cada condición de las comprobaciones de borde como término propio; el término de intervalo de 25 ms), y las 229 comprobaciones de ese ensayo se recalcularon offline con las nuevas reglas sin ninguna diferencia, y su captura, decidida de nuevo con el término de intervalo, pasó (mayor intervalo 24,411 ms). Esta es la primera y única ejecución completa con estas reglas; ningún intento completo fue rechazado. Video completo, registros, volcados de memoria y línea de tiempo completos conservados y ligados por hashes.",
-  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt.",
+  "digitalInput": {
+    "requiredKeys": [
+      "select",
+      "start",
+      "up",
+      "right",
+      "down",
+      "left",
+      "l2",
+      "r2",
+      "l1",
+      "r1",
+      "triangle",
+      "circle",
+      "cross",
+      "square"
+    ],
+    "checks": {
+      "select": {
+        "checkId": "button.select.observed_in_game_and_replayed",
+        "checkEvent": "e001008",
+        "held": {
+          "frame": 3140,
+          "gameMask": 32768,
+          "recordedEvent": "e000067",
+          "replayedEvent": "e000526"
+        },
+        "released": {
+          "frame": 3148,
+          "gameMask": 0,
+          "recordedEvent": "e000078",
+          "replayedEvent": "e000537"
+        }
+      },
+      "start": {
+        "checkId": "button.start.observed_in_game_and_replayed",
+        "checkEvent": "e001011",
+        "held": {
+          "frame": 3156,
+          "gameMask": 16384,
+          "recordedEvent": "e000089",
+          "replayedEvent": "e000548"
+        },
+        "released": {
+          "frame": 3164,
+          "gameMask": 0,
+          "recordedEvent": "e000100",
+          "replayedEvent": "e000559"
+        }
+      },
+      "up": {
+        "checkId": "button.up.observed_in_game_and_replayed",
+        "checkEvent": "e001014",
+        "held": {
+          "frame": 3172,
+          "gameMask": 1024,
+          "recordedEvent": "e000111",
+          "replayedEvent": "e000570"
+        },
+        "released": {
+          "frame": 3180,
+          "gameMask": 0,
+          "recordedEvent": "e000122",
+          "replayedEvent": "e000581"
+        }
+      },
+      "right": {
+        "checkId": "button.right.observed_in_game_and_replayed",
+        "checkEvent": "e001017",
+        "held": {
+          "frame": 3188,
+          "gameMask": 8192,
+          "recordedEvent": "e000133",
+          "replayedEvent": "e000592"
+        },
+        "released": {
+          "frame": 3196,
+          "gameMask": 0,
+          "recordedEvent": "e000144",
+          "replayedEvent": "e000603"
+        }
+      },
+      "down": {
+        "checkId": "button.down.observed_in_game_and_replayed",
+        "checkEvent": "e001020",
+        "held": {
+          "frame": 3204,
+          "gameMask": 2048,
+          "recordedEvent": "e000155",
+          "replayedEvent": "e000614"
+        },
+        "released": {
+          "frame": 3212,
+          "gameMask": 0,
+          "recordedEvent": "e000166",
+          "replayedEvent": "e000625"
+        }
+      },
+      "left": {
+        "checkId": "button.left.observed_in_game_and_replayed",
+        "checkEvent": "e001023",
+        "held": {
+          "frame": 3220,
+          "gameMask": 4096,
+          "recordedEvent": "e000177",
+          "replayedEvent": "e000636"
+        },
+        "released": {
+          "frame": 3228,
+          "gameMask": 0,
+          "recordedEvent": "e000188",
+          "replayedEvent": "e000647"
+        }
+      },
+      "l2": {
+        "checkId": "button.l2.observed_in_game_and_replayed",
+        "checkEvent": "e001026",
+        "held": {
+          "frame": 3236,
+          "gameMask": 256,
+          "recordedEvent": "e000199",
+          "replayedEvent": "e000658"
+        },
+        "released": {
+          "frame": 3244,
+          "gameMask": 0,
+          "recordedEvent": "e000210",
+          "replayedEvent": "e000669"
+        }
+      },
+      "r2": {
+        "checkId": "button.r2.observed_in_game_and_replayed",
+        "checkEvent": "e001029",
+        "held": {
+          "frame": 3252,
+          "gameMask": 512,
+          "recordedEvent": "e000221",
+          "replayedEvent": "e000680"
+        },
+        "released": {
+          "frame": 3260,
+          "gameMask": 0,
+          "recordedEvent": "e000232",
+          "replayedEvent": "e000691"
+        }
+      },
+      "l1": {
+        "checkId": "button.l1.observed_in_game_and_replayed",
+        "checkEvent": "e001032",
+        "held": {
+          "frame": 3268,
+          "gameMask": 16,
+          "recordedEvent": "e000243",
+          "replayedEvent": "e000702"
+        },
+        "released": {
+          "frame": 3276,
+          "gameMask": 0,
+          "recordedEvent": "e000254",
+          "replayedEvent": "e000713"
+        }
+      },
+      "r1": {
+        "checkId": "button.r1.observed_in_game_and_replayed",
+        "checkEvent": "e001035",
+        "held": {
+          "frame": 3284,
+          "gameMask": 32,
+          "recordedEvent": "e000265",
+          "replayedEvent": "e000724"
+        },
+        "released": {
+          "frame": 3292,
+          "gameMask": 0,
+          "recordedEvent": "e000276",
+          "replayedEvent": "e000735"
+        }
+      },
+      "triangle": {
+        "checkId": "button.triangle.observed_in_game_and_replayed",
+        "checkEvent": "e001038",
+        "held": {
+          "frame": 3300,
+          "gameMask": 8,
+          "recordedEvent": "e000287",
+          "replayedEvent": "e000746"
+        },
+        "released": {
+          "frame": 3308,
+          "gameMask": 0,
+          "recordedEvent": "e000298",
+          "replayedEvent": "e000757"
+        }
+      },
+      "circle": {
+        "checkId": "button.circle.observed_in_game_and_replayed",
+        "checkEvent": "e001041",
+        "held": {
+          "frame": 3316,
+          "gameMask": 2,
+          "recordedEvent": "e000309",
+          "replayedEvent": "e000768"
+        },
+        "released": {
+          "frame": 3324,
+          "gameMask": 0,
+          "recordedEvent": "e000326",
+          "replayedEvent": "e000785"
+        }
+      },
+      "cross": {
+        "checkId": "button.cross.observed_in_game_and_replayed",
+        "checkEvent": "e001044",
+        "held": {
+          "frame": 3332,
+          "gameMask": 1,
+          "recordedEvent": "e000337",
+          "replayedEvent": "e000796"
+        },
+        "released": {
+          "frame": 3340,
+          "gameMask": 0,
+          "recordedEvent": "e000348",
+          "replayedEvent": "e000807"
+        }
+      },
+      "square": {
+        "checkId": "button.square.observed_in_game_and_replayed",
+        "checkEvent": "e001047",
+        "held": {
+          "frame": 3348,
+          "gameMask": 4,
+          "recordedEvent": "e000359",
+          "replayedEvent": "e000818"
+        },
+        "released": {
+          "frame": 3356,
+          "gameMask": 0,
+          "recordedEvent": "e000370",
+          "replayedEvent": "e000829"
+        }
+      }
+    }
+  }
 }

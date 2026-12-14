@@ -531,6 +531,144 @@
             "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
             "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
             "source": "emucap/adapters/mednafen/emucap.cpp:3463-3471"
+          },
+          "progress": {
+            "inputCoverage": {
+              "proof": "data/proof/restartReplay/ps1/receipt.json",
+              "runId": "ps1-replay-v3-full-20261213-r1",
+              "fullReceiptSha256": "4b42dbd8de69a27e089c62f8893b2c1612ab3170613831a761c1dd2c9b84b76d",
+              "inventoryEvidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/requiredKeys",
+              "requiredKeys": [
+                "select",
+                "start",
+                "up",
+                "right",
+                "down",
+                "left",
+                "l2",
+                "r2",
+                "l1",
+                "r1",
+                "triangle",
+                "circle",
+                "cross",
+                "square"
+              ],
+              "checks": [
+                {
+                  "key": "select",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/select"
+                },
+                {
+                  "key": "start",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/start"
+                },
+                {
+                  "key": "up",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/up"
+                },
+                {
+                  "key": "right",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/right"
+                },
+                {
+                  "key": "down",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/down"
+                },
+                {
+                  "key": "left",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/left"
+                },
+                {
+                  "key": "l2",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/l2"
+                },
+                {
+                  "key": "r2",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/r2"
+                },
+                {
+                  "key": "l1",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/l1"
+                },
+                {
+                  "key": "r1",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/r1"
+                },
+                {
+                  "key": "triangle",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/triangle"
+                },
+                {
+                  "key": "circle",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/circle"
+                },
+                {
+                  "key": "cross",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/cross"
+                },
+                {
+                  "key": "square",
+                  "proof": "data/proof/restartReplay/ps1/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/ps1/receipt.json#/digitalInput/checks/square"
+                }
+              ]
+            }
           }
         },
         "crossProcessRestore": {
@@ -905,6 +1043,126 @@
             "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
             "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
             "source": "emucap/src/ppsspp_bridge.rs:118-147"
+          },
+          "progress": {
+            "inputCoverage": {
+              "proof": "data/proof/restartReplay/psp/receipt.json",
+              "runId": "psp-replay-v2-full-20261213-r1",
+              "fullReceiptSha256": "9d05164bf8e62ee5ef411e9aee267afbf81b153179c1e026ae62feb94fcec16f",
+              "inventoryEvidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/requiredKeys",
+              "requiredKeys": [
+                "cross",
+                "circle",
+                "square",
+                "triangle",
+                "l",
+                "r",
+                "start",
+                "select",
+                "up",
+                "down",
+                "left",
+                "right"
+              ],
+              "checks": [
+                {
+                  "key": "cross",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/cross"
+                },
+                {
+                  "key": "circle",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/circle"
+                },
+                {
+                  "key": "square",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/square"
+                },
+                {
+                  "key": "triangle",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/triangle"
+                },
+                {
+                  "key": "l",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/l"
+                },
+                {
+                  "key": "r",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/r"
+                },
+                {
+                  "key": "start",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/start"
+                },
+                {
+                  "key": "select",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/select"
+                },
+                {
+                  "key": "up",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/up"
+                },
+                {
+                  "key": "down",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/down"
+                },
+                {
+                  "key": "left",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/left"
+                },
+                {
+                  "key": "right",
+                  "proof": "data/proof/restartReplay/psp/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/psp/receipt.json#/digitalInput/checks/right"
+                }
+              ]
+            }
           }
         },
         "crossProcessRestore": {
@@ -1167,6 +1425,144 @@
             "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
             "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
             "source": "emucap/src/n64_adapter.rs:109-140; emucap/adapters/mupen64plus/README.md:24-64"
+          },
+          "progress": {
+            "inputCoverage": {
+              "proof": "data/proof/restartReplay/n64/receipt.json",
+              "runId": "n64-replay-full-20261212-r1",
+              "fullReceiptSha256": "c287eba44bbda5ef65632a1c03faff267666cae089f29a32ba65c4549dce0601",
+              "inventoryEvidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/requiredKeys",
+              "requiredKeys": [
+                "a",
+                "b",
+                "z",
+                "start",
+                "l",
+                "r",
+                "dpad_up",
+                "dpad_down",
+                "dpad_left",
+                "dpad_right",
+                "c_up",
+                "c_down",
+                "c_left",
+                "c_right"
+              ],
+              "checks": [
+                {
+                  "key": "a",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/a"
+                },
+                {
+                  "key": "b",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/b"
+                },
+                {
+                  "key": "z",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/z"
+                },
+                {
+                  "key": "start",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/start"
+                },
+                {
+                  "key": "l",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/l"
+                },
+                {
+                  "key": "r",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/r"
+                },
+                {
+                  "key": "dpad_up",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/dpad_up"
+                },
+                {
+                  "key": "dpad_down",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/dpad_down"
+                },
+                {
+                  "key": "dpad_left",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/dpad_left"
+                },
+                {
+                  "key": "dpad_right",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/dpad_right"
+                },
+                {
+                  "key": "c_up",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/c_up"
+                },
+                {
+                  "key": "c_down",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/c_down"
+                },
+                {
+                  "key": "c_left",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/c_left"
+                },
+                {
+                  "key": "c_right",
+                  "proof": "data/proof/restartReplay/n64/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/n64/receipt.json#/digitalInput/checks/c_right"
+                }
+              ]
+            }
           }
         },
         "crossProcessRestore": {
@@ -1300,6 +1696,126 @@
             "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
             "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
             "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+          },
+          "progress": {
+            "inputCoverage": {
+              "proof": "data/proof/restartReplay/gamecube/receipt.json",
+              "runId": "gamecube-replay-recapture-full-20261213-r1",
+              "fullReceiptSha256": "2964df96f1269723085017bd288ac767f2bf5223b0996534d07059045c35b176",
+              "inventoryEvidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/requiredKeys",
+              "requiredKeys": [
+                "a",
+                "b",
+                "x",
+                "y",
+                "z",
+                "start",
+                "l",
+                "r",
+                "up",
+                "down",
+                "left",
+                "right"
+              ],
+              "checks": [
+                {
+                  "key": "a",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/a"
+                },
+                {
+                  "key": "b",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/b"
+                },
+                {
+                  "key": "x",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/x"
+                },
+                {
+                  "key": "y",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/y"
+                },
+                {
+                  "key": "z",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/z"
+                },
+                {
+                  "key": "start",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/start"
+                },
+                {
+                  "key": "l",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/l"
+                },
+                {
+                  "key": "r",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/r"
+                },
+                {
+                  "key": "up",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/up"
+                },
+                {
+                  "key": "down",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/down"
+                },
+                {
+                  "key": "left",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/left"
+                },
+                {
+                  "key": "right",
+                  "proof": "data/proof/restartReplay/gamecube/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/gamecube/receipt.json#/digitalInput/checks/right"
+                }
+              ]
+            }
           }
         },
         "crossProcessRestore": {
@@ -1433,6 +1949,117 @@
             "scopeEn": "No restart-and-event-journal mechanism advertised for this adapter; native savestate loading and ordinary input replay are different operations.",
             "scopeEs": "Este adaptador no anuncia reinicio con un registro de eventos. Cargar un savestate nativo y repetir entradas son operaciones distintas.",
             "source": "emucap/adapters/dolphin/EmuCap.cpp:916-928"
+          },
+          "progress": {
+            "inputCoverage": {
+              "proof": "data/proof/restartReplay/wii/receipt.json",
+              "runId": "wii-replay-full-20261213-r1",
+              "fullReceiptSha256": "b1b8d77f8ac968fac8f113749682b27779eb54343aa7b0faddf56e82d6d9509a",
+              "inventoryEvidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/requiredKeys",
+              "requiredKeys": [
+                "a",
+                "b",
+                "one",
+                "two",
+                "plus",
+                "minus",
+                "home",
+                "up",
+                "down",
+                "left",
+                "right"
+              ],
+              "checks": [
+                {
+                  "key": "a",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/a"
+                },
+                {
+                  "key": "b",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/b"
+                },
+                {
+                  "key": "one",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/one"
+                },
+                {
+                  "key": "two",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/two"
+                },
+                {
+                  "key": "plus",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/plus"
+                },
+                {
+                  "key": "minus",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/minus"
+                },
+                {
+                  "key": "home",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/home"
+                },
+                {
+                  "key": "up",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/up"
+                },
+                {
+                  "key": "down",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/down"
+                },
+                {
+                  "key": "left",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/left"
+                },
+                {
+                  "key": "right",
+                  "proof": "data/proof/restartReplay/wii/receipt.json",
+                  "press": true,
+                  "release": true,
+                  "replayMatch": true,
+                  "evidence": "data/proof/restartReplay/wii/receipt.json#/digitalInput/checks/right"
+                }
+              ]
+            }
           }
         },
         "crossProcessRestore": {
@@ -1915,7 +2542,9 @@
                   "replayMatch": true,
                   "evidence": "data/proof/restartReplay/ds/timeline.json#/events/457"
                 }
-              ]
+              ],
+              "runId": "ds12-full-r1",
+              "fullReceiptSha256": "a02e5b58d863d3e1585251b90157284f6a71a4f3a3c55eceaddc32f5ac5f52f3"
             }
           }
         },
