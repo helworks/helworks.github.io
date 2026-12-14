@@ -7,59 +7,152 @@
   "clips": [
     {
       "path": "clip.mp4",
-      "sha256": "d515cea28ca2f8adbcca0f94e32cbea7272cb3771007d9532296234314b7375c",
-      "durationS": 285.383333,
-      "fps": 60.0
+      "sha256": "98b77c0fa720ca484c50d0ad7b8ddf090c5b0d6c7c0267c6accaaadf9390c02d",
+      "durationS": 354.32580099999996,
+      "fps": 59.998701815482825
     },
     {
       "path": "clip-h264.mp4",
-      "sha256": "e718f737c16213aa02c952e2ac47cd42e42ef274581eb4233fdaf2e746795825",
-      "durationS": 285.383333,
-      "fps": 60.0
+      "sha256": "166f36e89eed4ad4d993dd0bea8b07ad967cd93778f060eceee5fd6b8df19ac4",
+      "durationS": 354.32580099999996,
+      "fps": 59.998701815482825
     }
   ],
-  "recordedUtc": "2026-12-12T14:46:06.267000+00:00",
-  "bytes": 1378444,
-  "fallbackBytes": 934220,
-  "sha256": "d515cea28ca2f8adbcca0f94e32cbea7272cb3771007d9532296234314b7375c",
-  "fallbackSha256": "e718f737c16213aa02c952e2ac47cd42e42ef274581eb4233fdaf2e746795825",
-  "caption": "Reinício e replay na cena de Replay do Demo Disc de GameCube. Trecho contínuo de 285.4 s da mesma execução integral (1103.9 s). Começa no fim da passada gravada: a tela do próprio jogo mostra SEEN e RELEASED com os 12 botões (000000000000FC3F). A janela do Dolphin fica preta: o processo do emulador termina e um novo começa, sem desenhar nada enquanto está parado no início e o reprodutor desta prova recusa cinco registros ruins. Depois a passada reproduzida, lida só do registro, avança o jogo: por cerca de um segundo a janela mostra as cores lisas das fases de inicialização do próprio jogo (as mesmas cores de fase de inicialização do jogo que na passada gravada) e então a cena volta; a passada aperta cada botão nos mesmos quadros: HELD, SEEN, RELEASED e HASH mudam na tela como na gravação. Cada ponto de verificação é uma imagem parada de cerca de 2,5 s enquanto a memória é lida. A tela mostra a última atualização apresentada, uma atualização do jogo atrás do estado numa parada (GAME UPDATES = Tick menos 1). O trecho termina logo depois das verificações que comparam as duas passadas; os controles negativos estão no mesmo registro, fora do trecho.",
-  "captionEn": "Restart and replay in the GameCube Demo Disc Replay scene. A continuous 285.4 s excerpt of the same full run (1103.9 s). It starts at the end of the recorded pass: the game's own screen shows SEEN and RELEASED with all 12 buttons (000000000000FC3F). The Dolphin window goes black: the emulator process exits and a new one starts, drawing nothing while it is halted at its start and this proof's replayer refuses five bad records. Then the replayed pass, read only from the record, runs the game: for about one second the window shows the game's own solid boot-phase colours (the game's same boot-phase colours as in the recorded pass) and then the scene is back; the pass presses every button on the same frames: HELD, SEEN, RELEASED and HASH change on screen as in the recording. Each checkpoint is a still picture of about 2.5 s while memory is read. The screen shows the last presented update, one game update behind the state at a stop (GAME UPDATES = Tick minus 1). The excerpt ends just after the checks that compare the two passes; the negative controls are in the same recording, outside the excerpt.",
-  "captionEs": "Reinicio y replay en la escena de Replay del Demo Disc de GameCube. Fragmento continuo de 285.4 s de la misma ejecución completa (1103.9 s). Empieza al final de la pasada grabada: la pantalla del propio juego muestra SEEN y RELEASED con los 12 botones (000000000000FC3F). La ventana de Dolphin queda negra: el proceso del emulador termina y empieza uno nuevo, que no dibuja nada mientras está detenido al inicio y el reproductor de esta prueba rechaza cinco registros malos. Después la pasada reproducida, leída solo del registro, avanza el juego: durante cerca de un segundo la ventana muestra los colores lisos de las fases de arranque del propio juego (los mismos colores de fase de arranque del juego que en la pasada grabada) y luego vuelve la escena; la pasada pulsa cada botón en los mismos cuadros: HELD, SEEN, RELEASED y HASH cambian en pantalla como en la grabación. Cada punto de control es una imagen fija de unos 2,5 s mientras se lee la memoria. La pantalla muestra la última actualización presentada, una actualización del juego por detrás del estado en una parada (GAME UPDATES = Tick menos 1). El fragmento termina justo después de las comprobaciones que comparan las dos pasadas; los controles negativos están en la misma grabación, fuera del fragmento.",
+  "recordedUtc": "2026-12-13T22:24:53.470072+00:00",
+  "bytes": 1976829,
+  "fallbackBytes": 1540529,
+  "sha256": "98b77c0fa720ca484c50d0ad7b8ddf090c5b0d6c7c0267c6accaaadf9390c02d",
+  "fallbackSha256": "166f36e89eed4ad4d993dd0bea8b07ad967cd93778f060eceee5fd6b8df19ac4",
+  "caption": "Reinício e replay na cena de Replay do Demo Disc de GameCube, num disco dedicado que contém só essa cena. Trecho contínuo de 354,3 s da mesma execução (a gravação mestre tem 1.215,0 s): a janela de 640×480 do Dolphin sem escala; cada quadro do vídeo é uma captura da gravação mestre, no seu próprio instante com precisão de milissegundo (sem conversão de taxa; 59,998 por segundo em média). O emulador está parado e o driver desta prova o avança quadro a quadro; em cada ponto de verificação ele lê toda a MEM1 (de 2,4 a 3,3 s cada), então a imagem fica parada entre os avanços. HELD mostra o que está segurado, SEEN e RELEASED acumulam o histórico do jogo e HASH muda a cada atualização do jogo; num quadro parado GAME UPDATES mostra o contador menos 1. Começa no fim da passada gravada (lançamento 1), depois de os 12 botões e as duas combinações terem sido apertados e soltos; em 0:06.9 o jogo rodou até um breakpoint no início da sua próxima atualização. Em 0:10.0 o emulador é encerrado e em 0:10.1 lançado de novo: um novo processo, o mesmo disco, parado no quadro 1 antes da sua primeira instrução; a imagem fica preta de 0:10.1 a 0:35.8, porque nada é desenhado. De 0:16.2 a 0:29.1 o reprodutor desta prova recusa cinco registros inválidos sem enviar nenhum pedido, e a MEM1 e os registradores são observados sem mudança depois de cada um (ainda no quadro 1). Em 0:32.3 ele aceita o registro; a passada reproduzida (lançamento 2) roda só a partir do registro: depois de um instante com as cores sólidas de boot do próprio jogo a cena volta a partir de 0:37.0, e as mesmas entradas vêm nos mesmos quadros, a primeira em 0:49.4. Em 5:48.4 a tela mostra a mesma imagem do fim da passada gravada. A partir de 5:54.2 as verificações comparam as duas passadas, e o trecho termina depois da última delas, antes de o lançamento 2 ser encerrado. O painel de cobertura do site lê só os eventos dentro deste trecho: RESTART, MATCH STATE e ALL KEYS estão dentro; o controle com A trocado por B e o aperto de X um quadro depois (DETECT DIFF) estão na mesma gravação e no mesmo recibo, fora do trecho (as suas verificações de primeira divergência em 923,7 s e 1.210,9 s da gravação mestre); este trecho cobre de 284,585 s a 638,911 s.",
+  "captionEn": "Restart and replay in the GameCube Demo Disc Replay scene, on a dedicated disc that holds only that scene. A continuous 354.3 s excerpt of the same run (the master is 1,215.0 s): Dolphin's 640×480 window with no scaling; each video frame is one master grab, at its own time to the millisecond (no rate conversion; 59.998 per second on average). The emulator is halted and this proof's driver advances it frame by frame; at each checkpoint it reads all of MEM1 (2.4 to 3.3 s each), so the picture stands still between steps. HELD shows what is held, SEEN and RELEASED accumulate the game's history and HASH changes with every game update; at a halted frame GAME UPDATES shows the counter minus 1. It starts at the end of the recorded pass (launch 1), after all 12 buttons and both combinations were pressed and released; at 0:06.9 the game has run to a breakpoint at the start of its next update. At 0:10.0 the emulator is stopped and at 0:10.1 launched again: a new process, the same disc, halted at frame 1 before its first instruction; the picture is black from 0:10.1 to 0:35.8, because nothing is drawn. From 0:16.2 to 0:29.1 this proof's replayer refuses five invalid records without sending any request, and MEM1 and the registers are observed unchanged after each (still frame 1). At 0:32.3 it accepts the record; the replayed pass (launch 2) runs from the record alone: after a moment of the game's own solid boot colours the scene is back from 0:37.0, and the same inputs come on the same frames, the first at 0:49.4. At 5:48.4 the screen shows the same picture as at the end of the recorded pass. From 5:54.2 the checks compare the two passes, and the excerpt ends after the last of them, before launch 2 is stopped. The site's coverage panel reads only the events inside this excerpt: RESTART, MATCH STATE and ALL KEYS are inside; the control with A replaced by B and the X press one frame late (DETECT DIFF) are in the same recording and the same receipt, outside the excerpt (their first-divergence checks at 923.7 s and 1,210.9 s of the master); this excerpt covers 284.585 s to 638.911 s.",
+  "captionEs": "Reinicio y replay en la escena de Replay del Demo Disc de GameCube, en un disco dedicado que contiene solo esa escena. Fragmento continuo de 354,3 s de la misma ejecución (la grabación maestra tiene 1.215,0 s): la ventana de 640×480 de Dolphin sin escalar; cada cuadro del vídeo es una captura de la grabación maestra, en su propio instante con precisión de milisegundo (sin conversión de tasa; 59,998 por segundo de media). El emulador está detenido y el driver de esta prueba lo avanza cuadro a cuadro; en cada punto de control lee toda la MEM1 (de 2,4 a 3,3 s cada vez), así que la imagen queda quieta entre los avances. HELD muestra lo que está pulsado, SEEN y RELEASED acumulan el historial del juego y HASH cambia con cada actualización del juego; en un cuadro detenido GAME UPDATES muestra el contador menos 1. Empieza al final de la pasada grabada (lanzamiento 1), después de que los 12 botones y las dos combinaciones se pulsaran y soltaran; en 0:06.9 el juego ha corrido hasta un breakpoint al inicio de su siguiente actualización. En 0:10.0 el emulador se cierra y en 0:10.1 se lanza de nuevo: un nuevo proceso, el mismo disco, detenido en el cuadro 1 antes de su primera instrucción; la imagen queda negra de 0:10.1 a 0:35.8, porque no se dibuja nada. De 0:16.2 a 0:29.1 el reproductor de esta prueba rechaza cinco registros inválidos sin enviar ninguna petición, y la MEM1 y los registros se observan sin cambios después de cada uno (aún en el cuadro 1). En 0:32.3 acepta el registro; la pasada reproducida (lanzamiento 2) corre solo a partir del registro: tras un instante con los colores sólidos de arranque del propio juego la escena vuelve desde 0:37.0, y las mismas entradas llegan en los mismos cuadros, la primera en 0:49.4. En 5:48.4 la pantalla muestra la misma imagen que al final de la pasada grabada. Desde 5:54.2 las comprobaciones comparan las dos pasadas, y el fragmento termina después de la última de ellas, antes de que se cierre el lanzamiento 2. El panel de cobertura del sitio lee solo los eventos dentro de este fragmento: RESTART, MATCH STATE y ALL KEYS están dentro; el control con A cambiado por B y la pulsación de X un cuadro tarde (DETECT DIFF) están en la misma grabación y el mismo recibo, fuera del fragmento (sus comprobaciones de primera divergencia en 923,7 s y 1.210,9 s de la grabación maestra); este fragmento cubre de 284,585 s a 638,911 s.",
+  "captions": [
+    {
+      "t": 0.0,
+      "tEnd": 10.003,
+      "pt": "Fim da passada gravada (lançamento 1): todos os botões e as duas combinações já foram apertados e soltos; o jogo roda até um breakpoint no início da sua próxima atualização (0:06.9) e a CPU para ali.",
+      "en": "End of the recorded pass (launch 1): every button and both combinations have been pressed and released; the game runs to a breakpoint at the start of its next update (0:06.9) and the CPU stops there.",
+      "es": "Final de la pasada grabada (lanzamiento 1): todos los botones y las dos combinaciones ya se pulsaron y soltaron; el juego corre hasta un breakpoint al inicio de su siguiente actualización (0:06.9) y la CPU se detiene ahí."
+    },
+    {
+      "t": 10.003,
+      "tEnd": 46.249,
+      "pt": "Em 0:10.0 o emulador é encerrado e em 0:10.1 lançado de novo, parado no quadro 1; a imagem fica preta de 0:10.1 a 0:35.8. De 0:16.2 a 0:29.1 o reprodutor desta prova recusa cinco registros inválidos sem enviar nenhum pedido; em 0:32.3 ele aceita o registro e a passada reproduzida começa a partir dele, e depois das cores de boot do próprio jogo a cena volta a partir de 0:37.0.",
+      "en": "At 0:10.0 the emulator is stopped and at 0:10.1 launched again, halted at frame 1; the picture is black from 0:10.1 to 0:35.8. From 0:16.2 to 0:29.1 this proof's replayer refuses five invalid records without sending any request; at 0:32.3 it accepts the record and the replayed pass starts from it, and after the game's own boot colours the scene is back from 0:37.0.",
+      "es": "En 0:10.0 el emulador se cierra y en 0:10.1 se lanza de nuevo, detenido en el cuadro 1; la imagen queda negra de 0:10.1 a 0:35.8. De 0:16.2 a 0:29.1 el reproductor de esta prueba rechaza cinco registros inválidos sin enviar ninguna petición; en 0:32.3 acepta el registro y la pasada reproducida empieza a partir de él, y tras los colores de arranque del propio juego la escena vuelve desde 0:37.0."
+    },
+    {
+      "t": 46.249,
+      "tEnd": 354.239,
+      "pt": "Passada reproduzida (lançamento 2), lida só do registro: as mesmas entradas nos mesmos quadros, a primeira em 0:49.4; HELD, SEEN, RELEASED e HASH mudam como na gravação, e em 5:48.4 a tela mostra a mesma imagem do fim da passada gravada.",
+      "en": "Replayed pass (launch 2), read from the record alone: the same inputs on the same frames, the first at 0:49.4; HELD, SEEN, RELEASED and HASH change as in the recording, and at 5:48.4 the screen shows the same picture as at the end of the recorded pass.",
+      "es": "Pasada reproducida (lanzamiento 2), leída solo del registro: las mismas entradas en los mismos cuadros, la primera en 0:49.4; HELD, SEEN, RELEASED y HASH cambian como en la grabación, y en 5:48.4 la pantalla muestra la misma imagen que al final de la pasada grabada."
+    },
+    {
+      "t": 354.239,
+      "tEnd": 354.325,
+      "pt": "A partir de 5:54.2 as verificações comparam as duas passadas: o quadro, os registradores, a MEM1 e o estado do jogo em cada ponto, depois as bordas de aperto e de soltura de cada botão; o trecho termina depois da última delas, antes de o lançamento 2 ser encerrado.",
+      "en": "From 5:54.2 the checks compare the two passes: the frame, the registers, MEM1 and the game state at every checkpoint, then the press and release edges of every button; the excerpt ends after the last of them, before launch 2 is stopped.",
+      "es": "Desde 5:54.2 las comprobaciones comparan las dos pasadas: el cuadro, los registros, la MEM1 y el estado del juego en cada punto, luego los flancos de pulsación y de liberación de cada botón; el fragmento termina después de la última de ellas, antes de que se cierre el lanzamiento 2."
+    }
+  ],
   "subject": {
     "adapter": "dolphin",
-    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
-    "contentName": "Demo Disc GameCube - dedicated Replay scene (harness-replay)",
+    "system": "gamecube",
+    "contentName": "dedicated GameCube disc holding only the Demo Disc Replay test scene (harness-replay, module Harness)",
     "contentSha256": "4da2b5d00d6a84bfb2bf66a1c317cfd37d2e6e37f016ea89f20eea703a54f3aa",
+    "dolSha256": "e54268fceb709a747c0b37085f8657b20f507961d9f2e30c5782266c1d988e4c",
+    "emulatorSha256": "ea724c5ab25dc70472e1afb3756e811f85a0feebe1c1a00b24a7581ec7e1421b",
+    "emulatorProvenance": "private candidate Dolphin ea724c5a (upstream 409881c3 with emucap's patch set and a private patch; not official), identified by its SHA-256; it boots the DOL with Dolphin's HLE boot (no IPL). Configuration as documented for the candidate, not checked by any rule of this run: a start_frozen launch selects single-core and an RTC advanced by emulated time only, and the candidate empties the JIT block cache before every stepped frame",
     "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
-    "serverProvenance": "emucap candidate server, local commit 3404292 (not pushed, not official); embedded build string 3404292-dirty only because of another agent's uncommitted adapters/rpcs3 changes",
-    "emulatorProvenance": "candidate Dolphin ea724c5a (Dolphin 409881c with emucap's patchset and a private patch; not official); a controlled start uses single-core, a custom RTC advanced by emulated time only, and empties the JIT block cache before every stepped frame",
-    "renderer": "Dolphin native X11 on private Xvfb, software GL, no window manager or decorations",
-    "boot": "Dolphin HLE boot (no IPL)",
-    "input": "GameCube controller port 1 through emucap's debug set_input (adapter-local override); digital buttons only"
+    "serverProvenance": "private candidate emucap server built from local commit 3404292 (not pushed, not official), identified by its SHA-256 (serverSha256); its embedded build string reads 3404292-dirty because its checkout had uncommitted changes when it was built; no source comparison is part of this run",
+    "renderer": "Dolphin native X11 on private Xvfb, software GL (Mesa llvmpipe, LP_NUM_THREADS=1), no window manager or decorations",
+    "boot": "Dolphin's HLE boot (no IPL); start_frozen stop before the first instruction",
+    "input": "emulated GameCube controller port 1 (channel 0) through debug set_input (adapter-local override); digital buttons only",
+    "replay": "this proof's driver: it records every acknowledged set_input with its frame, and replays only from that record with set_input and exact steps; emucap has no input recording or replay tool"
   },
   "qualification": {
-    "runId": "gamecube-replay-full-20261212-r1",
+    "runId": "gamecube-replay-recapture-full-20261213-r1",
     "singleRun": true,
     "passed": 202,
     "total": 202,
     "clipWindow": {
-      "startS": 287.5160000324249,
-      "endS": 572.89852
+      "startS": 284.585823,
+      "endS": 638.911624
     },
-    "fullReceiptSha256": "e5173ce31bd1a27c2a5d2eb02f0b0029fea677bc5d8e8cc796fab298bd6bc45f",
-    "runTimelineSha256": "0f5a76001b5bd8db9563748779026733f26ec80f2d09a697b783ec08a7400fd9",
-    "masterSha256": "c8ac58d8e29c7611f1c6cb0d0a3fa6a71b6ff9861630383c1d843cd06e05a095",
+    "fullReceiptSha256": "2964df96f1269723085017bd288ac767f2bf5223b0996534d07059045c35b176",
+    "runTimelineSha256": "dbf7d76f262969caf6b864d67bd645eafc7e43ddb9c2914d763500c2de981cbd",
+    "masterSha256": "6bb35631451f320993ad7b788b37df4ce09d0dc31e917fe0d075cf98097d2dce",
     "logsSha256": [
-      "df951b984d23181142e348868793c3d5278d87d6b9c994917591a40b260708ff"
+      "660591af6389fb9c40d01461bb7e5f87fbc7a3eac5d7141e2169a772618b59f3"
     ],
-    "policyId": "gamecube-harness-replay-single-run-v1",
-    "policySha256": "ff74e7f67d033a416c1dafb5af0bfba528a55363bbf8014dfcccb1811457a2c5",
-    "producerPinsSha256": "63a11dc9a1ddc48df59ff340ddbe6083f0f8120cc2caad2000278c8e98776966",
-    "scope": "Replay of the 12 digital buttons of the standard GameCube controller in one run: recorded pass, real emulator-process restart, replay from the record only, frame/register/MEM1/game-state equality at 90 checkpoints, and two negative controls (replaced input, one-frame shift) in new launches of the same run.",
-    "preservation": "Full master, qualification journal, raw RPC log and canonical timeline are preserved privately; this publication contains one continuous excerpt and its presentation timeline."
+    "policyId": "gamecube-harness-replay-single-run-v2",
+    "policySha256": "2f0011e24597dab13ae4e436cce221b40adfc3ed57421770a525d0d22951c3a4",
+    "producerPinsSha256": "297369354c2aa372b3559a25fe0b75d25fcca9a6debe04ff52878e89d9d3c89f",
+    "scope": "Trecho contínuo [284,585 s, 638,911 s) da gravação mestre: o fim da passada gravada, o reinício, as cinco recusas do reprodutor, toda a passada reproduzida e as verificações de comparação. Só a área do cliente do Dolphin, 640×480, sem escala; as mensagens na tela do Dolphin estavam desligadas no perfil de cada lançamento. Comparados em cada ponto: o quadro, os 38 registradores que a ferramenta expõe, os 24 MiB inteiros da MEM1 e o estado do jogo lido da MEM1 (igualdade do estado comparado). Não lidos nem comparados: ARAM, registradores de ponto flutuante e paired singles, outros registradores especiais, o estado de hardware de GPU, VI, DSP, SI e EXI, o estado das interfaces de disco, de processador e de memória (DI, PI, MI), o áudio, o cache JIT. Captura: x11grab sem conversão de taxa; cada quadro do vídeo é uma captura da gravação mestre, no seu próprio instante com precisão de milissegundo.",
+    "scopeEn": "Continuous excerpt [284.585 s, 638.911 s) of the master: the end of the recorded pass, the restart, the replayer's five refusals, the whole replayed pass and the comparison checks. Dolphin's 640×480 client area only, not scaled; Dolphin's on-screen messages were disabled in the per-launch profile. Compared at each checkpoint: the frame, the 38 registers the tool exposes, all 24 MiB of MEM1 and the game state decoded from MEM1 (equality of the compared state). Not read or compared: ARAM, floating-point registers and paired singles, other special registers, GPU, VI, DSP, SI and EXI hardware state, the disc, processor-interface and memory-interface state (DI, PI, MI), audio, the JIT cache. Capture: x11grab with no rate conversion; each video frame is one master grab, at its own time to the millisecond.",
+    "scopeEs": "Fragmento continuo [284,585 s, 638,911 s) de la grabación maestra: el final de la pasada grabada, el reinicio, los cinco rechazos del reproductor, toda la pasada reproducida y las comprobaciones de comparación. Solo el área de cliente de Dolphin, 640×480, sin escalar; los mensajes en pantalla de Dolphin estaban desactivados en el perfil de cada lanzamiento. Comparados en cada punto: el cuadro, los 38 registros que expone la herramienta, los 24 MiB completos de la MEM1 y el estado del juego leído de la MEM1 (igualdad del estado comparado). No leídos ni comparados: ARAM, registros de coma flotante y paired singles, otros registros especiales, el estado de hardware de GPU, VI, DSP, SI y EXI, el estado de las interfaces de disco, de procesador y de memoria (DI, PI, MI), el audio, la caché JIT. Captura: x11grab sin conversión de tasa; cada cuadro del vídeo es una captura de la grabación maestra, en su propio instante con precisión de milisegundo.",
+    "capture": {
+      "rule": "B1/2 with declared launch allowance stretches",
+      "rateConversion": "none",
+      "grabs": 72903,
+      "packets": 72903,
+      "slots": 72903,
+      "progressFrame": 72903,
+      "maxLatenessOutsideStretchesS": 0.005123,
+      "grab0OverFloorS": 0.003534,
+      "judgedLimitS": 0.0083335,
+      "maxLatenessInsideStretchesS": 0.003534,
+      "stretchesS": [
+        [
+          0.0,
+          3.874169
+        ],
+        [
+          294.588483,
+          297.799499
+        ],
+        [
+          638.915068,
+          642.066739
+        ],
+        [
+          923.742606,
+          926.889476
+        ]
+      ],
+      "maxGrabGapS": 0.021401,
+      "maxGrabGapOutsideStretchesS": 0.021401,
+      "driverNice": 10,
+      "llvmpipeThreads": "1",
+      "limit": "one grab per slot rests on the grab timestamps: a slot lost right after grabs that were all more than half a slot later than every later grab would still pass; ffmpeg's counters (frame counter = grab log lines = master packets) exclude only a loss after a grab was delivered; a grab never taken is excluded only by x11grab advancing one slot per grab, not by a measurement",
+      "clipFramesEqualMasterGrabs": [
+        21260,
+        21260,
+        21260
+      ],
+      "clipFrameTimesWithin1msOfGrabs": true,
+      "clipIdentity": {
+        "metric": "MAD of 4x4-pixel box means of luma",
+        "pictureChanges": 447,
+        "failures": {
+          "clip.mp4": [
+            0,
+            0
+          ],
+          "clip-h264.mp4": [
+            0,
+            0
+          ]
+        },
+        "directions": "clip one frame ahead (+1) and one frame behind (-1), at every exact master picture change"
+      }
+    },
+    "preservation": "Full master, qualification journal, raw RPC log, observations and canonical timeline are preserved privately; this publication contains one continuous excerpt and its presentation timeline."
   },
   "sourceEvents": [
+    "e000394",
+    "e000395",
     "e000396",
     "e000397",
     "e000398",
@@ -648,11 +741,10 @@
     "e000981",
     "e000982",
     "e000983",
-    "e000984"
+    "e000984",
+    "e000985"
   ],
   "inWindowChecks": [
-    "recorded.input_record_written",
-    "recorded.inputs_acknowledged_as_recorded",
     "recorded.start_controlled",
     "recorded.launch.hle_boot_pre_first_instruction",
     "recorded.boot.game_running",
@@ -663,6 +755,8 @@
     "recorded.schedule_exact",
     "recorded.game_counter_tracks_frames",
     "recorded.coverage_complete",
+    "recorded.input_record_written",
+    "recorded.inputs_acknowledged_as_recorded",
     "restart.recorded_launch_stopped",
     "restart.replay_launch_fresh_same_content",
     "harness.replayer.reject.empty_record",
