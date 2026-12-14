@@ -1,130 +1,853 @@
 {
- "format": "helworks-proof-timeline/1",
- "platform": "snes",
- "feature": "pause",
- "video": {
-  "file": "clip.mp4",
-  "fallback": "clip-h264.mp4",
-  "durationS": 8.717,
-  "fps": 60
- },
- "recordedUtc": "2026-12-09T02:16:10.200Z",
- "subject": {
-  "adapter": "mesen2 (emucap Lua adapter in MesenCE 2.2.1 + 27 emucap patches)",
-  "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
-  "emulatorBuild": "f86bbaf-dirty",
-  "mcpSha256": "4b7d23f4ede35d860202124f6882c4601878af4adf8c9a6f613a137b86da52c9",
-  "contentName": "helengine_snes.sfc",
-  "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
-  "scene": "Splash screen fade-out into the main menu (the SNES Demo Disc has no scenes yet)"
- },
- "start": {
-  "frame": 235,
-  "state": "frozen"
- },
- "completeness": "full",
- "completenessNote": "Every emucap request sent inside the clip is in the run's request log with send and acknowledgement times. The 40 status reads (frame samples) are not listed as events: their frames are the frame/frameAfter of the commands. The read-only requests of the two freeze observations (get_state, read_memory, read_memory_batch) are grouped into one note per observation. Clip time origin: the first recorded frame kept, wall time 2026-12-09T02:16:10.200Z (unix 1796782570.200000, CLOCK_REALTIME stamps of ffmpeg x11grab); clip seconds = wall time - origin.",
- "source": "recording",
- "events": [
-  {
-   "t": 0.0,
-   "tEnd": 1.017,
-   "type": "state",
-   "state": "frozen"
+  "format": "helworks-proof-timeline/1",
+  "platform": "snes",
+  "feature": "pause",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.017000198,
+    "fps": 60
   },
-  {
-   "t": 0.99,
-   "tEnd": 1.017,
-   "waitedS": 0.0269,
-   "frame": 235,
-   "type": "resume"
+  "recordedUtc": "2026-12-14T12:24:56.081833+00:00",
+  "start": {
+    "frame": null,
+    "state": null
   },
-  {
-   "t": 1.017,
-   "tEnd": 1.633,
-   "type": "state",
-   "state": "running"
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Private emucap server candidate 3404292, build string 3404292-dirty. The mesen2 adapter files from checkout 36f5284 match 3404292. Private local MesenCE 2.2.1 build 20ba206c with 27 emucap patches e242a2c4."
   },
-  {
-   "t": 1.626,
-   "tEnd": 1.633,
-   "waitedS": 0.0069,
-   "frame": 270,
-   "frameAfter": 273,
-   "type": "pause"
-  },
-  {
-   "t": 1.633,
-   "tEnd": 6.052,
-   "type": "state",
-   "state": "frozen"
-  },
-  {
-   "t": 1.633,
-   "tEnd": 6.028,
-   "type": "check",
-   "ok": true,
-   "what": "Na gravação, a imagem fica idêntica durante toda a pausa a partir de 33.6 ms depois da confirmação (quando o Mesen desenha o ícone de pausa)",
-   "whatEn": "In the recording, the picture stays identical for the whole pause from 33.6 ms after the confirmation (when Mesen draws its pause icon)",
-   "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa desde 33.6 ms después de la confirmación (cuando Mesen dibuja su icono de pausa)"
-  },
-  {
-   "t": 1.707,
-   "tEnd": 2.001,
-   "type": "note",
-   "what": "Leitura do estado congelado (7 pedidos de leitura: quadro, contador do jogo, registradores da CPU e memória)",
-   "whatEn": "Reading the frozen state (7 read requests: frame, game counter, CPU registers and memory)",
-   "whatEs": "Lectura del estado congelado (7 peticiones de lectura: cuadro, contador del juego, registros de la CPU y memoria)"
-  },
-  {
-   "t": 1.769,
-   "tEnd": 5.73,
-   "type": "check",
-   "ok": true,
-   "what": "O contador de quadros do emucap e o contador de quadros do próprio jogo são os mesmos no início e no fim da pausa",
-   "whatEn": "The emucap frame counter and the game's own frame counter are the same at the start and at the end of the pause",
-   "whatEs": "El contador de cuadros de emucap y el contador de cuadros del propio juego son los mismos al inicio y al final de la pausa"
-  },
-  {
-   "t": 1.769,
-   "tEnd": 5.73,
-   "type": "check",
-   "ok": true,
-   "sha256": "f74953e2ea3c9fe1cddcd3c4d0d265adf4a787dd4012cc2b641312f929bb8ca3",
-   "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
-   "whatEn": "The CPU registers are identical at the start and at the end of the pause",
-   "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa"
-  },
-  {
-   "t": 1.769,
-   "tEnd": 5.73,
-   "type": "check",
-   "ok": true,
-   "sha256": "b10f4ecd08635897978d898a0e14265a77cbe333a43f319f9403e447e395372f",
-   "what": "A memória do console (RAM de trabalho, de vídeo, paleta e sprites, 197664 bytes) é idêntica no início e no fim da pausa",
-   "whatEn": "The console memory (work RAM, video RAM, palette and sprite memory, 197664 bytes) is identical at the start and at the end of the pause",
-   "whatEs": "La memoria de la consola (RAM de trabajo, de vídeo, paleta y sprites, 197664 bytes) es idéntica al inicio y al final de la pausa"
-  },
-  {
-   "t": 5.668,
-   "tEnd": 6.005,
-   "type": "note",
-   "what": "Leitura do estado congelado (7 pedidos de leitura: quadro, contador do jogo, registradores da CPU e memória)",
-   "whatEn": "Reading the frozen state (7 read requests: frame, game counter, CPU registers and memory)",
-   "whatEs": "Lectura del estado congelado (7 peticiones de lectura: cuadro, contador del juego, registros de la CPU y memoria)"
-  },
-  {
-   "t": 6.028,
-   "tEnd": 6.052,
-   "waitedS": 0.0245,
-   "frame": 273,
-   "type": "resume"
-  },
-  {
-   "t": 6.052,
-   "tEnd": 8.717,
-   "type": "state",
-   "state": "running"
-  }
- ]
+  "events": [
+    {
+      "t": 0.005523128,
+      "frame": 25,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.005523128,
+      "tEnd": 0.047696128,
+      "waitedS": 0.042172999999991134,
+      "frame": 25,
+      "frameAfter": 31,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.106629128,
+      "frame": 31,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.106629128,
+      "tEnd": 0.146799128,
+      "waitedS": 0.04016999999998916,
+      "frame": 31,
+      "frameAfter": 37,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.155353128,
+      "frame": 37,
+      "type": "check",
+      "ok": true,
+      "what": "boot.resume_ack",
+      "whatEn": "boot.resume_ack",
+      "whatEs": "boot.resume_ack"
+    },
+    {
+      "t": 0.159084128,
+      "frame": 37,
+      "type": "check",
+      "ok": true,
+      "what": "boot.resume_progress",
+      "whatEn": "boot.resume_progress",
+      "whatEs": "boot.resume_progress"
+    },
+    {
+      "t": 0.213673128,
+      "frame": 37,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.213673128,
+      "tEnd": 0.247348128,
+      "waitedS": 0.03367499999998813,
+      "frame": 37,
+      "frameAfter": 43,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.255476128,
+      "frame": 43,
+      "type": "note",
+      "what": "MCP request dispatched: resume",
+      "whatEn": "MCP request dispatched: resume",
+      "whatEs": "MCP request dispatched: resume"
+    },
+    {
+      "t": 0.255476128,
+      "tEnd": 0.297263128,
+      "waitedS": 0.04178699999999935,
+      "frame": 43,
+      "type": "note",
+      "what": "Rejected MCP resume (resume while running (expected refusal))",
+      "whatEn": "Rejected MCP resume (resume while running (expected refusal))",
+      "whatEs": "Rejected MCP resume (resume while running (expected refusal))"
+    },
+    {
+      "t": 0.404416128,
+      "frame": 43,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.404416128,
+      "tEnd": 0.449801128,
+      "waitedS": 0.04538500000001022,
+      "frame": 43,
+      "frameAfter": 55,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.458464128,
+      "frame": 55,
+      "type": "check",
+      "ok": true,
+      "what": "boot.resume_while_running_refused",
+      "whatEn": "boot.resume_while_running_refused",
+      "whatEs": "boot.resume_while_running_refused"
+    },
+    {
+      "t": 0.462419128,
+      "frame": 55,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.462419128,
+      "tEnd": 0.497192128,
+      "waitedS": 0.034773000000001275,
+      "frame": 55,
+      "frameAfter": 58,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.555870128,
+      "frame": 58,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.555870128,
+      "tEnd": 0.597642128,
+      "waitedS": 0.0417720000000088,
+      "frame": 58,
+      "frameAfter": 64,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.655697128,
+      "frame": 64,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.655697128,
+      "tEnd": 0.697436128,
+      "waitedS": 0.041739000000006854,
+      "frame": 64,
+      "frameAfter": 70,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.755783128,
+      "frame": 70,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.755783128,
+      "tEnd": 0.796701128,
+      "waitedS": 0.04091799999997647,
+      "frame": 70,
+      "frameAfter": 76,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.855239128,
+      "frame": 76,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.855239128,
+      "tEnd": 0.902104128,
+      "waitedS": 0.04686500000002525,
+      "frame": 76,
+      "frameAfter": 82,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 0.970656128,
+      "frame": 82,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 0.970656128,
+      "tEnd": 1.013775128,
+      "waitedS": 0.04311900000001856,
+      "frame": 82,
+      "frameAfter": 89,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.071962128,
+      "frame": 89,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.071962128,
+      "tEnd": 1.113948128,
+      "waitedS": 0.041986000000008517,
+      "frame": 89,
+      "frameAfter": 95,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.172098128,
+      "frame": 95,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.172098128,
+      "tEnd": 1.212203128,
+      "waitedS": 0.04010499999998274,
+      "frame": 95,
+      "frameAfter": 101,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.270201128,
+      "frame": 101,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.270201128,
+      "tEnd": 1.312898128,
+      "waitedS": 0.04269700000000398,
+      "frame": 101,
+      "frameAfter": 107,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.370877128,
+      "frame": 107,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.370877128,
+      "tEnd": 1.411720128,
+      "waitedS": 0.0408429999999953,
+      "frame": 107,
+      "frameAfter": 113,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.469520128,
+      "frame": 113,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.469520128,
+      "tEnd": 1.513296128,
+      "waitedS": 0.04377600000000825,
+      "frame": 113,
+      "frameAfter": 119,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.571864128,
+      "frame": 119,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.571864128,
+      "tEnd": 1.611685128,
+      "waitedS": 0.039820999999989226,
+      "frame": 119,
+      "frameAfter": 125,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.670207128,
+      "frame": 125,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.670207128,
+      "tEnd": 1.715661128,
+      "waitedS": 0.04545399999997812,
+      "frame": 125,
+      "frameAfter": 131,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.775735128,
+      "frame": 131,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.775735128,
+      "tEnd": 1.810717128,
+      "waitedS": 0.03498200000001361,
+      "frame": 131,
+      "frameAfter": 137,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.869452128,
+      "frame": 137,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.869452128,
+      "tEnd": 1.911008128,
+      "waitedS": 0.04155600000001414,
+      "frame": 137,
+      "frameAfter": 143,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 1.971029128,
+      "frame": 143,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 1.971029128,
+      "tEnd": 2.012297128,
+      "waitedS": 0.0412680000000023,
+      "frame": 143,
+      "frameAfter": 149,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.070761128,
+      "frame": 149,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.070761128,
+      "tEnd": 2.111190128,
+      "waitedS": 0.040428999999988946,
+      "frame": 149,
+      "frameAfter": 155,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.169327128,
+      "frame": 155,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.169327128,
+      "tEnd": 2.210133128,
+      "waitedS": 0.04080599999997503,
+      "frame": 155,
+      "frameAfter": 161,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.268175128,
+      "frame": 161,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.268175128,
+      "tEnd": 2.309904128,
+      "waitedS": 0.04172900000000368,
+      "frame": 161,
+      "frameAfter": 167,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.369658128,
+      "frame": 167,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.369658128,
+      "tEnd": 2.409785128,
+      "waitedS": 0.04012700000001246,
+      "frame": 167,
+      "frameAfter": 173,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.472192128,
+      "frame": 173,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.472192128,
+      "tEnd": 2.509669128,
+      "waitedS": 0.03747699999999554,
+      "frame": 173,
+      "frameAfter": 179,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.567831128,
+      "frame": 179,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.567831128,
+      "tEnd": 2.612290128,
+      "waitedS": 0.04445900000001757,
+      "frame": 179,
+      "frameAfter": 185,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.670284128,
+      "frame": 185,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.670284128,
+      "tEnd": 2.709867128,
+      "waitedS": 0.03958299999999326,
+      "frame": 185,
+      "frameAfter": 191,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.768045128,
+      "frame": 191,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.768045128,
+      "tEnd": 2.809297128,
+      "waitedS": 0.041251999999985856,
+      "frame": 191,
+      "frameAfter": 197,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.867380128,
+      "frame": 197,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.867380128,
+      "tEnd": 2.909022128,
+      "waitedS": 0.04164199999999596,
+      "frame": 197,
+      "frameAfter": 203,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 2.967096128,
+      "frame": 203,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 2.967096128,
+      "tEnd": 3.010485128,
+      "waitedS": 0.043388999999990574,
+      "frame": 203,
+      "frameAfter": 209,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.069881128,
+      "frame": 209,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.069881128,
+      "tEnd": 3.111089128,
+      "waitedS": 0.04120799999998326,
+      "frame": 209,
+      "frameAfter": 215,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.172798128,
+      "frame": 215,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.172798128,
+      "tEnd": 3.208063128,
+      "waitedS": 0.03526500000000965,
+      "frame": 215,
+      "frameAfter": 221,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.266799128,
+      "frame": 221,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.266799128,
+      "tEnd": 3.307479128,
+      "waitedS": 0.04068000000000893,
+      "frame": 221,
+      "frameAfter": 227,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.365546128,
+      "frame": 227,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.365546128,
+      "tEnd": 3.407712128,
+      "waitedS": 0.04216600000000881,
+      "frame": 227,
+      "frameAfter": 233,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.466753128,
+      "frame": 233,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.466753128,
+      "tEnd": 3.510414128,
+      "waitedS": 0.04366100000001438,
+      "frame": 233,
+      "frameAfter": 239,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.569490128,
+      "frame": 239,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.569490128,
+      "tEnd": 3.607346128,
+      "waitedS": 0.037856000000005,
+      "frame": 239,
+      "frameAfter": 245,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.666710128,
+      "frame": 245,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.666710128,
+      "tEnd": 3.706793128,
+      "waitedS": 0.04008300000000986,
+      "frame": 245,
+      "frameAfter": 251,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.765214128,
+      "frame": 251,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.765214128,
+      "tEnd": 3.808184128,
+      "waitedS": 0.042969999999996844,
+      "frame": 251,
+      "frameAfter": 257,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.867460128,
+      "frame": 257,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.867460128,
+      "tEnd": 3.908414128,
+      "waitedS": 0.04095399999999927,
+      "frame": 257,
+      "frameAfter": 263,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 3.968751128,
+      "frame": 263,
+      "type": "note",
+      "what": "MCP request dispatched: status",
+      "whatEn": "MCP request dispatched: status",
+      "whatEs": "MCP request dispatched: status"
+    },
+    {
+      "t": 3.968751128,
+      "tEnd": 4.008975128,
+      "waitedS": 0.04022399999999493,
+      "frame": 263,
+      "frameAfter": 269,
+      "type": "note",
+      "what": "MCP status",
+      "whatEn": "MCP status",
+      "whatEs": "MCP status"
+    },
+    {
+      "t": 4.016736128,
+      "frame": 269,
+      "type": "note",
+      "what": "MCP request dispatched: pause",
+      "whatEn": "MCP request dispatched: pause",
+      "whatEs": "MCP request dispatched: pause"
+    },
+    {
+      "t": 4.016736128,
+      "tEnd": 4.031872128,
+      "waitedS": 0.015135999999984051,
+      "frame": 269,
+      "type": "pause"
+    }
+  ]
 }

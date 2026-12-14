@@ -1,319 +1,206 @@
 {
- "feature": "pause",
- "platform": "snes",
- "video": "clip.mp4",
- "videoFallback": "clip-h264.mp4",
- "recordedUtc": "2026-12-09T02:16:10.200Z",
- "durationS": 8.717,
- "timelineSource": "recording",
- "segments": [
-  {
-   "t0": 0.0,
-   "t1": 1.017,
-   "state": "frozen"
-  },
-  {
-   "t0": 1.017,
-   "t1": 1.633,
-   "state": "running"
-  },
-  {
-   "t0": 1.633,
-   "t1": 6.052,
-   "state": "paused"
-  },
-  {
-   "t0": 6.052,
-   "t1": 8.717,
-   "state": "running"
-  }
- ],
- "frames": [
-  {
-   "t": 0.99,
-   "guestFrame": 235
-  },
-  {
-   "t": 1.072,
-   "guestFrame": 237
-  },
-  {
-   "t": 1.194,
-   "guestFrame": 243
-  },
-  {
-   "t": 1.286,
-   "guestFrame": 250
-  },
-  {
-   "t": 1.413,
-   "guestFrame": 256
-  },
-  {
-   "t": 1.518,
-   "guestFrame": 263
-  },
-  {
-   "t": 1.626,
-   "guestFrame": 270
-  },
-  {
-   "t": 1.685,
-   "guestFrame": 273
-  },
-  {
-   "t": 2.043,
-   "guestFrame": 273
-  },
-  {
-   "t": 2.561,
-   "guestFrame": 273
-  },
-  {
-   "t": 3.078,
-   "guestFrame": 273
-  },
-  {
-   "t": 3.596,
-   "guestFrame": 273
-  },
-  {
-   "t": 4.114,
-   "guestFrame": 273
-  },
-  {
-   "t": 4.631,
-   "guestFrame": 273
-  },
-  {
-   "t": 5.149,
-   "guestFrame": 273
-  },
-  {
-   "t": 6.111,
-   "guestFrame": 275
-  },
-  {
-   "t": 6.23,
-   "guestFrame": 281
-  },
-  {
-   "t": 6.339,
-   "guestFrame": 288
-  },
-  {
-   "t": 6.456,
-   "guestFrame": 295
-  },
-  {
-   "t": 6.561,
-   "guestFrame": 302
-  },
-  {
-   "t": 6.661,
-   "guestFrame": 308
-  },
-  {
-   "t": 6.762,
-   "guestFrame": 314
-  },
-  {
-   "t": 6.865,
-   "guestFrame": 320
-  },
-  {
-   "t": 6.967,
-   "guestFrame": 326
-  },
-  {
-   "t": 7.085,
-   "guestFrame": 333
-  },
-  {
-   "t": 7.204,
-   "guestFrame": 340
-  },
-  {
-   "t": 7.32,
-   "guestFrame": 347
-  },
-  {
-   "t": 7.442,
-   "guestFrame": 354
-  },
-  {
-   "t": 7.543,
-   "guestFrame": 361
-  },
-  {
-   "t": 7.647,
-   "guestFrame": 367
-  },
-  {
-   "t": 7.747,
-   "guestFrame": 373
-  },
-  {
-   "t": 7.839,
-   "guestFrame": 379
-  },
-  {
-   "t": 7.948,
-   "guestFrame": 385
-  },
-  {
-   "t": 8.058,
-   "guestFrame": 392
-  },
-  {
-   "t": 8.157,
-   "guestFrame": 398
-  },
-  {
-   "t": 8.257,
-   "guestFrame": 404
-  }
- ],
- "framesSource": "guest frame counter sampled through emucap status during the recording (real samples only)",
- "caption": "Gravação real e contínua da janela do Mesen (MesenCE 2.2.1 com os patches do emucap) rodando o Demo Disc de Super Nintendo, no fim da tela de abertura. Congelado 1 s; roda 0.6 s (a abertura começa a escurecer), pausa aos 1.6 s por 4.4 s (pause real via emucap, quadro 273), e retoma: a abertura termina de escurecer e o menu principal aparece. Durante a pausa o Mesen desenha o próprio ícone de pausa (duas barras no canto superior esquerdo); fora isso a imagem fica idêntica. O SNES não tem cenas neste Demo Disc (só abertura e menu); o movimento visível são os esmaecimentos.",
- "captionEn": "Real continuous recording of the Mesen window (MesenCE 2.2.1 with the emucap patches) running the Super Nintendo Demo Disc, at the end of the splash screen. Frozen for 1 s; runs 0.6 s (the splash starts to fade out), pauses at 1.6 s for 4.4 s (a real emucap pause, frame 273), then resumes: the splash finishes fading out and the main menu fades in. While paused Mesen draws its own pause icon (two bars, top left); apart from it the picture stays identical. The SNES Demo Disc has no scenes yet (only splash and menu); the visible motion is its fades.",
- "captionEs": "Grabación real y continua de la ventana de Mesen (MesenCE 2.2.1 con los parches de emucap) ejecutando el Demo Disc de Super Nintendo, al final de la pantalla de presentación. Congelado 1 s; corre 0.6 s (la presentación empieza a oscurecerse), se pausa a los 1.6 s durante 4.4 s (pausa real vía emucap, cuadro 273) y se reanuda: la presentación termina de oscurecerse y aparece el menú principal. Durante la pausa Mesen dibuja su propio icono de pausa (dos barras, arriba a la izquierda); aparte de eso la imagen queda idéntica. El Demo Disc de SNES aún no tiene escenas (solo presentación y menú); el movimiento visible son los fundidos.",
- "pause": {
-  "requestUtc": "2026-12-09T02:16:11.826Z",
-  "ackUtc": "2026-12-09T02:16:11.833Z",
-  "ackFrame": 273,
-  "resumeRequestUtc": "2026-12-09T02:16:16.227Z",
-  "resumeAckUtc": "2026-12-09T02:16:16.252Z"
- },
- "freezeCheck": {
-  "observations": 2,
-  "frameCounterEqual": true,
-  "demoDiscCounterEqual": true,
-  "registersDigestEqual": true,
-  "ramDigestEqual": true,
-  "ramBytes": 197664,
-  "ramWindows": [
-   "snesCgRam",
-   "snesSpriteRam",
-   "snesVideoRam",
-   "snesWorkRam"
-  ],
-  "observationUtc": [
-   "2026-12-09T02:16:11.969Z",
-   "2026-12-09T02:16:15.930Z"
-  ],
-  "frozenFrame": 273,
-  "registersSha256": "f74953e2ea3c9fe1cddcd3c4d0d265adf4a787dd4012cc2b641312f929bb8ca3",
-  "ramSha256": "b10f4ecd08635897978d898a0e14265a77cbe333a43f319f9403e447e395372f",
-  "note": "In the clip the RAM windows (WRAM 128 KiB, VRAM 64 KiB, CGRAM, OAM) are read; the 16 MiB CPU bus view was read in full at every pause of the qualification"
- },
- "videoFreezeCheck": {
-  "method": "framemd5 of the lossless recording (recording.mkv), game picture area 512x448 cropped from the window",
-  "recordedFramesInClip": 523,
-  "pausedIntervalRecordedFrames": 264,
-  "displaySettledMsAfterPauseAck": 33.6,
-  "settleToleranceMs": 50.0,
-  "identicalFramesAfterSettle": 261,
-  "pausedIntervalIdenticalAfterSettle": true,
-  "whatChangesAtSettle": "within the settle time the window shows the last frame the guest rendered before the halt, then Mesen draws its own pause icon (two white bars, top left of the picture) over it; that same last frame reappears without the icon right after resume",
-  "distinctFramesBeforePause": 7,
-  "distinctFramesAfterResume": 25,
-  "ok": true
- },
- "capture": {
-  "method": "ffmpeg x11grab, 60 fps request, of the decorated Mesen window (openbox) on a private Xvfb display; lossless libx264rgb intermediate; per-frame host wall-clock timestamps",
-  "client": "0x400017 \"MesenCE - helengine_snes\": (\"Mesen\" \"Mesen\")  512x473+1+22  +704+356",
-  "frame": "0x200176 (has no name): ()  514x500+703+334  +703+334",
-  "decorated": true,
-  "x": 703,
-  "y": 334,
-  "w": 514,
-  "h": 500,
-  "client_rel": {
-   "x": 1,
-   "y": 22,
-   "w": 512,
-   "h": 473
-  },
-  "start_req_s": 1796782565.267754,
-  "start_ret_s": 1796782570.1731615,
-  "stop_req_s": 1796782578.4574316,
-  "rc": 255
- },
- "captureMethod": "ffmpeg x11grab, 60 fps request, of the decorated Mesen window (openbox) on a private Xvfb display; lossless libx264rgb intermediate; per-frame host wall-clock timestamps",
- "windowDecorations": true,
- "adapter": "mesen2 (emucap Lua adapter in MesenCE 2.2.1 + 27 emucap patches)",
- "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
- "discSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
- "mcpSha256": "4b7d23f4ede35d860202124f6882c4601878af4adf8c9a6f613a137b86da52c9",
- "contentName": "helengine_snes.sfc",
- "scene": "Splash screen fade-out into the main menu (the SNES Demo Disc has no scenes yet)",
- "qualification": "docs/cpu-tracing-pause-20261207/snes/receipt.json (sha256 cf3c1297a33dc13cb9cd1a00b762a8618572b094cc8e319a008cbdcbc9177b16): 40/40 checks",
- "notes": [
-  "Decorated MesenCE window (openbox) on a private Xvfb display. No screenshot calls inside the recorded window.",
-  "Navigation to the start frame was done with exact emucap steps before recording; the leading idle part of the recording before 1 s ahead of the first command is not in the clip.",
-  "The two white bars at the top left of the picture while frozen are Mesen's own pause indicator."
- ],
- "encode": {
-  "filter": "trim=start=1796782570.200000:end=1796782578.916667,setpts=PTS-STARTPTS,fps=60,scale=-2:720:flags=neighbor,format=yuv420p",
-  "crf_tries": {
-   "clip.mp4": [
-    [
-     22,
-     366092
-    ]
-   ],
-   "clip-h264.mp4": [
-    [
-     22,
-     445488
-    ]
-   ]
-  },
-  "probe": {
-   "clip.mp4": {
-    "programs": [],
-    "stream_groups": [],
-    "streams": [
-     {
-      "codec_name": "hevc",
-      "codec_tag_string": "hvc1",
-      "width": 740,
-      "height": 720,
-      "pix_fmt": "yuv420p",
-      "r_frame_rate": "60/1",
-      "nb_frames": "523"
-     }
-    ],
-    "format": {
-     "duration": "8.716667",
-     "size": "366092"
+  "platform": "snes",
+  "feature": "pause",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "c209854f2c043e684b576991b4ccda7c01f135632cb116bda31823975892d6bc",
+      "durationS": 10.017000198364258,
+      "fps": 60.003993610223645
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "1dc7efa3ecce2daa83d03265537d3056a6b72fbb688edb1c699d8db1d8a04395",
+      "durationS": 10.017000198364258,
+      "fps": 60.003993610223645
     }
-   },
-   "clip-h264.mp4": {
-    "programs": [],
-    "stream_groups": [],
-    "streams": [
-     {
-      "codec_name": "h264",
-      "codec_tag_string": "avc1",
-      "width": 740,
-      "height": 720,
-      "pix_fmt": "yuv420p",
-      "r_frame_rate": "60/1",
-      "nb_frames": "523"
-     }
-    ],
-    "format": {
-     "duration": "8.716667",
-     "size": "445488"
+  ],
+  "recordedUtc": "2026-12-14T12:24:56.081833+00:00",
+  "bytes": 152753,
+  "fallbackBytes": 161678,
+  "sha256": "c209854f2c043e684b576991b4ccda7c01f135632cb116bda31823975892d6bc",
+  "fallbackSha256": "1dc7efa3ecce2daa83d03265537d3056a6b72fbb688edb1c699d8db1d8a04395",
+  "caption": "Pausa no Demo Disc de SNES. Este trecho contínuo de 10,0 s mostra a janela do Mesen durante a abertura. O jogo segue sem comandos de controle até o pedido de pausa em 0:04.0. O ícone é do emulador. A primeira leitura completa confirma a parada após a resposta. A gravação de 754,2 s inclui as outras pausas, as retomadas e a verificação final.",
+  "captionEn": "Pause in the SNES Demo Disc. This continuous 10.0 s excerpt shows the Mesen window during the splash screen. The game runs without controller input until the pause request at 0:04.0. Mesen draws the pause icon. The first full observation confirms the halt after the reply. The 754.2 s recording includes the other pauses, resumes and final check.",
+  "captionEs": "Pausa en el Demo Disc de SNES. Este fragmento continuo de 10,0 s muestra la ventana de Mesen durante la presentación. El juego avanza sin entradas del mando hasta la solicitud de pausa en 0:04.0. Mesen dibuja el icono. La primera lectura completa confirma la parada después de la respuesta. La grabación de 754,2 s incluye las otras pausas, las reanudaciones y la comprobación final.",
+  "captions": [
+    {
+      "pt": "A abertura avança sem entrada do controle.",
+      "en": "The splash screen advances without controller input.",
+      "es": "La presentación avanza sin entradas del mando.",
+      "t": 0,
+      "tEnd": 4.016736128
+    },
+    {
+      "pt": "Pausa solicitada. A imagem fica parada enquanto o teste lê a memória e os registradores.",
+      "en": "Pause requested. The picture holds while the test reads memory and registers.",
+      "es": "Pausa solicitada. La imagen se mantiene mientras la prueba lee la memoria y los registros.",
+      "t": 4.016736128,
+      "tEnd": 10.017000198
     }
-   }
-  }
- },
- "clipSha256": "bf59e05d121502a076c2a84f903aec647b5a5ae46034a3af635479c0efb3c8e3",
- "clipH264Sha256": "0d9076203ba8b25e00adf74e9d79939f0d966d3110603f0c66aa5a6f571a1f16",
- "bytes": 366092,
- "fallbackBytes": 445488,
- "recordingLosslessSha256": "bfd8b44a75e5ad7c25357b78b79928374d0aa8d7a7122bc1b19fe6dbfc9e6ed8"
+  ],
+  "subject": {
+    "adapter": "mesen2",
+    "emulatorSha256": "b1fea428942e6fa80e327a2f1c878e0d9f9c11530f5e6f8f17cba5ca5ea029c3",
+    "contentName": "helengine_snes.sfc (SNES Demo Disc, 64 KiB LoROM)",
+    "contentSha256": "81bc8a744d0c3bcaac1068d2c005462bef010ad6da1b25d50936007a408abaae",
+    "mesenPatchsetSha256": "e242a2c4ddae3f629c6b7466fb2ba45bf33e5f0ae976f5500b7b31fccb592ec4",
+    "adapterManifestSha256": "7804e596af24a0d72b007ee981a52fe2ac07d5b9b8d874816bf10b0580c63af8",
+    "dotnetManifestSha256": "2e2434687d0112ebe24b5f3c71cccf711e6b86503da4a348d50bc5cf6c7980a2",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "renderer": "Mesen native window (openbox) on a private Xvfb",
+    "serverProvenance": "Private emucap server candidate 3404292, build string 3404292-dirty. The mesen2 adapter files from checkout 36f5284 match 3404292. Private local MesenCE 2.2.1 build 20ba206c with 27 emucap patches e242a2c4."
+  },
+  "inWindowChecks": [
+    "boot.resume_ack",
+    "boot.resume_progress",
+    "boot.resume_while_running_refused"
+  ],
+  "qualification": {
+    "runId": "snes-pause-full-20261214-r2",
+    "singleRun": true,
+    "passed": 49,
+    "total": 49,
+    "clipWindow": {
+      "startS": 180.33399987220764,
+      "endS": 190.3510000705719
+    },
+    "masterSlots": [
+      10820,
+      11420
+    ],
+    "clipFrameIsMasterSlot": "clip frame i = master grab 10820 + i (decode order; shift-by-one control)",
+    "fullReceiptSha256": "f289f7533cbc895922ad5baff8d337edee3ac23ead719dcafc7b31e646226a6c",
+    "runTimelineSha256": "c3328bc727f5f6e0dfe1d23d51729790d6e6fcda3d3fc06982370fec32d573a8",
+    "masterSha256": "4838110ae608caf7f54c8b8dbd0382877b41723693097a00e1fec2a1cb48900e",
+    "logsSha256": [
+      "b3abdc20200b63f447a73085d5f95fa643822f2f774cd5c4b8c74a9585ed3eee"
+    ],
+    "policyId": "snes-pause-single-run-v1",
+    "policySha256": "5d28d4ad28f052d8423638c7958006555f1686bd974ad98d7b18f50b92aee5d6",
+    "producerPinsSha256": "1251e026da5a362e5bd62cd8274c886879ef44be27c96da980db00bf1a3dc3e5",
+    "capture": {
+      "rule": "B with B1 half-slot and one declared launch warm-up stretch (integer microseconds)",
+      "grabs": 45254,
+      "slots": 45254,
+      "packets": 45254,
+      "rateConversion": "none",
+      "judgedGrabs": 44916,
+      "maxLatenessOutsideStretchesS": 0.006087,
+      "maxLatenessInsideStretchesS": 0.003328,
+      "stretchesS": [
+        [
+          0.0,
+          5.631318
+        ]
+      ],
+      "maxGrabGapS": 0.022551,
+      "publicBoundsMs": {
+        "judgedUnderMs": 6.1,
+        "warmupUnderMs": 3.4,
+        "maxGapUnderMs": 22.6
+      },
+      "clipFramesEqualMasterGrabs": [
+        601,
+        601,
+        601
+      ]
+    },
+    "scope": "The SNES Demo Disc has no scene system. No controller input is sent. It starts frozen without an initial pause request and skips the older menu-after-Down phase. The debugger replies before the halt is confirmed. Reads confirm the pause without establishing a frame boundary. A second pause only receives a reply. There is no resume, step or load between reads of the same stop. Identity covers the 65816. The test reads CGRAM, the CPU bus with debug flag 0x100, OAM, VRAM and WRAM. Values exposed by get_state agree before and after each complete observation. SPC700 audio RAM, its code and DSP state beyond get_state are outside the claim. The cartridge has no SRAM. Compiler working storage at $22–$33 also changes across stops. A counter copy there would be indistinguishable. Mesen scales the image and draws the pause icon. Window geometry is checked twice. Asynchronous grabs can miss emulated images. The recording preserves 45,254 grabs without rate conversion. Outside warm-up the relative delay was under 6.1 ms. A lost slot just after grabs that were all more than half a slot later than every subsequent grab could escape detection. Two trials with a two-CPU limit failed at 11.4 and 9.1 ms. The test then used three CPUs and spaced reads 30 ms apart. The adapter counts startFrame callbacks. The game increments its counter in the NMI handler. Both counts are compared to Mesen frameCount at stops, excluding uninitialized memory at startup. Picture windows start 0.1 s after each reply and make no motion claim about the still menu. This is a private local build of MesenCE 2.2.1 (20ba206c) with 27 emucap patches (e242a2c4). The private server at 3404292 reports 3404292-dirty. Adapter files from 36f5284 match 3404292. The first full recording failed because two grabs were later than the 8.333 ms limit. The new recording used the same rule.",
+    "scopePt": "O SNES não tem sistema de cenas neste Demo Disc. Nenhum comando de controle é enviado. A execução começa congelada, sem pedido de pausa inicial e sem repetir o menu após pressionar Baixo. O depurador responde antes da confirmação da parada. As leituras confirmam a pausa, sem garantia de limite de quadro. Uma segunda pausa só recebe resposta. Entre as leituras da mesma parada não há retomada, passo nem restauração. A identidade é do 65816. O teste lê CGRAM, barramento de CPU com a opção de depuração 0x100, OAM, VRAM e WRAM. Os valores de get_state coincidem antes e depois de cada leitura completa. A RAM de áudio do SPC700, o código dele e o estado do DSP além de get_state ficam fora da prova. O cartucho não tem SRAM. A área de trabalho do compilador em $22–$33 também muda entre paradas. Uma cópia do contador ali seria indistinguível. O Mesen amplia a imagem e desenha o ícone de pausa. A geometria da janela é verificada em dois instantes. A captura assíncrona pode omitir imagens emuladas. O vídeo preserva 45.254 capturas sem conversão de taxa. Fora do aquecimento, o atraso relativo ficou abaixo de 6,1 ms. Uma perda logo após uma sequência inteira mais de meio intervalo atrasada em relação a todas as capturas posteriores poderia escapar. Dois ensaios com limite de duas CPUs falharam com atrasos de 11,4 e 9,1 ms. O teste passou a usar três CPUs e espaçar leituras em 30 ms. O quadro do adaptador conta chamadas de startFrame. O contador do jogo é incrementado na rotina de NMI. O teste compara ambos com frameCount do Mesen nas paradas, excluindo o valor não inicializado na partida. A análise da imagem começa 0,1 s após cada resposta e não atribui movimento ao menu parado. O emulador é uma compilação local privada do MesenCE 2.2.1 (20ba206c) com 27 patches do emucap (e242a2c4). O servidor privado 3404292 informa 3404292-dirty. Os arquivos do adaptador em 36f5284 coincidem com os de 3404292. A primeira tentativa de gravação final foi descartada por dois atrasos acima do limite de 8,333 ms. A nova gravação usou a mesma regra.",
+    "scopeEs": "El Demo Disc de SNES no tiene sistema de escenas. No se envían entradas del mando. La ejecución empieza congelada, sin solicitud de pausa inicial y sin repetir el menú después de pulsar Abajo. El depurador responde antes de confirmar la parada. Las lecturas confirman la pausa sin garantizar un límite de cuadro. Una segunda pausa solo recibe respuesta. Entre lecturas de la misma parada no hay reanudación, avance ni restauración. La identidad corresponde al 65816. La prueba lee CGRAM, el bus de CPU con la opción de depuración 0x100, OAM, VRAM y WRAM. Los valores de get_state coinciden antes y después de cada lectura completa. La RAM de audio del SPC700, su código y el estado del DSP más allá de get_state quedan fuera de la prueba. El cartucho no tiene SRAM. El espacio de trabajo del compilador en $22–$33 también cambia entre paradas. Una copia del contador allí sería indistinguible. Mesen amplía la imagen y dibuja el icono de pausa. La geometría de la ventana se verifica dos veces. La captura asíncrona puede omitir imágenes emuladas. El vídeo conserva 45.254 capturas sin conversión de frecuencia. Fuera del arranque, el retraso relativo quedó por debajo de 6,1 ms. Podría pasar inadvertida una pérdida justo después de una secuencia cuyas capturas se retrasaran más de medio intervalo respecto a todas las posteriores. Dos ensayos con un límite de dos CPU fallaron con retrasos de 11,4 y 9,1 ms. Después se usaron tres CPU y lecturas espaciadas 30 ms. El adaptador cuenta llamadas de startFrame. El juego incrementa su contador en la rutina NMI. Ambos se comparan con frameCount de Mesen en las paradas, excluyendo el valor sin inicializar al arrancar. El análisis de imagen empieza 0,1 s después de cada respuesta y no atribuye movimiento al menú estático. El emulador es una compilación local privada de MesenCE 2.2.1 (20ba206c) con 27 parches de emucap (e242a2c4). El servidor privado 3404292 indica 3404292-dirty. Los archivos del adaptador en 36f5284 coinciden con los de 3404292. La primera grabación completa se descartó por dos retrasos por encima del límite de 8,333 ms. La nueva grabación usó la misma regla.",
+    "preservation": "Full master, qualification logs, raw RPC, memory dumps and canonical timeline are preserved privately; this publication contains the continuous excerpt and its presentation timeline."
+  },
+  "sourceEvents": [
+    "e000051",
+    "e000052",
+    "e000053",
+    "e000054",
+    "e000055",
+    "e000056",
+    "e000057",
+    "e000058",
+    "e000059",
+    "e000060",
+    "e000061",
+    "e000062",
+    "e000063",
+    "e000064",
+    "e000065",
+    "e000066",
+    "e000067",
+    "e000068",
+    "e000069",
+    "e000070",
+    "e000071",
+    "e000072",
+    "e000073",
+    "e000074",
+    "e000075",
+    "e000076",
+    "e000077",
+    "e000078",
+    "e000079",
+    "e000080",
+    "e000081",
+    "e000082",
+    "e000083",
+    "e000084",
+    "e000085",
+    "e000086",
+    "e000087",
+    "e000088",
+    "e000089",
+    "e000090",
+    "e000091",
+    "e000092",
+    "e000093",
+    "e000094",
+    "e000095",
+    "e000096",
+    "e000097",
+    "e000098",
+    "e000099",
+    "e000100",
+    "e000101",
+    "e000102",
+    "e000103",
+    "e000104",
+    "e000105",
+    "e000106",
+    "e000107",
+    "e000108",
+    "e000109",
+    "e000110",
+    "e000111",
+    "e000112",
+    "e000113",
+    "e000114",
+    "e000115",
+    "e000116",
+    "e000117",
+    "e000118",
+    "e000119",
+    "e000120",
+    "e000121",
+    "e000122",
+    "e000123",
+    "e000124",
+    "e000125",
+    "e000126",
+    "e000127",
+    "e000128",
+    "e000129",
+    "e000130",
+    "e000131",
+    "e000132",
+    "e000133",
+    "e000134",
+    "e000135",
+    "e000136",
+    "e000137"
+  ]
 }
