@@ -1,11 +1,14 @@
 {
   "platform": "wiiu",
   "feature": "pause",
-  "passed": 28,
-  "total": 28,
-  "date": "2026-12-07",
-  "summary": "Executado em 2026-12-07 no Demo Disc: 28/28 verificações, repetido em três execuções. Pausa confirmada e estado congelado (MEM1 e MEM2 completas, contexto do PowerPC e de todas as threads idênticos em 5 observações por pausa) em boot, menu e cena; resume volta a avançar. Vale para o binário e o perfil testados. Ressalvas: só o modo determinístico foi testado; os registradores vêm do contexto publicado antes de cada turno da GPU.",
-  "summaryEn": "Run on 2026-12-07 on the Demo Disc: 28/28 checks, repeated over three runs. Pause acknowledged and state frozen (full MEM1 and MEM2, PowerPC and all thread contexts identical across 5 observations per pause) at boot, menu and in a scene; resume makes progress again. Holds for the tested binary and profile. Caveats: only deterministic mode was tested; registers come from the context published before each GPU turn.",
-  "summaryEs": "Ejecutado el 2026-12-07 en el Demo Disc: 28/28 comprobaciones, repetido en tres ejecuciones. Pausa confirmada y estado congelado (MEM1 y MEM2 completas, contexto del PowerPC y de todos los hilos idénticos en 5 observaciones por pausa) en el arranque, el menú y una escena; al reanudar vuelve a avanzar. Vale para el binario y el perfil probados. Salvedades: solo se probó el modo determinista; los registros provienen del contexto publicado antes de cada turno de la GPU.",
-  "fullReceiptSha256": "3c1c4fb0ce41578172d8cca586b4a2f4e2f9343d810bcb4bf15963e97dcd473c"
+  "passed": 22,
+  "total": 22,
+  "date": "2026-12-14",
+  "runId": "wiiu-pause-full-20261214-r1",
+  "singleRun": true,
+  "fullReceiptSha256": "1ca9c4259f3b4f12b88084735464710999aded8e9a8d3a465957a7b666f4d886",
+  "summary": "O Cemu manteve o mesmo quadro, registradores e memória em três leituras. Depois da retomada, o contador do jogo avançou e a memória mudou fora da área do contador. Uma nova pausa estabilizou a imagem.",
+  "summaryEn": "Cemu held the same frame, registers and memory across three observations. After resume, the game counter advanced and memory changed outside the counter area. Another pause held the picture still.",
+  "summaryEs": "Cemu mantuvo el mismo fotograma, registros y memoria en tres lecturas. Al reanudar, avanzó el contador del juego y cambió la memoria fuera de la zona del contador. Otra pausa estabilizó la imagen.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
 }
