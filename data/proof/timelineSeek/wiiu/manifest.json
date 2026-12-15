@@ -1,0 +1,109 @@
+{
+  "platform": "wiiu",
+  "feature": "timelineSeek",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "1ebb37edfb6eaa5eb66b42d120a874a7776abb6bfd9f006179794583178b43a7",
+      "durationS": 41.451,
+      "fps": 59.99710508539998,
+      "bytes": 411215,
+      "frames": 2487
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "e1aefd74ca46879fb764b8d4784bd3194bbb90a298528ca61980a332277689dd",
+      "durationS": 41.451,
+      "fps": 59.99710508539998,
+      "bytes": 319450,
+      "frames": 2487
+    }
+  ],
+  "bytes": 411215,
+  "fallbackBytes": 319450,
+  "sha256": "1ebb37edfb6eaa5eb66b42d120a874a7776abb6bfd9f006179794583178b43a7",
+  "fallbackSha256": "e1aefd74ca46879fb764b8d4784bd3194bbb90a298528ca61980a332277689dd",
+  "recordedUtc": "2026-12-15T16:21:24.308993+00:00",
+  "subject": {
+    "adapter": "cemu",
+    "emulatorSha256": "e86ccaddf33eece29bee903f65bc99ceef7bd449ede89510878073279a2624c6",
+    "emulatorBuild": "a6fb0a4 with private PPC Update observation and 17 GamePad buttons",
+    "contentName": "Helengine Demodisc for Wii U (WUHB)",
+    "contentSha256": "ffe725d2cc8a41b76865de327ee0da3e496016c52787190da2d87826743dd1eb",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "hostSha256": "4615c9e43b91e25f59cdfc169b48444267c499ee28184e5bfb0606db4f24442b",
+    "producerPinsSha256": "63d3aa7e388c586c4992a9dd9dea0c1410568bfb3cd16e673dc404003cba7fa1",
+    "renderer": "Cemu software OpenGL on private Xvfb",
+    "limits": "Three launches of one autonomous scene without BIOS or menu. Restart from an input journal. Intermediate frames compare registers, full memory at checkpoints and recorded endpoints. Executed Update instruction before each stop. MEM1, MEM2 and PPC register bank only.",
+    "capture": "Continuous 1280x800 lossless X11 capture. Picture checks use the 1280x720 game area."
+  },
+  "sourceEvents": [
+    "e000139",
+    "e000140",
+    "e000141",
+    "e000142",
+    "e000143"
+  ],
+  "inWindowChecks": [
+    "timeline.record16"
+  ],
+  "caption": "Wii U · Do quadro 16 ao quadro 8",
+  "captionEn": "Wii U · From frame 16 to frame 8",
+  "captionEs": "Wii U · Del cuadro 16 al cuadro 8",
+  "captions": [
+    {
+      "t": 0,
+      "tEnd": 0.796838,
+      "pt": "Quadro 16 · visor 15",
+      "en": "Frame 16 · display 15",
+      "es": "Cuadro 16 · pantalla 15"
+    },
+    {
+      "t": 0.796838,
+      "tEnd": 38.229901,
+      "pt": "O Cemu reinicia a cena e reproduz as entradas até o quadro 8.",
+      "en": "Cemu restarts the scene and replays the inputs up to frame 8.",
+      "es": "Cemu reinicia la escena y reproduce las entradas hasta el cuadro 8."
+    },
+    {
+      "t": 38.229901,
+      "tEnd": 41.451,
+      "pt": "Quadro 8 · visor 7",
+      "en": "Frame 8 · display 7",
+      "es": "Cuadro 8 · pantalla 7"
+    }
+  ],
+  "evidence": {
+    "runId": "wiiu-timeline-full-20261215-r1",
+    "singleRun": true,
+    "passed": 60,
+    "total": 60,
+    "fullReceiptSha256": "54424fbaa4f2e174e07a3184b00847ff498bf9fd7b7ef52d15825f5bd3938bd0",
+    "runTimelineSha256": "b30f606fba8fa7118be7856e7e58bf255c0b47422814281705fd65db891ab383",
+    "masterSha256": "c077add3e06d732bcd4642819acd635e05b5d2c8d2887762325d7d14c906210a",
+    "logsSha256": [
+      "2a709cd47a62010736014411eeceeaa2591306080a6ab67176f04b13c6cc276f"
+    ],
+    "policyId": "wiiu-harness-timeline-v1",
+    "policySha256": "6022d4a717e472b3cb4558fe1f44f8e1430ed04de33e62e4fce4f410f14075ca",
+    "producerPinsSha256": "63d3aa7e388c586c4992a9dd9dea0c1410568bfb3cd16e673dc404003cba7fa1",
+    "clipWindow": {
+      "startS": 898.247007,
+      "endS": 939.698007
+    },
+    "masterSlots": [
+      53894,
+      56380
+    ],
+    "observations": 46,
+    "blocks": 777216,
+    "seeks": 11,
+    "loads": 11,
+    "framesStepped": 14,
+    "fullDigests": 18,
+    "registerWitnesses": 7
+  }
+}

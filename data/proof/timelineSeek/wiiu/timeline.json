@@ -1,0 +1,78 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "wiiu",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 41.451,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-15T16:21:24.308993+00:00",
+  "subject": {
+    "adapter": "cemu",
+    "emulatorSha256": "e86ccaddf33eece29bee903f65bc99ceef7bd449ede89510878073279a2624c6",
+    "emulatorBuild": "a6fb0a4 with private PPC Update observation and 17 GamePad buttons",
+    "contentName": "Helengine Demodisc for Wii U (WUHB)",
+    "contentSha256": "ffe725d2cc8a41b76865de327ee0da3e496016c52787190da2d87826743dd1eb",
+    "serverSha256": "1487b1648f2cb49f14b220604241f1ad3f6dfe1ac817f140dea8c1f65a69e0d2",
+    "hostSha256": "4615c9e43b91e25f59cdfc169b48444267c499ee28184e5bfb0606db4f24442b",
+    "producerPinsSha256": "63d3aa7e388c586c4992a9dd9dea0c1410568bfb3cd16e673dc404003cba7fa1",
+    "renderer": "Cemu software OpenGL on private Xvfb",
+    "limits": "Three launches of one autonomous scene without BIOS or menu. Restart from an input journal. Intermediate frames compare registers, full memory at checkpoints and recorded endpoints. Executed Update instruction before each stop. MEM1, MEM2 and PPC register bank only.",
+    "capture": "Continuous 1280x800 lossless X11 capture. Picture checks use the 1280x720 game area."
+  },
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "t": 0.780769,
+      "frame": 16,
+      "type": "note",
+      "what": "Leitura do quadro 16",
+      "whatEn": "Frame 16 readback",
+      "whatEs": "Lectura del cuadro 16"
+    },
+    {
+      "t": 0.791161,
+      "frame": 16,
+      "type": "check",
+      "ok": true,
+      "what": "Quadro 16 registrado",
+      "whatEn": "Frame 16 recorded",
+      "whatEs": "Cuadro 16 registrado"
+    },
+    {
+      "t": 0.796838,
+      "frame": 16,
+      "type": "note",
+      "what": "Pedido de retorno ao quadro 8",
+      "whatEn": "Seek to frame 8 requested",
+      "whatEs": "Solicitud de volver al cuadro 8"
+    },
+    {
+      "t": 0.796838,
+      "tEnd": 38.229901,
+      "waitedS": 37.43306299999995,
+      "frame": 16,
+      "frameAfter": 8,
+      "type": "seek",
+      "target": 8,
+      "checkpoint": 8,
+      "framesRerun": 0
+    },
+    {
+      "t": 40.137421,
+      "frame": 8,
+      "type": "note",
+      "what": "Janela do Cemu verificada",
+      "whatEn": "Cemu window checked",
+      "whatEs": "Ventana de Cemu verificada"
+    }
+  ]
+}

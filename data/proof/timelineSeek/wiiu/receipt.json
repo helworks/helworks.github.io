@@ -1,0 +1,14 @@
+{
+  "platform": "wiiu",
+  "feature": "timelineSeek",
+  "date": "2026-12-15",
+  "runId": "wiiu-timeline-full-20261215-r1",
+  "singleRun": true,
+  "passed": 60,
+  "total": 60,
+  "fullReceiptSha256": "54424fbaa4f2e174e07a3184b00847ff498bf9fd7b7ef52d15825f5bd3938bd0",
+  "summary": "O Wii U passou nas 11 buscas. Na volta do quadro 16 ao 8, o Cemu reinicia a cena e reproduz as entradas. O visor mostra a atualização anterior, de 15 para 7.",
+  "summaryEn": "Wii U passed all 11 seeks. To return from frame 16 to 8, Cemu restarts the scene and replays the inputs. The display shows the preceding update, changing from 15 to 7.",
+  "summaryEs": "Wii U superó las 11 búsquedas. Para volver del cuadro 16 al 8, Cemu reinicia la escena y reproduce las entradas. La pantalla muestra la actualización anterior, de 15 a 7.",
+  "evidencePreservation": "Full qualification artifacts preserved privately. The field fullReceiptSha256 identifies the audited receipt."
+}
