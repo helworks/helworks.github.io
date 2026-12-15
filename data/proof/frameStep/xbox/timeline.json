@@ -5,414 +5,218 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.983,
+    "durationS": 9.383,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T19:52:03.666Z",
+  "recordedUtc": "2026-12-15T19:13:37.712271+00:00",
   "subject": {
-    "adapter": "xemu (emucap QMP+GDB bridge)",
-    "emulatorSha256": "3da7cf5eb4ffe96ddbd2ec0a19fe301230aad38d9327e8007e2ec3d0bf494e1c",
-    "discSha256": "b1987203976f00ea306a50de023d0950ffba131fab8603e71004841bf2aa2788",
+    "emulatorSha256": "3446eb2a03ac677cc803cb17c08c744fb94a2265834445cd766d54b0fdc00f36",
+    "contentSha256": "b1987203976f00ea306a50de023d0950ffba131fab8603e71004841bf2aa2788",
+    "renderer": "xemu on private Xvfb",
+    "adapter": "xemu-rust-qmp-gdb",
     "contentName": "current-rendering.iso",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses"
+    "scene": "Menu and Cube Test",
+    "build": "d1d301c-dirty",
+    "profile": "precise-icount",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac"
   },
   "start": {
-    "frame": 3066,
-    "state": "frozen"
+    "frame": null,
+    "state": null
   },
   "completeness": "full",
   "completenessNote": null,
-  "source": "manifest.json",
+  "source": "recording",
   "events": [
     {
-      "t": 0,
-      "tEnd": 1.495,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 0,
-      "tEnd": 1.496,
+      "t": 0.460361,
+      "frame": 2944,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do primeiro step",
-      "whatEn": "In the recording, the picture stays still before the first step",
-      "whatEs": "En la grabación, la imagen queda quieta antes del primer paso"
+      "what": "Quadro 2944 confirmado em pausa",
+      "whatEn": "Frozen at frame 2944",
+      "whatEs": "Pausa en el cuadro 2944"
     },
     {
-      "t": 1.496,
-      "tEnd": 1.629,
-      "waitedS": 0.133,
-      "frame": 3066,
-      "frameAfter": 3068,
+      "t": 0.495889,
+      "tEnd": 0.579504,
+      "waitedS": 0.083615,
+      "frame": 2944,
+      "frameAfter": 2945,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 1.496,
-      "tEnd": 9.479,
+      "t": 1.571711,
+      "frame": 2945,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem não muda entre um step e outro",
-      "whatEn": "In the recording, the picture does not change between steps",
-      "whatEs": "En la grabación, la imagen no cambia entre un paso y otro"
+      "what": "Quadro 2945 confirmado em pausa",
+      "whatEn": "Frozen at frame 2945",
+      "whatEs": "Pausa en el cuadro 2945"
     },
     {
-      "t": 1.629,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 1.629,
-      "tEnd": 2.071,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 2.071,
-      "tEnd": 2.233,
-      "waitedS": 0.162,
-      "frame": 3068,
-      "frameAfter": 3070,
+      "t": 1.60121,
+      "tEnd": 1.732255,
+      "waitedS": 0.131045,
+      "frame": 2945,
+      "frameAfter": 2946,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 2.233,
+      "t": 2.486464,
+      "frame": 2946,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2946 confirmado em pausa",
+      "whatEn": "Frozen at frame 2946",
+      "whatEs": "Pausa en el cuadro 2946"
     },
     {
-      "t": 2.233,
-      "tEnd": 2.639,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 2.639,
-      "tEnd": 2.806,
-      "waitedS": 0.167,
-      "frame": 3070,
-      "frameAfter": 3072,
+      "t": 2.519541,
+      "tEnd": 2.606169,
+      "waitedS": 0.086628,
+      "frame": 2946,
+      "frameAfter": 2947,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 2.806,
+      "t": 3.342981,
+      "frame": 2947,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2947 confirmado em pausa",
+      "whatEn": "Frozen at frame 2947",
+      "whatEs": "Pausa en el cuadro 2947"
     },
     {
-      "t": 2.806,
-      "tEnd": 3.226,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 3.226,
-      "tEnd": 3.361,
-      "waitedS": 0.135,
-      "frame": 3072,
-      "frameAfter": 3074,
+      "t": 3.367916,
+      "tEnd": 3.486304,
+      "waitedS": 0.118388,
+      "frame": 2947,
+      "frameAfter": 2948,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 3.361,
+      "t": 4.25315,
+      "frame": 2948,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2948 confirmado em pausa",
+      "whatEn": "Frozen at frame 2948",
+      "whatEs": "Pausa en el cuadro 2948"
     },
     {
-      "t": 3.361,
-      "tEnd": 3.801,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 3.801,
-      "tEnd": 3.972,
-      "waitedS": 0.171,
-      "frame": 3074,
-      "frameAfter": 3076,
+      "t": 4.279506,
+      "tEnd": 4.368672,
+      "waitedS": 0.089166,
+      "frame": 2948,
+      "frameAfter": 2949,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 3.972,
+      "t": 5.098766,
+      "frame": 2949,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2949 confirmado em pausa",
+      "whatEn": "Frozen at frame 2949",
+      "whatEs": "Pausa en el cuadro 2949"
     },
     {
-      "t": 3.972,
-      "tEnd": 4.355,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 4.355,
-      "tEnd": 4.499,
-      "waitedS": 0.144,
-      "frame": 3076,
-      "frameAfter": 3078,
+      "t": 5.119102,
+      "tEnd": 5.254739,
+      "waitedS": 0.135637,
+      "frame": 2949,
+      "frameAfter": 2950,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 4.499,
+      "t": 6.017434,
+      "frame": 2950,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2950 confirmado em pausa",
+      "whatEn": "Frozen at frame 2950",
+      "whatEs": "Pausa en el cuadro 2950"
     },
     {
-      "t": 4.499,
-      "tEnd": 4.908,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 4.908,
-      "tEnd": 5.057,
-      "waitedS": 0.149,
-      "frame": 3078,
-      "frameAfter": 3080,
+      "t": 6.053199,
+      "tEnd": 6.163424,
+      "waitedS": 0.110225,
+      "frame": 2950,
+      "frameAfter": 2951,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.057,
+      "t": 6.883758,
+      "frame": 2951,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2951 confirmado em pausa",
+      "whatEn": "Frozen at frame 2951",
+      "whatEs": "Pausa en el cuadro 2951"
     },
     {
-      "t": 5.057,
-      "tEnd": 5.472,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 5.472,
-      "tEnd": 5.598,
-      "waitedS": 0.126,
-      "frame": 3080,
-      "frameAfter": 3082,
+      "t": 6.918196,
+      "tEnd": 7.048549,
+      "waitedS": 0.130353,
+      "frame": 2951,
+      "frameAfter": 2952,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 5.598,
+      "t": 7.838976,
+      "frame": 2952,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2952 confirmado em pausa",
+      "whatEn": "Frozen at frame 2952",
+      "whatEs": "Pausa en el cuadro 2952"
     },
     {
-      "t": 5.598,
-      "tEnd": 6.045,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 6.045,
-      "tEnd": 6.15,
-      "waitedS": 0.105,
-      "frame": 3082,
-      "frameAfter": 3084,
+      "t": 7.868297,
+      "tEnd": 7.953679,
+      "waitedS": 0.085382,
+      "frame": 2952,
+      "frameAfter": 2953,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
     },
     {
-      "t": 6.15,
+      "t": 8.72433,
+      "frame": 2953,
       "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
+      "what": "Quadro 2953 confirmado em pausa",
+      "whatEn": "Frozen at frame 2953",
+      "whatEs": "Pausa en el cuadro 2953"
     },
     {
-      "t": 6.15,
-      "tEnd": 6.595,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 6.595,
-      "tEnd": 6.711,
-      "waitedS": 0.116,
-      "frame": 3084,
-      "frameAfter": 3086,
+      "t": 8.751873,
+      "tEnd": 8.868223,
+      "waitedS": 0.11635,
+      "frame": 2953,
+      "frameAfter": 2954,
       "type": "step",
-      "frames": 2,
+      "frames": 1,
       "buttons": []
-    },
-    {
-      "t": 6.711,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 6.711,
-      "tEnd": 7.171,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 7.171,
-      "tEnd": 7.277,
-      "waitedS": 0.106,
-      "frame": 3086,
-      "frameAfter": 3088,
-      "type": "step",
-      "frames": 2,
-      "buttons": []
-    },
-    {
-      "t": 7.277,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 7.277,
-      "tEnd": 7.746,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 7.746,
-      "tEnd": 7.858,
-      "waitedS": 0.112,
-      "frame": 3088,
-      "frameAfter": 3090,
-      "type": "step",
-      "frames": 2,
-      "buttons": []
-    },
-    {
-      "t": 7.858,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 7.858,
-      "tEnd": 8.323,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 8.323,
-      "tEnd": 9.479,
-      "waitedS": 1.156,
-      "frame": 3090,
-      "frameAfter": 3120,
-      "type": "step",
-      "frames": 30,
-      "buttons": []
-    },
-    {
-      "t": 9.479,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem mudou com este step",
-      "whatEn": "In the recording, the picture changed with this step",
-      "whatEs": "En la grabación, la imagen cambió con este paso"
-    },
-    {
-      "t": 9.479,
-      "tEnd": 10.983,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois deste step até o próximo comando",
-      "whatEn": "In the recording, the picture stays still after this step until the next command",
-      "whatEs": "En la grabación, la imagen queda quieta después de este paso hasta el siguiente comando"
-    },
-    {
-      "t": 9.479,
-      "tEnd": 10.983,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a janela inteira fica parada depois do último step",
-      "whatEn": "In the recording, the whole window stays still after the last step",
-      "whatEs": "En la grabación, toda la ventana queda quieta después del último paso"
-    },
-    {
-      "t": 9.487,
-      "tEnd": 10.983,
-      "type": "state",
-      "state": "frozen"
     }
   ]
 }
