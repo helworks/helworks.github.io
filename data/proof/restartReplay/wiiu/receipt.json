@@ -1,11 +1,583 @@
 {
- "platform": "wiiu",
- "feature": "restartReplay",
- "passed": 10,
- "total": 10,
- "date": "2026-12-07",
- "summary": "Gravar e reproduzir (reinício + replay) qualificado no Demo Disc real (Cemu, modo determinístico) via emucap: no boot, no menu e dentro do Cube Test, uma sequência de 60 quadros de entradas é gravada quadro a quadro, o emulador é reiniciado e a mesma sequência reproduzida dá exatamente o mesmo número de quadro, os mesmos registradores PPC e o mesmo digest de toda a MEM1+MEM2 nos 3 pontos de verificação; também numa execução nova do emulador. As entradas chegam de fato ao jogo (sem elas o estado final é outro) e a ferramenta pública verify_determinism confirma 3 reproduções idênticas. Um ponto de partida adulterado é recusado como divergência. Ressalvas: na divergência a resposta do load diz só 'emulador não conectado' e o motivo exato fica no log do emulador; vale para o modo determinístico do Cemu.",
- "summaryEn": "Record and replay (restart + replay) qualified on the real Demo Disc (Cemu, deterministic mode) through emucap: at boot, in the menu and inside Cube Test, a 60-frame input sequence is recorded frame by frame, the emulator is restarted, and replaying the same sequence gives exactly the same frame number, the same PPC registers and the same digest of all MEM1+MEM2 at the 3 checkpoints; also in a fresh emulator launch. The inputs really reach the game (without them the end state differs) and the public verify_determinism tool confirms 3 identical replays. A tampered starting point is refused as a divergence. Caveats: on divergence the load reply only says 'emulator not connected' and the exact reason is in the emulator log; this holds for Cemu's deterministic mode.",
- "summaryEs": "Grabar y reproducir (reinicio + replay) calificado en el Demo Disc real (Cemu, modo determinista) vía emucap: en el arranque, en el menú y dentro del Cube Test, una secuencia de 60 cuadros de entradas se graba cuadro a cuadro, el emulador se reinicia y reproducir la misma secuencia da exactamente el mismo número de cuadro, los mismos registros PPC y el mismo digest de toda la MEM1+MEM2 en los 3 puntos de control; también en una ejecución nueva del emulador. Las entradas llegan de verdad al juego (sin ellas el estado final es otro) y la herramienta pública verify_determinism confirma 3 reproducciones idénticas. Un punto de partida adulterado se rechaza como divergencia. Salvedades: ante una divergencia la respuesta del load solo dice 'emulador no conectado' y el motivo exacto queda en el log del emulador; vale para el modo determinista de Cemu.",
- "fullReceiptSha256": "91e52a61ba111d5599acba26e4d6d71cddab1368d88e1a764763bd634824bd0b"
+  "digitalInput": {
+    "requiredKeys": [
+      "a",
+      "b",
+      "x",
+      "y",
+      "l",
+      "r",
+      "stick_l",
+      "stick_r",
+      "zl",
+      "zr",
+      "up",
+      "down",
+      "left",
+      "right",
+      "plus",
+      "minus",
+      "home"
+    ],
+    "port": 0,
+    "movieSha256": "746294a0019438c90965d6a867ad2edb97af3ea1840554896c085584399aaca3",
+    "checks": {
+      "a": {
+        "checkEvent": "e000852",
+        "mask": 1,
+        "pressFrame": 128,
+        "releaseFrame": 136,
+        "record": {
+          "press": {
+            "input": "e000043",
+            "step": "e000047",
+            "observation": "e000050"
+          },
+          "release": {
+            "input": "e000052",
+            "step": "e000056",
+            "observation": "e000059"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000398",
+            "step": "e000402",
+            "observation": "e000405"
+          },
+          "release": {
+            "input": "e000407",
+            "step": "e000411",
+            "observation": "e000414"
+          }
+        },
+        "pressDigest": "98de686d",
+        "releaseDigest": "5f249345"
+      },
+      "b": {
+        "checkEvent": "e000853",
+        "mask": 2,
+        "pressFrame": 144,
+        "releaseFrame": 152,
+        "record": {
+          "press": {
+            "input": "e000061",
+            "step": "e000065",
+            "observation": "e000068"
+          },
+          "release": {
+            "input": "e000070",
+            "step": "e000074",
+            "observation": "e000077"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000416",
+            "step": "e000420",
+            "observation": "e000423"
+          },
+          "release": {
+            "input": "e000425",
+            "step": "e000429",
+            "observation": "e000432"
+          }
+        },
+        "pressDigest": "960052a5",
+        "releaseDigest": "e265da8d"
+      },
+      "x": {
+        "checkEvent": "e000854",
+        "mask": 4,
+        "pressFrame": 160,
+        "releaseFrame": 168,
+        "record": {
+          "press": {
+            "input": "e000079",
+            "step": "e000083",
+            "observation": "e000086"
+          },
+          "release": {
+            "input": "e000088",
+            "step": "e000092",
+            "observation": "e000095"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000434",
+            "step": "e000438",
+            "observation": "e000441"
+          },
+          "release": {
+            "input": "e000443",
+            "step": "e000447",
+            "observation": "e000450"
+          }
+        },
+        "pressDigest": "d12484f5",
+        "releaseDigest": "3f91cafd"
+      },
+      "y": {
+        "checkEvent": "e000855",
+        "mask": 8,
+        "pressFrame": 176,
+        "releaseFrame": 184,
+        "record": {
+          "press": {
+            "input": "e000097",
+            "step": "e000101",
+            "observation": "e000104"
+          },
+          "release": {
+            "input": "e000106",
+            "step": "e000110",
+            "observation": "e000113"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000452",
+            "step": "e000456",
+            "observation": "e000459"
+          },
+          "release": {
+            "input": "e000461",
+            "step": "e000465",
+            "observation": "e000468"
+          }
+        },
+        "pressDigest": "113d83a5",
+        "releaseDigest": "1d4f6b8d"
+      },
+      "l": {
+        "checkEvent": "e000856",
+        "mask": 16,
+        "pressFrame": 192,
+        "releaseFrame": 200,
+        "record": {
+          "press": {
+            "input": "e000115",
+            "step": "e000119",
+            "observation": "e000122"
+          },
+          "release": {
+            "input": "e000124",
+            "step": "e000128",
+            "observation": "e000131"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000470",
+            "step": "e000474",
+            "observation": "e000477"
+          },
+          "release": {
+            "input": "e000479",
+            "step": "e000483",
+            "observation": "e000486"
+          }
+        },
+        "pressDigest": "95085a55",
+        "releaseDigest": "7f0894dd"
+      },
+      "r": {
+        "checkEvent": "e000857",
+        "mask": 32,
+        "pressFrame": 208,
+        "releaseFrame": 216,
+        "record": {
+          "press": {
+            "input": "e000133",
+            "step": "e000137",
+            "observation": "e000140"
+          },
+          "release": {
+            "input": "e000142",
+            "step": "e000146",
+            "observation": "e000149"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000488",
+            "step": "e000492",
+            "observation": "e000495"
+          },
+          "release": {
+            "input": "e000497",
+            "step": "e000501",
+            "observation": "e000504"
+          }
+        },
+        "pressDigest": "4f4d7da5",
+        "releaseDigest": "7645200d"
+      },
+      "stick_l": {
+        "checkEvent": "e000858",
+        "mask": 64,
+        "pressFrame": 224,
+        "releaseFrame": 232,
+        "record": {
+          "press": {
+            "input": "e000151",
+            "step": "e000155",
+            "observation": "e000158"
+          },
+          "release": {
+            "input": "e000160",
+            "step": "e000164",
+            "observation": "e000167"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000506",
+            "step": "e000510",
+            "observation": "e000513"
+          },
+          "release": {
+            "input": "e000515",
+            "step": "e000519",
+            "observation": "e000522"
+          }
+        },
+        "pressDigest": "921c9475",
+        "releaseDigest": "bcaac6fd"
+      },
+      "stick_r": {
+        "checkEvent": "e000859",
+        "mask": 128,
+        "pressFrame": 240,
+        "releaseFrame": 248,
+        "record": {
+          "press": {
+            "input": "e000169",
+            "step": "e000173",
+            "observation": "e000176"
+          },
+          "release": {
+            "input": "e000178",
+            "step": "e000182",
+            "observation": "e000185"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000524",
+            "step": "e000528",
+            "observation": "e000531"
+          },
+          "release": {
+            "input": "e000533",
+            "step": "e000537",
+            "observation": "e000540"
+          }
+        },
+        "pressDigest": "bc852c05",
+        "releaseDigest": "dc82f06d"
+      },
+      "zl": {
+        "checkEvent": "e000860",
+        "mask": 256,
+        "pressFrame": 256,
+        "releaseFrame": 264,
+        "record": {
+          "press": {
+            "input": "e000187",
+            "step": "e000191",
+            "observation": "e000194"
+          },
+          "release": {
+            "input": "e000196",
+            "step": "e000200",
+            "observation": "e000203"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000542",
+            "step": "e000546",
+            "observation": "e000549"
+          },
+          "release": {
+            "input": "e000551",
+            "step": "e000555",
+            "observation": "e000558"
+          }
+        },
+        "pressDigest": "99e33f95",
+        "releaseDigest": "5c8cd19d"
+      },
+      "zr": {
+        "checkEvent": "e000861",
+        "mask": 512,
+        "pressFrame": 272,
+        "releaseFrame": 280,
+        "record": {
+          "press": {
+            "input": "e000205",
+            "step": "e000209",
+            "observation": "e000212"
+          },
+          "release": {
+            "input": "e000214",
+            "step": "e000218",
+            "observation": "e000221"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000560",
+            "step": "e000564",
+            "observation": "e000567"
+          },
+          "release": {
+            "input": "e000569",
+            "step": "e000573",
+            "observation": "e000576"
+          }
+        },
+        "pressDigest": "3d232ae5",
+        "releaseDigest": "91ca12cd"
+      },
+      "up": {
+        "checkEvent": "e000862",
+        "mask": 1024,
+        "pressFrame": 288,
+        "releaseFrame": 296,
+        "record": {
+          "press": {
+            "input": "e000223",
+            "step": "e000227",
+            "observation": "e000230"
+          },
+          "release": {
+            "input": "e000232",
+            "step": "e000236",
+            "observation": "e000239"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000578",
+            "step": "e000582",
+            "observation": "e000585"
+          },
+          "release": {
+            "input": "e000587",
+            "step": "e000591",
+            "observation": "e000594"
+          }
+        },
+        "pressDigest": "b70be1b5",
+        "releaseDigest": "778d2fbd"
+      },
+      "down": {
+        "checkEvent": "e000863",
+        "mask": 2048,
+        "pressFrame": 304,
+        "releaseFrame": 312,
+        "record": {
+          "press": {
+            "input": "e000241",
+            "step": "e000245",
+            "observation": "e000248"
+          },
+          "release": {
+            "input": "e000250",
+            "step": "e000254",
+            "observation": "e000257"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000596",
+            "step": "e000600",
+            "observation": "e000603"
+          },
+          "release": {
+            "input": "e000605",
+            "step": "e000609",
+            "observation": "e000612"
+          }
+        },
+        "pressDigest": "7ccc0145",
+        "releaseDigest": "1682ab2d"
+      },
+      "left": {
+        "checkEvent": "e000864",
+        "mask": 4096,
+        "pressFrame": 320,
+        "releaseFrame": 328,
+        "record": {
+          "press": {
+            "input": "e000259",
+            "step": "e000263",
+            "observation": "e000266"
+          },
+          "release": {
+            "input": "e000268",
+            "step": "e000272",
+            "observation": "e000275"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000614",
+            "step": "e000618",
+            "observation": "e000621"
+          },
+          "release": {
+            "input": "e000623",
+            "step": "e000627",
+            "observation": "e000630"
+          }
+        },
+        "pressDigest": "2f97dd55",
+        "releaseDigest": "6da9dadd"
+      },
+      "right": {
+        "checkEvent": "e000865",
+        "mask": 8192,
+        "pressFrame": 336,
+        "releaseFrame": 344,
+        "record": {
+          "press": {
+            "input": "e000277",
+            "step": "e000281",
+            "observation": "e000284"
+          },
+          "release": {
+            "input": "e000286",
+            "step": "e000290",
+            "observation": "e000293"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000632",
+            "step": "e000636",
+            "observation": "e000639"
+          },
+          "release": {
+            "input": "e000641",
+            "step": "e000645",
+            "observation": "e000648"
+          }
+        },
+        "pressDigest": "fb3d95a5",
+        "releaseDigest": "88be210d"
+      },
+      "plus": {
+        "checkEvent": "e000866",
+        "mask": 16384,
+        "pressFrame": 352,
+        "releaseFrame": 360,
+        "record": {
+          "press": {
+            "input": "e000295",
+            "step": "e000299",
+            "observation": "e000302"
+          },
+          "release": {
+            "input": "e000304",
+            "step": "e000308",
+            "observation": "e000311"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000650",
+            "step": "e000654",
+            "observation": "e000657"
+          },
+          "release": {
+            "input": "e000659",
+            "step": "e000663",
+            "observation": "e000666"
+          }
+        },
+        "pressDigest": "5c75e3f5",
+        "releaseDigest": "d41d337d"
+      },
+      "minus": {
+        "checkEvent": "e000867",
+        "mask": 32768,
+        "pressFrame": 368,
+        "releaseFrame": 376,
+        "record": {
+          "press": {
+            "input": "e000313",
+            "step": "e000317",
+            "observation": "e000320"
+          },
+          "release": {
+            "input": "e000322",
+            "step": "e000326",
+            "observation": "e000329"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000668",
+            "step": "e000672",
+            "observation": "e000675"
+          },
+          "release": {
+            "input": "e000677",
+            "step": "e000681",
+            "observation": "e000684"
+          }
+        },
+        "pressDigest": "bdf3e685",
+        "releaseDigest": "8d96eaed"
+      },
+      "home": {
+        "checkEvent": "e000868",
+        "mask": 65536,
+        "pressFrame": 384,
+        "releaseFrame": 392,
+        "record": {
+          "press": {
+            "input": "e000331",
+            "step": "e000335",
+            "observation": "e000338"
+          },
+          "release": {
+            "input": "e000340",
+            "step": "e000344",
+            "observation": "e000348"
+          }
+        },
+        "replay": {
+          "press": {
+            "input": "e000686",
+            "step": "e000690",
+            "observation": "e000693"
+          },
+          "release": {
+            "input": "e000695",
+            "step": "e000699",
+            "observation": "e000703"
+          }
+        },
+        "pressDigest": "8e9b9715",
+        "releaseDigest": "4efc881d"
+      }
+    }
+  },
+  "platform": "wiiu",
+  "feature": "restartReplay",
+  "passed": 64,
+  "total": 64,
+  "date": "2026-12-14",
+  "runId": "wiiu-replay-full-20261214-r1",
+  "singleRun": true,
+  "fullReceiptSha256": "6cf8dddf1f4e1f855dfdb93ca0b8331d2d73b57996850c1f166090e562edc1b3",
+  "summary": "O jogo registrou a pressão e a soltura dos 17 botões digitais do GamePad. Depois de reiniciar, a repetição reproduziu os mesmos estados em 36 pontos. Trocar A por B ou atrasar A em um quadro mudou o resultado.",
+  "summaryEn": "The game registered presses and releases for all 17 digital GamePad buttons. After a restart, the replay matched the original state at 36 checkpoints. Swapping A for B or delaying A by one frame changed the result.",
+  "summaryEs": "El juego registró la pulsación y la liberación de los 17 botones digitales del GamePad. Tras el reinicio, la repetición reprodujo los mismos estados en 36 puntos. Sustituir A por B o retrasar A un fotograma cambió el resultado.",
+  "evidencePreservation": "Full qualification artifacts preserved privately; fullReceiptSha256 identifies the audited receipt."
 }
