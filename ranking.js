@@ -18,9 +18,6 @@ const harnessCheckpointModel = (() => {
     {id:'timelineSeek',label:'Timeline',short:'TIME',weight:4,steps:[
       ['record','Record recoverable execution points','RECORD',25],['seek','Seek forwards and backwards','SEEK',35],
       ['resume','Resume correctly from the selected point','RESUME',25],['validate','Validate state at multiple seek targets','VALIDATE',15]]},
-    {id:'codeRerun',label:'Code',short:'CODE',weight:5,steps:[
-      ['restore','Restore an earlier execution point','RESTORE',20],['patch','Apply changed game code safely','PATCH',35],
-      ['rerun','Rerun from that point with changed code','RERUN',30],['validate','Validate the changed result reproducibly','VALIDATE',15]]}
   ].map(feature => ({...feature,steps:feature.steps.map(([id,label,short,weight])=>({id,label,short,weight}))}));
   function replayCoverage(coverage, source) {
     // One proof must contain the entire inventory. Never union different proofs.
@@ -308,7 +305,7 @@ function paint() {
     panel, scale: 1 / (devicePixelRatio || 1), ranking, model: harnessCheckpointModel,
     rasterText, smallText, platformPixels, platformImages, platformShortNames,
     scrollOffset: offset, spotlightElapsedMs: elapsed, rankingDurationMs: 60000,
-    tvStatus: player.status
+    tvStatus: player.status, showVerified: true
   });
   step = result.scrollStep;
   player.sync(result.tv, highlights, true);

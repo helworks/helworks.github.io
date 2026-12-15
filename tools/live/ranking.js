@@ -2,7 +2,7 @@
 (function (root) {
   'use strict';
   const ink = '#f0cf86', off = '#282119', background = '#100c15', muted = '#b29c72';
-  const labels = ['PAUSE', 'FRAMES', 'SAVE/LOAD', 'REPLAY', 'TIMELINE', 'CODE'];
+  const allLabels = ['PAUSE', 'FRAMES', 'SAVE/LOAD', 'REPLAY', 'TIMELINE', 'CODE'];
   const icons = [
     ['1100011','1100011','1100011','1100011','1100011','1100011','1100011'],
     ['1000011','1100011','1110011','1111011','1110011','1100011','1000011'],
@@ -85,7 +85,8 @@
     const rankWidth = 15, logoLeft = 16, nameLeft = 50;
     const rankingRight = Math.round(columns * .7);
     const totalLeft = Math.round(rankingRight * .325), featureLeft = Math.round(rankingRight * .415);
-    const cellWidth = (rankingRight - featureLeft - margin) / 6;
+    const labels = allLabels.slice(0, model.definitions?.length || allLabels.length);
+    const cellWidth = (rankingRight - featureLeft - margin) / labels.length;
     const scrollOffset = Number.isFinite(options.scrollOffset) ? options.scrollOffset : 0;
     const entries = scrollingRows(ranking.length, rowHeight, contentTop, footerTop, scrollOffset);
     const spotlightRank = spotlightIndex(options.spotlightElapsedMs, options.rankingDurationMs, ranking.length);
@@ -127,7 +128,7 @@
     center(smallText('NO'), 0, rankWidth, 10);
     put(smallText('PLATFORM'), nameLeft, 10);
     center(smallText('TOTAL'), totalLeft, featureLeft - 2, 10);
-    const tableLabels = ['PAUSE', 'FRAMES', 'SAVE', 'REPLAY', 'TIME', 'CODE'];
+    const tableLabels = labels.length === 5 ? labels : ['PAUSE', 'FRAMES', 'SAVE', 'REPLAY', 'TIME', 'CODE'];
     tableLabels.forEach((label, index) => center(smallText(label), Math.floor(featureLeft + index * cellWidth), Math.floor(featureLeft + (index + 1) * cellWidth), 10));
     rule(contentTop - 2, 0, rankingRight, muted);
 
@@ -217,17 +218,19 @@
       center(rasterText(displayLabel(leader)), spotlightLeft, spotlightRight, scoreTop);
       center(smallText('OVERALL PROGRESS'), spotlightLeft, spotlightRight, scoreTop + 11, muted);
       rule(scoreTop + 20, spotlightLeft, spotlightRight, muted);
-      center(smallText('NEXT TARGET'), spotlightLeft, spotlightRight, scoreTop + 24, muted);
+      center(smallText(nextStep || !options.showVerified ? 'NEXT TARGET' : 'VERIFIED'), spotlightLeft, spotlightRight, scoreTop + 24, muted);
       if (nextStep) {
         const targetBottom = paragraph(nextFeature.label, scoreTop + 33);
         paragraph(nextStep.label, targetBottom + 2);
+      } else if (options.showVerified) {
+        paragraph(leader.verified + '/' + labels.length + ' THROUGH TIMELINE', scoreTop + 35);
       } else {
         paragraph('All checkpoints complete', scoreTop + 35);
       }
     }
     rule(footerTop);
     labels.forEach((label, index) => {
-      const left = Math.floor(index * columns / 6), right = Math.floor((index + 1) * columns / 6);
+      const left = Math.floor(index * columns / labels.length), right = Math.floor((index + 1) * columns / labels.length);
       const text = smallText(label), group = 9 + text[0].length, start = left + Math.floor((right - left - group) / 2);
       put(icons[index], start, footerTop + 4); put(text, start + 9, footerTop + 5);
       const summary = average(ranking.map(platform => platform.features[index]).filter(Boolean));
