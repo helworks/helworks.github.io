@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100c15">
+  <title>Helworks · Demo Disc Ranking</title>
+  <link rel="icon" href="assets/brand/helworks.png">
+  <style>
+    body { margin: 0; background: #100c15; color: #f0cf86; font: 1rem system-ui; overflow: hidden }
+    main { position: fixed; inset: 0; display: grid; place-items: center }
+    #board { position: absolute; left: 50%; top: 50%; width: 1280px; height: 720px;
+      transform: translate(-50%, -50%) scale(var(--scale, 1)); overflow: hidden }
+    canvas { display: block }
+    video { display: none; position: absolute; object-fit: contain; pointer-events: none }
+    video[data-ready="true"] { display: block }
+    #status { position: relative; margin: 0; padding: 1em; background: #100c15 }
+  </style>
+  <script src="catalog.js" defer></script>
+  <script src="platform-logos.js" defer></script>
+  <script src="tools/live/ranking.js" defer></script>
+  <script src="ranking.js" defer></script>
+</head>
+<body>
+  <main aria-label="Helworks Demo Disc ranking">
+    <div id="board">
+      <canvas width="1280" height="720" role="img" aria-label="Platform ranking"></canvas>
+      <video muted playsinline loop preload="metadata" aria-label="Featured platform footage"></video>
+    </div>
+    <p id="status" role="status">Loading ranking…</p>
+  </main>
+</body>
+</html>
