@@ -1,0 +1,341 @@
+{
+  "platform": "xbox",
+  "feature": "restartReplay",
+  "runId": "xbox-replay-20261216-r4",
+  "singleRun": true,
+  "passed": 100,
+  "total": 100,
+  "fullReceiptSha256": "c81c9fb1e743b35926d5dfccebe2c7e44c9b367c0bb7f4e7e0619363bc306530",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Xbox original desde o início. A reprodução dos 16 botões coincide em 33 pontos. Trocar A por B ou atrasar A em um quadro altera o estado do jogo. Vídeo sem áudio.",
+  "summaryEn": "Four cold boots on the original Xbox. Replaying all 16 buttons matches at 33 checkpoints. Replacing A with B or delaying A by one frame changes game state. Silent video.",
+  "summaryEs": "Cuatro arranques en frío de Xbox original. La repetición de los 16 botones coincide en 33 puntos. Cambiar A por B o retrasar A un cuadro altera el estado del juego. Vídeo sin audio.",
+  "digitalInput": {
+    "requiredKeys": [
+      "a",
+      "b",
+      "x",
+      "y",
+      "white",
+      "black",
+      "start",
+      "back",
+      "up",
+      "down",
+      "left",
+      "right",
+      "l",
+      "r",
+      "lstick",
+      "rstick"
+    ],
+    "inputSha256": "6da508f55525338af08a60a19f0872e4d01ae0aa50b98e6722a9906c1e51ba9d",
+    "checks": {
+      "a": {
+        "checkId": "replay.release.a",
+        "checkEvent": "replay.63",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 43,
+          "gameMask": 1,
+          "recordedEvent": "record.50",
+          "replayedEvent": "replay.50"
+        },
+        "released": {
+          "frame": 55,
+          "gameMask": 0,
+          "recordedEvent": "record.63",
+          "replayedEvent": "replay.63"
+        }
+      },
+      "b": {
+        "checkId": "replay.release.b",
+        "checkEvent": "replay.89",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 67,
+          "gameMask": 2,
+          "recordedEvent": "record.76",
+          "replayedEvent": "replay.76"
+        },
+        "released": {
+          "frame": 79,
+          "gameMask": 0,
+          "recordedEvent": "record.89",
+          "replayedEvent": "replay.89"
+        }
+      },
+      "x": {
+        "checkId": "replay.release.x",
+        "checkEvent": "replay.115",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 91,
+          "gameMask": 4,
+          "recordedEvent": "record.102",
+          "replayedEvent": "replay.102"
+        },
+        "released": {
+          "frame": 103,
+          "gameMask": 0,
+          "recordedEvent": "record.115",
+          "replayedEvent": "replay.115"
+        }
+      },
+      "y": {
+        "checkId": "replay.release.y",
+        "checkEvent": "replay.141",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 115,
+          "gameMask": 8,
+          "recordedEvent": "record.128",
+          "replayedEvent": "replay.128"
+        },
+        "released": {
+          "frame": 127,
+          "gameMask": 0,
+          "recordedEvent": "record.141",
+          "replayedEvent": "replay.141"
+        }
+      },
+      "white": {
+        "checkId": "replay.release.white",
+        "checkEvent": "replay.167",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 139,
+          "gameMask": 16,
+          "recordedEvent": "record.154",
+          "replayedEvent": "replay.154"
+        },
+        "released": {
+          "frame": 151,
+          "gameMask": 0,
+          "recordedEvent": "record.167",
+          "replayedEvent": "replay.167"
+        }
+      },
+      "black": {
+        "checkId": "replay.release.black",
+        "checkEvent": "replay.193",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 163,
+          "gameMask": 32,
+          "recordedEvent": "record.180",
+          "replayedEvent": "replay.180"
+        },
+        "released": {
+          "frame": 175,
+          "gameMask": 0,
+          "recordedEvent": "record.193",
+          "replayedEvent": "replay.193"
+        }
+      },
+      "start": {
+        "checkId": "replay.release.start",
+        "checkEvent": "replay.219",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 187,
+          "gameMask": 16384,
+          "recordedEvent": "record.206",
+          "replayedEvent": "replay.206"
+        },
+        "released": {
+          "frame": 199,
+          "gameMask": 0,
+          "recordedEvent": "record.219",
+          "replayedEvent": "replay.219"
+        }
+      },
+      "back": {
+        "checkId": "replay.release.back",
+        "checkEvent": "replay.245",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 211,
+          "gameMask": 32768,
+          "recordedEvent": "record.232",
+          "replayedEvent": "replay.232"
+        },
+        "released": {
+          "frame": 223,
+          "gameMask": 0,
+          "recordedEvent": "record.245",
+          "replayedEvent": "replay.245"
+        }
+      },
+      "up": {
+        "checkId": "replay.release.up",
+        "checkEvent": "replay.271",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 235,
+          "gameMask": 1024,
+          "recordedEvent": "record.258",
+          "replayedEvent": "replay.258"
+        },
+        "released": {
+          "frame": 247,
+          "gameMask": 0,
+          "recordedEvent": "record.271",
+          "replayedEvent": "replay.271"
+        }
+      },
+      "down": {
+        "checkId": "replay.release.down",
+        "checkEvent": "replay.297",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 259,
+          "gameMask": 2048,
+          "recordedEvent": "record.284",
+          "replayedEvent": "replay.284"
+        },
+        "released": {
+          "frame": 271,
+          "gameMask": 0,
+          "recordedEvent": "record.297",
+          "replayedEvent": "replay.297"
+        }
+      },
+      "left": {
+        "checkId": "replay.release.left",
+        "checkEvent": "replay.323",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 283,
+          "gameMask": 4096,
+          "recordedEvent": "record.310",
+          "replayedEvent": "replay.310"
+        },
+        "released": {
+          "frame": 295,
+          "gameMask": 0,
+          "recordedEvent": "record.323",
+          "replayedEvent": "replay.323"
+        }
+      },
+      "right": {
+        "checkId": "replay.release.right",
+        "checkEvent": "replay.349",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 307,
+          "gameMask": 8192,
+          "recordedEvent": "record.336",
+          "replayedEvent": "replay.336"
+        },
+        "released": {
+          "frame": 319,
+          "gameMask": 0,
+          "recordedEvent": "record.349",
+          "replayedEvent": "replay.349"
+        }
+      },
+      "l": {
+        "checkId": "replay.release.l",
+        "checkEvent": "replay.375",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 331,
+          "gameMask": 256,
+          "recordedEvent": "record.362",
+          "replayedEvent": "replay.362"
+        },
+        "released": {
+          "frame": 343,
+          "gameMask": 0,
+          "recordedEvent": "record.375",
+          "replayedEvent": "replay.375"
+        }
+      },
+      "r": {
+        "checkId": "replay.release.r",
+        "checkEvent": "replay.401",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 355,
+          "gameMask": 512,
+          "recordedEvent": "record.388",
+          "replayedEvent": "replay.388"
+        },
+        "released": {
+          "frame": 367,
+          "gameMask": 0,
+          "recordedEvent": "record.401",
+          "replayedEvent": "replay.401"
+        }
+      },
+      "lstick": {
+        "checkId": "replay.release.lstick",
+        "checkEvent": "replay.427",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 379,
+          "gameMask": 64,
+          "recordedEvent": "record.414",
+          "replayedEvent": "replay.414"
+        },
+        "released": {
+          "frame": 391,
+          "gameMask": 0,
+          "recordedEvent": "record.427",
+          "replayedEvent": "replay.427"
+        }
+      },
+      "rstick": {
+        "checkId": "replay.release.rstick",
+        "checkEvent": "replay.453",
+        "press": true,
+        "release": true,
+        "replayMatch": true,
+        "held": {
+          "frame": 403,
+          "gameMask": 128,
+          "recordedEvent": "record.440",
+          "replayedEvent": "replay.440"
+        },
+        "released": {
+          "frame": 415,
+          "gameMask": 0,
+          "recordedEvent": "record.453",
+          "replayedEvent": "replay.453"
+        }
+      }
+    }
+  },
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}

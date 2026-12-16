@@ -5,173 +5,425 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 12.552,
+    "durationS": 184.904,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T20:23:21.333Z",
+  "recordedUtc": "2026-12-16T19:34:06.441000Z",
   "subject": {
-    "adapter": "xemu (emucap QMP+GDB bridge)",
-    "emulatorSha256": "3da7cf5eb4ffe96ddbd2ec0a19fe301230aad38d9327e8007e2ec3d0bf494e1c",
-    "discSha256": "b1987203976f00ea306a50de023d0950ffba131fab8603e71004841bf2aa2788",
-    "contentName": "current-rendering.iso",
-    "scene": "Rendering (rotating cube) reached from the main menu with two A presses"
+    "emulatorSha256": "0b674e9a32b8025f0aa20b396a4d8ca790dcae55910ed0d7b10b671547dd0ac6",
+    "contentSha256": "b1987203976f00ea306a50de023d0950ffba131fab8603e71004841bf2aa2788",
+    "renderer": "xemu / software OpenGL",
+    "producerPinsSha256": "49039662a146660a7db2cb673e7d0011d801fd1bc25df58b840d8d049d7446e4",
+    "scope": "same_generation"
   },
   "start": {
-    "frame": 3066,
+    "frame": 2944,
     "state": "frozen"
   },
   "completeness": "full",
-  "completenessNote": "\"frame\" is the frame the guest was frozen at after the previous command. The register read after the load has no logged time; its check is shown at the load acknowledgement.",
-  "source": "manifest.json",
+  "completenessNote": null,
+  "source": "recording",
   "events": [
     {
       "t": 0,
-      "tEnd": 2.633,
+      "tEnd": 1.984,
       "type": "state",
-      "state": "frozen"
+      "state": "frozen",
+      "frame": 2944,
+      "frameAfter": 2944
     },
     {
-      "t": 0,
-      "tEnd": 2.613,
       "type": "check",
+      "t": 1.984,
       "ok": true,
-      "what": "Na gravação, a imagem fica parada antes do save",
-      "whatEn": "In the recording, the picture stays still before the save",
-      "whatEs": "En la grabación, la imagen queda quieta antes del save"
+      "what": "A cena chegou ao quadro 2944",
+      "whatEn": "The scene reached frame 2944",
+      "whatEs": "La escena llegó al cuadro 2944"
     },
     {
-      "t": 0.667,
-      "tEnd": 0.997,
-      "waitedS": 0.33,
-      "frame": null,
-      "frameAfter": 3066,
-      "type": "save",
-      "sha256": "4dd836bea555d4dbe71c502e919ea35c6d5c32e5e835a05c3d20996d38904e6c"
+      "t": 2.269185,
+      "tEnd": 3.331137,
+      "frame": 2944,
+      "frameAfter": 2944,
+      "waitedS": 1.061952,
+      "type": "save"
     },
     {
-      "t": 2.613,
-      "tEnd": 2.633,
-      "waitedS": 0.02,
-      "frame": 3066,
-      "frameAfter": 3067,
-      "type": "resume"
-    },
-    {
-      "t": 2.633,
-      "tEnd": 5.255,
+      "t": 13.952,
+      "tEnd": 15.935,
       "type": "state",
-      "state": "running"
+      "state": "frozen",
+      "frame": 2944,
+      "frameAfter": 2944
     },
     {
-      "t": 5.198,
-      "tEnd": 5.255,
-      "waitedS": 0.057,
-      "frame": null,
-      "frameAfter": 3121,
-      "type": "pause"
+      "type": "check",
+      "t": 15.935,
+      "ok": true,
+      "what": "Estado salvo sem alterar o jogo",
+      "whatEn": "State saved without changing the game",
+      "whatEs": "Estado guardado sin alterar el juego"
     },
     {
-      "t": 5.255,
-      "tEnd": 8.937,
+      "t": 16.247295,
+      "tEnd": 17.935504,
+      "frame": 2944,
+      "frameAfter": 3004,
+      "waitedS": 1.688209,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 30
+    },
+    {
+      "t": 28.052,
+      "tEnd": 30.034,
       "type": "state",
-      "state": "frozen"
+      "state": "frozen",
+      "frame": 3004,
+      "frameAfter": 3004
     },
     {
-      "t": 5.255,
-      "tEnd": 6.363,
       "type": "check",
+      "t": 30.034,
       "ok": true,
-      "what": "Na gravação, a imagem fica parada entre a pausa e o load",
-      "whatEn": "In the recording, the picture stays still between the pause and the load",
-      "whatEs": "En la grabación, la imagen queda quieta entre la pausa y el load"
+      "what": "Primeiro avanço até o quadro 3004",
+      "whatEn": "First advance to frame 3004",
+      "whatEs": "Primer avance hasta el cuadro 3004"
     },
     {
-      "t": 5.255,
-      "type": "check",
-      "ok": true,
-      "what": "Depois de rodar, a imagem é diferente da do momento salvo (o jogo andou)",
-      "whatEn": "After running, the picture differs from the saved moment (the game moved on)",
-      "whatEs": "Después de correr, la imagen es distinta de la del momento guardado (el juego avanzó)"
+      "t": 30.300828,
+      "tEnd": 33.426968,
+      "frame": 3004,
+      "frameAfter": 3124,
+      "waitedS": 3.12614,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "right"
+      ],
+      "frames": 42
     },
     {
-      "t": 6.363,
-      "tEnd": 7.242,
-      "waitedS": 0.879,
-      "frame": 3121,
-      "frameAfter": 3121,
-      "type": "load",
-      "sha256": "4dd836bea555d4dbe71c502e919ea35c6d5c32e5e835a05c3d20996d38904e6c"
-    },
-    {
-      "t": 7.242,
-      "tEnd": 8.923,
-      "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem fica parada depois do load, até o jogo voltar a rodar",
-      "whatEn": "In the recording, the picture stays still after the load until the game runs again",
-      "whatEs": "En la grabación, la imagen queda quieta después del load hasta que el juego vuelve a correr"
-    },
-    {
-      "t": 7.242,
-      "type": "check",
-      "ok": true,
-      "what": "Logo depois do load a janela mostra a imagem do momento salvo",
-      "whatEn": "Right after the load the window shows the saved-moment picture",
-      "whatEs": "Justo después del load la ventana muestra la imagen del momento guardado"
-    },
-    {
-      "t": 7.242,
-      "type": "check",
-      "ok": true,
-      "what": "Depois do load os registradores da CPU são iguais aos do momento salvo",
-      "whatEn": "After the load the CPU registers equal those of the saved moment",
-      "whatEs": "Después del load los registros de la CPU son iguales a los del momento guardado"
-    },
-    {
-      "t": 8.923,
-      "tEnd": 8.937,
-      "waitedS": 0.014,
-      "frame": 3121,
-      "frameAfter": 3122,
-      "type": "resume"
-    },
-    {
-      "t": 8.923,
-      "tEnd": 11.586,
-      "type": "check",
-      "ok": true,
-      "what": "Depois do load o jogo repete as mesmas imagens que mostrou depois do save, na mesma ordem e a partir da mesma primeira imagem",
-      "whatEn": "After the load the game repeats the pictures it showed after the save, in the same order and from the same first picture",
-      "whatEs": "Después del load el juego repite las mismas imágenes que mostró después del save, en el mismo orden y desde la misma primera imagen"
-    },
-    {
-      "t": 8.937,
-      "tEnd": 11.586,
+      "t": 43.351,
+      "tEnd": 45.334,
       "type": "state",
-      "state": "running"
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
     },
     {
-      "t": 11.526,
-      "tEnd": 11.586,
-      "waitedS": 0.06,
-      "frame": null,
-      "frameAfter": 3169,
-      "type": "pause"
-    },
-    {
-      "t": 11.586,
-      "tEnd": 12.552,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 11.586,
-      "tEnd": 12.552,
       "type": "check",
+      "t": 45.334,
       "ok": true,
-      "what": "Na gravação, a imagem fica parada depois da última pausa",
-      "whatEn": "In the recording, the picture stays still after the last pause",
-      "whatEs": "En la grabación, la imagen queda quieta después de la última pausa"
+      "what": "O jogo avançou até o quadro 3124",
+      "whatEn": "The game advanced to frame 3124",
+      "whatEs": "El juego avanzó hasta el cuadro 3124"
+    },
+    {
+      "t": 45.749815,
+      "tEnd": 45.752485,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.00267,
+      "type": "note",
+      "what": "Carga recusada por estado ausente",
+      "whatEn": "Load refused for missing state",
+      "whatEs": "Carga rechazada por estado ausente"
+    },
+    {
+      "t": 56.135,
+      "tEnd": 58.118,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 58.118,
+      "ok": true,
+      "what": "Carga recusada por arquivo ausente",
+      "whatEn": "Load rejected for missing file",
+      "whatEs": "Carga rechazada por archivo ausente"
+    },
+    {
+      "t": 58.501052,
+      "tEnd": 58.503492,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.00244,
+      "type": "note",
+      "what": "Carga recusada por dados inválidos",
+      "whatEn": "Load refused for invalid data",
+      "whatEs": "Carga rechazada por datos inválidos"
+    },
+    {
+      "t": 68.768,
+      "tEnd": 70.751,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 70.751,
+      "ok": true,
+      "what": "Carga recusada por dados inválidos",
+      "whatEn": "Load rejected for invalid data",
+      "whatEs": "Carga rechazada por datos inválidos"
+    },
+    {
+      "t": 71.028408,
+      "tEnd": 71.028706,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.000298,
+      "type": "note",
+      "what": "Carga recusada por estado sem vínculo",
+      "whatEn": "Load refused for unbound state",
+      "whatEs": "Carga rechazada por estado sin vínculo"
+    },
+    {
+      "t": 80.852,
+      "tEnd": 82.835,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 82.835,
+      "ok": true,
+      "what": "Carga recusada por estado sem vínculo",
+      "whatEn": "Load rejected for unbound state",
+      "whatEs": "Carga rechazada por estado sin vínculo"
+    },
+    {
+      "t": 83.119307,
+      "tEnd": 83.121739,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.002432,
+      "type": "note",
+      "what": "Carga recusada por estado incompleto",
+      "whatEn": "Load refused for truncated state",
+      "whatEs": "Carga rechazada por estado incompleto"
+    },
+    {
+      "t": 93.302,
+      "tEnd": 95.286,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 95.286,
+      "ok": true,
+      "what": "Carga recusada por estado incompleto",
+      "whatEn": "Load rejected for truncated state",
+      "whatEs": "Carga rechazada por estado incompleto"
+    },
+    {
+      "t": 95.545436,
+      "tEnd": 95.545875,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.000439,
+      "type": "note",
+      "what": "Carga recusada por estado corrompido",
+      "whatEn": "Load refused for corrupted state",
+      "whatEs": "Carga rechazada por estado dañado"
+    },
+    {
+      "t": 105.569,
+      "tEnd": 107.552,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 107.552,
+      "ok": true,
+      "what": "Carga recusada por estado corrompido",
+      "whatEn": "Load rejected for corrupted state",
+      "whatEs": "Carga rechazada por estado dañado"
+    },
+    {
+      "t": 107.813827,
+      "tEnd": 107.814124,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.000297,
+      "type": "note",
+      "what": "Carga recusada por vínculo alterado",
+      "whatEn": "Load refused for modified binding",
+      "whatEs": "Carga rechazada por vínculo alterado"
+    },
+    {
+      "t": 118.253,
+      "tEnd": 120.237,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 120.237,
+      "ok": true,
+      "what": "Carga recusada por vínculo alterado",
+      "whatEn": "Load rejected for modified binding",
+      "whatEs": "Carga rechazada por vínculo modificado"
+    },
+    {
+      "t": 120.523613,
+      "tEnd": 120.524175,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.000562,
+      "type": "note",
+      "what": "Carga recusada por outra mídia",
+      "whatEn": "Load refused for different disc",
+      "whatEs": "Carga rechazada por otro disco"
+    },
+    {
+      "t": 129.97,
+      "tEnd": 131.969,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 131.969,
+      "ok": true,
+      "what": "Carga recusada por estado de PS1",
+      "whatEn": "Load rejected for PS1 state",
+      "whatEs": "Carga rechazada por estado de PS1"
+    },
+    {
+      "t": 132.254825,
+      "tEnd": 132.25516,
+      "frame": 3124,
+      "frameAfter": 3124,
+      "waitedS": 0.000335,
+      "type": "note",
+      "what": "Carga recusada por caminho relativo",
+      "whatEn": "Load refused for relative path",
+      "whatEs": "Carga rechazada por ruta relativa"
+    },
+    {
+      "t": 141.987,
+      "tEnd": 143.97,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3124,
+      "frameAfter": 3124
+    },
+    {
+      "type": "check",
+      "t": 143.97,
+      "ok": true,
+      "what": "Carga recusada por caminho relativo",
+      "whatEn": "Load rejected for relative path",
+      "whatEs": "Carga rechazada por ruta relativa"
+    },
+    {
+      "t": 144.248124,
+      "tEnd": 144.777133,
+      "frame": 3124,
+      "frameAfter": 2944,
+      "waitedS": 0.529009,
+      "type": "load"
+    },
+    {
+      "t": 155.704,
+      "tEnd": 157.687,
+      "type": "state",
+      "state": "frozen",
+      "frame": 2944,
+      "frameAfter": 2944
+    },
+    {
+      "type": "check",
+      "t": 157.687,
+      "ok": true,
+      "what": "Retorno ao quadro salvo 2944",
+      "whatEn": "Return to saved frame 2944",
+      "whatEs": "Regreso al cuadro guardado 2944"
+    },
+    {
+      "t": 169.054,
+      "tEnd": 171.037,
+      "type": "state",
+      "state": "frozen",
+      "frame": 2944,
+      "frameAfter": 2944
+    },
+    {
+      "t": 169.054,
+      "tEnd": 169.054,
+      "type": "note",
+      "frame": 2944,
+      "what": "O jogo permaneceu no quadro restaurado por pelo menos um segundo",
+      "whatEn": "The game stayed at the restored frame for at least one second",
+      "whatEs": "El juego permaneció en el cuadro restaurado durante al menos un segundo"
+    },
+    {
+      "type": "check",
+      "t": 171.037,
+      "ok": true,
+      "what": "Estado restaurado estável por pelo menos um segundo",
+      "whatEn": "Restored state stable for at least one second",
+      "whatEs": "Estado restaurado estable durante al menos un segundo"
+    },
+    {
+      "t": 171.360811,
+      "tEnd": 172.943862,
+      "frame": 2944,
+      "frameAfter": 3004,
+      "waitedS": 1.583051,
+      "type": "input",
+      "action": "hold",
+      "buttons": [
+        "up"
+      ],
+      "frames": 30
+    },
+    {
+      "t": 182.904,
+      "tEnd": 184.887,
+      "type": "state",
+      "state": "frozen",
+      "frame": 3004,
+      "frameAfter": 3004
+    },
+    {
+      "t": 182.904,
+      "tEnd": 182.904,
+      "type": "note",
+      "frame": 3004,
+      "what": "A imagem coincide com a primeira passagem pelo quadro 3004",
+      "whatEn": "The image matches the first visit to frame 3004",
+      "whatEs": "La imagen coincide con la primera pasada por el cuadro 3004"
+    },
+    {
+      "type": "check",
+      "t": 184.887,
+      "ok": true,
+      "what": "O estado do quadro 3004 se repetiu",
+      "whatEn": "The state at frame 3004 matched",
+      "whatEs": "Se repitió el estado del cuadro 3004"
     }
   ]
 }

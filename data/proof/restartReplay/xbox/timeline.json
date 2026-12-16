@@ -1,0 +1,10207 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "xbox",
+  "feature": "restartReplay",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 15.666666667,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-16T19:23:12.114773Z",
+  "subject": {
+    "adapter": "xemu",
+    "clock": "60 guest vblanks per second from scene entry in each of four boots, no audio",
+    "contentName": "Xbox Demo Disc, Replay",
+    "contentSha256": "4109be7ef963498a8e83b03d84f7e416654619b954365b7a1f66ac8970c48df3",
+    "emulatorSha256": "0b674e9a32b8025f0aa20b396a4d8ca790dcae55910ed0d7b10b671547dd0ac6",
+    "firstFrame": 679,
+    "inputSha256": "6da508f55525338af08a60a19f0872e4d01ae0aa50b98e6722a9906c1e51ba9d",
+    "renderer": "xemu guest screenshot, 640x480 RGB24",
+    "serverSha256": "88c33393f235c85c49333c8a620b71047045b7405fb343fe94c1dd5f41bb8760",
+    "xbeSha256": "54bf0319754f90d378931b8023e6a9877b191713c5cd689beba1b172efefd6c1"
+  },
+  "start": {
+    "frame": 0,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 0,
+      "type": "check",
+      "what": "Gravação · Início a frio verificado",
+      "whatEn": "Recording · Cold boot verified",
+      "whatEs": "Grabación · Arranque en frío verificado"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 0,
+      "type": "check",
+      "what": "Gravação · CPU na atualização da cena",
+      "whatEn": "Recording · CPU in the scene update",
+      "whatEs": "Grabación · CPU en la actualización de la escena"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 0,
+      "type": "check",
+      "what": "Gravação · Código idêntico ao XBE",
+      "whatEn": "Recording · Code matches the XBE",
+      "whatEs": "Grabación · Código idéntico al XBE"
+    },
+    {
+      "buttons": [],
+      "frame": 0,
+      "frameAfter": 1,
+      "frames": 1,
+      "t": 0,
+      "tEnd": 0.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 1,
+      "frameAfter": 2,
+      "frames": 1,
+      "t": 0.016666667,
+      "tEnd": 0.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 2,
+      "frameAfter": 3,
+      "frames": 1,
+      "t": 0.033333333,
+      "tEnd": 0.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 3,
+      "frameAfter": 4,
+      "frames": 1,
+      "t": 0.05,
+      "tEnd": 0.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 4,
+      "frameAfter": 5,
+      "frames": 1,
+      "t": 0.066666667,
+      "tEnd": 0.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 5,
+      "frameAfter": 6,
+      "frames": 1,
+      "t": 0.083333333,
+      "tEnd": 0.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 6,
+      "frameAfter": 7,
+      "frames": 1,
+      "t": 0.1,
+      "tEnd": 0.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 7,
+      "frameAfter": 8,
+      "frames": 1,
+      "t": 0.116666667,
+      "tEnd": 0.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 8,
+      "frameAfter": 9,
+      "frames": 1,
+      "t": 0.133333333,
+      "tEnd": 0.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 9,
+      "frameAfter": 10,
+      "frames": 1,
+      "t": 0.15,
+      "tEnd": 0.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 10,
+      "frameAfter": 11,
+      "frames": 1,
+      "t": 0.166666667,
+      "tEnd": 0.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 11,
+      "frameAfter": 12,
+      "frames": 1,
+      "t": 0.183333333,
+      "tEnd": 0.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 12,
+      "frameAfter": 13,
+      "frames": 1,
+      "t": 0.2,
+      "tEnd": 0.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 13,
+      "frameAfter": 14,
+      "frames": 1,
+      "t": 0.216666667,
+      "tEnd": 0.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 14,
+      "frameAfter": 15,
+      "frames": 1,
+      "t": 0.233333333,
+      "tEnd": 0.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 15,
+      "frameAfter": 16,
+      "frames": 1,
+      "t": 0.25,
+      "tEnd": 0.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 16,
+      "frameAfter": 17,
+      "frames": 1,
+      "t": 0.266666667,
+      "tEnd": 0.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 17,
+      "frameAfter": 18,
+      "frames": 1,
+      "t": 0.283333333,
+      "tEnd": 0.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 18,
+      "frameAfter": 19,
+      "frames": 1,
+      "t": 0.3,
+      "tEnd": 0.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 19,
+      "frameAfter": 20,
+      "frames": 1,
+      "t": 0.316666667,
+      "tEnd": 0.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 20,
+      "frameAfter": 21,
+      "frames": 1,
+      "t": 0.333333333,
+      "tEnd": 0.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 21,
+      "frameAfter": 22,
+      "frames": 1,
+      "t": 0.35,
+      "tEnd": 0.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 22,
+      "frameAfter": 23,
+      "frames": 1,
+      "t": 0.366666667,
+      "tEnd": 0.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 23,
+      "frameAfter": 24,
+      "frames": 1,
+      "t": 0.383333333,
+      "tEnd": 0.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 24,
+      "frameAfter": 25,
+      "frames": 1,
+      "t": 0.4,
+      "tEnd": 0.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 25,
+      "frameAfter": 26,
+      "frames": 1,
+      "t": 0.416666667,
+      "tEnd": 0.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 26,
+      "frameAfter": 27,
+      "frames": 1,
+      "t": 0.433333333,
+      "tEnd": 0.45,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 27,
+      "frameAfter": 28,
+      "frames": 1,
+      "t": 0.45,
+      "tEnd": 0.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 28,
+      "frameAfter": 29,
+      "frames": 1,
+      "t": 0.466666667,
+      "tEnd": 0.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 29,
+      "frameAfter": 30,
+      "frames": 1,
+      "t": 0.483333333,
+      "tEnd": 0.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 30,
+      "frameAfter": 31,
+      "frames": 1,
+      "t": 0.5,
+      "tEnd": 0.516666667,
+      "type": "step"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 0.5,
+      "type": "check",
+      "what": "Gravação · Estado inicial neutro",
+      "whatEn": "Recording · Neutral initial state",
+      "whatEs": "Grabación · Estado inicial neutro"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 0.5,
+      "type": "check",
+      "what": "Gravação · Botão inválido recusado",
+      "whatEn": "Recording · Invalid button rejected",
+      "whatEs": "Grabación · Botón inválido rechazado"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 0.5,
+      "type": "check",
+      "what": "Gravação · Porta inválida recusada",
+      "whatEn": "Recording · Invalid port rejected",
+      "whatEs": "Grabación · Puerto inválido rechazado"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 31,
+      "frameAfter": 32,
+      "frames": 1,
+      "t": 0.516666667,
+      "tEnd": 0.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 32,
+      "frameAfter": 33,
+      "frames": 1,
+      "t": 0.533333333,
+      "tEnd": 0.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 33,
+      "frameAfter": 34,
+      "frames": 1,
+      "t": 0.55,
+      "tEnd": 0.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 34,
+      "frameAfter": 35,
+      "frames": 1,
+      "t": 0.566666667,
+      "tEnd": 0.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 35,
+      "frameAfter": 36,
+      "frames": 1,
+      "t": 0.583333333,
+      "tEnd": 0.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 36,
+      "frameAfter": 37,
+      "frames": 1,
+      "t": 0.6,
+      "tEnd": 0.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 37,
+      "frameAfter": 38,
+      "frames": 1,
+      "t": 0.616666667,
+      "tEnd": 0.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 38,
+      "frameAfter": 39,
+      "frames": 1,
+      "t": 0.633333333,
+      "tEnd": 0.65,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 39,
+      "frameAfter": 40,
+      "frames": 1,
+      "t": 0.65,
+      "tEnd": 0.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 40,
+      "frameAfter": 41,
+      "frames": 1,
+      "t": 0.666666667,
+      "tEnd": 0.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 41,
+      "frameAfter": 42,
+      "frames": 1,
+      "t": 0.683333333,
+      "tEnd": 0.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 42,
+      "frameAfter": 43,
+      "frames": 1,
+      "t": 0.7,
+      "tEnd": 0.716666667,
+      "type": "step"
+    },
+    {
+      "frame": 43,
+      "ok": true,
+      "t": 0.7,
+      "type": "check",
+      "what": "Gravação · Pressão · A",
+      "whatEn": "Recording · Press · A",
+      "whatEs": "Grabación · Pulsación · A"
+    },
+    {
+      "buttons": [],
+      "frame": 43,
+      "frameAfter": 44,
+      "frames": 1,
+      "t": 0.716666667,
+      "tEnd": 0.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 44,
+      "frameAfter": 45,
+      "frames": 1,
+      "t": 0.733333333,
+      "tEnd": 0.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 45,
+      "frameAfter": 46,
+      "frames": 1,
+      "t": 0.75,
+      "tEnd": 0.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 46,
+      "frameAfter": 47,
+      "frames": 1,
+      "t": 0.766666667,
+      "tEnd": 0.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 47,
+      "frameAfter": 48,
+      "frames": 1,
+      "t": 0.783333333,
+      "tEnd": 0.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 48,
+      "frameAfter": 49,
+      "frames": 1,
+      "t": 0.8,
+      "tEnd": 0.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 49,
+      "frameAfter": 50,
+      "frames": 1,
+      "t": 0.816666667,
+      "tEnd": 0.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 50,
+      "frameAfter": 51,
+      "frames": 1,
+      "t": 0.833333333,
+      "tEnd": 0.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 51,
+      "frameAfter": 52,
+      "frames": 1,
+      "t": 0.85,
+      "tEnd": 0.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 52,
+      "frameAfter": 53,
+      "frames": 1,
+      "t": 0.866666667,
+      "tEnd": 0.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 53,
+      "frameAfter": 54,
+      "frames": 1,
+      "t": 0.883333333,
+      "tEnd": 0.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 54,
+      "frameAfter": 55,
+      "frames": 1,
+      "t": 0.9,
+      "tEnd": 0.916666667,
+      "type": "step"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 0.9,
+      "type": "check",
+      "what": "Gravação · Soltura · A",
+      "whatEn": "Recording · Release · A",
+      "whatEs": "Grabación · Liberación · A"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 55,
+      "frameAfter": 56,
+      "frames": 1,
+      "t": 0.916666667,
+      "tEnd": 0.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 56,
+      "frameAfter": 57,
+      "frames": 1,
+      "t": 0.933333333,
+      "tEnd": 0.95,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 57,
+      "frameAfter": 58,
+      "frames": 1,
+      "t": 0.95,
+      "tEnd": 0.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 58,
+      "frameAfter": 59,
+      "frames": 1,
+      "t": 0.966666667,
+      "tEnd": 0.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 59,
+      "frameAfter": 60,
+      "frames": 1,
+      "t": 0.983333333,
+      "tEnd": 1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 60,
+      "frameAfter": 61,
+      "frames": 1,
+      "t": 1,
+      "tEnd": 1.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 61,
+      "frameAfter": 62,
+      "frames": 1,
+      "t": 1.016666667,
+      "tEnd": 1.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 62,
+      "frameAfter": 63,
+      "frames": 1,
+      "t": 1.033333333,
+      "tEnd": 1.05,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 63,
+      "frameAfter": 64,
+      "frames": 1,
+      "t": 1.05,
+      "tEnd": 1.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 64,
+      "frameAfter": 65,
+      "frames": 1,
+      "t": 1.066666667,
+      "tEnd": 1.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 65,
+      "frameAfter": 66,
+      "frames": 1,
+      "t": 1.083333333,
+      "tEnd": 1.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 66,
+      "frameAfter": 67,
+      "frames": 1,
+      "t": 1.1,
+      "tEnd": 1.116666667,
+      "type": "step"
+    },
+    {
+      "frame": 67,
+      "ok": true,
+      "t": 1.1,
+      "type": "check",
+      "what": "Gravação · Pressão · B",
+      "whatEn": "Recording · Press · B",
+      "whatEs": "Grabación · Pulsación · B"
+    },
+    {
+      "buttons": [],
+      "frame": 67,
+      "frameAfter": 68,
+      "frames": 1,
+      "t": 1.116666667,
+      "tEnd": 1.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 68,
+      "frameAfter": 69,
+      "frames": 1,
+      "t": 1.133333333,
+      "tEnd": 1.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 69,
+      "frameAfter": 70,
+      "frames": 1,
+      "t": 1.15,
+      "tEnd": 1.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 70,
+      "frameAfter": 71,
+      "frames": 1,
+      "t": 1.166666667,
+      "tEnd": 1.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 71,
+      "frameAfter": 72,
+      "frames": 1,
+      "t": 1.183333333,
+      "tEnd": 1.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 72,
+      "frameAfter": 73,
+      "frames": 1,
+      "t": 1.2,
+      "tEnd": 1.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 73,
+      "frameAfter": 74,
+      "frames": 1,
+      "t": 1.216666667,
+      "tEnd": 1.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 74,
+      "frameAfter": 75,
+      "frames": 1,
+      "t": 1.233333333,
+      "tEnd": 1.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 75,
+      "frameAfter": 76,
+      "frames": 1,
+      "t": 1.25,
+      "tEnd": 1.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 76,
+      "frameAfter": 77,
+      "frames": 1,
+      "t": 1.266666667,
+      "tEnd": 1.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 77,
+      "frameAfter": 78,
+      "frames": 1,
+      "t": 1.283333333,
+      "tEnd": 1.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 78,
+      "frameAfter": 79,
+      "frames": 1,
+      "t": 1.3,
+      "tEnd": 1.316666667,
+      "type": "step"
+    },
+    {
+      "frame": 79,
+      "ok": true,
+      "t": 1.3,
+      "type": "check",
+      "what": "Gravação · Soltura · B",
+      "whatEn": "Recording · Release · B",
+      "whatEs": "Grabación · Liberación · B"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 79,
+      "frameAfter": 80,
+      "frames": 1,
+      "t": 1.316666667,
+      "tEnd": 1.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 80,
+      "frameAfter": 81,
+      "frames": 1,
+      "t": 1.333333333,
+      "tEnd": 1.35,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 81,
+      "frameAfter": 82,
+      "frames": 1,
+      "t": 1.35,
+      "tEnd": 1.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 82,
+      "frameAfter": 83,
+      "frames": 1,
+      "t": 1.366666667,
+      "tEnd": 1.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 83,
+      "frameAfter": 84,
+      "frames": 1,
+      "t": 1.383333333,
+      "tEnd": 1.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 84,
+      "frameAfter": 85,
+      "frames": 1,
+      "t": 1.4,
+      "tEnd": 1.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 85,
+      "frameAfter": 86,
+      "frames": 1,
+      "t": 1.416666667,
+      "tEnd": 1.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 86,
+      "frameAfter": 87,
+      "frames": 1,
+      "t": 1.433333333,
+      "tEnd": 1.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 87,
+      "frameAfter": 88,
+      "frames": 1,
+      "t": 1.45,
+      "tEnd": 1.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 88,
+      "frameAfter": 89,
+      "frames": 1,
+      "t": 1.466666667,
+      "tEnd": 1.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 89,
+      "frameAfter": 90,
+      "frames": 1,
+      "t": 1.483333333,
+      "tEnd": 1.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 90,
+      "frameAfter": 91,
+      "frames": 1,
+      "t": 1.5,
+      "tEnd": 1.516666667,
+      "type": "step"
+    },
+    {
+      "frame": 91,
+      "ok": true,
+      "t": 1.5,
+      "type": "check",
+      "what": "Gravação · Pressão · X",
+      "whatEn": "Recording · Press · X",
+      "whatEs": "Grabación · Pulsación · X"
+    },
+    {
+      "buttons": [],
+      "frame": 91,
+      "frameAfter": 92,
+      "frames": 1,
+      "t": 1.516666667,
+      "tEnd": 1.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 92,
+      "frameAfter": 93,
+      "frames": 1,
+      "t": 1.533333333,
+      "tEnd": 1.55,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 93,
+      "frameAfter": 94,
+      "frames": 1,
+      "t": 1.55,
+      "tEnd": 1.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 94,
+      "frameAfter": 95,
+      "frames": 1,
+      "t": 1.566666667,
+      "tEnd": 1.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 95,
+      "frameAfter": 96,
+      "frames": 1,
+      "t": 1.583333333,
+      "tEnd": 1.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 96,
+      "frameAfter": 97,
+      "frames": 1,
+      "t": 1.6,
+      "tEnd": 1.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 97,
+      "frameAfter": 98,
+      "frames": 1,
+      "t": 1.616666667,
+      "tEnd": 1.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 98,
+      "frameAfter": 99,
+      "frames": 1,
+      "t": 1.633333333,
+      "tEnd": 1.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 99,
+      "frameAfter": 100,
+      "frames": 1,
+      "t": 1.65,
+      "tEnd": 1.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 100,
+      "frameAfter": 101,
+      "frames": 1,
+      "t": 1.666666667,
+      "tEnd": 1.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 101,
+      "frameAfter": 102,
+      "frames": 1,
+      "t": 1.683333333,
+      "tEnd": 1.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 102,
+      "frameAfter": 103,
+      "frames": 1,
+      "t": 1.7,
+      "tEnd": 1.716666667,
+      "type": "step"
+    },
+    {
+      "frame": 103,
+      "ok": true,
+      "t": 1.7,
+      "type": "check",
+      "what": "Gravação · Soltura · X",
+      "whatEn": "Recording · Release · X",
+      "whatEs": "Grabación · Liberación · X"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 103,
+      "frameAfter": 104,
+      "frames": 1,
+      "t": 1.716666667,
+      "tEnd": 1.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 104,
+      "frameAfter": 105,
+      "frames": 1,
+      "t": 1.733333333,
+      "tEnd": 1.75,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 105,
+      "frameAfter": 106,
+      "frames": 1,
+      "t": 1.75,
+      "tEnd": 1.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 106,
+      "frameAfter": 107,
+      "frames": 1,
+      "t": 1.766666667,
+      "tEnd": 1.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 107,
+      "frameAfter": 108,
+      "frames": 1,
+      "t": 1.783333333,
+      "tEnd": 1.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 108,
+      "frameAfter": 109,
+      "frames": 1,
+      "t": 1.8,
+      "tEnd": 1.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 109,
+      "frameAfter": 110,
+      "frames": 1,
+      "t": 1.816666667,
+      "tEnd": 1.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 110,
+      "frameAfter": 111,
+      "frames": 1,
+      "t": 1.833333333,
+      "tEnd": 1.85,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 111,
+      "frameAfter": 112,
+      "frames": 1,
+      "t": 1.85,
+      "tEnd": 1.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 112,
+      "frameAfter": 113,
+      "frames": 1,
+      "t": 1.866666667,
+      "tEnd": 1.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 113,
+      "frameAfter": 114,
+      "frames": 1,
+      "t": 1.883333333,
+      "tEnd": 1.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 114,
+      "frameAfter": 115,
+      "frames": 1,
+      "t": 1.9,
+      "tEnd": 1.916666667,
+      "type": "step"
+    },
+    {
+      "frame": 115,
+      "ok": true,
+      "t": 1.9,
+      "type": "check",
+      "what": "Gravação · Pressão · Y",
+      "whatEn": "Recording · Press · Y",
+      "whatEs": "Grabación · Pulsación · Y"
+    },
+    {
+      "buttons": [],
+      "frame": 115,
+      "frameAfter": 116,
+      "frames": 1,
+      "t": 1.916666667,
+      "tEnd": 1.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 116,
+      "frameAfter": 117,
+      "frames": 1,
+      "t": 1.933333333,
+      "tEnd": 1.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 117,
+      "frameAfter": 118,
+      "frames": 1,
+      "t": 1.95,
+      "tEnd": 1.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 118,
+      "frameAfter": 119,
+      "frames": 1,
+      "t": 1.966666667,
+      "tEnd": 1.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 119,
+      "frameAfter": 120,
+      "frames": 1,
+      "t": 1.983333333,
+      "tEnd": 2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 120,
+      "frameAfter": 121,
+      "frames": 1,
+      "t": 2,
+      "tEnd": 2.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 121,
+      "frameAfter": 122,
+      "frames": 1,
+      "t": 2.016666667,
+      "tEnd": 2.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 122,
+      "frameAfter": 123,
+      "frames": 1,
+      "t": 2.033333333,
+      "tEnd": 2.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 123,
+      "frameAfter": 124,
+      "frames": 1,
+      "t": 2.05,
+      "tEnd": 2.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 124,
+      "frameAfter": 125,
+      "frames": 1,
+      "t": 2.066666667,
+      "tEnd": 2.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 125,
+      "frameAfter": 126,
+      "frames": 1,
+      "t": 2.083333333,
+      "tEnd": 2.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 126,
+      "frameAfter": 127,
+      "frames": 1,
+      "t": 2.1,
+      "tEnd": 2.116666667,
+      "type": "step"
+    },
+    {
+      "frame": 127,
+      "ok": true,
+      "t": 2.1,
+      "type": "check",
+      "what": "Gravação · Soltura · Y",
+      "whatEn": "Recording · Release · Y",
+      "whatEs": "Grabación · Liberación · Y"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 127,
+      "frameAfter": 128,
+      "frames": 1,
+      "t": 2.116666667,
+      "tEnd": 2.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 128,
+      "frameAfter": 129,
+      "frames": 1,
+      "t": 2.133333333,
+      "tEnd": 2.15,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 129,
+      "frameAfter": 130,
+      "frames": 1,
+      "t": 2.15,
+      "tEnd": 2.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 130,
+      "frameAfter": 131,
+      "frames": 1,
+      "t": 2.166666667,
+      "tEnd": 2.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 131,
+      "frameAfter": 132,
+      "frames": 1,
+      "t": 2.183333333,
+      "tEnd": 2.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 132,
+      "frameAfter": 133,
+      "frames": 1,
+      "t": 2.2,
+      "tEnd": 2.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 133,
+      "frameAfter": 134,
+      "frames": 1,
+      "t": 2.216666667,
+      "tEnd": 2.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 134,
+      "frameAfter": 135,
+      "frames": 1,
+      "t": 2.233333333,
+      "tEnd": 2.25,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 135,
+      "frameAfter": 136,
+      "frames": 1,
+      "t": 2.25,
+      "tEnd": 2.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 136,
+      "frameAfter": 137,
+      "frames": 1,
+      "t": 2.266666667,
+      "tEnd": 2.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 137,
+      "frameAfter": 138,
+      "frames": 1,
+      "t": 2.283333333,
+      "tEnd": 2.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 138,
+      "frameAfter": 139,
+      "frames": 1,
+      "t": 2.3,
+      "tEnd": 2.316666667,
+      "type": "step"
+    },
+    {
+      "frame": 139,
+      "ok": true,
+      "t": 2.3,
+      "type": "check",
+      "what": "Gravação · Pressão · WHITE",
+      "whatEn": "Recording · Press · WHITE",
+      "whatEs": "Grabación · Pulsación · WHITE"
+    },
+    {
+      "buttons": [],
+      "frame": 139,
+      "frameAfter": 140,
+      "frames": 1,
+      "t": 2.316666667,
+      "tEnd": 2.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 140,
+      "frameAfter": 141,
+      "frames": 1,
+      "t": 2.333333333,
+      "tEnd": 2.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 141,
+      "frameAfter": 142,
+      "frames": 1,
+      "t": 2.35,
+      "tEnd": 2.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 142,
+      "frameAfter": 143,
+      "frames": 1,
+      "t": 2.366666667,
+      "tEnd": 2.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 143,
+      "frameAfter": 144,
+      "frames": 1,
+      "t": 2.383333333,
+      "tEnd": 2.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 144,
+      "frameAfter": 145,
+      "frames": 1,
+      "t": 2.4,
+      "tEnd": 2.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 145,
+      "frameAfter": 146,
+      "frames": 1,
+      "t": 2.416666667,
+      "tEnd": 2.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 146,
+      "frameAfter": 147,
+      "frames": 1,
+      "t": 2.433333333,
+      "tEnd": 2.45,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 147,
+      "frameAfter": 148,
+      "frames": 1,
+      "t": 2.45,
+      "tEnd": 2.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 148,
+      "frameAfter": 149,
+      "frames": 1,
+      "t": 2.466666667,
+      "tEnd": 2.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 149,
+      "frameAfter": 150,
+      "frames": 1,
+      "t": 2.483333333,
+      "tEnd": 2.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 150,
+      "frameAfter": 151,
+      "frames": 1,
+      "t": 2.5,
+      "tEnd": 2.516666667,
+      "type": "step"
+    },
+    {
+      "frame": 151,
+      "ok": true,
+      "t": 2.5,
+      "type": "check",
+      "what": "Gravação · Soltura · WHITE",
+      "whatEn": "Recording · Release · WHITE",
+      "whatEs": "Grabación · Liberación · WHITE"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 151,
+      "frameAfter": 152,
+      "frames": 1,
+      "t": 2.516666667,
+      "tEnd": 2.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 152,
+      "frameAfter": 153,
+      "frames": 1,
+      "t": 2.533333333,
+      "tEnd": 2.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 153,
+      "frameAfter": 154,
+      "frames": 1,
+      "t": 2.55,
+      "tEnd": 2.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 154,
+      "frameAfter": 155,
+      "frames": 1,
+      "t": 2.566666667,
+      "tEnd": 2.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 155,
+      "frameAfter": 156,
+      "frames": 1,
+      "t": 2.583333333,
+      "tEnd": 2.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 156,
+      "frameAfter": 157,
+      "frames": 1,
+      "t": 2.6,
+      "tEnd": 2.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 157,
+      "frameAfter": 158,
+      "frames": 1,
+      "t": 2.616666667,
+      "tEnd": 2.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 158,
+      "frameAfter": 159,
+      "frames": 1,
+      "t": 2.633333333,
+      "tEnd": 2.65,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 159,
+      "frameAfter": 160,
+      "frames": 1,
+      "t": 2.65,
+      "tEnd": 2.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 160,
+      "frameAfter": 161,
+      "frames": 1,
+      "t": 2.666666667,
+      "tEnd": 2.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 161,
+      "frameAfter": 162,
+      "frames": 1,
+      "t": 2.683333333,
+      "tEnd": 2.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 162,
+      "frameAfter": 163,
+      "frames": 1,
+      "t": 2.7,
+      "tEnd": 2.716666667,
+      "type": "step"
+    },
+    {
+      "frame": 163,
+      "ok": true,
+      "t": 2.7,
+      "type": "check",
+      "what": "Gravação · Pressão · BLACK",
+      "whatEn": "Recording · Press · BLACK",
+      "whatEs": "Grabación · Pulsación · BLACK"
+    },
+    {
+      "buttons": [],
+      "frame": 163,
+      "frameAfter": 164,
+      "frames": 1,
+      "t": 2.716666667,
+      "tEnd": 2.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 164,
+      "frameAfter": 165,
+      "frames": 1,
+      "t": 2.733333333,
+      "tEnd": 2.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 165,
+      "frameAfter": 166,
+      "frames": 1,
+      "t": 2.75,
+      "tEnd": 2.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 166,
+      "frameAfter": 167,
+      "frames": 1,
+      "t": 2.766666667,
+      "tEnd": 2.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 167,
+      "frameAfter": 168,
+      "frames": 1,
+      "t": 2.783333333,
+      "tEnd": 2.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 168,
+      "frameAfter": 169,
+      "frames": 1,
+      "t": 2.8,
+      "tEnd": 2.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 169,
+      "frameAfter": 170,
+      "frames": 1,
+      "t": 2.816666667,
+      "tEnd": 2.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 170,
+      "frameAfter": 171,
+      "frames": 1,
+      "t": 2.833333333,
+      "tEnd": 2.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 171,
+      "frameAfter": 172,
+      "frames": 1,
+      "t": 2.85,
+      "tEnd": 2.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 172,
+      "frameAfter": 173,
+      "frames": 1,
+      "t": 2.866666667,
+      "tEnd": 2.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 173,
+      "frameAfter": 174,
+      "frames": 1,
+      "t": 2.883333333,
+      "tEnd": 2.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 174,
+      "frameAfter": 175,
+      "frames": 1,
+      "t": 2.9,
+      "tEnd": 2.916666667,
+      "type": "step"
+    },
+    {
+      "frame": 175,
+      "ok": true,
+      "t": 2.9,
+      "type": "check",
+      "what": "Gravação · Soltura · BLACK",
+      "whatEn": "Recording · Release · BLACK",
+      "whatEs": "Grabación · Liberación · BLACK"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 175,
+      "frameAfter": 176,
+      "frames": 1,
+      "t": 2.916666667,
+      "tEnd": 2.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 176,
+      "frameAfter": 177,
+      "frames": 1,
+      "t": 2.933333333,
+      "tEnd": 2.95,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 177,
+      "frameAfter": 178,
+      "frames": 1,
+      "t": 2.95,
+      "tEnd": 2.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 178,
+      "frameAfter": 179,
+      "frames": 1,
+      "t": 2.966666667,
+      "tEnd": 2.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 179,
+      "frameAfter": 180,
+      "frames": 1,
+      "t": 2.983333333,
+      "tEnd": 3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 180,
+      "frameAfter": 181,
+      "frames": 1,
+      "t": 3,
+      "tEnd": 3.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 181,
+      "frameAfter": 182,
+      "frames": 1,
+      "t": 3.016666667,
+      "tEnd": 3.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 182,
+      "frameAfter": 183,
+      "frames": 1,
+      "t": 3.033333333,
+      "tEnd": 3.05,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 183,
+      "frameAfter": 184,
+      "frames": 1,
+      "t": 3.05,
+      "tEnd": 3.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 184,
+      "frameAfter": 185,
+      "frames": 1,
+      "t": 3.066666667,
+      "tEnd": 3.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 185,
+      "frameAfter": 186,
+      "frames": 1,
+      "t": 3.083333333,
+      "tEnd": 3.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 186,
+      "frameAfter": 187,
+      "frames": 1,
+      "t": 3.1,
+      "tEnd": 3.116666667,
+      "type": "step"
+    },
+    {
+      "frame": 187,
+      "ok": true,
+      "t": 3.1,
+      "type": "check",
+      "what": "Gravação · Pressão · START",
+      "whatEn": "Recording · Press · START",
+      "whatEs": "Grabación · Pulsación · START"
+    },
+    {
+      "buttons": [],
+      "frame": 187,
+      "frameAfter": 188,
+      "frames": 1,
+      "t": 3.116666667,
+      "tEnd": 3.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 188,
+      "frameAfter": 189,
+      "frames": 1,
+      "t": 3.133333333,
+      "tEnd": 3.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 189,
+      "frameAfter": 190,
+      "frames": 1,
+      "t": 3.15,
+      "tEnd": 3.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 190,
+      "frameAfter": 191,
+      "frames": 1,
+      "t": 3.166666667,
+      "tEnd": 3.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 191,
+      "frameAfter": 192,
+      "frames": 1,
+      "t": 3.183333333,
+      "tEnd": 3.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 192,
+      "frameAfter": 193,
+      "frames": 1,
+      "t": 3.2,
+      "tEnd": 3.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 193,
+      "frameAfter": 194,
+      "frames": 1,
+      "t": 3.216666667,
+      "tEnd": 3.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 194,
+      "frameAfter": 195,
+      "frames": 1,
+      "t": 3.233333333,
+      "tEnd": 3.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 195,
+      "frameAfter": 196,
+      "frames": 1,
+      "t": 3.25,
+      "tEnd": 3.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 196,
+      "frameAfter": 197,
+      "frames": 1,
+      "t": 3.266666667,
+      "tEnd": 3.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 197,
+      "frameAfter": 198,
+      "frames": 1,
+      "t": 3.283333333,
+      "tEnd": 3.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 198,
+      "frameAfter": 199,
+      "frames": 1,
+      "t": 3.3,
+      "tEnd": 3.316666667,
+      "type": "step"
+    },
+    {
+      "frame": 199,
+      "ok": true,
+      "t": 3.3,
+      "type": "check",
+      "what": "Gravação · Soltura · START",
+      "whatEn": "Recording · Release · START",
+      "whatEs": "Grabación · Liberación · START"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 199,
+      "frameAfter": 200,
+      "frames": 1,
+      "t": 3.316666667,
+      "tEnd": 3.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 200,
+      "frameAfter": 201,
+      "frames": 1,
+      "t": 3.333333333,
+      "tEnd": 3.35,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 201,
+      "frameAfter": 202,
+      "frames": 1,
+      "t": 3.35,
+      "tEnd": 3.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 202,
+      "frameAfter": 203,
+      "frames": 1,
+      "t": 3.366666667,
+      "tEnd": 3.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 203,
+      "frameAfter": 204,
+      "frames": 1,
+      "t": 3.383333333,
+      "tEnd": 3.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 204,
+      "frameAfter": 205,
+      "frames": 1,
+      "t": 3.4,
+      "tEnd": 3.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 205,
+      "frameAfter": 206,
+      "frames": 1,
+      "t": 3.416666667,
+      "tEnd": 3.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 206,
+      "frameAfter": 207,
+      "frames": 1,
+      "t": 3.433333333,
+      "tEnd": 3.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 207,
+      "frameAfter": 208,
+      "frames": 1,
+      "t": 3.45,
+      "tEnd": 3.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 208,
+      "frameAfter": 209,
+      "frames": 1,
+      "t": 3.466666667,
+      "tEnd": 3.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 209,
+      "frameAfter": 210,
+      "frames": 1,
+      "t": 3.483333333,
+      "tEnd": 3.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 210,
+      "frameAfter": 211,
+      "frames": 1,
+      "t": 3.5,
+      "tEnd": 3.516666667,
+      "type": "step"
+    },
+    {
+      "frame": 211,
+      "ok": true,
+      "t": 3.5,
+      "type": "check",
+      "what": "Gravação · Pressão · BACK",
+      "whatEn": "Recording · Press · BACK",
+      "whatEs": "Grabación · Pulsación · BACK"
+    },
+    {
+      "buttons": [],
+      "frame": 211,
+      "frameAfter": 212,
+      "frames": 1,
+      "t": 3.516666667,
+      "tEnd": 3.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 212,
+      "frameAfter": 213,
+      "frames": 1,
+      "t": 3.533333333,
+      "tEnd": 3.55,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 213,
+      "frameAfter": 214,
+      "frames": 1,
+      "t": 3.55,
+      "tEnd": 3.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 214,
+      "frameAfter": 215,
+      "frames": 1,
+      "t": 3.566666667,
+      "tEnd": 3.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 215,
+      "frameAfter": 216,
+      "frames": 1,
+      "t": 3.583333333,
+      "tEnd": 3.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 216,
+      "frameAfter": 217,
+      "frames": 1,
+      "t": 3.6,
+      "tEnd": 3.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 217,
+      "frameAfter": 218,
+      "frames": 1,
+      "t": 3.616666667,
+      "tEnd": 3.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 218,
+      "frameAfter": 219,
+      "frames": 1,
+      "t": 3.633333333,
+      "tEnd": 3.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 219,
+      "frameAfter": 220,
+      "frames": 1,
+      "t": 3.65,
+      "tEnd": 3.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 220,
+      "frameAfter": 221,
+      "frames": 1,
+      "t": 3.666666667,
+      "tEnd": 3.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 221,
+      "frameAfter": 222,
+      "frames": 1,
+      "t": 3.683333333,
+      "tEnd": 3.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 222,
+      "frameAfter": 223,
+      "frames": 1,
+      "t": 3.7,
+      "tEnd": 3.716666667,
+      "type": "step"
+    },
+    {
+      "frame": 223,
+      "ok": true,
+      "t": 3.7,
+      "type": "check",
+      "what": "Gravação · Soltura · BACK",
+      "whatEn": "Recording · Release · BACK",
+      "whatEs": "Grabación · Liberación · BACK"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 223,
+      "frameAfter": 224,
+      "frames": 1,
+      "t": 3.716666667,
+      "tEnd": 3.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 224,
+      "frameAfter": 225,
+      "frames": 1,
+      "t": 3.733333333,
+      "tEnd": 3.75,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 225,
+      "frameAfter": 226,
+      "frames": 1,
+      "t": 3.75,
+      "tEnd": 3.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 226,
+      "frameAfter": 227,
+      "frames": 1,
+      "t": 3.766666667,
+      "tEnd": 3.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 227,
+      "frameAfter": 228,
+      "frames": 1,
+      "t": 3.783333333,
+      "tEnd": 3.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 228,
+      "frameAfter": 229,
+      "frames": 1,
+      "t": 3.8,
+      "tEnd": 3.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 229,
+      "frameAfter": 230,
+      "frames": 1,
+      "t": 3.816666667,
+      "tEnd": 3.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 230,
+      "frameAfter": 231,
+      "frames": 1,
+      "t": 3.833333333,
+      "tEnd": 3.85,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 231,
+      "frameAfter": 232,
+      "frames": 1,
+      "t": 3.85,
+      "tEnd": 3.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 232,
+      "frameAfter": 233,
+      "frames": 1,
+      "t": 3.866666667,
+      "tEnd": 3.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 233,
+      "frameAfter": 234,
+      "frames": 1,
+      "t": 3.883333333,
+      "tEnd": 3.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 234,
+      "frameAfter": 235,
+      "frames": 1,
+      "t": 3.9,
+      "tEnd": 3.916666667,
+      "type": "step"
+    },
+    {
+      "frame": 235,
+      "ok": true,
+      "t": 3.9,
+      "type": "check",
+      "what": "Gravação · Pressão · UP",
+      "whatEn": "Recording · Press · UP",
+      "whatEs": "Grabación · Pulsación · UP"
+    },
+    {
+      "buttons": [],
+      "frame": 235,
+      "frameAfter": 236,
+      "frames": 1,
+      "t": 3.916666667,
+      "tEnd": 3.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 236,
+      "frameAfter": 237,
+      "frames": 1,
+      "t": 3.933333333,
+      "tEnd": 3.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 237,
+      "frameAfter": 238,
+      "frames": 1,
+      "t": 3.95,
+      "tEnd": 3.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 238,
+      "frameAfter": 239,
+      "frames": 1,
+      "t": 3.966666667,
+      "tEnd": 3.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 239,
+      "frameAfter": 240,
+      "frames": 1,
+      "t": 3.983333333,
+      "tEnd": 4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 240,
+      "frameAfter": 241,
+      "frames": 1,
+      "t": 4,
+      "tEnd": 4.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 241,
+      "frameAfter": 242,
+      "frames": 1,
+      "t": 4.016666667,
+      "tEnd": 4.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 242,
+      "frameAfter": 243,
+      "frames": 1,
+      "t": 4.033333333,
+      "tEnd": 4.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 243,
+      "frameAfter": 244,
+      "frames": 1,
+      "t": 4.05,
+      "tEnd": 4.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 244,
+      "frameAfter": 245,
+      "frames": 1,
+      "t": 4.066666667,
+      "tEnd": 4.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 245,
+      "frameAfter": 246,
+      "frames": 1,
+      "t": 4.083333333,
+      "tEnd": 4.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 246,
+      "frameAfter": 247,
+      "frames": 1,
+      "t": 4.1,
+      "tEnd": 4.116666667,
+      "type": "step"
+    },
+    {
+      "frame": 247,
+      "ok": true,
+      "t": 4.1,
+      "type": "check",
+      "what": "Gravação · Soltura · UP",
+      "whatEn": "Recording · Release · UP",
+      "whatEs": "Grabación · Liberación · UP"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 247,
+      "frameAfter": 248,
+      "frames": 1,
+      "t": 4.116666667,
+      "tEnd": 4.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 248,
+      "frameAfter": 249,
+      "frames": 1,
+      "t": 4.133333333,
+      "tEnd": 4.15,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 249,
+      "frameAfter": 250,
+      "frames": 1,
+      "t": 4.15,
+      "tEnd": 4.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 250,
+      "frameAfter": 251,
+      "frames": 1,
+      "t": 4.166666667,
+      "tEnd": 4.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 251,
+      "frameAfter": 252,
+      "frames": 1,
+      "t": 4.183333333,
+      "tEnd": 4.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 252,
+      "frameAfter": 253,
+      "frames": 1,
+      "t": 4.2,
+      "tEnd": 4.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 253,
+      "frameAfter": 254,
+      "frames": 1,
+      "t": 4.216666667,
+      "tEnd": 4.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 254,
+      "frameAfter": 255,
+      "frames": 1,
+      "t": 4.233333333,
+      "tEnd": 4.25,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 255,
+      "frameAfter": 256,
+      "frames": 1,
+      "t": 4.25,
+      "tEnd": 4.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 256,
+      "frameAfter": 257,
+      "frames": 1,
+      "t": 4.266666667,
+      "tEnd": 4.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 257,
+      "frameAfter": 258,
+      "frames": 1,
+      "t": 4.283333333,
+      "tEnd": 4.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 258,
+      "frameAfter": 259,
+      "frames": 1,
+      "t": 4.3,
+      "tEnd": 4.316666667,
+      "type": "step"
+    },
+    {
+      "frame": 259,
+      "ok": true,
+      "t": 4.3,
+      "type": "check",
+      "what": "Gravação · Pressão · DOWN",
+      "whatEn": "Recording · Press · DOWN",
+      "whatEs": "Grabación · Pulsación · DOWN"
+    },
+    {
+      "buttons": [],
+      "frame": 259,
+      "frameAfter": 260,
+      "frames": 1,
+      "t": 4.316666667,
+      "tEnd": 4.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 260,
+      "frameAfter": 261,
+      "frames": 1,
+      "t": 4.333333333,
+      "tEnd": 4.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 261,
+      "frameAfter": 262,
+      "frames": 1,
+      "t": 4.35,
+      "tEnd": 4.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 262,
+      "frameAfter": 263,
+      "frames": 1,
+      "t": 4.366666667,
+      "tEnd": 4.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 263,
+      "frameAfter": 264,
+      "frames": 1,
+      "t": 4.383333333,
+      "tEnd": 4.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 264,
+      "frameAfter": 265,
+      "frames": 1,
+      "t": 4.4,
+      "tEnd": 4.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 265,
+      "frameAfter": 266,
+      "frames": 1,
+      "t": 4.416666667,
+      "tEnd": 4.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 266,
+      "frameAfter": 267,
+      "frames": 1,
+      "t": 4.433333333,
+      "tEnd": 4.45,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 267,
+      "frameAfter": 268,
+      "frames": 1,
+      "t": 4.45,
+      "tEnd": 4.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 268,
+      "frameAfter": 269,
+      "frames": 1,
+      "t": 4.466666667,
+      "tEnd": 4.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 269,
+      "frameAfter": 270,
+      "frames": 1,
+      "t": 4.483333333,
+      "tEnd": 4.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 270,
+      "frameAfter": 271,
+      "frames": 1,
+      "t": 4.5,
+      "tEnd": 4.516666667,
+      "type": "step"
+    },
+    {
+      "frame": 271,
+      "ok": true,
+      "t": 4.5,
+      "type": "check",
+      "what": "Gravação · Soltura · DOWN",
+      "whatEn": "Recording · Release · DOWN",
+      "whatEs": "Grabación · Liberación · DOWN"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 271,
+      "frameAfter": 272,
+      "frames": 1,
+      "t": 4.516666667,
+      "tEnd": 4.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 272,
+      "frameAfter": 273,
+      "frames": 1,
+      "t": 4.533333333,
+      "tEnd": 4.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 273,
+      "frameAfter": 274,
+      "frames": 1,
+      "t": 4.55,
+      "tEnd": 4.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 274,
+      "frameAfter": 275,
+      "frames": 1,
+      "t": 4.566666667,
+      "tEnd": 4.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 275,
+      "frameAfter": 276,
+      "frames": 1,
+      "t": 4.583333333,
+      "tEnd": 4.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 276,
+      "frameAfter": 277,
+      "frames": 1,
+      "t": 4.6,
+      "tEnd": 4.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 277,
+      "frameAfter": 278,
+      "frames": 1,
+      "t": 4.616666667,
+      "tEnd": 4.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 278,
+      "frameAfter": 279,
+      "frames": 1,
+      "t": 4.633333333,
+      "tEnd": 4.65,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 279,
+      "frameAfter": 280,
+      "frames": 1,
+      "t": 4.65,
+      "tEnd": 4.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 280,
+      "frameAfter": 281,
+      "frames": 1,
+      "t": 4.666666667,
+      "tEnd": 4.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 281,
+      "frameAfter": 282,
+      "frames": 1,
+      "t": 4.683333333,
+      "tEnd": 4.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 282,
+      "frameAfter": 283,
+      "frames": 1,
+      "t": 4.7,
+      "tEnd": 4.716666667,
+      "type": "step"
+    },
+    {
+      "frame": 283,
+      "ok": true,
+      "t": 4.7,
+      "type": "check",
+      "what": "Gravação · Pressão · LEFT",
+      "whatEn": "Recording · Press · LEFT",
+      "whatEs": "Grabación · Pulsación · LEFT"
+    },
+    {
+      "buttons": [],
+      "frame": 283,
+      "frameAfter": 284,
+      "frames": 1,
+      "t": 4.716666667,
+      "tEnd": 4.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 284,
+      "frameAfter": 285,
+      "frames": 1,
+      "t": 4.733333333,
+      "tEnd": 4.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 285,
+      "frameAfter": 286,
+      "frames": 1,
+      "t": 4.75,
+      "tEnd": 4.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 286,
+      "frameAfter": 287,
+      "frames": 1,
+      "t": 4.766666667,
+      "tEnd": 4.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 287,
+      "frameAfter": 288,
+      "frames": 1,
+      "t": 4.783333333,
+      "tEnd": 4.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 288,
+      "frameAfter": 289,
+      "frames": 1,
+      "t": 4.8,
+      "tEnd": 4.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 289,
+      "frameAfter": 290,
+      "frames": 1,
+      "t": 4.816666667,
+      "tEnd": 4.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 290,
+      "frameAfter": 291,
+      "frames": 1,
+      "t": 4.833333333,
+      "tEnd": 4.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 291,
+      "frameAfter": 292,
+      "frames": 1,
+      "t": 4.85,
+      "tEnd": 4.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 292,
+      "frameAfter": 293,
+      "frames": 1,
+      "t": 4.866666667,
+      "tEnd": 4.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 293,
+      "frameAfter": 294,
+      "frames": 1,
+      "t": 4.883333333,
+      "tEnd": 4.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 294,
+      "frameAfter": 295,
+      "frames": 1,
+      "t": 4.9,
+      "tEnd": 4.916666667,
+      "type": "step"
+    },
+    {
+      "frame": 295,
+      "ok": true,
+      "t": 4.9,
+      "type": "check",
+      "what": "Gravação · Soltura · LEFT",
+      "whatEn": "Recording · Release · LEFT",
+      "whatEs": "Grabación · Liberación · LEFT"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 295,
+      "frameAfter": 296,
+      "frames": 1,
+      "t": 4.916666667,
+      "tEnd": 4.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 296,
+      "frameAfter": 297,
+      "frames": 1,
+      "t": 4.933333333,
+      "tEnd": 4.95,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 297,
+      "frameAfter": 298,
+      "frames": 1,
+      "t": 4.95,
+      "tEnd": 4.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 298,
+      "frameAfter": 299,
+      "frames": 1,
+      "t": 4.966666667,
+      "tEnd": 4.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 299,
+      "frameAfter": 300,
+      "frames": 1,
+      "t": 4.983333333,
+      "tEnd": 5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 300,
+      "frameAfter": 301,
+      "frames": 1,
+      "t": 5,
+      "tEnd": 5.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 301,
+      "frameAfter": 302,
+      "frames": 1,
+      "t": 5.016666667,
+      "tEnd": 5.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 302,
+      "frameAfter": 303,
+      "frames": 1,
+      "t": 5.033333333,
+      "tEnd": 5.05,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 303,
+      "frameAfter": 304,
+      "frames": 1,
+      "t": 5.05,
+      "tEnd": 5.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 304,
+      "frameAfter": 305,
+      "frames": 1,
+      "t": 5.066666667,
+      "tEnd": 5.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 305,
+      "frameAfter": 306,
+      "frames": 1,
+      "t": 5.083333333,
+      "tEnd": 5.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 306,
+      "frameAfter": 307,
+      "frames": 1,
+      "t": 5.1,
+      "tEnd": 5.116666667,
+      "type": "step"
+    },
+    {
+      "frame": 307,
+      "ok": true,
+      "t": 5.1,
+      "type": "check",
+      "what": "Gravação · Pressão · RIGHT",
+      "whatEn": "Recording · Press · RIGHT",
+      "whatEs": "Grabación · Pulsación · RIGHT"
+    },
+    {
+      "buttons": [],
+      "frame": 307,
+      "frameAfter": 308,
+      "frames": 1,
+      "t": 5.116666667,
+      "tEnd": 5.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 308,
+      "frameAfter": 309,
+      "frames": 1,
+      "t": 5.133333333,
+      "tEnd": 5.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 309,
+      "frameAfter": 310,
+      "frames": 1,
+      "t": 5.15,
+      "tEnd": 5.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 310,
+      "frameAfter": 311,
+      "frames": 1,
+      "t": 5.166666667,
+      "tEnd": 5.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 311,
+      "frameAfter": 312,
+      "frames": 1,
+      "t": 5.183333333,
+      "tEnd": 5.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 312,
+      "frameAfter": 313,
+      "frames": 1,
+      "t": 5.2,
+      "tEnd": 5.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 313,
+      "frameAfter": 314,
+      "frames": 1,
+      "t": 5.216666667,
+      "tEnd": 5.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 314,
+      "frameAfter": 315,
+      "frames": 1,
+      "t": 5.233333333,
+      "tEnd": 5.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 315,
+      "frameAfter": 316,
+      "frames": 1,
+      "t": 5.25,
+      "tEnd": 5.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 316,
+      "frameAfter": 317,
+      "frames": 1,
+      "t": 5.266666667,
+      "tEnd": 5.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 317,
+      "frameAfter": 318,
+      "frames": 1,
+      "t": 5.283333333,
+      "tEnd": 5.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 318,
+      "frameAfter": 319,
+      "frames": 1,
+      "t": 5.3,
+      "tEnd": 5.316666667,
+      "type": "step"
+    },
+    {
+      "frame": 319,
+      "ok": true,
+      "t": 5.3,
+      "type": "check",
+      "what": "Gravação · Soltura · RIGHT",
+      "whatEn": "Recording · Release · RIGHT",
+      "whatEs": "Grabación · Liberación · RIGHT"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 319,
+      "frameAfter": 320,
+      "frames": 1,
+      "t": 5.316666667,
+      "tEnd": 5.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 320,
+      "frameAfter": 321,
+      "frames": 1,
+      "t": 5.333333333,
+      "tEnd": 5.35,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 321,
+      "frameAfter": 322,
+      "frames": 1,
+      "t": 5.35,
+      "tEnd": 5.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 322,
+      "frameAfter": 323,
+      "frames": 1,
+      "t": 5.366666667,
+      "tEnd": 5.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 323,
+      "frameAfter": 324,
+      "frames": 1,
+      "t": 5.383333333,
+      "tEnd": 5.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 324,
+      "frameAfter": 325,
+      "frames": 1,
+      "t": 5.4,
+      "tEnd": 5.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 325,
+      "frameAfter": 326,
+      "frames": 1,
+      "t": 5.416666667,
+      "tEnd": 5.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 326,
+      "frameAfter": 327,
+      "frames": 1,
+      "t": 5.433333333,
+      "tEnd": 5.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 327,
+      "frameAfter": 328,
+      "frames": 1,
+      "t": 5.45,
+      "tEnd": 5.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 328,
+      "frameAfter": 329,
+      "frames": 1,
+      "t": 5.466666667,
+      "tEnd": 5.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 329,
+      "frameAfter": 330,
+      "frames": 1,
+      "t": 5.483333333,
+      "tEnd": 5.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 330,
+      "frameAfter": 331,
+      "frames": 1,
+      "t": 5.5,
+      "tEnd": 5.516666667,
+      "type": "step"
+    },
+    {
+      "frame": 331,
+      "ok": true,
+      "t": 5.5,
+      "type": "check",
+      "what": "Gravação · Pressão · L",
+      "whatEn": "Recording · Press · L",
+      "whatEs": "Grabación · Pulsación · L"
+    },
+    {
+      "buttons": [],
+      "frame": 331,
+      "frameAfter": 332,
+      "frames": 1,
+      "t": 5.516666667,
+      "tEnd": 5.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 332,
+      "frameAfter": 333,
+      "frames": 1,
+      "t": 5.533333333,
+      "tEnd": 5.55,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 333,
+      "frameAfter": 334,
+      "frames": 1,
+      "t": 5.55,
+      "tEnd": 5.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 334,
+      "frameAfter": 335,
+      "frames": 1,
+      "t": 5.566666667,
+      "tEnd": 5.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 335,
+      "frameAfter": 336,
+      "frames": 1,
+      "t": 5.583333333,
+      "tEnd": 5.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 336,
+      "frameAfter": 337,
+      "frames": 1,
+      "t": 5.6,
+      "tEnd": 5.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 337,
+      "frameAfter": 338,
+      "frames": 1,
+      "t": 5.616666667,
+      "tEnd": 5.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 338,
+      "frameAfter": 339,
+      "frames": 1,
+      "t": 5.633333333,
+      "tEnd": 5.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 339,
+      "frameAfter": 340,
+      "frames": 1,
+      "t": 5.65,
+      "tEnd": 5.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 340,
+      "frameAfter": 341,
+      "frames": 1,
+      "t": 5.666666667,
+      "tEnd": 5.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 341,
+      "frameAfter": 342,
+      "frames": 1,
+      "t": 5.683333333,
+      "tEnd": 5.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 342,
+      "frameAfter": 343,
+      "frames": 1,
+      "t": 5.7,
+      "tEnd": 5.716666667,
+      "type": "step"
+    },
+    {
+      "frame": 343,
+      "ok": true,
+      "t": 5.7,
+      "type": "check",
+      "what": "Gravação · Soltura · L",
+      "whatEn": "Recording · Release · L",
+      "whatEs": "Grabación · Liberación · L"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 343,
+      "frameAfter": 344,
+      "frames": 1,
+      "t": 5.716666667,
+      "tEnd": 5.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 344,
+      "frameAfter": 345,
+      "frames": 1,
+      "t": 5.733333333,
+      "tEnd": 5.75,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 345,
+      "frameAfter": 346,
+      "frames": 1,
+      "t": 5.75,
+      "tEnd": 5.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 346,
+      "frameAfter": 347,
+      "frames": 1,
+      "t": 5.766666667,
+      "tEnd": 5.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 347,
+      "frameAfter": 348,
+      "frames": 1,
+      "t": 5.783333333,
+      "tEnd": 5.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 348,
+      "frameAfter": 349,
+      "frames": 1,
+      "t": 5.8,
+      "tEnd": 5.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 349,
+      "frameAfter": 350,
+      "frames": 1,
+      "t": 5.816666667,
+      "tEnd": 5.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 350,
+      "frameAfter": 351,
+      "frames": 1,
+      "t": 5.833333333,
+      "tEnd": 5.85,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 351,
+      "frameAfter": 352,
+      "frames": 1,
+      "t": 5.85,
+      "tEnd": 5.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 352,
+      "frameAfter": 353,
+      "frames": 1,
+      "t": 5.866666667,
+      "tEnd": 5.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 353,
+      "frameAfter": 354,
+      "frames": 1,
+      "t": 5.883333333,
+      "tEnd": 5.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 354,
+      "frameAfter": 355,
+      "frames": 1,
+      "t": 5.9,
+      "tEnd": 5.916666667,
+      "type": "step"
+    },
+    {
+      "frame": 355,
+      "ok": true,
+      "t": 5.9,
+      "type": "check",
+      "what": "Gravação · Pressão · R",
+      "whatEn": "Recording · Press · R",
+      "whatEs": "Grabación · Pulsación · R"
+    },
+    {
+      "buttons": [],
+      "frame": 355,
+      "frameAfter": 356,
+      "frames": 1,
+      "t": 5.916666667,
+      "tEnd": 5.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 356,
+      "frameAfter": 357,
+      "frames": 1,
+      "t": 5.933333333,
+      "tEnd": 5.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 357,
+      "frameAfter": 358,
+      "frames": 1,
+      "t": 5.95,
+      "tEnd": 5.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 358,
+      "frameAfter": 359,
+      "frames": 1,
+      "t": 5.966666667,
+      "tEnd": 5.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 359,
+      "frameAfter": 360,
+      "frames": 1,
+      "t": 5.983333333,
+      "tEnd": 6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 360,
+      "frameAfter": 361,
+      "frames": 1,
+      "t": 6,
+      "tEnd": 6.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 361,
+      "frameAfter": 362,
+      "frames": 1,
+      "t": 6.016666667,
+      "tEnd": 6.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 362,
+      "frameAfter": 363,
+      "frames": 1,
+      "t": 6.033333333,
+      "tEnd": 6.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 363,
+      "frameAfter": 364,
+      "frames": 1,
+      "t": 6.05,
+      "tEnd": 6.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 364,
+      "frameAfter": 365,
+      "frames": 1,
+      "t": 6.066666667,
+      "tEnd": 6.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 365,
+      "frameAfter": 366,
+      "frames": 1,
+      "t": 6.083333333,
+      "tEnd": 6.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 366,
+      "frameAfter": 367,
+      "frames": 1,
+      "t": 6.1,
+      "tEnd": 6.116666667,
+      "type": "step"
+    },
+    {
+      "frame": 367,
+      "ok": true,
+      "t": 6.1,
+      "type": "check",
+      "what": "Gravação · Soltura · R",
+      "whatEn": "Recording · Release · R",
+      "whatEs": "Grabación · Liberación · R"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 367,
+      "frameAfter": 368,
+      "frames": 1,
+      "t": 6.116666667,
+      "tEnd": 6.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 368,
+      "frameAfter": 369,
+      "frames": 1,
+      "t": 6.133333333,
+      "tEnd": 6.15,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 369,
+      "frameAfter": 370,
+      "frames": 1,
+      "t": 6.15,
+      "tEnd": 6.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 370,
+      "frameAfter": 371,
+      "frames": 1,
+      "t": 6.166666667,
+      "tEnd": 6.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 371,
+      "frameAfter": 372,
+      "frames": 1,
+      "t": 6.183333333,
+      "tEnd": 6.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 372,
+      "frameAfter": 373,
+      "frames": 1,
+      "t": 6.2,
+      "tEnd": 6.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 373,
+      "frameAfter": 374,
+      "frames": 1,
+      "t": 6.216666667,
+      "tEnd": 6.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 374,
+      "frameAfter": 375,
+      "frames": 1,
+      "t": 6.233333333,
+      "tEnd": 6.25,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 375,
+      "frameAfter": 376,
+      "frames": 1,
+      "t": 6.25,
+      "tEnd": 6.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 376,
+      "frameAfter": 377,
+      "frames": 1,
+      "t": 6.266666667,
+      "tEnd": 6.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 377,
+      "frameAfter": 378,
+      "frames": 1,
+      "t": 6.283333333,
+      "tEnd": 6.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 378,
+      "frameAfter": 379,
+      "frames": 1,
+      "t": 6.3,
+      "tEnd": 6.316666667,
+      "type": "step"
+    },
+    {
+      "frame": 379,
+      "ok": true,
+      "t": 6.3,
+      "type": "check",
+      "what": "Gravação · Pressão · LSTICK",
+      "whatEn": "Recording · Press · LSTICK",
+      "whatEs": "Grabación · Pulsación · LSTICK"
+    },
+    {
+      "buttons": [],
+      "frame": 379,
+      "frameAfter": 380,
+      "frames": 1,
+      "t": 6.316666667,
+      "tEnd": 6.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 380,
+      "frameAfter": 381,
+      "frames": 1,
+      "t": 6.333333333,
+      "tEnd": 6.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 381,
+      "frameAfter": 382,
+      "frames": 1,
+      "t": 6.35,
+      "tEnd": 6.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 382,
+      "frameAfter": 383,
+      "frames": 1,
+      "t": 6.366666667,
+      "tEnd": 6.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 383,
+      "frameAfter": 384,
+      "frames": 1,
+      "t": 6.383333333,
+      "tEnd": 6.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 384,
+      "frameAfter": 385,
+      "frames": 1,
+      "t": 6.4,
+      "tEnd": 6.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 385,
+      "frameAfter": 386,
+      "frames": 1,
+      "t": 6.416666667,
+      "tEnd": 6.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 386,
+      "frameAfter": 387,
+      "frames": 1,
+      "t": 6.433333333,
+      "tEnd": 6.45,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 387,
+      "frameAfter": 388,
+      "frames": 1,
+      "t": 6.45,
+      "tEnd": 6.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 388,
+      "frameAfter": 389,
+      "frames": 1,
+      "t": 6.466666667,
+      "tEnd": 6.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 389,
+      "frameAfter": 390,
+      "frames": 1,
+      "t": 6.483333333,
+      "tEnd": 6.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 390,
+      "frameAfter": 391,
+      "frames": 1,
+      "t": 6.5,
+      "tEnd": 6.516666667,
+      "type": "step"
+    },
+    {
+      "frame": 391,
+      "ok": true,
+      "t": 6.5,
+      "type": "check",
+      "what": "Gravação · Soltura · LSTICK",
+      "whatEn": "Recording · Release · LSTICK",
+      "whatEs": "Grabación · Liberación · LSTICK"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 391,
+      "frameAfter": 392,
+      "frames": 1,
+      "t": 6.516666667,
+      "tEnd": 6.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 392,
+      "frameAfter": 393,
+      "frames": 1,
+      "t": 6.533333333,
+      "tEnd": 6.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 393,
+      "frameAfter": 394,
+      "frames": 1,
+      "t": 6.55,
+      "tEnd": 6.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 394,
+      "frameAfter": 395,
+      "frames": 1,
+      "t": 6.566666667,
+      "tEnd": 6.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 395,
+      "frameAfter": 396,
+      "frames": 1,
+      "t": 6.583333333,
+      "tEnd": 6.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 396,
+      "frameAfter": 397,
+      "frames": 1,
+      "t": 6.6,
+      "tEnd": 6.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 397,
+      "frameAfter": 398,
+      "frames": 1,
+      "t": 6.616666667,
+      "tEnd": 6.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 398,
+      "frameAfter": 399,
+      "frames": 1,
+      "t": 6.633333333,
+      "tEnd": 6.65,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 399,
+      "frameAfter": 400,
+      "frames": 1,
+      "t": 6.65,
+      "tEnd": 6.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 400,
+      "frameAfter": 401,
+      "frames": 1,
+      "t": 6.666666667,
+      "tEnd": 6.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 401,
+      "frameAfter": 402,
+      "frames": 1,
+      "t": 6.683333333,
+      "tEnd": 6.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 402,
+      "frameAfter": 403,
+      "frames": 1,
+      "t": 6.7,
+      "tEnd": 6.716666667,
+      "type": "step"
+    },
+    {
+      "frame": 403,
+      "ok": true,
+      "t": 6.7,
+      "type": "check",
+      "what": "Gravação · Pressão · RSTICK",
+      "whatEn": "Recording · Press · RSTICK",
+      "whatEs": "Grabación · Pulsación · RSTICK"
+    },
+    {
+      "buttons": [],
+      "frame": 403,
+      "frameAfter": 404,
+      "frames": 1,
+      "t": 6.716666667,
+      "tEnd": 6.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 404,
+      "frameAfter": 405,
+      "frames": 1,
+      "t": 6.733333333,
+      "tEnd": 6.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 405,
+      "frameAfter": 406,
+      "frames": 1,
+      "t": 6.75,
+      "tEnd": 6.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 406,
+      "frameAfter": 407,
+      "frames": 1,
+      "t": 6.766666667,
+      "tEnd": 6.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 407,
+      "frameAfter": 408,
+      "frames": 1,
+      "t": 6.783333333,
+      "tEnd": 6.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 408,
+      "frameAfter": 409,
+      "frames": 1,
+      "t": 6.8,
+      "tEnd": 6.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 409,
+      "frameAfter": 410,
+      "frames": 1,
+      "t": 6.816666667,
+      "tEnd": 6.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 410,
+      "frameAfter": 411,
+      "frames": 1,
+      "t": 6.833333333,
+      "tEnd": 6.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 411,
+      "frameAfter": 412,
+      "frames": 1,
+      "t": 6.85,
+      "tEnd": 6.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 412,
+      "frameAfter": 413,
+      "frames": 1,
+      "t": 6.866666667,
+      "tEnd": 6.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 413,
+      "frameAfter": 414,
+      "frames": 1,
+      "t": 6.883333333,
+      "tEnd": 6.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 414,
+      "frameAfter": 415,
+      "frames": 1,
+      "t": 6.9,
+      "tEnd": 6.916666667,
+      "type": "step"
+    },
+    {
+      "frame": 415,
+      "ok": true,
+      "t": 6.9,
+      "type": "check",
+      "what": "Gravação · Soltura · RSTICK",
+      "whatEn": "Recording · Release · RSTICK",
+      "whatEs": "Grabación · Liberación · RSTICK"
+    },
+    {
+      "frame": 415,
+      "ok": true,
+      "t": 6.9,
+      "type": "check",
+      "what": "Gravação · Contador da cena avançou",
+      "whatEn": "Recording · Scene counter advanced",
+      "whatEs": "Grabación · El contador de la escena avanzó"
+    },
+    {
+      "frame": 415,
+      "ok": true,
+      "t": 6.9,
+      "type": "check",
+      "what": "Gravação · Comandos gravados",
+      "whatEn": "Recording · Inputs recorded",
+      "whatEs": "Grabación · Entradas grabadas"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 6.916666667,
+      "type": "check",
+      "what": "Reprodução · Início a frio verificado",
+      "whatEn": "Replay · Cold boot verified",
+      "whatEs": "Reproducción · Arranque en frío verificado"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 6.916666667,
+      "type": "check",
+      "what": "Reprodução · CPU na atualização da cena",
+      "whatEn": "Replay · CPU in the scene update",
+      "whatEs": "Reproducción · CPU en la actualización de la escena"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 6.916666667,
+      "type": "check",
+      "what": "Reprodução · Código idêntico ao XBE",
+      "whatEn": "Replay · Code matches the XBE",
+      "whatEs": "Reproducción · Código idéntico al XBE"
+    },
+    {
+      "buttons": [],
+      "frame": 0,
+      "frameAfter": 1,
+      "frames": 1,
+      "t": 6.916666667,
+      "tEnd": 6.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 1,
+      "frameAfter": 2,
+      "frames": 1,
+      "t": 6.933333333,
+      "tEnd": 6.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 2,
+      "frameAfter": 3,
+      "frames": 1,
+      "t": 6.95,
+      "tEnd": 6.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 3,
+      "frameAfter": 4,
+      "frames": 1,
+      "t": 6.966666667,
+      "tEnd": 6.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 4,
+      "frameAfter": 5,
+      "frames": 1,
+      "t": 6.983333333,
+      "tEnd": 7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 5,
+      "frameAfter": 6,
+      "frames": 1,
+      "t": 7,
+      "tEnd": 7.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 6,
+      "frameAfter": 7,
+      "frames": 1,
+      "t": 7.016666667,
+      "tEnd": 7.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 7,
+      "frameAfter": 8,
+      "frames": 1,
+      "t": 7.033333333,
+      "tEnd": 7.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 8,
+      "frameAfter": 9,
+      "frames": 1,
+      "t": 7.05,
+      "tEnd": 7.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 9,
+      "frameAfter": 10,
+      "frames": 1,
+      "t": 7.066666667,
+      "tEnd": 7.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 10,
+      "frameAfter": 11,
+      "frames": 1,
+      "t": 7.083333333,
+      "tEnd": 7.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 11,
+      "frameAfter": 12,
+      "frames": 1,
+      "t": 7.1,
+      "tEnd": 7.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 12,
+      "frameAfter": 13,
+      "frames": 1,
+      "t": 7.116666667,
+      "tEnd": 7.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 13,
+      "frameAfter": 14,
+      "frames": 1,
+      "t": 7.133333333,
+      "tEnd": 7.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 14,
+      "frameAfter": 15,
+      "frames": 1,
+      "t": 7.15,
+      "tEnd": 7.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 15,
+      "frameAfter": 16,
+      "frames": 1,
+      "t": 7.166666667,
+      "tEnd": 7.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 16,
+      "frameAfter": 17,
+      "frames": 1,
+      "t": 7.183333333,
+      "tEnd": 7.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 17,
+      "frameAfter": 18,
+      "frames": 1,
+      "t": 7.2,
+      "tEnd": 7.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 18,
+      "frameAfter": 19,
+      "frames": 1,
+      "t": 7.216666667,
+      "tEnd": 7.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 19,
+      "frameAfter": 20,
+      "frames": 1,
+      "t": 7.233333333,
+      "tEnd": 7.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 20,
+      "frameAfter": 21,
+      "frames": 1,
+      "t": 7.25,
+      "tEnd": 7.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 21,
+      "frameAfter": 22,
+      "frames": 1,
+      "t": 7.266666667,
+      "tEnd": 7.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 22,
+      "frameAfter": 23,
+      "frames": 1,
+      "t": 7.283333333,
+      "tEnd": 7.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 23,
+      "frameAfter": 24,
+      "frames": 1,
+      "t": 7.3,
+      "tEnd": 7.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 24,
+      "frameAfter": 25,
+      "frames": 1,
+      "t": 7.316666667,
+      "tEnd": 7.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 25,
+      "frameAfter": 26,
+      "frames": 1,
+      "t": 7.333333333,
+      "tEnd": 7.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 26,
+      "frameAfter": 27,
+      "frames": 1,
+      "t": 7.35,
+      "tEnd": 7.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 27,
+      "frameAfter": 28,
+      "frames": 1,
+      "t": 7.366666667,
+      "tEnd": 7.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 28,
+      "frameAfter": 29,
+      "frames": 1,
+      "t": 7.383333333,
+      "tEnd": 7.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 29,
+      "frameAfter": 30,
+      "frames": 1,
+      "t": 7.4,
+      "tEnd": 7.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 30,
+      "frameAfter": 31,
+      "frames": 1,
+      "t": 7.416666667,
+      "tEnd": 7.433333333,
+      "type": "step"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 7.416666667,
+      "type": "check",
+      "what": "Reprodução · Estado inicial neutro",
+      "whatEn": "Replay · Neutral initial state",
+      "whatEs": "Reproducción · Estado inicial neutro"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 7.416666667,
+      "type": "check",
+      "what": "Reprodução · Botão inválido recusado",
+      "whatEn": "Replay · Invalid button rejected",
+      "whatEs": "Reproducción · Botón inválido rechazado"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 7.416666667,
+      "type": "check",
+      "what": "Reprodução · Porta inválida recusada",
+      "whatEn": "Replay · Invalid port rejected",
+      "whatEs": "Reproducción · Puerto inválido rechazado"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 31,
+      "frameAfter": 32,
+      "frames": 1,
+      "t": 7.433333333,
+      "tEnd": 7.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 32,
+      "frameAfter": 33,
+      "frames": 1,
+      "t": 7.45,
+      "tEnd": 7.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 33,
+      "frameAfter": 34,
+      "frames": 1,
+      "t": 7.466666667,
+      "tEnd": 7.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 34,
+      "frameAfter": 35,
+      "frames": 1,
+      "t": 7.483333333,
+      "tEnd": 7.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 35,
+      "frameAfter": 36,
+      "frames": 1,
+      "t": 7.5,
+      "tEnd": 7.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 36,
+      "frameAfter": 37,
+      "frames": 1,
+      "t": 7.516666667,
+      "tEnd": 7.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 37,
+      "frameAfter": 38,
+      "frames": 1,
+      "t": 7.533333333,
+      "tEnd": 7.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 38,
+      "frameAfter": 39,
+      "frames": 1,
+      "t": 7.55,
+      "tEnd": 7.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 39,
+      "frameAfter": 40,
+      "frames": 1,
+      "t": 7.566666667,
+      "tEnd": 7.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 40,
+      "frameAfter": 41,
+      "frames": 1,
+      "t": 7.583333333,
+      "tEnd": 7.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 41,
+      "frameAfter": 42,
+      "frames": 1,
+      "t": 7.6,
+      "tEnd": 7.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 42,
+      "frameAfter": 43,
+      "frames": 1,
+      "t": 7.616666667,
+      "tEnd": 7.633333333,
+      "type": "step"
+    },
+    {
+      "frame": 43,
+      "ok": true,
+      "t": 7.616666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · A",
+      "whatEn": "Replay · Press · A",
+      "whatEs": "Reproducción · Pulsación · A"
+    },
+    {
+      "buttons": [],
+      "frame": 43,
+      "frameAfter": 44,
+      "frames": 1,
+      "t": 7.633333333,
+      "tEnd": 7.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 44,
+      "frameAfter": 45,
+      "frames": 1,
+      "t": 7.65,
+      "tEnd": 7.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 45,
+      "frameAfter": 46,
+      "frames": 1,
+      "t": 7.666666667,
+      "tEnd": 7.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 46,
+      "frameAfter": 47,
+      "frames": 1,
+      "t": 7.683333333,
+      "tEnd": 7.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 47,
+      "frameAfter": 48,
+      "frames": 1,
+      "t": 7.7,
+      "tEnd": 7.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 48,
+      "frameAfter": 49,
+      "frames": 1,
+      "t": 7.716666667,
+      "tEnd": 7.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 49,
+      "frameAfter": 50,
+      "frames": 1,
+      "t": 7.733333333,
+      "tEnd": 7.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 50,
+      "frameAfter": 51,
+      "frames": 1,
+      "t": 7.75,
+      "tEnd": 7.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 51,
+      "frameAfter": 52,
+      "frames": 1,
+      "t": 7.766666667,
+      "tEnd": 7.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 52,
+      "frameAfter": 53,
+      "frames": 1,
+      "t": 7.783333333,
+      "tEnd": 7.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 53,
+      "frameAfter": 54,
+      "frames": 1,
+      "t": 7.8,
+      "tEnd": 7.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 54,
+      "frameAfter": 55,
+      "frames": 1,
+      "t": 7.816666667,
+      "tEnd": 7.833333333,
+      "type": "step"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 7.816666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · A",
+      "whatEn": "Replay · Release · A",
+      "whatEs": "Reproducción · Liberación · A"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 55,
+      "frameAfter": 56,
+      "frames": 1,
+      "t": 7.833333333,
+      "tEnd": 7.85,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 56,
+      "frameAfter": 57,
+      "frames": 1,
+      "t": 7.85,
+      "tEnd": 7.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 57,
+      "frameAfter": 58,
+      "frames": 1,
+      "t": 7.866666667,
+      "tEnd": 7.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 58,
+      "frameAfter": 59,
+      "frames": 1,
+      "t": 7.883333333,
+      "tEnd": 7.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 59,
+      "frameAfter": 60,
+      "frames": 1,
+      "t": 7.9,
+      "tEnd": 7.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 60,
+      "frameAfter": 61,
+      "frames": 1,
+      "t": 7.916666667,
+      "tEnd": 7.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 61,
+      "frameAfter": 62,
+      "frames": 1,
+      "t": 7.933333333,
+      "tEnd": 7.95,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 62,
+      "frameAfter": 63,
+      "frames": 1,
+      "t": 7.95,
+      "tEnd": 7.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 63,
+      "frameAfter": 64,
+      "frames": 1,
+      "t": 7.966666667,
+      "tEnd": 7.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 64,
+      "frameAfter": 65,
+      "frames": 1,
+      "t": 7.983333333,
+      "tEnd": 8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 65,
+      "frameAfter": 66,
+      "frames": 1,
+      "t": 8,
+      "tEnd": 8.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 66,
+      "frameAfter": 67,
+      "frames": 1,
+      "t": 8.016666667,
+      "tEnd": 8.033333333,
+      "type": "step"
+    },
+    {
+      "frame": 67,
+      "ok": true,
+      "t": 8.016666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · B",
+      "whatEn": "Replay · Press · B",
+      "whatEs": "Reproducción · Pulsación · B"
+    },
+    {
+      "buttons": [],
+      "frame": 67,
+      "frameAfter": 68,
+      "frames": 1,
+      "t": 8.033333333,
+      "tEnd": 8.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 68,
+      "frameAfter": 69,
+      "frames": 1,
+      "t": 8.05,
+      "tEnd": 8.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 69,
+      "frameAfter": 70,
+      "frames": 1,
+      "t": 8.066666667,
+      "tEnd": 8.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 70,
+      "frameAfter": 71,
+      "frames": 1,
+      "t": 8.083333333,
+      "tEnd": 8.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 71,
+      "frameAfter": 72,
+      "frames": 1,
+      "t": 8.1,
+      "tEnd": 8.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 72,
+      "frameAfter": 73,
+      "frames": 1,
+      "t": 8.116666667,
+      "tEnd": 8.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 73,
+      "frameAfter": 74,
+      "frames": 1,
+      "t": 8.133333333,
+      "tEnd": 8.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 74,
+      "frameAfter": 75,
+      "frames": 1,
+      "t": 8.15,
+      "tEnd": 8.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 75,
+      "frameAfter": 76,
+      "frames": 1,
+      "t": 8.166666667,
+      "tEnd": 8.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 76,
+      "frameAfter": 77,
+      "frames": 1,
+      "t": 8.183333333,
+      "tEnd": 8.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 77,
+      "frameAfter": 78,
+      "frames": 1,
+      "t": 8.2,
+      "tEnd": 8.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 78,
+      "frameAfter": 79,
+      "frames": 1,
+      "t": 8.216666667,
+      "tEnd": 8.233333333,
+      "type": "step"
+    },
+    {
+      "frame": 79,
+      "ok": true,
+      "t": 8.216666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · B",
+      "whatEn": "Replay · Release · B",
+      "whatEs": "Reproducción · Liberación · B"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 79,
+      "frameAfter": 80,
+      "frames": 1,
+      "t": 8.233333333,
+      "tEnd": 8.25,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 80,
+      "frameAfter": 81,
+      "frames": 1,
+      "t": 8.25,
+      "tEnd": 8.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 81,
+      "frameAfter": 82,
+      "frames": 1,
+      "t": 8.266666667,
+      "tEnd": 8.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 82,
+      "frameAfter": 83,
+      "frames": 1,
+      "t": 8.283333333,
+      "tEnd": 8.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 83,
+      "frameAfter": 84,
+      "frames": 1,
+      "t": 8.3,
+      "tEnd": 8.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 84,
+      "frameAfter": 85,
+      "frames": 1,
+      "t": 8.316666667,
+      "tEnd": 8.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 85,
+      "frameAfter": 86,
+      "frames": 1,
+      "t": 8.333333333,
+      "tEnd": 8.35,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 86,
+      "frameAfter": 87,
+      "frames": 1,
+      "t": 8.35,
+      "tEnd": 8.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 87,
+      "frameAfter": 88,
+      "frames": 1,
+      "t": 8.366666667,
+      "tEnd": 8.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 88,
+      "frameAfter": 89,
+      "frames": 1,
+      "t": 8.383333333,
+      "tEnd": 8.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 89,
+      "frameAfter": 90,
+      "frames": 1,
+      "t": 8.4,
+      "tEnd": 8.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 90,
+      "frameAfter": 91,
+      "frames": 1,
+      "t": 8.416666667,
+      "tEnd": 8.433333333,
+      "type": "step"
+    },
+    {
+      "frame": 91,
+      "ok": true,
+      "t": 8.416666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · X",
+      "whatEn": "Replay · Press · X",
+      "whatEs": "Reproducción · Pulsación · X"
+    },
+    {
+      "buttons": [],
+      "frame": 91,
+      "frameAfter": 92,
+      "frames": 1,
+      "t": 8.433333333,
+      "tEnd": 8.45,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 92,
+      "frameAfter": 93,
+      "frames": 1,
+      "t": 8.45,
+      "tEnd": 8.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 93,
+      "frameAfter": 94,
+      "frames": 1,
+      "t": 8.466666667,
+      "tEnd": 8.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 94,
+      "frameAfter": 95,
+      "frames": 1,
+      "t": 8.483333333,
+      "tEnd": 8.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 95,
+      "frameAfter": 96,
+      "frames": 1,
+      "t": 8.5,
+      "tEnd": 8.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 96,
+      "frameAfter": 97,
+      "frames": 1,
+      "t": 8.516666667,
+      "tEnd": 8.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 97,
+      "frameAfter": 98,
+      "frames": 1,
+      "t": 8.533333333,
+      "tEnd": 8.55,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 98,
+      "frameAfter": 99,
+      "frames": 1,
+      "t": 8.55,
+      "tEnd": 8.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 99,
+      "frameAfter": 100,
+      "frames": 1,
+      "t": 8.566666667,
+      "tEnd": 8.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 100,
+      "frameAfter": 101,
+      "frames": 1,
+      "t": 8.583333333,
+      "tEnd": 8.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 101,
+      "frameAfter": 102,
+      "frames": 1,
+      "t": 8.6,
+      "tEnd": 8.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 102,
+      "frameAfter": 103,
+      "frames": 1,
+      "t": 8.616666667,
+      "tEnd": 8.633333333,
+      "type": "step"
+    },
+    {
+      "frame": 103,
+      "ok": true,
+      "t": 8.616666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · X",
+      "whatEn": "Replay · Release · X",
+      "whatEs": "Reproducción · Liberación · X"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 103,
+      "frameAfter": 104,
+      "frames": 1,
+      "t": 8.633333333,
+      "tEnd": 8.65,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 104,
+      "frameAfter": 105,
+      "frames": 1,
+      "t": 8.65,
+      "tEnd": 8.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 105,
+      "frameAfter": 106,
+      "frames": 1,
+      "t": 8.666666667,
+      "tEnd": 8.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 106,
+      "frameAfter": 107,
+      "frames": 1,
+      "t": 8.683333333,
+      "tEnd": 8.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 107,
+      "frameAfter": 108,
+      "frames": 1,
+      "t": 8.7,
+      "tEnd": 8.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 108,
+      "frameAfter": 109,
+      "frames": 1,
+      "t": 8.716666667,
+      "tEnd": 8.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 109,
+      "frameAfter": 110,
+      "frames": 1,
+      "t": 8.733333333,
+      "tEnd": 8.75,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 110,
+      "frameAfter": 111,
+      "frames": 1,
+      "t": 8.75,
+      "tEnd": 8.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 111,
+      "frameAfter": 112,
+      "frames": 1,
+      "t": 8.766666667,
+      "tEnd": 8.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 112,
+      "frameAfter": 113,
+      "frames": 1,
+      "t": 8.783333333,
+      "tEnd": 8.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 113,
+      "frameAfter": 114,
+      "frames": 1,
+      "t": 8.8,
+      "tEnd": 8.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "y"
+      ],
+      "frame": 114,
+      "frameAfter": 115,
+      "frames": 1,
+      "t": 8.816666667,
+      "tEnd": 8.833333333,
+      "type": "step"
+    },
+    {
+      "frame": 115,
+      "ok": true,
+      "t": 8.816666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · Y",
+      "whatEn": "Replay · Press · Y",
+      "whatEs": "Reproducción · Pulsación · Y"
+    },
+    {
+      "buttons": [],
+      "frame": 115,
+      "frameAfter": 116,
+      "frames": 1,
+      "t": 8.833333333,
+      "tEnd": 8.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 116,
+      "frameAfter": 117,
+      "frames": 1,
+      "t": 8.85,
+      "tEnd": 8.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 117,
+      "frameAfter": 118,
+      "frames": 1,
+      "t": 8.866666667,
+      "tEnd": 8.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 118,
+      "frameAfter": 119,
+      "frames": 1,
+      "t": 8.883333333,
+      "tEnd": 8.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 119,
+      "frameAfter": 120,
+      "frames": 1,
+      "t": 8.9,
+      "tEnd": 8.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 120,
+      "frameAfter": 121,
+      "frames": 1,
+      "t": 8.916666667,
+      "tEnd": 8.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 121,
+      "frameAfter": 122,
+      "frames": 1,
+      "t": 8.933333333,
+      "tEnd": 8.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 122,
+      "frameAfter": 123,
+      "frames": 1,
+      "t": 8.95,
+      "tEnd": 8.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 123,
+      "frameAfter": 124,
+      "frames": 1,
+      "t": 8.966666667,
+      "tEnd": 8.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 124,
+      "frameAfter": 125,
+      "frames": 1,
+      "t": 8.983333333,
+      "tEnd": 9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 125,
+      "frameAfter": 126,
+      "frames": 1,
+      "t": 9,
+      "tEnd": 9.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 126,
+      "frameAfter": 127,
+      "frames": 1,
+      "t": 9.016666667,
+      "tEnd": 9.033333333,
+      "type": "step"
+    },
+    {
+      "frame": 127,
+      "ok": true,
+      "t": 9.016666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · Y",
+      "whatEn": "Replay · Release · Y",
+      "whatEs": "Reproducción · Liberación · Y"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 127,
+      "frameAfter": 128,
+      "frames": 1,
+      "t": 9.033333333,
+      "tEnd": 9.05,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 128,
+      "frameAfter": 129,
+      "frames": 1,
+      "t": 9.05,
+      "tEnd": 9.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 129,
+      "frameAfter": 130,
+      "frames": 1,
+      "t": 9.066666667,
+      "tEnd": 9.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 130,
+      "frameAfter": 131,
+      "frames": 1,
+      "t": 9.083333333,
+      "tEnd": 9.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 131,
+      "frameAfter": 132,
+      "frames": 1,
+      "t": 9.1,
+      "tEnd": 9.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 132,
+      "frameAfter": 133,
+      "frames": 1,
+      "t": 9.116666667,
+      "tEnd": 9.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 133,
+      "frameAfter": 134,
+      "frames": 1,
+      "t": 9.133333333,
+      "tEnd": 9.15,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 134,
+      "frameAfter": 135,
+      "frames": 1,
+      "t": 9.15,
+      "tEnd": 9.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 135,
+      "frameAfter": 136,
+      "frames": 1,
+      "t": 9.166666667,
+      "tEnd": 9.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 136,
+      "frameAfter": 137,
+      "frames": 1,
+      "t": 9.183333333,
+      "tEnd": 9.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 137,
+      "frameAfter": 138,
+      "frames": 1,
+      "t": 9.2,
+      "tEnd": 9.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "white"
+      ],
+      "frame": 138,
+      "frameAfter": 139,
+      "frames": 1,
+      "t": 9.216666667,
+      "tEnd": 9.233333333,
+      "type": "step"
+    },
+    {
+      "frame": 139,
+      "ok": true,
+      "t": 9.216666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · WHITE",
+      "whatEn": "Replay · Press · WHITE",
+      "whatEs": "Reproducción · Pulsación · WHITE"
+    },
+    {
+      "buttons": [],
+      "frame": 139,
+      "frameAfter": 140,
+      "frames": 1,
+      "t": 9.233333333,
+      "tEnd": 9.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 140,
+      "frameAfter": 141,
+      "frames": 1,
+      "t": 9.25,
+      "tEnd": 9.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 141,
+      "frameAfter": 142,
+      "frames": 1,
+      "t": 9.266666667,
+      "tEnd": 9.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 142,
+      "frameAfter": 143,
+      "frames": 1,
+      "t": 9.283333333,
+      "tEnd": 9.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 143,
+      "frameAfter": 144,
+      "frames": 1,
+      "t": 9.3,
+      "tEnd": 9.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 144,
+      "frameAfter": 145,
+      "frames": 1,
+      "t": 9.316666667,
+      "tEnd": 9.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 145,
+      "frameAfter": 146,
+      "frames": 1,
+      "t": 9.333333333,
+      "tEnd": 9.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 146,
+      "frameAfter": 147,
+      "frames": 1,
+      "t": 9.35,
+      "tEnd": 9.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 147,
+      "frameAfter": 148,
+      "frames": 1,
+      "t": 9.366666667,
+      "tEnd": 9.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 148,
+      "frameAfter": 149,
+      "frames": 1,
+      "t": 9.383333333,
+      "tEnd": 9.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 149,
+      "frameAfter": 150,
+      "frames": 1,
+      "t": 9.4,
+      "tEnd": 9.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 150,
+      "frameAfter": 151,
+      "frames": 1,
+      "t": 9.416666667,
+      "tEnd": 9.433333333,
+      "type": "step"
+    },
+    {
+      "frame": 151,
+      "ok": true,
+      "t": 9.416666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · WHITE",
+      "whatEn": "Replay · Release · WHITE",
+      "whatEs": "Reproducción · Liberación · WHITE"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 151,
+      "frameAfter": 152,
+      "frames": 1,
+      "t": 9.433333333,
+      "tEnd": 9.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 152,
+      "frameAfter": 153,
+      "frames": 1,
+      "t": 9.45,
+      "tEnd": 9.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 153,
+      "frameAfter": 154,
+      "frames": 1,
+      "t": 9.466666667,
+      "tEnd": 9.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 154,
+      "frameAfter": 155,
+      "frames": 1,
+      "t": 9.483333333,
+      "tEnd": 9.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 155,
+      "frameAfter": 156,
+      "frames": 1,
+      "t": 9.5,
+      "tEnd": 9.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 156,
+      "frameAfter": 157,
+      "frames": 1,
+      "t": 9.516666667,
+      "tEnd": 9.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 157,
+      "frameAfter": 158,
+      "frames": 1,
+      "t": 9.533333333,
+      "tEnd": 9.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 158,
+      "frameAfter": 159,
+      "frames": 1,
+      "t": 9.55,
+      "tEnd": 9.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 159,
+      "frameAfter": 160,
+      "frames": 1,
+      "t": 9.566666667,
+      "tEnd": 9.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 160,
+      "frameAfter": 161,
+      "frames": 1,
+      "t": 9.583333333,
+      "tEnd": 9.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 161,
+      "frameAfter": 162,
+      "frames": 1,
+      "t": 9.6,
+      "tEnd": 9.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "black"
+      ],
+      "frame": 162,
+      "frameAfter": 163,
+      "frames": 1,
+      "t": 9.616666667,
+      "tEnd": 9.633333333,
+      "type": "step"
+    },
+    {
+      "frame": 163,
+      "ok": true,
+      "t": 9.616666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · BLACK",
+      "whatEn": "Replay · Press · BLACK",
+      "whatEs": "Reproducción · Pulsación · BLACK"
+    },
+    {
+      "buttons": [],
+      "frame": 163,
+      "frameAfter": 164,
+      "frames": 1,
+      "t": 9.633333333,
+      "tEnd": 9.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 164,
+      "frameAfter": 165,
+      "frames": 1,
+      "t": 9.65,
+      "tEnd": 9.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 165,
+      "frameAfter": 166,
+      "frames": 1,
+      "t": 9.666666667,
+      "tEnd": 9.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 166,
+      "frameAfter": 167,
+      "frames": 1,
+      "t": 9.683333333,
+      "tEnd": 9.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 167,
+      "frameAfter": 168,
+      "frames": 1,
+      "t": 9.7,
+      "tEnd": 9.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 168,
+      "frameAfter": 169,
+      "frames": 1,
+      "t": 9.716666667,
+      "tEnd": 9.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 169,
+      "frameAfter": 170,
+      "frames": 1,
+      "t": 9.733333333,
+      "tEnd": 9.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 170,
+      "frameAfter": 171,
+      "frames": 1,
+      "t": 9.75,
+      "tEnd": 9.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 171,
+      "frameAfter": 172,
+      "frames": 1,
+      "t": 9.766666667,
+      "tEnd": 9.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 172,
+      "frameAfter": 173,
+      "frames": 1,
+      "t": 9.783333333,
+      "tEnd": 9.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 173,
+      "frameAfter": 174,
+      "frames": 1,
+      "t": 9.8,
+      "tEnd": 9.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 174,
+      "frameAfter": 175,
+      "frames": 1,
+      "t": 9.816666667,
+      "tEnd": 9.833333333,
+      "type": "step"
+    },
+    {
+      "frame": 175,
+      "ok": true,
+      "t": 9.816666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · BLACK",
+      "whatEn": "Replay · Release · BLACK",
+      "whatEs": "Reproducción · Liberación · BLACK"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 175,
+      "frameAfter": 176,
+      "frames": 1,
+      "t": 9.833333333,
+      "tEnd": 9.85,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 176,
+      "frameAfter": 177,
+      "frames": 1,
+      "t": 9.85,
+      "tEnd": 9.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 177,
+      "frameAfter": 178,
+      "frames": 1,
+      "t": 9.866666667,
+      "tEnd": 9.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 178,
+      "frameAfter": 179,
+      "frames": 1,
+      "t": 9.883333333,
+      "tEnd": 9.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 179,
+      "frameAfter": 180,
+      "frames": 1,
+      "t": 9.9,
+      "tEnd": 9.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 180,
+      "frameAfter": 181,
+      "frames": 1,
+      "t": 9.916666667,
+      "tEnd": 9.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 181,
+      "frameAfter": 182,
+      "frames": 1,
+      "t": 9.933333333,
+      "tEnd": 9.95,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 182,
+      "frameAfter": 183,
+      "frames": 1,
+      "t": 9.95,
+      "tEnd": 9.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 183,
+      "frameAfter": 184,
+      "frames": 1,
+      "t": 9.966666667,
+      "tEnd": 9.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 184,
+      "frameAfter": 185,
+      "frames": 1,
+      "t": 9.983333333,
+      "tEnd": 10,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 185,
+      "frameAfter": 186,
+      "frames": 1,
+      "t": 10,
+      "tEnd": 10.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "start"
+      ],
+      "frame": 186,
+      "frameAfter": 187,
+      "frames": 1,
+      "t": 10.016666667,
+      "tEnd": 10.033333333,
+      "type": "step"
+    },
+    {
+      "frame": 187,
+      "ok": true,
+      "t": 10.016666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · START",
+      "whatEn": "Replay · Press · START",
+      "whatEs": "Reproducción · Pulsación · START"
+    },
+    {
+      "buttons": [],
+      "frame": 187,
+      "frameAfter": 188,
+      "frames": 1,
+      "t": 10.033333333,
+      "tEnd": 10.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 188,
+      "frameAfter": 189,
+      "frames": 1,
+      "t": 10.05,
+      "tEnd": 10.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 189,
+      "frameAfter": 190,
+      "frames": 1,
+      "t": 10.066666667,
+      "tEnd": 10.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 190,
+      "frameAfter": 191,
+      "frames": 1,
+      "t": 10.083333333,
+      "tEnd": 10.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 191,
+      "frameAfter": 192,
+      "frames": 1,
+      "t": 10.1,
+      "tEnd": 10.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 192,
+      "frameAfter": 193,
+      "frames": 1,
+      "t": 10.116666667,
+      "tEnd": 10.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 193,
+      "frameAfter": 194,
+      "frames": 1,
+      "t": 10.133333333,
+      "tEnd": 10.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 194,
+      "frameAfter": 195,
+      "frames": 1,
+      "t": 10.15,
+      "tEnd": 10.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 195,
+      "frameAfter": 196,
+      "frames": 1,
+      "t": 10.166666667,
+      "tEnd": 10.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 196,
+      "frameAfter": 197,
+      "frames": 1,
+      "t": 10.183333333,
+      "tEnd": 10.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 197,
+      "frameAfter": 198,
+      "frames": 1,
+      "t": 10.2,
+      "tEnd": 10.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 198,
+      "frameAfter": 199,
+      "frames": 1,
+      "t": 10.216666667,
+      "tEnd": 10.233333333,
+      "type": "step"
+    },
+    {
+      "frame": 199,
+      "ok": true,
+      "t": 10.216666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · START",
+      "whatEn": "Replay · Release · START",
+      "whatEs": "Reproducción · Liberación · START"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 199,
+      "frameAfter": 200,
+      "frames": 1,
+      "t": 10.233333333,
+      "tEnd": 10.25,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 200,
+      "frameAfter": 201,
+      "frames": 1,
+      "t": 10.25,
+      "tEnd": 10.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 201,
+      "frameAfter": 202,
+      "frames": 1,
+      "t": 10.266666667,
+      "tEnd": 10.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 202,
+      "frameAfter": 203,
+      "frames": 1,
+      "t": 10.283333333,
+      "tEnd": 10.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 203,
+      "frameAfter": 204,
+      "frames": 1,
+      "t": 10.3,
+      "tEnd": 10.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 204,
+      "frameAfter": 205,
+      "frames": 1,
+      "t": 10.316666667,
+      "tEnd": 10.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 205,
+      "frameAfter": 206,
+      "frames": 1,
+      "t": 10.333333333,
+      "tEnd": 10.35,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 206,
+      "frameAfter": 207,
+      "frames": 1,
+      "t": 10.35,
+      "tEnd": 10.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 207,
+      "frameAfter": 208,
+      "frames": 1,
+      "t": 10.366666667,
+      "tEnd": 10.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 208,
+      "frameAfter": 209,
+      "frames": 1,
+      "t": 10.383333333,
+      "tEnd": 10.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 209,
+      "frameAfter": 210,
+      "frames": 1,
+      "t": 10.4,
+      "tEnd": 10.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "back"
+      ],
+      "frame": 210,
+      "frameAfter": 211,
+      "frames": 1,
+      "t": 10.416666667,
+      "tEnd": 10.433333333,
+      "type": "step"
+    },
+    {
+      "frame": 211,
+      "ok": true,
+      "t": 10.416666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · BACK",
+      "whatEn": "Replay · Press · BACK",
+      "whatEs": "Reproducción · Pulsación · BACK"
+    },
+    {
+      "buttons": [],
+      "frame": 211,
+      "frameAfter": 212,
+      "frames": 1,
+      "t": 10.433333333,
+      "tEnd": 10.45,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 212,
+      "frameAfter": 213,
+      "frames": 1,
+      "t": 10.45,
+      "tEnd": 10.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 213,
+      "frameAfter": 214,
+      "frames": 1,
+      "t": 10.466666667,
+      "tEnd": 10.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 214,
+      "frameAfter": 215,
+      "frames": 1,
+      "t": 10.483333333,
+      "tEnd": 10.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 215,
+      "frameAfter": 216,
+      "frames": 1,
+      "t": 10.5,
+      "tEnd": 10.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 216,
+      "frameAfter": 217,
+      "frames": 1,
+      "t": 10.516666667,
+      "tEnd": 10.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 217,
+      "frameAfter": 218,
+      "frames": 1,
+      "t": 10.533333333,
+      "tEnd": 10.55,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 218,
+      "frameAfter": 219,
+      "frames": 1,
+      "t": 10.55,
+      "tEnd": 10.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 219,
+      "frameAfter": 220,
+      "frames": 1,
+      "t": 10.566666667,
+      "tEnd": 10.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 220,
+      "frameAfter": 221,
+      "frames": 1,
+      "t": 10.583333333,
+      "tEnd": 10.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 221,
+      "frameAfter": 222,
+      "frames": 1,
+      "t": 10.6,
+      "tEnd": 10.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 222,
+      "frameAfter": 223,
+      "frames": 1,
+      "t": 10.616666667,
+      "tEnd": 10.633333333,
+      "type": "step"
+    },
+    {
+      "frame": 223,
+      "ok": true,
+      "t": 10.616666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · BACK",
+      "whatEn": "Replay · Release · BACK",
+      "whatEs": "Reproducción · Liberación · BACK"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 223,
+      "frameAfter": 224,
+      "frames": 1,
+      "t": 10.633333333,
+      "tEnd": 10.65,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 224,
+      "frameAfter": 225,
+      "frames": 1,
+      "t": 10.65,
+      "tEnd": 10.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 225,
+      "frameAfter": 226,
+      "frames": 1,
+      "t": 10.666666667,
+      "tEnd": 10.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 226,
+      "frameAfter": 227,
+      "frames": 1,
+      "t": 10.683333333,
+      "tEnd": 10.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 227,
+      "frameAfter": 228,
+      "frames": 1,
+      "t": 10.7,
+      "tEnd": 10.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 228,
+      "frameAfter": 229,
+      "frames": 1,
+      "t": 10.716666667,
+      "tEnd": 10.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 229,
+      "frameAfter": 230,
+      "frames": 1,
+      "t": 10.733333333,
+      "tEnd": 10.75,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 230,
+      "frameAfter": 231,
+      "frames": 1,
+      "t": 10.75,
+      "tEnd": 10.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 231,
+      "frameAfter": 232,
+      "frames": 1,
+      "t": 10.766666667,
+      "tEnd": 10.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 232,
+      "frameAfter": 233,
+      "frames": 1,
+      "t": 10.783333333,
+      "tEnd": 10.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 233,
+      "frameAfter": 234,
+      "frames": 1,
+      "t": 10.8,
+      "tEnd": 10.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "frame": 234,
+      "frameAfter": 235,
+      "frames": 1,
+      "t": 10.816666667,
+      "tEnd": 10.833333333,
+      "type": "step"
+    },
+    {
+      "frame": 235,
+      "ok": true,
+      "t": 10.816666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · UP",
+      "whatEn": "Replay · Press · UP",
+      "whatEs": "Reproducción · Pulsación · UP"
+    },
+    {
+      "buttons": [],
+      "frame": 235,
+      "frameAfter": 236,
+      "frames": 1,
+      "t": 10.833333333,
+      "tEnd": 10.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 236,
+      "frameAfter": 237,
+      "frames": 1,
+      "t": 10.85,
+      "tEnd": 10.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 237,
+      "frameAfter": 238,
+      "frames": 1,
+      "t": 10.866666667,
+      "tEnd": 10.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 238,
+      "frameAfter": 239,
+      "frames": 1,
+      "t": 10.883333333,
+      "tEnd": 10.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 239,
+      "frameAfter": 240,
+      "frames": 1,
+      "t": 10.9,
+      "tEnd": 10.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 240,
+      "frameAfter": 241,
+      "frames": 1,
+      "t": 10.916666667,
+      "tEnd": 10.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 241,
+      "frameAfter": 242,
+      "frames": 1,
+      "t": 10.933333333,
+      "tEnd": 10.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 242,
+      "frameAfter": 243,
+      "frames": 1,
+      "t": 10.95,
+      "tEnd": 10.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 243,
+      "frameAfter": 244,
+      "frames": 1,
+      "t": 10.966666667,
+      "tEnd": 10.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 244,
+      "frameAfter": 245,
+      "frames": 1,
+      "t": 10.983333333,
+      "tEnd": 11,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 245,
+      "frameAfter": 246,
+      "frames": 1,
+      "t": 11,
+      "tEnd": 11.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 246,
+      "frameAfter": 247,
+      "frames": 1,
+      "t": 11.016666667,
+      "tEnd": 11.033333333,
+      "type": "step"
+    },
+    {
+      "frame": 247,
+      "ok": true,
+      "t": 11.016666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · UP",
+      "whatEn": "Replay · Release · UP",
+      "whatEs": "Reproducción · Liberación · UP"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 247,
+      "frameAfter": 248,
+      "frames": 1,
+      "t": 11.033333333,
+      "tEnd": 11.05,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 248,
+      "frameAfter": 249,
+      "frames": 1,
+      "t": 11.05,
+      "tEnd": 11.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 249,
+      "frameAfter": 250,
+      "frames": 1,
+      "t": 11.066666667,
+      "tEnd": 11.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 250,
+      "frameAfter": 251,
+      "frames": 1,
+      "t": 11.083333333,
+      "tEnd": 11.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 251,
+      "frameAfter": 252,
+      "frames": 1,
+      "t": 11.1,
+      "tEnd": 11.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 252,
+      "frameAfter": 253,
+      "frames": 1,
+      "t": 11.116666667,
+      "tEnd": 11.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 253,
+      "frameAfter": 254,
+      "frames": 1,
+      "t": 11.133333333,
+      "tEnd": 11.15,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 254,
+      "frameAfter": 255,
+      "frames": 1,
+      "t": 11.15,
+      "tEnd": 11.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 255,
+      "frameAfter": 256,
+      "frames": 1,
+      "t": 11.166666667,
+      "tEnd": 11.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 256,
+      "frameAfter": 257,
+      "frames": 1,
+      "t": 11.183333333,
+      "tEnd": 11.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 257,
+      "frameAfter": 258,
+      "frames": 1,
+      "t": 11.2,
+      "tEnd": 11.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "frame": 258,
+      "frameAfter": 259,
+      "frames": 1,
+      "t": 11.216666667,
+      "tEnd": 11.233333333,
+      "type": "step"
+    },
+    {
+      "frame": 259,
+      "ok": true,
+      "t": 11.216666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · DOWN",
+      "whatEn": "Replay · Press · DOWN",
+      "whatEs": "Reproducción · Pulsación · DOWN"
+    },
+    {
+      "buttons": [],
+      "frame": 259,
+      "frameAfter": 260,
+      "frames": 1,
+      "t": 11.233333333,
+      "tEnd": 11.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 260,
+      "frameAfter": 261,
+      "frames": 1,
+      "t": 11.25,
+      "tEnd": 11.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 261,
+      "frameAfter": 262,
+      "frames": 1,
+      "t": 11.266666667,
+      "tEnd": 11.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 262,
+      "frameAfter": 263,
+      "frames": 1,
+      "t": 11.283333333,
+      "tEnd": 11.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 263,
+      "frameAfter": 264,
+      "frames": 1,
+      "t": 11.3,
+      "tEnd": 11.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 264,
+      "frameAfter": 265,
+      "frames": 1,
+      "t": 11.316666667,
+      "tEnd": 11.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 265,
+      "frameAfter": 266,
+      "frames": 1,
+      "t": 11.333333333,
+      "tEnd": 11.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 266,
+      "frameAfter": 267,
+      "frames": 1,
+      "t": 11.35,
+      "tEnd": 11.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 267,
+      "frameAfter": 268,
+      "frames": 1,
+      "t": 11.366666667,
+      "tEnd": 11.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 268,
+      "frameAfter": 269,
+      "frames": 1,
+      "t": 11.383333333,
+      "tEnd": 11.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 269,
+      "frameAfter": 270,
+      "frames": 1,
+      "t": 11.4,
+      "tEnd": 11.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 270,
+      "frameAfter": 271,
+      "frames": 1,
+      "t": 11.416666667,
+      "tEnd": 11.433333333,
+      "type": "step"
+    },
+    {
+      "frame": 271,
+      "ok": true,
+      "t": 11.416666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · DOWN",
+      "whatEn": "Replay · Release · DOWN",
+      "whatEs": "Reproducción · Liberación · DOWN"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 271,
+      "frameAfter": 272,
+      "frames": 1,
+      "t": 11.433333333,
+      "tEnd": 11.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 272,
+      "frameAfter": 273,
+      "frames": 1,
+      "t": 11.45,
+      "tEnd": 11.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 273,
+      "frameAfter": 274,
+      "frames": 1,
+      "t": 11.466666667,
+      "tEnd": 11.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 274,
+      "frameAfter": 275,
+      "frames": 1,
+      "t": 11.483333333,
+      "tEnd": 11.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 275,
+      "frameAfter": 276,
+      "frames": 1,
+      "t": 11.5,
+      "tEnd": 11.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 276,
+      "frameAfter": 277,
+      "frames": 1,
+      "t": 11.516666667,
+      "tEnd": 11.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 277,
+      "frameAfter": 278,
+      "frames": 1,
+      "t": 11.533333333,
+      "tEnd": 11.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 278,
+      "frameAfter": 279,
+      "frames": 1,
+      "t": 11.55,
+      "tEnd": 11.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 279,
+      "frameAfter": 280,
+      "frames": 1,
+      "t": 11.566666667,
+      "tEnd": 11.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 280,
+      "frameAfter": 281,
+      "frames": 1,
+      "t": 11.583333333,
+      "tEnd": 11.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 281,
+      "frameAfter": 282,
+      "frames": 1,
+      "t": 11.6,
+      "tEnd": 11.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "left"
+      ],
+      "frame": 282,
+      "frameAfter": 283,
+      "frames": 1,
+      "t": 11.616666667,
+      "tEnd": 11.633333333,
+      "type": "step"
+    },
+    {
+      "frame": 283,
+      "ok": true,
+      "t": 11.616666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · LEFT",
+      "whatEn": "Replay · Press · LEFT",
+      "whatEs": "Reproducción · Pulsación · LEFT"
+    },
+    {
+      "buttons": [],
+      "frame": 283,
+      "frameAfter": 284,
+      "frames": 1,
+      "t": 11.633333333,
+      "tEnd": 11.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 284,
+      "frameAfter": 285,
+      "frames": 1,
+      "t": 11.65,
+      "tEnd": 11.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 285,
+      "frameAfter": 286,
+      "frames": 1,
+      "t": 11.666666667,
+      "tEnd": 11.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 286,
+      "frameAfter": 287,
+      "frames": 1,
+      "t": 11.683333333,
+      "tEnd": 11.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 287,
+      "frameAfter": 288,
+      "frames": 1,
+      "t": 11.7,
+      "tEnd": 11.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 288,
+      "frameAfter": 289,
+      "frames": 1,
+      "t": 11.716666667,
+      "tEnd": 11.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 289,
+      "frameAfter": 290,
+      "frames": 1,
+      "t": 11.733333333,
+      "tEnd": 11.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 290,
+      "frameAfter": 291,
+      "frames": 1,
+      "t": 11.75,
+      "tEnd": 11.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 291,
+      "frameAfter": 292,
+      "frames": 1,
+      "t": 11.766666667,
+      "tEnd": 11.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 292,
+      "frameAfter": 293,
+      "frames": 1,
+      "t": 11.783333333,
+      "tEnd": 11.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 293,
+      "frameAfter": 294,
+      "frames": 1,
+      "t": 11.8,
+      "tEnd": 11.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 294,
+      "frameAfter": 295,
+      "frames": 1,
+      "t": 11.816666667,
+      "tEnd": 11.833333333,
+      "type": "step"
+    },
+    {
+      "frame": 295,
+      "ok": true,
+      "t": 11.816666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · LEFT",
+      "whatEn": "Replay · Release · LEFT",
+      "whatEs": "Reproducción · Liberación · LEFT"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 295,
+      "frameAfter": 296,
+      "frames": 1,
+      "t": 11.833333333,
+      "tEnd": 11.85,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 296,
+      "frameAfter": 297,
+      "frames": 1,
+      "t": 11.85,
+      "tEnd": 11.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 297,
+      "frameAfter": 298,
+      "frames": 1,
+      "t": 11.866666667,
+      "tEnd": 11.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 298,
+      "frameAfter": 299,
+      "frames": 1,
+      "t": 11.883333333,
+      "tEnd": 11.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 299,
+      "frameAfter": 300,
+      "frames": 1,
+      "t": 11.9,
+      "tEnd": 11.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 300,
+      "frameAfter": 301,
+      "frames": 1,
+      "t": 11.916666667,
+      "tEnd": 11.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 301,
+      "frameAfter": 302,
+      "frames": 1,
+      "t": 11.933333333,
+      "tEnd": 11.95,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 302,
+      "frameAfter": 303,
+      "frames": 1,
+      "t": 11.95,
+      "tEnd": 11.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 303,
+      "frameAfter": 304,
+      "frames": 1,
+      "t": 11.966666667,
+      "tEnd": 11.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 304,
+      "frameAfter": 305,
+      "frames": 1,
+      "t": 11.983333333,
+      "tEnd": 12,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 305,
+      "frameAfter": 306,
+      "frames": 1,
+      "t": 12,
+      "tEnd": 12.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "right"
+      ],
+      "frame": 306,
+      "frameAfter": 307,
+      "frames": 1,
+      "t": 12.016666667,
+      "tEnd": 12.033333333,
+      "type": "step"
+    },
+    {
+      "frame": 307,
+      "ok": true,
+      "t": 12.016666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · RIGHT",
+      "whatEn": "Replay · Press · RIGHT",
+      "whatEs": "Reproducción · Pulsación · RIGHT"
+    },
+    {
+      "buttons": [],
+      "frame": 307,
+      "frameAfter": 308,
+      "frames": 1,
+      "t": 12.033333333,
+      "tEnd": 12.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 308,
+      "frameAfter": 309,
+      "frames": 1,
+      "t": 12.05,
+      "tEnd": 12.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 309,
+      "frameAfter": 310,
+      "frames": 1,
+      "t": 12.066666667,
+      "tEnd": 12.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 310,
+      "frameAfter": 311,
+      "frames": 1,
+      "t": 12.083333333,
+      "tEnd": 12.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 311,
+      "frameAfter": 312,
+      "frames": 1,
+      "t": 12.1,
+      "tEnd": 12.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 312,
+      "frameAfter": 313,
+      "frames": 1,
+      "t": 12.116666667,
+      "tEnd": 12.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 313,
+      "frameAfter": 314,
+      "frames": 1,
+      "t": 12.133333333,
+      "tEnd": 12.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 314,
+      "frameAfter": 315,
+      "frames": 1,
+      "t": 12.15,
+      "tEnd": 12.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 315,
+      "frameAfter": 316,
+      "frames": 1,
+      "t": 12.166666667,
+      "tEnd": 12.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 316,
+      "frameAfter": 317,
+      "frames": 1,
+      "t": 12.183333333,
+      "tEnd": 12.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 317,
+      "frameAfter": 318,
+      "frames": 1,
+      "t": 12.2,
+      "tEnd": 12.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 318,
+      "frameAfter": 319,
+      "frames": 1,
+      "t": 12.216666667,
+      "tEnd": 12.233333333,
+      "type": "step"
+    },
+    {
+      "frame": 319,
+      "ok": true,
+      "t": 12.216666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · RIGHT",
+      "whatEn": "Replay · Release · RIGHT",
+      "whatEs": "Reproducción · Liberación · RIGHT"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 319,
+      "frameAfter": 320,
+      "frames": 1,
+      "t": 12.233333333,
+      "tEnd": 12.25,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 320,
+      "frameAfter": 321,
+      "frames": 1,
+      "t": 12.25,
+      "tEnd": 12.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 321,
+      "frameAfter": 322,
+      "frames": 1,
+      "t": 12.266666667,
+      "tEnd": 12.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 322,
+      "frameAfter": 323,
+      "frames": 1,
+      "t": 12.283333333,
+      "tEnd": 12.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 323,
+      "frameAfter": 324,
+      "frames": 1,
+      "t": 12.3,
+      "tEnd": 12.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 324,
+      "frameAfter": 325,
+      "frames": 1,
+      "t": 12.316666667,
+      "tEnd": 12.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 325,
+      "frameAfter": 326,
+      "frames": 1,
+      "t": 12.333333333,
+      "tEnd": 12.35,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 326,
+      "frameAfter": 327,
+      "frames": 1,
+      "t": 12.35,
+      "tEnd": 12.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 327,
+      "frameAfter": 328,
+      "frames": 1,
+      "t": 12.366666667,
+      "tEnd": 12.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 328,
+      "frameAfter": 329,
+      "frames": 1,
+      "t": 12.383333333,
+      "tEnd": 12.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 329,
+      "frameAfter": 330,
+      "frames": 1,
+      "t": 12.4,
+      "tEnd": 12.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "l"
+      ],
+      "frame": 330,
+      "frameAfter": 331,
+      "frames": 1,
+      "t": 12.416666667,
+      "tEnd": 12.433333333,
+      "type": "step"
+    },
+    {
+      "frame": 331,
+      "ok": true,
+      "t": 12.416666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · L",
+      "whatEn": "Replay · Press · L",
+      "whatEs": "Reproducción · Pulsación · L"
+    },
+    {
+      "buttons": [],
+      "frame": 331,
+      "frameAfter": 332,
+      "frames": 1,
+      "t": 12.433333333,
+      "tEnd": 12.45,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 332,
+      "frameAfter": 333,
+      "frames": 1,
+      "t": 12.45,
+      "tEnd": 12.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 333,
+      "frameAfter": 334,
+      "frames": 1,
+      "t": 12.466666667,
+      "tEnd": 12.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 334,
+      "frameAfter": 335,
+      "frames": 1,
+      "t": 12.483333333,
+      "tEnd": 12.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 335,
+      "frameAfter": 336,
+      "frames": 1,
+      "t": 12.5,
+      "tEnd": 12.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 336,
+      "frameAfter": 337,
+      "frames": 1,
+      "t": 12.516666667,
+      "tEnd": 12.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 337,
+      "frameAfter": 338,
+      "frames": 1,
+      "t": 12.533333333,
+      "tEnd": 12.55,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 338,
+      "frameAfter": 339,
+      "frames": 1,
+      "t": 12.55,
+      "tEnd": 12.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 339,
+      "frameAfter": 340,
+      "frames": 1,
+      "t": 12.566666667,
+      "tEnd": 12.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 340,
+      "frameAfter": 341,
+      "frames": 1,
+      "t": 12.583333333,
+      "tEnd": 12.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 341,
+      "frameAfter": 342,
+      "frames": 1,
+      "t": 12.6,
+      "tEnd": 12.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 342,
+      "frameAfter": 343,
+      "frames": 1,
+      "t": 12.616666667,
+      "tEnd": 12.633333333,
+      "type": "step"
+    },
+    {
+      "frame": 343,
+      "ok": true,
+      "t": 12.616666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · L",
+      "whatEn": "Replay · Release · L",
+      "whatEs": "Reproducción · Liberación · L"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 343,
+      "frameAfter": 344,
+      "frames": 1,
+      "t": 12.633333333,
+      "tEnd": 12.65,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 344,
+      "frameAfter": 345,
+      "frames": 1,
+      "t": 12.65,
+      "tEnd": 12.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 345,
+      "frameAfter": 346,
+      "frames": 1,
+      "t": 12.666666667,
+      "tEnd": 12.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 346,
+      "frameAfter": 347,
+      "frames": 1,
+      "t": 12.683333333,
+      "tEnd": 12.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 347,
+      "frameAfter": 348,
+      "frames": 1,
+      "t": 12.7,
+      "tEnd": 12.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 348,
+      "frameAfter": 349,
+      "frames": 1,
+      "t": 12.716666667,
+      "tEnd": 12.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 349,
+      "frameAfter": 350,
+      "frames": 1,
+      "t": 12.733333333,
+      "tEnd": 12.75,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 350,
+      "frameAfter": 351,
+      "frames": 1,
+      "t": 12.75,
+      "tEnd": 12.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 351,
+      "frameAfter": 352,
+      "frames": 1,
+      "t": 12.766666667,
+      "tEnd": 12.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 352,
+      "frameAfter": 353,
+      "frames": 1,
+      "t": 12.783333333,
+      "tEnd": 12.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 353,
+      "frameAfter": 354,
+      "frames": 1,
+      "t": 12.8,
+      "tEnd": 12.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "frame": 354,
+      "frameAfter": 355,
+      "frames": 1,
+      "t": 12.816666667,
+      "tEnd": 12.833333333,
+      "type": "step"
+    },
+    {
+      "frame": 355,
+      "ok": true,
+      "t": 12.816666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · R",
+      "whatEn": "Replay · Press · R",
+      "whatEs": "Reproducción · Pulsación · R"
+    },
+    {
+      "buttons": [],
+      "frame": 355,
+      "frameAfter": 356,
+      "frames": 1,
+      "t": 12.833333333,
+      "tEnd": 12.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 356,
+      "frameAfter": 357,
+      "frames": 1,
+      "t": 12.85,
+      "tEnd": 12.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 357,
+      "frameAfter": 358,
+      "frames": 1,
+      "t": 12.866666667,
+      "tEnd": 12.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 358,
+      "frameAfter": 359,
+      "frames": 1,
+      "t": 12.883333333,
+      "tEnd": 12.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 359,
+      "frameAfter": 360,
+      "frames": 1,
+      "t": 12.9,
+      "tEnd": 12.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 360,
+      "frameAfter": 361,
+      "frames": 1,
+      "t": 12.916666667,
+      "tEnd": 12.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 361,
+      "frameAfter": 362,
+      "frames": 1,
+      "t": 12.933333333,
+      "tEnd": 12.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 362,
+      "frameAfter": 363,
+      "frames": 1,
+      "t": 12.95,
+      "tEnd": 12.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 363,
+      "frameAfter": 364,
+      "frames": 1,
+      "t": 12.966666667,
+      "tEnd": 12.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 364,
+      "frameAfter": 365,
+      "frames": 1,
+      "t": 12.983333333,
+      "tEnd": 13,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 365,
+      "frameAfter": 366,
+      "frames": 1,
+      "t": 13,
+      "tEnd": 13.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 366,
+      "frameAfter": 367,
+      "frames": 1,
+      "t": 13.016666667,
+      "tEnd": 13.033333333,
+      "type": "step"
+    },
+    {
+      "frame": 367,
+      "ok": true,
+      "t": 13.016666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · R",
+      "whatEn": "Replay · Release · R",
+      "whatEs": "Reproducción · Liberación · R"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 367,
+      "frameAfter": 368,
+      "frames": 1,
+      "t": 13.033333333,
+      "tEnd": 13.05,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 368,
+      "frameAfter": 369,
+      "frames": 1,
+      "t": 13.05,
+      "tEnd": 13.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 369,
+      "frameAfter": 370,
+      "frames": 1,
+      "t": 13.066666667,
+      "tEnd": 13.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 370,
+      "frameAfter": 371,
+      "frames": 1,
+      "t": 13.083333333,
+      "tEnd": 13.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 371,
+      "frameAfter": 372,
+      "frames": 1,
+      "t": 13.1,
+      "tEnd": 13.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 372,
+      "frameAfter": 373,
+      "frames": 1,
+      "t": 13.116666667,
+      "tEnd": 13.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 373,
+      "frameAfter": 374,
+      "frames": 1,
+      "t": 13.133333333,
+      "tEnd": 13.15,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 374,
+      "frameAfter": 375,
+      "frames": 1,
+      "t": 13.15,
+      "tEnd": 13.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 375,
+      "frameAfter": 376,
+      "frames": 1,
+      "t": 13.166666667,
+      "tEnd": 13.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 376,
+      "frameAfter": 377,
+      "frames": 1,
+      "t": 13.183333333,
+      "tEnd": 13.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 377,
+      "frameAfter": 378,
+      "frames": 1,
+      "t": 13.2,
+      "tEnd": 13.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "lstick"
+      ],
+      "frame": 378,
+      "frameAfter": 379,
+      "frames": 1,
+      "t": 13.216666667,
+      "tEnd": 13.233333333,
+      "type": "step"
+    },
+    {
+      "frame": 379,
+      "ok": true,
+      "t": 13.216666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · LSTICK",
+      "whatEn": "Replay · Press · LSTICK",
+      "whatEs": "Reproducción · Pulsación · LSTICK"
+    },
+    {
+      "buttons": [],
+      "frame": 379,
+      "frameAfter": 380,
+      "frames": 1,
+      "t": 13.233333333,
+      "tEnd": 13.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 380,
+      "frameAfter": 381,
+      "frames": 1,
+      "t": 13.25,
+      "tEnd": 13.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 381,
+      "frameAfter": 382,
+      "frames": 1,
+      "t": 13.266666667,
+      "tEnd": 13.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 382,
+      "frameAfter": 383,
+      "frames": 1,
+      "t": 13.283333333,
+      "tEnd": 13.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 383,
+      "frameAfter": 384,
+      "frames": 1,
+      "t": 13.3,
+      "tEnd": 13.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 384,
+      "frameAfter": 385,
+      "frames": 1,
+      "t": 13.316666667,
+      "tEnd": 13.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 385,
+      "frameAfter": 386,
+      "frames": 1,
+      "t": 13.333333333,
+      "tEnd": 13.35,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 386,
+      "frameAfter": 387,
+      "frames": 1,
+      "t": 13.35,
+      "tEnd": 13.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 387,
+      "frameAfter": 388,
+      "frames": 1,
+      "t": 13.366666667,
+      "tEnd": 13.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 388,
+      "frameAfter": 389,
+      "frames": 1,
+      "t": 13.383333333,
+      "tEnd": 13.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 389,
+      "frameAfter": 390,
+      "frames": 1,
+      "t": 13.4,
+      "tEnd": 13.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 390,
+      "frameAfter": 391,
+      "frames": 1,
+      "t": 13.416666667,
+      "tEnd": 13.433333333,
+      "type": "step"
+    },
+    {
+      "frame": 391,
+      "ok": true,
+      "t": 13.416666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · LSTICK",
+      "whatEn": "Replay · Release · LSTICK",
+      "whatEs": "Reproducción · Liberación · LSTICK"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 391,
+      "frameAfter": 392,
+      "frames": 1,
+      "t": 13.433333333,
+      "tEnd": 13.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 392,
+      "frameAfter": 393,
+      "frames": 1,
+      "t": 13.45,
+      "tEnd": 13.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 393,
+      "frameAfter": 394,
+      "frames": 1,
+      "t": 13.466666667,
+      "tEnd": 13.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 394,
+      "frameAfter": 395,
+      "frames": 1,
+      "t": 13.483333333,
+      "tEnd": 13.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 395,
+      "frameAfter": 396,
+      "frames": 1,
+      "t": 13.5,
+      "tEnd": 13.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 396,
+      "frameAfter": 397,
+      "frames": 1,
+      "t": 13.516666667,
+      "tEnd": 13.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 397,
+      "frameAfter": 398,
+      "frames": 1,
+      "t": 13.533333333,
+      "tEnd": 13.55,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 398,
+      "frameAfter": 399,
+      "frames": 1,
+      "t": 13.55,
+      "tEnd": 13.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 399,
+      "frameAfter": 400,
+      "frames": 1,
+      "t": 13.566666667,
+      "tEnd": 13.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 400,
+      "frameAfter": 401,
+      "frames": 1,
+      "t": 13.583333333,
+      "tEnd": 13.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 401,
+      "frameAfter": 402,
+      "frames": 1,
+      "t": 13.6,
+      "tEnd": 13.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "rstick"
+      ],
+      "frame": 402,
+      "frameAfter": 403,
+      "frames": 1,
+      "t": 13.616666667,
+      "tEnd": 13.633333333,
+      "type": "step"
+    },
+    {
+      "frame": 403,
+      "ok": true,
+      "t": 13.616666667,
+      "type": "check",
+      "what": "Reprodução · Pressão · RSTICK",
+      "whatEn": "Replay · Press · RSTICK",
+      "whatEs": "Reproducción · Pulsación · RSTICK"
+    },
+    {
+      "buttons": [],
+      "frame": 403,
+      "frameAfter": 404,
+      "frames": 1,
+      "t": 13.633333333,
+      "tEnd": 13.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 404,
+      "frameAfter": 405,
+      "frames": 1,
+      "t": 13.65,
+      "tEnd": 13.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 405,
+      "frameAfter": 406,
+      "frames": 1,
+      "t": 13.666666667,
+      "tEnd": 13.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 406,
+      "frameAfter": 407,
+      "frames": 1,
+      "t": 13.683333333,
+      "tEnd": 13.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 407,
+      "frameAfter": 408,
+      "frames": 1,
+      "t": 13.7,
+      "tEnd": 13.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 408,
+      "frameAfter": 409,
+      "frames": 1,
+      "t": 13.716666667,
+      "tEnd": 13.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 409,
+      "frameAfter": 410,
+      "frames": 1,
+      "t": 13.733333333,
+      "tEnd": 13.75,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 410,
+      "frameAfter": 411,
+      "frames": 1,
+      "t": 13.75,
+      "tEnd": 13.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 411,
+      "frameAfter": 412,
+      "frames": 1,
+      "t": 13.766666667,
+      "tEnd": 13.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 412,
+      "frameAfter": 413,
+      "frames": 1,
+      "t": 13.783333333,
+      "tEnd": 13.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 413,
+      "frameAfter": 414,
+      "frames": 1,
+      "t": 13.8,
+      "tEnd": 13.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 414,
+      "frameAfter": 415,
+      "frames": 1,
+      "t": 13.816666667,
+      "tEnd": 13.833333333,
+      "type": "step"
+    },
+    {
+      "frame": 415,
+      "ok": true,
+      "t": 13.816666667,
+      "type": "check",
+      "what": "Reprodução · Soltura · RSTICK",
+      "whatEn": "Replay · Release · RSTICK",
+      "whatEs": "Reproducción · Liberación · RSTICK"
+    },
+    {
+      "frame": 415,
+      "ok": true,
+      "t": 13.816666667,
+      "type": "check",
+      "what": "Reprodução · Contador da cena avançou",
+      "whatEn": "Replay · Scene counter advanced",
+      "whatEs": "Reproducción · El contador de la escena avanzó"
+    },
+    {
+      "frame": 415,
+      "ok": true,
+      "t": 13.816666667,
+      "type": "check",
+      "what": "Reprodução · Estado igual nos 33 pontos",
+      "whatEn": "Replay · State matches at all 33 checkpoints",
+      "whatEs": "Reproducción · Estado igual en los 33 puntos"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 13.833333333,
+      "type": "check",
+      "what": "B no lugar de A · Início a frio verificado",
+      "whatEn": "B instead of A · Cold boot verified",
+      "whatEs": "B en lugar de A · Arranque en frío verificado"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 13.833333333,
+      "type": "check",
+      "what": "B no lugar de A · CPU na atualização da cena",
+      "whatEn": "B instead of A · CPU in the scene update",
+      "whatEs": "B en lugar de A · CPU en la actualización de la escena"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 13.833333333,
+      "type": "check",
+      "what": "B no lugar de A · Código idêntico ao XBE",
+      "whatEn": "B instead of A · Code matches the XBE",
+      "whatEs": "B en lugar de A · Código idéntico al XBE"
+    },
+    {
+      "buttons": [],
+      "frame": 0,
+      "frameAfter": 1,
+      "frames": 1,
+      "t": 13.833333333,
+      "tEnd": 13.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 1,
+      "frameAfter": 2,
+      "frames": 1,
+      "t": 13.85,
+      "tEnd": 13.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 2,
+      "frameAfter": 3,
+      "frames": 1,
+      "t": 13.866666667,
+      "tEnd": 13.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 3,
+      "frameAfter": 4,
+      "frames": 1,
+      "t": 13.883333333,
+      "tEnd": 13.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 4,
+      "frameAfter": 5,
+      "frames": 1,
+      "t": 13.9,
+      "tEnd": 13.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 5,
+      "frameAfter": 6,
+      "frames": 1,
+      "t": 13.916666667,
+      "tEnd": 13.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 6,
+      "frameAfter": 7,
+      "frames": 1,
+      "t": 13.933333333,
+      "tEnd": 13.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 7,
+      "frameAfter": 8,
+      "frames": 1,
+      "t": 13.95,
+      "tEnd": 13.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 8,
+      "frameAfter": 9,
+      "frames": 1,
+      "t": 13.966666667,
+      "tEnd": 13.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 9,
+      "frameAfter": 10,
+      "frames": 1,
+      "t": 13.983333333,
+      "tEnd": 14,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 10,
+      "frameAfter": 11,
+      "frames": 1,
+      "t": 14,
+      "tEnd": 14.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 11,
+      "frameAfter": 12,
+      "frames": 1,
+      "t": 14.016666667,
+      "tEnd": 14.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 12,
+      "frameAfter": 13,
+      "frames": 1,
+      "t": 14.033333333,
+      "tEnd": 14.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 13,
+      "frameAfter": 14,
+      "frames": 1,
+      "t": 14.05,
+      "tEnd": 14.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 14,
+      "frameAfter": 15,
+      "frames": 1,
+      "t": 14.066666667,
+      "tEnd": 14.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 15,
+      "frameAfter": 16,
+      "frames": 1,
+      "t": 14.083333333,
+      "tEnd": 14.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 16,
+      "frameAfter": 17,
+      "frames": 1,
+      "t": 14.1,
+      "tEnd": 14.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 17,
+      "frameAfter": 18,
+      "frames": 1,
+      "t": 14.116666667,
+      "tEnd": 14.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 18,
+      "frameAfter": 19,
+      "frames": 1,
+      "t": 14.133333333,
+      "tEnd": 14.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 19,
+      "frameAfter": 20,
+      "frames": 1,
+      "t": 14.15,
+      "tEnd": 14.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 20,
+      "frameAfter": 21,
+      "frames": 1,
+      "t": 14.166666667,
+      "tEnd": 14.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 21,
+      "frameAfter": 22,
+      "frames": 1,
+      "t": 14.183333333,
+      "tEnd": 14.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 22,
+      "frameAfter": 23,
+      "frames": 1,
+      "t": 14.2,
+      "tEnd": 14.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 23,
+      "frameAfter": 24,
+      "frames": 1,
+      "t": 14.216666667,
+      "tEnd": 14.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 24,
+      "frameAfter": 25,
+      "frames": 1,
+      "t": 14.233333333,
+      "tEnd": 14.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 25,
+      "frameAfter": 26,
+      "frames": 1,
+      "t": 14.25,
+      "tEnd": 14.266666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 26,
+      "frameAfter": 27,
+      "frames": 1,
+      "t": 14.266666667,
+      "tEnd": 14.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 27,
+      "frameAfter": 28,
+      "frames": 1,
+      "t": 14.283333333,
+      "tEnd": 14.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 28,
+      "frameAfter": 29,
+      "frames": 1,
+      "t": 14.3,
+      "tEnd": 14.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 29,
+      "frameAfter": 30,
+      "frames": 1,
+      "t": 14.316666667,
+      "tEnd": 14.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 30,
+      "frameAfter": 31,
+      "frames": 1,
+      "t": 14.333333333,
+      "tEnd": 14.35,
+      "type": "step"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 14.333333333,
+      "type": "check",
+      "what": "B no lugar de A · Estado inicial neutro",
+      "whatEn": "B instead of A · Neutral initial state",
+      "whatEs": "B en lugar de A · Estado inicial neutro"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 14.333333333,
+      "type": "check",
+      "what": "B no lugar de A · Botão inválido recusado",
+      "whatEn": "B instead of A · Invalid button rejected",
+      "whatEs": "B en lugar de A · Botón inválido rechazado"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 14.333333333,
+      "type": "check",
+      "what": "B no lugar de A · Porta inválida recusada",
+      "whatEn": "B instead of A · Invalid port rejected",
+      "whatEs": "B en lugar de A · Puerto inválido rechazado"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 31,
+      "frameAfter": 32,
+      "frames": 1,
+      "t": 14.35,
+      "tEnd": 14.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 32,
+      "frameAfter": 33,
+      "frames": 1,
+      "t": 14.366666667,
+      "tEnd": 14.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 33,
+      "frameAfter": 34,
+      "frames": 1,
+      "t": 14.383333333,
+      "tEnd": 14.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 34,
+      "frameAfter": 35,
+      "frames": 1,
+      "t": 14.4,
+      "tEnd": 14.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 35,
+      "frameAfter": 36,
+      "frames": 1,
+      "t": 14.416666667,
+      "tEnd": 14.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 36,
+      "frameAfter": 37,
+      "frames": 1,
+      "t": 14.433333333,
+      "tEnd": 14.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 37,
+      "frameAfter": 38,
+      "frames": 1,
+      "t": 14.45,
+      "tEnd": 14.466666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 38,
+      "frameAfter": 39,
+      "frames": 1,
+      "t": 14.466666667,
+      "tEnd": 14.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 39,
+      "frameAfter": 40,
+      "frames": 1,
+      "t": 14.483333333,
+      "tEnd": 14.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 40,
+      "frameAfter": 41,
+      "frames": 1,
+      "t": 14.5,
+      "tEnd": 14.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 41,
+      "frameAfter": 42,
+      "frames": 1,
+      "t": 14.516666667,
+      "tEnd": 14.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 42,
+      "frameAfter": 43,
+      "frames": 1,
+      "t": 14.533333333,
+      "tEnd": 14.55,
+      "type": "step"
+    },
+    {
+      "frame": 43,
+      "ok": true,
+      "t": 14.533333333,
+      "type": "check",
+      "what": "B no lugar de A · Pressão · B",
+      "whatEn": "B instead of A · Press · B",
+      "whatEs": "B en lugar de A · Pulsación · B"
+    },
+    {
+      "buttons": [],
+      "frame": 43,
+      "frameAfter": 44,
+      "frames": 1,
+      "t": 14.55,
+      "tEnd": 14.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 44,
+      "frameAfter": 45,
+      "frames": 1,
+      "t": 14.566666667,
+      "tEnd": 14.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 45,
+      "frameAfter": 46,
+      "frames": 1,
+      "t": 14.583333333,
+      "tEnd": 14.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 46,
+      "frameAfter": 47,
+      "frames": 1,
+      "t": 14.6,
+      "tEnd": 14.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 47,
+      "frameAfter": 48,
+      "frames": 1,
+      "t": 14.616666667,
+      "tEnd": 14.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 48,
+      "frameAfter": 49,
+      "frames": 1,
+      "t": 14.633333333,
+      "tEnd": 14.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 49,
+      "frameAfter": 50,
+      "frames": 1,
+      "t": 14.65,
+      "tEnd": 14.666666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 50,
+      "frameAfter": 51,
+      "frames": 1,
+      "t": 14.666666667,
+      "tEnd": 14.683333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 51,
+      "frameAfter": 52,
+      "frames": 1,
+      "t": 14.683333333,
+      "tEnd": 14.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 52,
+      "frameAfter": 53,
+      "frames": 1,
+      "t": 14.7,
+      "tEnd": 14.716666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 53,
+      "frameAfter": 54,
+      "frames": 1,
+      "t": 14.716666667,
+      "tEnd": 14.733333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 54,
+      "frameAfter": 55,
+      "frames": 1,
+      "t": 14.733333333,
+      "tEnd": 14.75,
+      "type": "step"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 14.733333333,
+      "type": "check",
+      "what": "B no lugar de A · Soltura · B",
+      "whatEn": "B instead of A · Release · B",
+      "whatEs": "B en lugar de A · Liberación · B"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 14.733333333,
+      "type": "check",
+      "what": "B no lugar de A · Contador da cena avançou",
+      "whatEn": "B instead of A · Scene counter advanced",
+      "whatEs": "B en lugar de A · El contador de la escena avanzó"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 14.733333333,
+      "type": "check",
+      "what": "B no lugar de A · Trocar o botão mudou o estado",
+      "whatEn": "B instead of A · Changing the button changed the state",
+      "whatEs": "B en lugar de A · Cambiar el botón cambió el estado"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 14.75,
+      "type": "check",
+      "what": "A um quadro depois · Início a frio verificado",
+      "whatEn": "A one frame later · Cold boot verified",
+      "whatEs": "A un cuadro después · Arranque en frío verificado"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 14.75,
+      "type": "check",
+      "what": "A um quadro depois · CPU na atualização da cena",
+      "whatEn": "A one frame later · CPU in the scene update",
+      "whatEs": "A un cuadro después · CPU en la actualización de la escena"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 14.75,
+      "type": "check",
+      "what": "A um quadro depois · Código idêntico ao XBE",
+      "whatEn": "A one frame later · Code matches the XBE",
+      "whatEs": "A un cuadro después · Código idéntico al XBE"
+    },
+    {
+      "buttons": [],
+      "frame": 0,
+      "frameAfter": 1,
+      "frames": 1,
+      "t": 14.75,
+      "tEnd": 14.766666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 1,
+      "frameAfter": 2,
+      "frames": 1,
+      "t": 14.766666667,
+      "tEnd": 14.783333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 2,
+      "frameAfter": 3,
+      "frames": 1,
+      "t": 14.783333333,
+      "tEnd": 14.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 3,
+      "frameAfter": 4,
+      "frames": 1,
+      "t": 14.8,
+      "tEnd": 14.816666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 4,
+      "frameAfter": 5,
+      "frames": 1,
+      "t": 14.816666667,
+      "tEnd": 14.833333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 5,
+      "frameAfter": 6,
+      "frames": 1,
+      "t": 14.833333333,
+      "tEnd": 14.85,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 6,
+      "frameAfter": 7,
+      "frames": 1,
+      "t": 14.85,
+      "tEnd": 14.866666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 7,
+      "frameAfter": 8,
+      "frames": 1,
+      "t": 14.866666667,
+      "tEnd": 14.883333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 8,
+      "frameAfter": 9,
+      "frames": 1,
+      "t": 14.883333333,
+      "tEnd": 14.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 9,
+      "frameAfter": 10,
+      "frames": 1,
+      "t": 14.9,
+      "tEnd": 14.916666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 10,
+      "frameAfter": 11,
+      "frames": 1,
+      "t": 14.916666667,
+      "tEnd": 14.933333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 11,
+      "frameAfter": 12,
+      "frames": 1,
+      "t": 14.933333333,
+      "tEnd": 14.95,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 12,
+      "frameAfter": 13,
+      "frames": 1,
+      "t": 14.95,
+      "tEnd": 14.966666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 13,
+      "frameAfter": 14,
+      "frames": 1,
+      "t": 14.966666667,
+      "tEnd": 14.983333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 14,
+      "frameAfter": 15,
+      "frames": 1,
+      "t": 14.983333333,
+      "tEnd": 15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 15,
+      "frameAfter": 16,
+      "frames": 1,
+      "t": 15,
+      "tEnd": 15.016666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 16,
+      "frameAfter": 17,
+      "frames": 1,
+      "t": 15.016666667,
+      "tEnd": 15.033333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 17,
+      "frameAfter": 18,
+      "frames": 1,
+      "t": 15.033333333,
+      "tEnd": 15.05,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 18,
+      "frameAfter": 19,
+      "frames": 1,
+      "t": 15.05,
+      "tEnd": 15.066666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 19,
+      "frameAfter": 20,
+      "frames": 1,
+      "t": 15.066666667,
+      "tEnd": 15.083333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 20,
+      "frameAfter": 21,
+      "frames": 1,
+      "t": 15.083333333,
+      "tEnd": 15.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 21,
+      "frameAfter": 22,
+      "frames": 1,
+      "t": 15.1,
+      "tEnd": 15.116666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 22,
+      "frameAfter": 23,
+      "frames": 1,
+      "t": 15.116666667,
+      "tEnd": 15.133333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 23,
+      "frameAfter": 24,
+      "frames": 1,
+      "t": 15.133333333,
+      "tEnd": 15.15,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 24,
+      "frameAfter": 25,
+      "frames": 1,
+      "t": 15.15,
+      "tEnd": 15.166666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 25,
+      "frameAfter": 26,
+      "frames": 1,
+      "t": 15.166666667,
+      "tEnd": 15.183333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 26,
+      "frameAfter": 27,
+      "frames": 1,
+      "t": 15.183333333,
+      "tEnd": 15.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 27,
+      "frameAfter": 28,
+      "frames": 1,
+      "t": 15.2,
+      "tEnd": 15.216666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 28,
+      "frameAfter": 29,
+      "frames": 1,
+      "t": 15.216666667,
+      "tEnd": 15.233333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 29,
+      "frameAfter": 30,
+      "frames": 1,
+      "t": 15.233333333,
+      "tEnd": 15.25,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 30,
+      "frameAfter": 31,
+      "frames": 1,
+      "t": 15.25,
+      "tEnd": 15.266666667,
+      "type": "step"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 15.25,
+      "type": "check",
+      "what": "A um quadro depois · Estado inicial neutro",
+      "whatEn": "A one frame later · Neutral initial state",
+      "whatEs": "A un cuadro después · Estado inicial neutro"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 15.25,
+      "type": "check",
+      "what": "A um quadro depois · Botão inválido recusado",
+      "whatEn": "A one frame later · Invalid button rejected",
+      "whatEs": "A un cuadro después · Botón inválido rechazado"
+    },
+    {
+      "frame": 31,
+      "ok": true,
+      "t": 15.25,
+      "type": "check",
+      "what": "A um quadro depois · Porta inválida recusada",
+      "whatEn": "A one frame later · Invalid port rejected",
+      "whatEs": "A un cuadro después · Puerto inválido rechazado"
+    },
+    {
+      "buttons": [],
+      "frame": 31,
+      "frameAfter": 32,
+      "frames": 1,
+      "t": 15.266666667,
+      "tEnd": 15.283333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 32,
+      "frameAfter": 33,
+      "frames": 1,
+      "t": 15.283333333,
+      "tEnd": 15.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 33,
+      "frameAfter": 34,
+      "frames": 1,
+      "t": 15.3,
+      "tEnd": 15.316666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 34,
+      "frameAfter": 35,
+      "frames": 1,
+      "t": 15.316666667,
+      "tEnd": 15.333333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 35,
+      "frameAfter": 36,
+      "frames": 1,
+      "t": 15.333333333,
+      "tEnd": 15.35,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 36,
+      "frameAfter": 37,
+      "frames": 1,
+      "t": 15.35,
+      "tEnd": 15.366666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 37,
+      "frameAfter": 38,
+      "frames": 1,
+      "t": 15.366666667,
+      "tEnd": 15.383333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 38,
+      "frameAfter": 39,
+      "frames": 1,
+      "t": 15.383333333,
+      "tEnd": 15.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 39,
+      "frameAfter": 40,
+      "frames": 1,
+      "t": 15.4,
+      "tEnd": 15.416666667,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 40,
+      "frameAfter": 41,
+      "frames": 1,
+      "t": 15.416666667,
+      "tEnd": 15.433333333,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 41,
+      "frameAfter": 42,
+      "frames": 1,
+      "t": 15.433333333,
+      "tEnd": 15.45,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 42,
+      "frameAfter": 43,
+      "frames": 1,
+      "t": 15.45,
+      "tEnd": 15.466666667,
+      "type": "step"
+    },
+    {
+      "frame": 43,
+      "ok": true,
+      "t": 15.45,
+      "type": "check",
+      "what": "A um quadro depois · Pressão · A",
+      "whatEn": "A one frame later · Press · A",
+      "whatEs": "A un cuadro después · Pulsación · A"
+    },
+    {
+      "buttons": [],
+      "frame": 43,
+      "frameAfter": 44,
+      "frames": 1,
+      "t": 15.466666667,
+      "tEnd": 15.483333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 44,
+      "frameAfter": 45,
+      "frames": 1,
+      "t": 15.483333333,
+      "tEnd": 15.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 45,
+      "frameAfter": 46,
+      "frames": 1,
+      "t": 15.5,
+      "tEnd": 15.516666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 46,
+      "frameAfter": 47,
+      "frames": 1,
+      "t": 15.516666667,
+      "tEnd": 15.533333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 47,
+      "frameAfter": 48,
+      "frames": 1,
+      "t": 15.533333333,
+      "tEnd": 15.55,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 48,
+      "frameAfter": 49,
+      "frames": 1,
+      "t": 15.55,
+      "tEnd": 15.566666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 49,
+      "frameAfter": 50,
+      "frames": 1,
+      "t": 15.566666667,
+      "tEnd": 15.583333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 50,
+      "frameAfter": 51,
+      "frames": 1,
+      "t": 15.583333333,
+      "tEnd": 15.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 51,
+      "frameAfter": 52,
+      "frames": 1,
+      "t": 15.6,
+      "tEnd": 15.616666667,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 52,
+      "frameAfter": 53,
+      "frames": 1,
+      "t": 15.616666667,
+      "tEnd": 15.633333333,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 53,
+      "frameAfter": 54,
+      "frames": 1,
+      "t": 15.633333333,
+      "tEnd": 15.65,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 54,
+      "frameAfter": 55,
+      "frames": 1,
+      "t": 15.65,
+      "tEnd": 15.666666667,
+      "type": "step"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 15.65,
+      "type": "check",
+      "what": "A um quadro depois · Soltura · A",
+      "whatEn": "A one frame later · Release · A",
+      "whatEs": "A un cuadro después · Liberación · A"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 15.65,
+      "type": "check",
+      "what": "A um quadro depois · Contador da cena avançou",
+      "whatEn": "A one frame later · Scene counter advanced",
+      "whatEs": "A un cuadro después · El contador de la escena avanzó"
+    },
+    {
+      "frame": 55,
+      "ok": true,
+      "t": 15.65,
+      "type": "check",
+      "what": "A um quadro depois · O atraso mudou o estado",
+      "whatEn": "A one frame later · Input delay changed the state",
+      "whatEs": "A un cuadro después · El retraso cambió el estado"
+    }
+  ]
+}
