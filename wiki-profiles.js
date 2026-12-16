@@ -20,10 +20,11 @@ window.HelworksWikiProfiles = (() => {
         ['Code no Demo Disc','A e B percorrem o mesmo menu duas vezes cada. A única edição em C# troca o multiplicador de 3 para 5. A última imagem mostra 42 atualizações e resultados 127 e 211. No mesmo quadro, a memória já registra a atualização 43 e os resultados 130 e 216.'],
         ['Iteração local','Com o compilador aquecido, seis edições do módulo Harness levaram em mediana 3,29 s até a ROM e 13,49 s até conferir o quadro 90 em um novo boot. O teste de desempenho usa uma compilação incremental. A prova usa duas compilações completas.'],
         ['Cartucho','De 64 MiB a 2 GiB, com até 32 bancos de 64 MiB. O primeiro guarda o programa original. Os demais podem conter música, cenas e outros arquivos de streaming.'],
-        ['Leitura PI','O ajuste de 1× a 16× altera o tempo das transferências por DMA. O jogo pode ler por endereço, banco ou região.'],
-        ['Último byte','O teste chegou ao endereço 0x7fffffff em uma imagem de 2.147.483.648 bytes. Com uma ROM de 2,33 MiB e dados de teste no final, o arquivo esparso ocupou 2,44 MiB no SSD.']
+        ['Streaming no jogo','O Demo Disc iniciou em um cartucho esparso de 2 GiB. A cena conferiu 159.769 bytes em 64 leituras, atravessou as 31 divisões entre bancos e leu o último byte em 0x7fffffff.'],
+        ['DMA direto','A 1×, ler os blocos alinhados de 4 KiB direto na memória reduziu a contagem de 538.598 para 356.690 ticks do processador emulado. O jogo gastou 33,8% menos tempo nas chamadas de leitura.'],
+        ['Leitura PI','O ajuste de 1× a 16× reduz o custo da transferência no emulador. Com DMA direto, 4× a 16× empataram em 354.024 ticks, uma redução de 0,75% em relação a 1×. Com o buffer de 1 KiB, o tempo ficou igual nas 16 velocidades.']
       ],
-      evidence:'O controlador PI passou pelos 32 bancos nas 16 velocidades. O cartucho estendido exige versões modificadas do host e do núcleo do Mupen64Plus. Falta validar o boot e o streaming dentro do jogo.'
+      evidence:'O teste exige versões modificadas do host e do núcleo do Mupen64Plus. As duas rotinas devolveram os mesmos dados nas 16 velocidades. Os tempos medem as leituras dentro do jogo e incluem o trabalho da CPU. A imagem esparsa foi montada em memória, portanto o ensaio não mede o SSD.'
     },
     ps1: {
       label:'GPU, CD e cartão', read:'CD e cartão 1–16×', write:'Cartão 1–16×', cpu:'100–8000%', gpu:'100–8000%', ram:'2, 8 ou 256 MiB',
