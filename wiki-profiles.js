@@ -34,7 +34,8 @@ window.HelworksWikiProfiles = (() => {
         ['Save com 256 MiB','O Demo Disc recuperou os marcadores dos 127 bancos extras na mesma sessão. A VRAM coincidiu ao restaurar e após repetir 24 quadros, com CPU a 100% e GPU a 8000%.'],
         ...io('CD de dados','Cartão de memória'),
         ['Áudio','Os modos CD-DA e XA mantêm a cadência original. O CD permite somente leitura.'],
-        ['Iteração de código','Em um ensaio local do Demo Disc, oito edições levaram uma mediana de 1,945 s do salvamento à entrega da imagem. A primeira compilação ficou fora da medição.']
+        ['Iteração de código','Em um ensaio local do Demo Disc, oito edições levaram uma mediana de 1,945 s do salvamento à entrega da imagem. A primeira compilação ficou fora da medição.'],
+        ['Code em teste','Em quatro partidas, mudar o ganho de 3 para 5 mudou o resultado de 112 para 186 no quadro 900. Cada versão repetiu o mesmo estado. O ensaio entrou direto na cena e conferiu o texto na memória. A prova pública de Code continua pendente.']
       ],
       evidence:'Com prioridade para a pausa do leitor, o tracer chegou ao quadro 900 em todas as velocidades de leitura de 2× a 16×. Com leitura e busca a 16×, o primeiro quadro com pelo menos 90 comandos de desenho passou de 828 para 564. As taxas efetivas de leitura e de quadros ainda precisam ser medidas.'
     },
