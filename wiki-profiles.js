@@ -24,14 +24,18 @@ window.HelworksWikiProfiles = (() => {
       evidence:'O controlador PI passou pelos 32 bancos nas 16 velocidades. O cartucho estendido exige versões modificadas do host e do núcleo do Mupen64Plus. Falta validar o boot e o streaming dentro do jogo.'
     },
     ps1: {
-      label:'CD e cartão', read:'CD e cartão 1–16×', write:'Cartão 1–16×', cpu:'100–200%', ram:'2 ou 8 MiB',
+      label:'GPU, CD e cartão', read:'CD e cartão 1–16×', write:'Cartão 1–16×', cpu:'100–8000%', gpu:'100–8000%', ram:'2, 8 ou 256 MiB',
       settings:[
-        ['CPU e RAM','O perfil altera a emissão de instruções do R3000A entre 100% e 200%. A memória pode ter 2 ou 8 MiB.'],
+        ['CPU','De 100% a 8000% na emissão de instruções do R3000A. As esperas de memória, o GTE e os periféricos mantêm seus tempos.'],
+        ['GPU','De 100% a 8000% no processamento dos comandos gráficos. No teste de preenchimento de 64 × 16 pixels, o sinal de GPU livre passou de 160 para 2 ciclos. A contagem de vídeo permaneceu igual em PAL e NTSC.'],
+        ['Tracer de GPU','No Demo Disc, o tracer registrou 333.087 palavras da CPU e do DMA e 71.881 despachos de desenho em 1.200 quadros, sem perdas. Duas execuções repetiram os mesmos comandos e despachos até o quadro 900.'],
+        ['Clock após o boot','No tracer, a CPU pode iniciar a 100% e mudar de velocidade em um quadro escolhido. Com 256 MiB e GPU a 8000%, a CPU passou a 8000% no quadro 801. Com a CPU a 8000% desde o início, o último desenho ocorreu no quadro 329.'],
+        ['RAM','2, 8 ou 256 MiB. No perfil de 256 MiB, o jogo pode reservar 240 MiB para streaming pela CPU. O DMA continua usando buffers na memória baixa.'],
         ...io('CD de dados','Cartão de memória'),
         ['Áudio','Os modos CD-DA e XA mantêm a cadência original. O CD permite somente leitura.'],
         ['Iteração de código','Em um ensaio local do Demo Disc, oito edições levaram uma mediana de 1,945 s do salvamento à entrega da imagem. A primeira compilação ficou fora da medição.']
       ],
-      evidence:'Foram testadas 65.536 combinações de I/O e 256 combinações do cartão. A taxa no jogo ainda precisa ser medida com o Mednafen recompilado.'
+      evidence:'O Demo Disc continuou desenhando com leitura de CD a 4× e busca a 2×. Com leitura a 8× ou 16× e busca normal, o último desenho ocorreu no quadro 80. As taxas efetivas de leitura e de quadros ainda precisam ser medidas.'
     },
     xbox: {
       label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'XISO de 2 GiB testada',

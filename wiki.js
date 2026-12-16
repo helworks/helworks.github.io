@@ -8,13 +8,13 @@
   const groups = {
     controles:['Controles e execução',['pause','frameStep','saveLoad','restartReplay','timelineSeek','input']],
     codigo:['Memória e código',['memoryRead','memoryWrite','crossProcessRestore','codeRerun','hotReload','gpuTracing']],
-    hardware:['Hardware e mídia',['media','cpu','ram','read','write','capacity']]
+    hardware:['Hardware e mídia',['media','cpu','gpu','ram','read','write','capacity']]
   };
   const names = {
     pause:'Pausa',frameStep:'Frames',saveLoad:'Save / load',restartReplay:'Replay',timelineSeek:'Timeline',input:'Entradas',
     memoryRead:'Ler memória',memoryWrite:'Gravar memória',crossProcessRestore:'Outro processo',
     codeRerun:'Código',hotReload:'Hot reload',gpuTracing:'GPU tracing',
-    media:'Formato',cpu:'CPU',ram:'RAM',read:'Leitura',write:'Escrita',capacity:'Expansão'
+    media:'Formato',cpu:'CPU',gpu:'Clock da GPU',ram:'RAM',read:'Leitura',write:'Escrita',capacity:'Expansão'
   };
   const compact = {
     saveLoad:'Save',input:'Input',memoryRead:'Ler',memoryWrite:'Gravar',
@@ -186,7 +186,7 @@
       platforms=await window.HelworksWikiData.load();
       for(const p of platforms) {
         p.profile=window.HelworksWikiProfiles(p.id);
-        p.index=fold([p.id,p.name,p.family,p.backend,p.profile.media,p.profile.label,p.profile.read].join(' '));
+        p.index=fold([p.id,p.name,p.family,p.backend,p.profile.media,p.profile.label,p.profile.read,p.profile.cpu,p.profile.gpu,p.profile.ram].join(' '));
       }
       $('family').innerHTML+=options([...new Set(platforms.map(p=>p.family))].map(k=>[k,k]));
       $('views').innerHTML=Object.entries(groups).map(([key,[title]])=>'<button data-key="'+key+'">'+title+'</button>').join('');
