@@ -1,0 +1,48 @@
+{
+  "platform": "xbox",
+  "feature": "timelineSeek",
+  "runId": "xbox-timeline-20261216-r2",
+  "singleRun": true,
+  "passed": 20,
+  "total": 20,
+  "fullReceiptSha256": "e221ee200315e379ab1704df83b1fef29179e381b06dafa6c638d5bdec3e807d",
+  "date": "2026-12-16",
+  "summary": "Xbox original no candidato isolado xemu 0028 r2. O 0027 apresentou falhas de IRQ com intervalos de 24 e 36 quadros. A correção desarma o temporizador de vídeo anterior ao restaurar um estado. Com checkpoints a cada 24 quadros, memória, registradores e imagem coincidem nas 11 buscas. Dez capturas por segundo, sem áudio.",
+  "summaryEn": "Original Xbox on the isolated xemu 0028 r2 candidate. Build 0027 had IRQ failures with 24- and 36-frame intervals. The fix disarms the previous video timer during state restoration. With checkpoints every 24 frames, memory, registers and pixels match on all 11 seeks. Ten captures per second, no audio.",
+  "summaryEs": "Xbox original en el candidato aislado xemu 0028 r2. La versión 0027 presentó fallos de IRQ con intervalos de 24 y 36 cuadros. La corrección desactiva el temporizador de vídeo anterior al restaurar un estado. Con puntos de control cada 24 cuadros, memoria, registros e imagen coinciden en los 11 saltos. Diez capturas por segundo, sin audio.",
+  "timelineProfile": {
+    "stack": "0028",
+    "candidate": "irq-host-r2",
+    "checkpointInterval": 24,
+    "checkpoints": [
+      0,
+      24,
+      48,
+      72
+    ],
+    "seeks": [
+      12,
+      36,
+      12,
+      48,
+      23,
+      24,
+      25,
+      24,
+      60,
+      72,
+      0
+    ]
+  },
+  "compatibility": {
+    "saveLoad": {
+      "runId": "compat-saveload-r2-b",
+      "sha256": "cb6d7ec678e993be2fd2bd759e660d08fa7e71735afcd00f0683a5a84fe07203"
+    },
+    "restartReplay": {
+      "runId": "compat-replay-r2",
+      "sha256": "4d78dfbc1c9919be9b3fdb3030403fa646510958361e310ab6c12d21aed0ab7b"
+    }
+  },
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}

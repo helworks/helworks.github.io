@@ -112,9 +112,22 @@ window.HelworksWikiProfiles = (() => {
       evidence:'Com prioridade para a pausa do leitor, o tracer chegou ao quadro 900 em todas as velocidades de leitura de 2× a 16×. Com leitura e busca a 16×, o primeiro quadro com pelo menos 90 comandos de desenho passou de 828 para 564. As taxas efetivas de leitura e de quadros ainda precisam ser medidas.'
     },
     xbox: {
-      label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'XISO de 2 GiB testada',
-      settings:[...io('DVD'),['Tamanho da imagem','A expansão de uma XISO de 2 GiB foi conferida até o último byte. O conteúdo extra é lido pelo endereço dos setores. Ele não recebe uma entrada no diretório do disco.'],['Relógio',host]],
-      evidence:'O modelo de I/O do xemu foi testado isoladamente. A medição de streaming no jogo ainda está pendente.'
+      label:'x86, NV2A, DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'XISO de 2 GiB testada',
+      cpu:'x86 100–8000%', gpu:'PTIMER 100–8000%', ram:'64 MiB confirmados, 128 MiB no host',
+      settings:[
+        ['Salvar e restaurar','Duas cargas na mesma sessão voltaram ao quadro 2944. Os quadros 3004 e 3124 coincidiram nos 64 MiB de RAM. Uma nova sessão recusou o estado antigo.'],
+        ['Replay','Os 16 botões e suas liberações foram registrados e repetidos em outro processo. As 33 observações de estado e as 415 imagens coincidiram. Trocar o botão ou atrasá-lo mudou o resultado.'],
+        ['Timeline','Foram 11 saltos entre os quadros 0 e 72, com checkpoints a cada 24 quadros. A revisão comparou os 64 MiB de RAM, registradores, estado da cena e imagens. O teste exige o xemu 0028 r2, que corrige uma interrupção duplicada da GPU ao restaurar o estado.'],
+        ['Code no Demo Disc','Quatro partidas passaram em 43 verificações. A imagem mostra os resultados 286 e 476 na atualização 95. A memória já registra 292 e 486 na atualização 97.'],
+        ['Iteração C#','Após o aquecimento, a mediana de 12 edições foi 1,02 s até a XISO e 3,70 s até o resultado. No segundo ensaio, com a base compactada, a preparação levou 21 s e o primeiro resultado levou mais 99 s.'],
+        ['Prévia rápida','O teste permite mudar o ganho e a posição na tela ou trocar a soma por subtração nos trechos validados. Os 22 resultados de cinco programas coincidiram com partidas independentes em registradores, estado da cena e pixels.'],
+        ['CPU e tracer NV2A','A 800%, o primeiro desenho ocorreu no quadro 6, ante o 41 a 100%. O tracer conta comandos e desenhos desde a inicialização, inclusive antes de a cena aparecer.'],
+        ['Relógio da GPU','O contador PTIMER lido pelo programa respondeu ao ajuste de 8000% com uma razão de 80× em dois pares de partidas. O teste não mede a velocidade de rasterização.'],
+        ['RAM','O host aceita 64 ou 128 MiB. Com o firmware 4627, o kernel informou 64 MiB em ambos os perfis. O jogo não confirmou acesso a 128 MiB.'],
+        ['DVD e HD','O modelo controla a leitura e a busca no DVD, além da leitura e escrita no HD. As esperas foram verificadas com relógio simulado. Ainda falta medir a taxa de transferência durante o jogo.'],
+        ['Tamanho da imagem','A expansão de uma XISO de 2 GiB foi conferida até o último byte. O conteúdo extra é lido pelo endereço dos setores. Ele não recebe uma entrada no diretório do disco.']
+      ],
+      evidence:'Os ensaios usam perfis experimentais de xemu, separados do ranking. Os tempos de iteração foram medidos localmente com controle independente por versão.'
     },
     x360: {
       label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'XISO ou arquivo de dados',

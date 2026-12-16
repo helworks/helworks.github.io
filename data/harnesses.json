@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:19:31.775Z",
+  "updatedAt": "2026-12-16T21:22:34.904Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -3864,18 +3864,32 @@
           "scopeEs": "Existe un load_state público, pero esta auditoría del código fuente no ha validado la restauración en un proceso independiente. El save/load en el mismo proceso no demuestra esa función."
         },
         "timelineSeek": {
-          "status": "unsupported",
-          "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
-          "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
-          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
-          "scopeEs": "No hay una API de búsqueda arbitraria en la línea de tiempo. Cuando se anuncia, probe(state,frame) o load_state seguido de step permite una observación limitada, no un servicio general de línea de tiempo ni la reejecución de código nuevo."
+          "status": "verified",
+          "scope": "Xbox original no candidato isolado xemu 0028 r2. O 0027 apresentou falhas de IRQ com intervalos de 24 e 36 quadros. A correção desarma o temporizador de vídeo anterior ao restaurar um estado. Com checkpoints a cada 24 quadros, memória, registradores e imagem coincidem nas 11 buscas. Dez capturas por segundo, sem áudio.",
+          "scopeEn": "Original Xbox on the isolated xemu 0028 r2 candidate. Build 0027 had IRQ failures with 24- and 36-frame intervals. The fix disarms the previous video timer during state restoration. With checkpoints every 24 frames, memory, registers and pixels match on all 11 seeks. Ten captures per second, no audio.",
+          "source": "data/proof/timelineSeek/xbox/receipt.json",
+          "scopeEs": "Xbox original en el candidato aislado xemu 0028 r2. La versión 0027 presentó fallos de IRQ con intervalos de 24 y 36 cuadros. La corrección desactiva el temporizador de vídeo anterior al restaurar un estado. Con puntos de control cada 24 cuadros, memoria, registros e imagen coinciden en los 11 saltos. Diez capturas por segundo, sin audio.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Não há API de busca arbitrária na timeline. Quando anunciado, probe(state,frame) ou load_state seguido de step compõe uma observação limitada, não um serviço geral de timeline ou rerun de código novo.",
+            "scopeEn": "No arbitrary timeline-seek API. Bounded probe(state,frame)/load_state+step may compose an observation when advertised; it is not a general timeline or new-code rerun service.",
+            "scopeEs": "No hay una API de búsqueda arbitraria en la línea de tiempo. Cuando se anuncia, probe(state,frame) o load_state seguido de step permite una observación limitada, no un servicio general de línea de tiempo ni la reejecución de código nuevo.",
+            "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+          }
         },
         "codeRerun": {
-          "status": "unsupported",
-          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
-          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
-          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
-          "scopeEs": "No hay una API para sustituir o recompilar el código del juego y volver a ejecutarlo desde un estado anterior. Reiniciar y repetir el mismo contenido no ofrece esa función."
+          "status": "verified",
+          "scope": "Quatro partidas do Demo Disc do Xbox com os mesmos comandos. Cada trecho começa no menu visível, após a inicialização do console e o carregamento inicial. No quadro 436, o resultado em memória é 292 em A e 486 em B. Vídeo sem áudio a 60 fps. A última imagem de cada trecho mostra a atualização 95, com 286 em A e 476 em B. A leitura de memória corresponde à atualização 97.",
+          "scopeEn": "Four Xbox Demo Disc runs with the same inputs. Each segment starts at the visible menu after console startup and initial loading. At frame 436, the result in memory is 292 on A and 486 on B. Silent video at 60 fps. Each final image shows update 95, with 286 on A and 476 on B. The memory sample corresponds to update 97.",
+          "source": "data/proof/codeRerun/xbox/receipt.json",
+          "scopeEs": "Cuatro partidas del Demo Disc de Xbox con las mismas entradas. Cada segmento empieza en el menú visible, tras el arranque de la consola y la carga inicial. En el cuadro 436, el resultado en memoria es 292 en A y 486 en B. Vídeo sin audio a 60 fps. La última imagen de cada segmento muestra la actualización 95, con 286 en A y 476 en B. La lectura de memoria corresponde a la actualización 97.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+            "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+            "scopeEs": "No hay una API para sustituir o recompilar el código del juego y volver a ejecutarlo desde un estado anterior. Reiniciar y repetir el mismo contenido no ofrece esa función.",
+            "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+          }
         },
         "hotReload": {
           "status": "unsupported",

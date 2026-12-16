@@ -1,0 +1,1340 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "xbox",
+  "feature": "timelineSeek",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 11.1,
+    "fps": 10
+  },
+  "recordedUtc": "2026-12-16T20:59:31.032777Z",
+  "subject": {
+    "adapter": "xemu",
+    "bridgeSha256": "e6ed7608a6d59450f15dd010cf00be0fe4b7523b7cd22ae14ef71efab7767a8c",
+    "candidateBuildSha256": "2ff611e5c689f68beb63ad5f78c7b05038bdeeefb2a8743d3fa1b60e7475c62f",
+    "clock": "Relative guest frames. One frozen capture per command at 10 images/s. Boot and entry checks precede frame zero. No audio.",
+    "compatibility": {
+      "restartReplay": {
+        "runId": "compat-replay-r2",
+        "sha256": "4d78dfbc1c9919be9b3fdb3030403fa646510958361e310ab6c12d21aed0ab7b"
+      },
+      "saveLoad": {
+        "runId": "compat-saveload-r2-b",
+        "sha256": "cb6d7ec678e993be2fd2bd759e660d08fa7e71735afcd00f0683a5a84fe07203"
+      }
+    },
+    "contentName": "Original Xbox Demo Disc, Replay scene",
+    "contentSha256": "4109be7ef963498a8e83b03d84f7e416654619b954365b7a1f66ac8970c48df3",
+    "emulatorSha256": "48aaad6dba79ea657323ad0328ec583e39e8bd674cd7f84fdb1f0eb2ac0d7bcc",
+    "firstFrame": 710,
+    "renderer": "xemu native guest screenshots, 640x480 RGB24",
+    "serverSha256": "60f256b752f2f0843bb04326ca7d27d28eefbd1671c0b90f53d958e3ecd67066",
+    "stackSha256": "738a5222ff0b995b244dd1b9b205a75d5f2396c4e5892efe2041fd0890481eb1",
+    "timelineProfile": {
+      "candidate": "irq-host-r2",
+      "checkpointInterval": 24,
+      "checkpoints": [
+        0,
+        24,
+        48,
+        72
+      ],
+      "seeks": [
+        12,
+        36,
+        12,
+        48,
+        23,
+        24,
+        25,
+        24,
+        60,
+        72,
+        0
+      ],
+      "stack": "0028"
+    },
+    "xbeSha256": "54bf0319754f90d378931b8023e6a9877b191713c5cd689beba1b172efefd6c1"
+  },
+  "start": {
+    "frame": 0,
+    "state": "frozen"
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 0,
+      "type": "check",
+      "what": "Entrada na cena confirmada",
+      "whatEn": "Scene entry verified",
+      "whatEs": "Entrada en la escena verificada"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 0,
+      "type": "check",
+      "what": "Código da cena confere com o XBE",
+      "whatEn": "Scene code matches the XBE",
+      "whatEs": "El código de la escena coincide con el XBE"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "requirement": "record",
+      "t": 0,
+      "type": "check",
+      "what": "Gravação com checkpoints a cada 24 quadros",
+      "whatEn": "Recording with checkpoints every 24 frames",
+      "whatEs": "Grabación con puntos de control cada 24 cuadros"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 0,
+      "frameAfter": 1,
+      "frames": 1,
+      "t": 0.1,
+      "tEnd": 0.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 1,
+      "frameAfter": 2,
+      "frames": 1,
+      "t": 0.2,
+      "tEnd": 0.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 2,
+      "frameAfter": 3,
+      "frames": 1,
+      "t": 0.3,
+      "tEnd": 0.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 3,
+      "frameAfter": 4,
+      "frames": 1,
+      "t": 0.4,
+      "tEnd": 0.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 4,
+      "frameAfter": 5,
+      "frames": 1,
+      "t": 0.5,
+      "tEnd": 0.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 5,
+      "frameAfter": 6,
+      "frames": 1,
+      "t": 0.6,
+      "tEnd": 0.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 6,
+      "frameAfter": 7,
+      "frames": 1,
+      "t": 0.7,
+      "tEnd": 0.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 7,
+      "frameAfter": 8,
+      "frames": 1,
+      "t": 0.8,
+      "tEnd": 0.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 8,
+      "frameAfter": 9,
+      "frames": 1,
+      "t": 0.9,
+      "tEnd": 1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 9,
+      "frameAfter": 10,
+      "frames": 1,
+      "t": 1,
+      "tEnd": 1.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 10,
+      "frameAfter": 11,
+      "frames": 1,
+      "t": 1.1,
+      "tEnd": 1.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "a"
+      ],
+      "frame": 11,
+      "frameAfter": 12,
+      "frames": 1,
+      "t": 1.2,
+      "tEnd": 1.3,
+      "type": "step"
+    },
+    {
+      "frame": 12,
+      "t": 1.2,
+      "type": "note",
+      "what": "Contador 5",
+      "whatEn": "Counter 5",
+      "whatEs": "Contador 5"
+    },
+    {
+      "frame": 12,
+      "ok": true,
+      "t": 1.2,
+      "type": "check",
+      "what": "Contador do jogo avançou",
+      "whatEn": "Game counter advanced",
+      "whatEs": "El contador del juego avanzó"
+    },
+    {
+      "buttons": [],
+      "frame": 12,
+      "frameAfter": 13,
+      "frames": 1,
+      "t": 1.3,
+      "tEnd": 1.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 13,
+      "frameAfter": 14,
+      "frames": 1,
+      "t": 1.4,
+      "tEnd": 1.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 14,
+      "frameAfter": 15,
+      "frames": 1,
+      "t": 1.5,
+      "tEnd": 1.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 15,
+      "frameAfter": 16,
+      "frames": 1,
+      "t": 1.6,
+      "tEnd": 1.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 16,
+      "frameAfter": 17,
+      "frames": 1,
+      "t": 1.7,
+      "tEnd": 1.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 17,
+      "frameAfter": 18,
+      "frames": 1,
+      "t": 1.8,
+      "tEnd": 1.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 18,
+      "frameAfter": 19,
+      "frames": 1,
+      "t": 1.9,
+      "tEnd": 2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 19,
+      "frameAfter": 20,
+      "frames": 1,
+      "t": 2,
+      "tEnd": 2.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 20,
+      "frameAfter": 21,
+      "frames": 1,
+      "t": 2.1,
+      "tEnd": 2.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 21,
+      "frameAfter": 22,
+      "frames": 1,
+      "t": 2.2,
+      "tEnd": 2.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 22,
+      "frameAfter": 23,
+      "frames": 1,
+      "t": 2.3,
+      "tEnd": 2.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 23,
+      "frameAfter": 24,
+      "frames": 1,
+      "t": 2.4,
+      "tEnd": 2.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 24,
+      "frameAfter": 25,
+      "frames": 1,
+      "t": 2.5,
+      "tEnd": 2.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 25,
+      "frameAfter": 26,
+      "frames": 1,
+      "t": 2.6,
+      "tEnd": 2.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 26,
+      "frameAfter": 27,
+      "frames": 1,
+      "t": 2.7,
+      "tEnd": 2.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 27,
+      "frameAfter": 28,
+      "frames": 1,
+      "t": 2.8,
+      "tEnd": 2.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 28,
+      "frameAfter": 29,
+      "frames": 1,
+      "t": 2.9,
+      "tEnd": 3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 29,
+      "frameAfter": 30,
+      "frames": 1,
+      "t": 3,
+      "tEnd": 3.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 30,
+      "frameAfter": 31,
+      "frames": 1,
+      "t": 3.1,
+      "tEnd": 3.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 31,
+      "frameAfter": 32,
+      "frames": 1,
+      "t": 3.2,
+      "tEnd": 3.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 32,
+      "frameAfter": 33,
+      "frames": 1,
+      "t": 3.3,
+      "tEnd": 3.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 33,
+      "frameAfter": 34,
+      "frames": 1,
+      "t": 3.4,
+      "tEnd": 3.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 34,
+      "frameAfter": 35,
+      "frames": 1,
+      "t": 3.5,
+      "tEnd": 3.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 35,
+      "frameAfter": 36,
+      "frames": 1,
+      "t": 3.6,
+      "tEnd": 3.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 36,
+      "frameAfter": 37,
+      "frames": 1,
+      "t": 3.7,
+      "tEnd": 3.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 37,
+      "frameAfter": 38,
+      "frames": 1,
+      "t": 3.8,
+      "tEnd": 3.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 38,
+      "frameAfter": 39,
+      "frames": 1,
+      "t": 3.9,
+      "tEnd": 4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 39,
+      "frameAfter": 40,
+      "frames": 1,
+      "t": 4,
+      "tEnd": 4.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 40,
+      "frameAfter": 41,
+      "frames": 1,
+      "t": 4.1,
+      "tEnd": 4.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 41,
+      "frameAfter": 42,
+      "frames": 1,
+      "t": 4.2,
+      "tEnd": 4.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 42,
+      "frameAfter": 43,
+      "frames": 1,
+      "t": 4.3,
+      "tEnd": 4.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 43,
+      "frameAfter": 44,
+      "frames": 1,
+      "t": 4.4,
+      "tEnd": 4.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 44,
+      "frameAfter": 45,
+      "frames": 1,
+      "t": 4.5,
+      "tEnd": 4.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 45,
+      "frameAfter": 46,
+      "frames": 1,
+      "t": 4.6,
+      "tEnd": 4.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 46,
+      "frameAfter": 47,
+      "frames": 1,
+      "t": 4.7,
+      "tEnd": 4.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 47,
+      "frameAfter": 48,
+      "frames": 1,
+      "t": 4.8,
+      "tEnd": 4.9,
+      "type": "step"
+    },
+    {
+      "frame": 48,
+      "ok": true,
+      "t": 4.9,
+      "type": "check",
+      "what": "Busca fora do intervalo recusada",
+      "whatEn": "Out-of-range seek rejected",
+      "whatEs": "Salto fuera de rango rechazado"
+    },
+    {
+      "checkpoint": 0,
+      "frame": 48,
+      "frameAfter": 12,
+      "framesRerun": 12,
+      "t": 5,
+      "tEnd": 5.1,
+      "target": 12,
+      "type": "seek"
+    },
+    {
+      "frame": 12,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 5,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 12",
+      "whatEn": "State and image match at frame 12",
+      "whatEs": "Estado e imagen coinciden en el cuadro 12"
+    },
+    {
+      "frame": 12,
+      "ok": true,
+      "t": 5.1,
+      "type": "check",
+      "what": "Avanço fora do fim recusado",
+      "whatEn": "Advance away from the end rejected",
+      "whatEs": "Avance fuera del final rechazado"
+    },
+    {
+      "checkpoint": 24,
+      "frame": 12,
+      "frameAfter": 36,
+      "framesRerun": 12,
+      "t": 5.2,
+      "tEnd": 5.3,
+      "target": 36,
+      "type": "seek"
+    },
+    {
+      "frame": 36,
+      "ok": true,
+      "requirement": "seekBoth",
+      "t": 5.2,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 36",
+      "whatEn": "State and image match at frame 36",
+      "whatEs": "Estado e imagen coinciden en el cuadro 36"
+    },
+    {
+      "checkpoint": 0,
+      "frame": 36,
+      "frameAfter": 12,
+      "framesRerun": 12,
+      "t": 5.3,
+      "tEnd": 5.4,
+      "target": 12,
+      "type": "seek"
+    },
+    {
+      "frame": 12,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 5.3,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 12",
+      "whatEn": "State and image match at frame 12",
+      "whatEs": "Estado e imagen coinciden en el cuadro 12"
+    },
+    {
+      "checkpoint": 48,
+      "frame": 12,
+      "frameAfter": 48,
+      "framesRerun": 0,
+      "t": 5.4,
+      "tEnd": 5.5,
+      "target": 48,
+      "type": "seek"
+    },
+    {
+      "frame": 48,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 5.4,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 48",
+      "whatEn": "State and image match at frame 48",
+      "whatEs": "Estado e imagen coinciden en el cuadro 48"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 48,
+      "frameAfter": 49,
+      "frames": 1,
+      "t": 5.5,
+      "tEnd": 5.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 49,
+      "frameAfter": 50,
+      "frames": 1,
+      "t": 5.6,
+      "tEnd": 5.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 50,
+      "frameAfter": 51,
+      "frames": 1,
+      "t": 5.7,
+      "tEnd": 5.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 51,
+      "frameAfter": 52,
+      "frames": 1,
+      "t": 5.8,
+      "tEnd": 5.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 52,
+      "frameAfter": 53,
+      "frames": 1,
+      "t": 5.9,
+      "tEnd": 6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 53,
+      "frameAfter": 54,
+      "frames": 1,
+      "t": 6,
+      "tEnd": 6.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 54,
+      "frameAfter": 55,
+      "frames": 1,
+      "t": 6.1,
+      "tEnd": 6.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 55,
+      "frameAfter": 56,
+      "frames": 1,
+      "t": 6.2,
+      "tEnd": 6.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 56,
+      "frameAfter": 57,
+      "frames": 1,
+      "t": 6.3,
+      "tEnd": 6.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 57,
+      "frameAfter": 58,
+      "frames": 1,
+      "t": 6.4,
+      "tEnd": 6.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 58,
+      "frameAfter": 59,
+      "frames": 1,
+      "t": 6.5,
+      "tEnd": 6.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "x"
+      ],
+      "frame": 59,
+      "frameAfter": 60,
+      "frames": 1,
+      "t": 6.6,
+      "tEnd": 6.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 60,
+      "frameAfter": 61,
+      "frames": 1,
+      "t": 6.7,
+      "tEnd": 6.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 61,
+      "frameAfter": 62,
+      "frames": 1,
+      "t": 6.8,
+      "tEnd": 6.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 62,
+      "frameAfter": 63,
+      "frames": 1,
+      "t": 6.9,
+      "tEnd": 7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 63,
+      "frameAfter": 64,
+      "frames": 1,
+      "t": 7,
+      "tEnd": 7.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 64,
+      "frameAfter": 65,
+      "frames": 1,
+      "t": 7.1,
+      "tEnd": 7.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 65,
+      "frameAfter": 66,
+      "frames": 1,
+      "t": 7.2,
+      "tEnd": 7.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 66,
+      "frameAfter": 67,
+      "frames": 1,
+      "t": 7.3,
+      "tEnd": 7.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 67,
+      "frameAfter": 68,
+      "frames": 1,
+      "t": 7.4,
+      "tEnd": 7.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 68,
+      "frameAfter": 69,
+      "frames": 1,
+      "t": 7.5,
+      "tEnd": 7.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 69,
+      "frameAfter": 70,
+      "frames": 1,
+      "t": 7.6,
+      "tEnd": 7.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 70,
+      "frameAfter": 71,
+      "frames": 1,
+      "t": 7.7,
+      "tEnd": 7.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 71,
+      "frameAfter": 72,
+      "frames": 1,
+      "t": 7.8,
+      "tEnd": 7.9,
+      "type": "step"
+    },
+    {
+      "frame": 72,
+      "ok": true,
+      "requirement": "resume",
+      "t": 7.8,
+      "type": "check",
+      "what": "Mais 24 quadros após o retorno",
+      "whatEn": "24 more frames after returning",
+      "whatEs": "24 cuadros más tras el regreso"
+    },
+    {
+      "checkpoint": 0,
+      "frame": 72,
+      "frameAfter": 23,
+      "framesRerun": 23,
+      "t": 7.9,
+      "tEnd": 8,
+      "target": 23,
+      "type": "seek"
+    },
+    {
+      "frame": 23,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 7.9,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 23",
+      "whatEn": "State and image match at frame 23",
+      "whatEs": "Estado e imagen coinciden en el cuadro 23"
+    },
+    {
+      "checkpoint": 24,
+      "frame": 23,
+      "frameAfter": 24,
+      "framesRerun": 0,
+      "t": 8,
+      "tEnd": 8.1,
+      "target": 24,
+      "type": "seek"
+    },
+    {
+      "frame": 24,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 8,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 24",
+      "whatEn": "State and image match at frame 24",
+      "whatEs": "Estado e imagen coinciden en el cuadro 24"
+    },
+    {
+      "checkpoint": 24,
+      "frame": 24,
+      "frameAfter": 25,
+      "framesRerun": 1,
+      "t": 8.1,
+      "tEnd": 8.2,
+      "target": 25,
+      "type": "seek"
+    },
+    {
+      "frame": 25,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 8.1,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 25",
+      "whatEn": "State and image match at frame 25",
+      "whatEs": "Estado e imagen coinciden en el cuadro 25"
+    },
+    {
+      "checkpoint": 24,
+      "frame": 25,
+      "frameAfter": 24,
+      "framesRerun": 0,
+      "t": 8.2,
+      "tEnd": 8.3,
+      "target": 24,
+      "type": "seek"
+    },
+    {
+      "frame": 24,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 8.2,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 24",
+      "whatEn": "State and image match at frame 24",
+      "whatEs": "Estado e imagen coinciden en el cuadro 24"
+    },
+    {
+      "checkpoint": 48,
+      "frame": 24,
+      "frameAfter": 60,
+      "framesRerun": 12,
+      "t": 8.3,
+      "tEnd": 8.4,
+      "target": 60,
+      "type": "seek"
+    },
+    {
+      "frame": 60,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 8.3,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 60",
+      "whatEn": "State and image match at frame 60",
+      "whatEs": "Estado e imagen coinciden en el cuadro 60"
+    },
+    {
+      "checkpoint": 72,
+      "frame": 60,
+      "frameAfter": 72,
+      "framesRerun": 0,
+      "t": 8.4,
+      "tEnd": 8.5,
+      "target": 72,
+      "type": "seek"
+    },
+    {
+      "frame": 72,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 8.4,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 72",
+      "whatEn": "State and image match at frame 72",
+      "whatEs": "Estado e imagen coinciden en el cuadro 72"
+    },
+    {
+      "checkpoint": 0,
+      "frame": 72,
+      "frameAfter": 0,
+      "framesRerun": 0,
+      "t": 8.5,
+      "tEnd": 8.6,
+      "target": 0,
+      "type": "seek"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "requirement": "stateMatch",
+      "t": 8.5,
+      "type": "check",
+      "what": "Estado e imagem conferem no quadro 0",
+      "whatEn": "State and image match at frame 0",
+      "whatEs": "Estado e imagen coinciden en el cuadro 0"
+    },
+    {
+      "frame": 0,
+      "ok": true,
+      "t": 8.6,
+      "type": "check",
+      "what": "Gravação encerrada",
+      "whatEn": "Recording ended",
+      "whatEs": "Grabación finalizada"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 0,
+      "frameAfter": 1,
+      "frames": 1,
+      "t": 8.7,
+      "tEnd": 8.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 1,
+      "frameAfter": 2,
+      "frames": 1,
+      "t": 8.8,
+      "tEnd": 8.9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 2,
+      "frameAfter": 3,
+      "frames": 1,
+      "t": 8.9,
+      "tEnd": 9,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 3,
+      "frameAfter": 4,
+      "frames": 1,
+      "t": 9,
+      "tEnd": 9.1,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 4,
+      "frameAfter": 5,
+      "frames": 1,
+      "t": 9.1,
+      "tEnd": 9.2,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 5,
+      "frameAfter": 6,
+      "frames": 1,
+      "t": 9.2,
+      "tEnd": 9.3,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 6,
+      "frameAfter": 7,
+      "frames": 1,
+      "t": 9.3,
+      "tEnd": 9.4,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 7,
+      "frameAfter": 8,
+      "frames": 1,
+      "t": 9.4,
+      "tEnd": 9.5,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 8,
+      "frameAfter": 9,
+      "frames": 1,
+      "t": 9.5,
+      "tEnd": 9.6,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 9,
+      "frameAfter": 10,
+      "frames": 1,
+      "t": 9.6,
+      "tEnd": 9.7,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 10,
+      "frameAfter": 11,
+      "frames": 1,
+      "t": 9.7,
+      "tEnd": 9.8,
+      "type": "step"
+    },
+    {
+      "buttons": [
+        "b"
+      ],
+      "frame": 11,
+      "frameAfter": 12,
+      "frames": 1,
+      "t": 9.8,
+      "tEnd": 9.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 12,
+      "frameAfter": 13,
+      "frames": 1,
+      "t": 9.9,
+      "tEnd": 10,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 13,
+      "frameAfter": 14,
+      "frames": 1,
+      "t": 10,
+      "tEnd": 10.1,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 14,
+      "frameAfter": 15,
+      "frames": 1,
+      "t": 10.1,
+      "tEnd": 10.2,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 15,
+      "frameAfter": 16,
+      "frames": 1,
+      "t": 10.2,
+      "tEnd": 10.3,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 16,
+      "frameAfter": 17,
+      "frames": 1,
+      "t": 10.3,
+      "tEnd": 10.4,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 17,
+      "frameAfter": 18,
+      "frames": 1,
+      "t": 10.4,
+      "tEnd": 10.5,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 18,
+      "frameAfter": 19,
+      "frames": 1,
+      "t": 10.5,
+      "tEnd": 10.6,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 19,
+      "frameAfter": 20,
+      "frames": 1,
+      "t": 10.6,
+      "tEnd": 10.7,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 20,
+      "frameAfter": 21,
+      "frames": 1,
+      "t": 10.7,
+      "tEnd": 10.8,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 21,
+      "frameAfter": 22,
+      "frames": 1,
+      "t": 10.8,
+      "tEnd": 10.9,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 22,
+      "frameAfter": 23,
+      "frames": 1,
+      "t": 10.9,
+      "tEnd": 11,
+      "type": "step"
+    },
+    {
+      "buttons": [],
+      "frame": 23,
+      "frameAfter": 24,
+      "frames": 1,
+      "t": 11,
+      "tEnd": 11.1,
+      "type": "step"
+    },
+    {
+      "frame": 24,
+      "ok": true,
+      "t": 11,
+      "type": "check",
+      "what": "Trocar A por B mudou o jogo",
+      "whatEn": "Replacing A with B changed game state",
+      "whatEs": "Cambiar A por B alteró el juego"
+    }
+  ]
+}

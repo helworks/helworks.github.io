@@ -1,0 +1,14 @@
+{
+  "platform": "xbox",
+  "feature": "codeRerun",
+  "runId": "xbox-code-20261216-r1",
+  "singleRun": true,
+  "passed": 43,
+  "total": 43,
+  "fullReceiptSha256": "1442a6ae8fcdc96f276dd23f7f2c2dbfee2dc09dfaf923ea02579c509717e13c",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Demo Disc do Xbox com os mesmos comandos. Cada trecho começa no menu visível, após a inicialização do console e o carregamento inicial. No quadro 436, o resultado em memória é 292 em A e 486 em B. Vídeo sem áudio a 60 fps. A última imagem de cada trecho mostra a atualização 95, com 286 em A e 476 em B. A leitura de memória corresponde à atualização 97.",
+  "summaryEn": "Four Xbox Demo Disc runs with the same inputs. Each segment starts at the visible menu after console startup and initial loading. At frame 436, the result in memory is 292 on A and 486 on B. Silent video at 60 fps. Each final image shows update 95, with 286 on A and 476 on B. The memory sample corresponds to update 97.",
+  "summaryEs": "Cuatro partidas del Demo Disc de Xbox con las mismas entradas. Cada segmento empieza en el menú visible, tras el arranque de la consola y la carga inicial. En el cuadro 436, el resultado en memoria es 292 en A y 486 en B. Vídeo sin audio a 60 fps. La última imagen de cada segmento muestra la actualización 95, con 286 en A y 476 en B. La lectura de memoria corresponde a la actualización 97.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}
