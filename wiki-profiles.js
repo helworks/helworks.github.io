@@ -15,16 +15,22 @@ window.HelworksWikiProfiles = (() => {
   ];
   const profiles = {
     n64: {
-      label:'Cartucho de 2 GiB', read:'Cartucho 1–16×', capacity:'64 MiB a 2 GiB',
+      label:'CPU, RSP, RDP e cartucho', read:'Cartucho 1–16×', capacity:'64 MiB a 2 GiB',
+      cpu:'100–8000%', gpu:'RSP e RDP 100–8000%', ram:'8 ou 256 MiB',
       settings:[
         ['Code no Demo Disc','A e B percorrem o mesmo menu duas vezes cada. A única edição em C# troca o multiplicador de 3 para 5. A última imagem mostra 42 atualizações e resultados 127 e 211. No mesmo quadro, a memória já registra a atualização 43 e os resultados 130 e 216.'],
-        ['Iteração local','Com o compilador aquecido, seis edições do módulo Harness levaram em mediana 3,29 s até a ROM e 13,49 s até conferir o quadro 90 em um novo boot. O teste de desempenho usa uma compilação incremental. A prova usa duas compilações completas.'],
+        ['Iteração local','Em 14 edições após o aquecimento, a mediana foi de 0,63 s até a ROM e 1,58 s até conferir a cena no quadro 20. As dez ROMs distintas reproduziram a mesma imagem e os 35 registradores de suas prévias ao iniciar do zero. A prova Code usa compilações completas.'],
+        ['Prévia rápida','O emulador volta ao menu no quadro 7 e aplica até 256 bytes de alterações compatíveis no módulo Harness. As 13 prévias desse tipo levaram até 1,85 s. Uma mudança de layout exigiu novo boot e levou 4,65 s.'],
+        ['CPU','De 100% a 8000% no custo das instruções do R4300. No teste combinado, o jogo iniciou a 100% e mudou para 8000% na interrupção de vídeo 200.'],
+        ['RSP e RDP','Os ajustes de 100% a 8000% são independentes. O RSP reduz as esperas de DMA e retomada. O RDP padrão sinaliza a conclusão imediatamente. Com uma espera simulada de 4.000 ticks em SyncFull, o ajuste do RDP a 8000% reduziu essa espera para 50 ticks.'],
+        ['Tracer gráfico','Em 210 interrupções de vídeo, o perfil padrão registrou 4.447 chamadas do RSP e 74.954 comandos em 507 listas do RDP. Com 256 MiB, a imagem final e os comandos permaneceram idênticos aos de 8 MiB.'],
+        ['RAM','O modo de 256 MiB mantém 8 MiB nativos e oferece 31 bancos extras de 8 MiB pela CPU. O jogo escreveu e releu 248 marcadores. Esse modo exige novo boot e desativa salvar e restaurar o estado do emulador.'],
         ['Cartucho','De 64 MiB a 2 GiB, com até 32 bancos de 64 MiB. O primeiro guarda o programa original. Os demais podem conter música, cenas e outros arquivos de streaming.'],
         ['Streaming no jogo','O Demo Disc iniciou em um cartucho esparso de 2 GiB. A cena conferiu 159.769 bytes em 64 leituras, atravessou as 31 divisões entre bancos e leu o último byte em 0x7fffffff.'],
         ['DMA direto','A 1×, ler os blocos alinhados de 4 KiB direto na memória reduziu a contagem de 538.598 para 356.690 ticks do processador emulado. O jogo gastou 33,8% menos tempo nas chamadas de leitura.'],
         ['Leitura PI','O ajuste de 1× a 16× reduz o custo da transferência no emulador. Com DMA direto, 4× a 16× empataram em 354.024 ticks, uma redução de 0,75% em relação a 1×. Com o buffer de 1 KiB, o tempo ficou igual nas 16 velocidades.']
       ],
-      evidence:'O teste exige versões modificadas do host e do núcleo do Mupen64Plus. As duas rotinas devolveram os mesmos dados nas 16 velocidades. Os tempos medem as leituras dentro do jogo e incluem o trabalho da CPU. A imagem esparsa foi montada em memória, portanto o ensaio não mede o SSD.'
+      evidence:'Ensaios experimentais no Mupen64Plus modificado. Cada um dos sete perfis de CPU, gráficos e RAM repetiu a imagem e os comandos RDP em dois boots até o quadro 210. Os percentuais ajustam tempos emulados. No teste separado do cartucho, as duas rotinas devolveram os mesmos dados nas 16 velocidades. A imagem esparsa ficava em memória, portanto o ensaio não mede o SSD.'
     },
     ps1: {
       label:'GPU, CD e cartão', read:'CD e cartão 1–16×', write:'Cartão 1–16×', cpu:'100–8000%', gpu:'100–8000%', ram:'2, 8 ou 256 MiB',
