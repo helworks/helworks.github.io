@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wiki das plataformas · Helworks</title>
+  <meta name="description" content="Compare controles da harness, provas do Demo Disc e configurações experimentais de CPU, memória, mídia e armazenamento por plataforma.">
+  <link rel="icon" href="assets/brand/helworks.png">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="wiki.css">
+  <script src="catalog.js" defer></script>
+  <script src="platform-logos.js" defer></script>
+  <script src="wiki-data.js" defer></script>
+  <script src="wiki-profiles.js" defer></script>
+  <script src="wiki.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir ao conteúdo</a>
+  <header>
+    <div class="wrap bar">
+      <a class="wordmark" href="./"><img src="assets/brand/helworks.png" width="40" height="40" alt="">helworks</a>
+      <nav aria-label="Principal">
+        <a href="./">Demo Disc</a><a href="wiki.html" aria-current="page">Wiki</a>
+        <a href="captures.html">Galeria</a><a href="ranking.html">Ranking</a>
+      </nav>
+      <button id="theme" aria-label="Alternar tema" title="Alternar tema">◐</button>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <p id="status" role="status">Carregando as fichas das plataformas…</p>
+    <section id="overview" hidden>
+      <div class="intro">
+        <div><h1>Wiki das plataformas</h1>
+          <p>Compare os recursos da harness. Abra uma plataforma para consultar as provas e os limites dos testes.</p></div>
+        <label class="search">
+          <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+          <input id="search" type="search" placeholder="Buscar plataforma ou emulador" aria-label="Buscar plataforma ou emulador">
+        </label>
+      </div>
+      <div id="views" aria-label="Grupo de recursos" role="group"></div>
+      <div class="filters">
+        <label><span class="sr">Fabricante</span><select id="family"><option value="">Todos os fabricantes</option></select></label>
+        <label><span class="sr">Recurso</span><select id="feature"></select></label>
+        <label id="filter-state"><span class="sr">Estado</span><select id="state"></select></label>
+        <span id="count" aria-live="polite"></span>
+        <button type="button" id="reset" hidden>Limpar filtros</button>
+      </div>
+      <div id="legend"></div>
+      <div id="matrix" tabindex="0" role="region" aria-label="Tabela de compatibilidade"></div>
+      <div id="empty" hidden><h2>Nenhuma plataforma encontrada</h2><p>Tente outro nome ou limpe os filtros.</p></div>
+    </section>
+    <article id="detail" hidden></article>
+  </main>
+  <footer class="wrap">Helworks · Demo Disc <a href="https://github.com/helworks/helworks.github.io">Código do site ↗</a></footer>
+  <noscript>Ative o JavaScript para consultar as fichas do Demo Disc.</noscript>
+</body>
+</html>

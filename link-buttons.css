@@ -29,3 +29,10 @@ html body.captures-page header nav a[href]{font-size:12px;text-decoration:none}
 html body.captures-page header nav [aria-current]{color:var(--text);font-weight:500;text-decoration:none}
 @media(max-width:600px){html body.captures-page header .brand-label{display:none}}
 @media(max-width:760px){html body.captures-page header{padding-left:0}}
+/* Four links, language and theme share the tracker toolbar. */
+@media(max-width:1100px){
+  html body.tracker-page header nav a[href],html body.tracker-page header #language-trigger,html body.tracker-page header button.theme{width:10vw;min-width:0;max-width:10vw}
+}
+@media(max-width:760px){
+  html body.tracker-page header nav a[href],html body.tracker-page header #language-trigger,html body.tracker-page header button.theme{width:calc(100vw / 6 - .1px);max-width:none}
+}
