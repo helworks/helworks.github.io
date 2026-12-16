@@ -14,6 +14,21 @@ window.HelworksWikiProfiles = (() => {
     [card,'Leitura e escrita independentes de 1× a 16×.']
   ];
   const profiles = {
+    psp: {
+      label:'Allegrex, GE, UMD e Memory Stick', read:'UMD e Memory Stick 1–16×', write:'Memory Stick 1–16×',
+      cpu:'MIPS 100–8000%', gpu:'GE 100–8000%', ram:'32, 64, 76, 93 ou 128 MiB', capacity:'ISO até 64 GiB no leitor experimental',
+      settings:[
+        ['Code no Demo Disc','Quatro partidas independentes passaram em 43 verificações. O vídeo mostra a atualização 103 com resultados 310 e 516. A memória já estava na atualização 104 com 313 e 521.'],
+        ['Iteração C#','Em 12 alternâncias após o aquecimento, a mediana até o EBOOT foi 2,50 s e até o resultado foi 3,71 s. A preparação levou 20,25 s e a primeira partida, 16,43 s.'],
+        ['Prévia rápida','A restauração confere uma instrução MIPS e a constante de ganho. Outros programas inicializam do zero. As 27 amostras de seis programas coincidiram com os controles em registradores, estado da cena e imagem.'],
+        ['Allegrex','No intérprete a 800%, o primeiro desenho passou do quadro 7 para o 2. Em 121 quadros, o total de desenhos passou de 1.600 para 1.840.'],
+        ['Tracer do GE','Com o GE a 800%, o custo de 23.956 comandos passou de 1.798.408 para 224.801 ciclos. Os 1.600 desenhos e as imagens de controle permaneceram iguais. O ajuste trata o tempo simulado dos comandos.'],
+        ['RAM','O núcleo verificou e restaurou uma palavra por página nas quatro vistas da memória, em cinco tamanhos. A ponte expõe uma janela de 24 MiB. O teste não mede a alocação máxima pelo jogo.'],
+        ['Memory Stick','A espera inicial de leitura do Demo Disc passou de 100 µs a 1× para 25 µs a 4× e 7 µs a 16×. O ajuste de escrita é independente.'],
+        ['UMD','O leitor permite ajustar a leitura, a busca e o intervalo de endereçamento da ISO. O formato e os arquivos internos mantêm seus limites. A prova roda de EBOOT.PBP e não exercita o UMD.']
+      ],
+      evidence:'O host experimental repetiu dez perfis em vinte partidas. Os contadores e as imagens nos quadros 31, 61 e 121 coincidiram em cada par. Os tempos de mídia representam esperas programadas.'
+    },
     ps2: {
       label:'Emotion Engine, GS, DVD e cartão', read:'DVD e cartão 1–16×', write:'Cartão 1–16×',
       cpu:'EE 100–8000%', gpu:'DMA para o GS 100–8000%', ram:'32 ou 256 MiB', capacity:'DVD até 16× com limite de setores',

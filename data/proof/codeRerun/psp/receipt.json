@@ -1,0 +1,14 @@
+{
+  "platform": "psp",
+  "feature": "codeRerun",
+  "runId": "psp-code-20261216-r1",
+  "singleRun": true,
+  "passed": 43,
+  "total": 43,
+  "fullReceiptSha256": "db13c1b59519db5d134676c89359771bdbb245dc4f7c3f6b9f8720928de89b13",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Demo Disc do PSP com os mesmos comandos. Cada trecho começa no menu visível, após a inicialização do console e o carregamento inicial. No quadro 140, o resultado em memória é 313 em A e 521 em B. Vídeo sem áudio a 60 fps. A última imagem de cada trecho mostra a atualização 103, com 310 em A e 516 em B. A leitura de memória corresponde à atualização 104.",
+  "summaryEn": "Four PSP Demo Disc runs with the same inputs. Each segment starts at the visible menu after console startup and initial loading. At frame 140, the result in memory is 313 on A and 521 on B. Silent video at 60 fps. Each final image shows update 103, with 310 on A and 516 on B. The memory sample corresponds to update 104.",
+  "summaryEs": "Cuatro partidas del Demo Disc de PSP con las mismas entradas. Cada segmento empieza en el menú visible, tras el arranque de la consola y la carga inicial. En el cuadro 140, el resultado en memoria es 313 en A y 521 en B. Vídeo sin audio a 60 fps. La última imagen de cada segmento muestra la actualización 103, con 310 en A y 516 en B. La lectura de memoria corresponde a la actualización 104.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}

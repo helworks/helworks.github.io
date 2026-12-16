@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:52:16.658Z",
+  "updatedAt": "2026-12-16T20:03:08.721Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -1357,11 +1357,18 @@
           }
         },
         "codeRerun": {
-          "status": "unsupported",
-          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
-          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
-          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
-          "scopeEs": "No hay una API para sustituir o recompilar el código del juego y volver a ejecutarlo desde un estado anterior. Reiniciar y repetir el mismo contenido no ofrece esa función."
+          "status": "verified",
+          "scope": "Quatro partidas do Demo Disc do PSP com os mesmos comandos. Cada trecho começa no menu visível, após a inicialização do console e o carregamento inicial. No quadro 140, o resultado em memória é 313 em A e 521 em B. Vídeo sem áudio a 60 fps. A última imagem de cada trecho mostra a atualização 103, com 310 em A e 516 em B. A leitura de memória corresponde à atualização 104.",
+          "scopeEn": "Four PSP Demo Disc runs with the same inputs. Each segment starts at the visible menu after console startup and initial loading. At frame 140, the result in memory is 313 on A and 521 on B. Silent video at 60 fps. Each final image shows update 103, with 310 on A and 516 on B. The memory sample corresponds to update 104.",
+          "source": "data/proof/codeRerun/psp/receipt.json",
+          "scopeEs": "Cuatro partidas del Demo Disc de PSP con las mismas entradas. Cada segmento empieza en el menú visible, tras el arranque de la consola y la carga inicial. En el cuadro 140, el resultado en memoria es 313 en A y 521 en B. Vídeo sin audio a 60 fps. La última imagen de cada segmento muestra la actualización 103, con 310 en A y 516 en B. La lectura de memoria corresponde a la actualización 104.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+            "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+            "scopeEs": "No hay una API para sustituir o recompilar el código del juego y volver a ejecutarlo desde un estado anterior. Reiniciar y repetir el mismo contenido no ofrece esa función.",
+            "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+          }
         },
         "hotReload": {
           "status": "unsupported",
