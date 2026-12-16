@@ -108,6 +108,7 @@ summary:hover{color:var(--accent)}
 .proof{gap:8px 20px;flex-wrap:wrap;margin-top:15px;font-weight:600}
 .proof a{text-decoration:underline}
 .notes summary{justify-content:space-between}
+.short{display:none}
 footer.wrap{justify-content:space-between;margin-top:30px;padding:18px 0 24px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 @media(max-width:900px){
   .intro{align-items:stretch;flex-direction:column;gap:18px;padding:24px 0 12px}
@@ -136,12 +137,34 @@ footer.wrap{justify-content:space-between;margin-top:30px;padding:18px 0 24px;bo
   #legend{font-size:12px;display:grid;grid-template-columns:1fr 1fr;gap:4px}
   #legend p{grid-column:1/-1}
   .intro p,.back a{font-size:14px}
-  table{min-width:800px;font-size:13px}
-  th:first-child{width:134px}
-  tbody th a{gap:7px;padding:8px}
+  .intro{padding:18px 0 6px;gap:12px}
+  .intro p{margin-top:5px}
+  table,thead,tbody{display:block}
+  table,.hardware{min-width:0;font-size:13px}
+  thead{position:sticky;top:0;z-index:2}
+  thead th,th:first-child{position:static;box-shadow:none;width:auto}
+  thead button{min-height:34px;font-size:12px;padding:5px 0}
+  thead th:first-child button{text-align:left;padding-left:10px;font-size:13px}
+  .long{display:none}
+  .short{display:inline}
+  tr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+  .common th:first-child{grid-column:1/4}
+  .common tr>:last-child{grid-column:4/-1;grid-row:1;width:auto;border-left:0;text-align:right;align-content:center;padding:0 10px 0 0}
+  .custom{font-size:12px;line-height:1.25}
+  .common tbody th,.common tbody .custom{border-bottom:0}
+  tbody th a{gap:7px;padding:7px 10px;min-height:38px}
+  .cell{min-height:40px}
   .logo{width:27px;height:22px}
-  #matrix{max-height:72dvh}
-  .hardware{min-width:950px}
+  #matrix{max-height:none;overflow:visible}
+  tbody tr:first-child th,thead th:first-child{border-top-left-radius:12px}
+  .common thead th:last-child,.hardware thead th:first-child{border-top-right-radius:12px}
+  .hardware th,.hardware td{grid-column:1/-1;text-align:left}
+  .hardware thead th:not(:first-child),.hardware td[data-empty]{display:none}
+  .hardware tbody th{background:var(--head)}
+  .hardware td,.hardware td:nth-child(2){display:grid;grid-template-columns:30% 1fr;gap:8px;padding:6px 10px;background:none;border:0}
+  .hardware td:before{content:attr(data-label);color:var(--muted)}
+  .hardware td.selected{background:var(--soft)}
+  .hardware tbody tr{padding-bottom:6px}
   .custom-detail dl{display:block}
   .custom-detail dt{padding:9px 0 4px}
   .custom-detail dd{padding:0 0 12px;border:0}
@@ -152,4 +175,9 @@ footer.wrap{justify-content:space-between;margin-top:30px;padding:18px 0 24px;bo
   .state{font-size:12px;text-align:right}
   .back select{max-width:46%}
   .columns{gap:28px}
+}
+@media(max-width:379px){
+  .common thead button{font-size:11px;letter-spacing:-.025em}
+  .common tbody .logo{display:none}
+  .filters select{font-size:12px}
 }

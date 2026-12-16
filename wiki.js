@@ -16,6 +16,10 @@
     codeRerun:'Código',hotReload:'Hot reload',gpuTracing:'GPU tracing',
     media:'Formato',cpu:'CPU',ram:'RAM',read:'Leitura',write:'Escrita',capacity:'Expansão'
   };
+  const compact = {
+    saveLoad:'Save',input:'Input',memoryRead:'Ler',memoryWrite:'Gravar',
+    crossProcessRestore:'Rest.',hotReload:'Reload',gpuTracing:'GPU'
+  };
   const states = {
     verified:['✓','Prova aprovada'],supported:['◆','API disponível'],experimental:['◐','Experimental'],
     legacy:['◷','Prova anterior'],unsupported:['×','Sem suporte'],unverified:['–','Não verificado']
@@ -74,7 +78,7 @@
 
   function cell(p,id) {
     const focus = id === $('feature').value ? ' class="selected"' : '';
-    if (view === 'hardware') return '<td'+focus+'>'+(p.profile[id] ?
+    if (view === 'hardware') return '<td'+focus+' data-label="'+names[id]+'"' + (p.profile[id] ? '' : ' data-empty') + '>'+(p.profile[id] ?
       '<a href="'+pLink(p,'hardware')+'">'+esc(p.profile[id])+'</a>' : '<span class="missing">–</span>')+'</td>';
     const f = p.featuresById[id], key = status(f);
     const label = esc(p.name+' · '+f.name+' · '+states[key][1]);
@@ -92,8 +96,9 @@
       const active = sort?.id === id;
       const label = id === 'name' ? 'Plataforma' : names[id];
       const arrow = active ? (sort.direction===1?' ↑':' ↓') : '';
+      const title = compact[id] ? '<span class="long">'+label+'</span><span class="short">'+compact[id]+'</span>' : label;
       return '<th scope="col"'+(active?' aria-sort="'+(sort.direction===1?'ascending':'descending')+'"':'')+
-        '><button data-sort="'+id+'" title="Ordenar por '+label+'">'+label+arrow+'</button></th>';
+        '><button data-sort="'+id+'" aria-label="Ordenar por '+label+'" title="Ordenar por '+label+'">'+title+arrow+'</button></th>';
     }).join('');
     $('matrix').innerHTML = '<table class="'+(hardware?'hardware':'common')+'"><caption class="sr">'+groups[view][0]+
       '</caption><thead><tr>'+heads+(hardware?'':'<th scope="col"><a href="#hardware">Ajustes específicos ↗</a></th>')+
@@ -187,7 +192,7 @@
       $('views').innerHTML=Object.entries(groups).map(([key,[title]])=>'<button data-key="'+key+'">'+title+'</button>').join('');
       $('views').onclick=e=>{if(e.target.dataset.key)location.hash=e.target.dataset.key};
       $('matrix').onclick=e=>{
-        const id=e.target.dataset.sort;
+        const id=e.target.closest('[data-sort]')?.dataset.sort;
         if(id) {
           sort={id,direction:sort?.id===id?-sort.direction:1};
           draw();
