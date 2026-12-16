@@ -17,6 +17,8 @@ window.HelworksWikiProfiles = (() => {
     n64: {
       label:'Cartucho de 2 GiB', read:'Cartucho 1–16×', capacity:'64 MiB a 2 GiB',
       settings:[
+        ['Code no Demo Disc','A e B percorrem o mesmo menu duas vezes cada. A única edição em C# troca o multiplicador de 3 para 5. A última imagem mostra 42 atualizações e resultados 127 e 211. No mesmo quadro, a memória já registra a atualização 43 e os resultados 130 e 216.'],
+        ['Iteração local','Com o compilador aquecido, seis edições do módulo Harness levaram em mediana 3,29 s até a ROM e 13,49 s até conferir o quadro 90 em um novo boot. O teste de desempenho usa uma compilação incremental. A prova usa duas compilações completas.'],
         ['Cartucho','De 64 MiB a 2 GiB, com até 32 bancos de 64 MiB. O primeiro guarda o programa original. Os demais podem conter música, cenas e outros arquivos de streaming.'],
         ['Leitura PI','O ajuste de 1× a 16× altera o tempo das transferências por DMA. O jogo pode ler por endereço, banco ou região.'],
         ['Último byte','O teste chegou ao endereço 0x7fffffff em uma imagem de 2.147.483.648 bytes. Com uma ROM de 2,33 MiB e dados de teste no final, o arquivo esparso ocupou 2,44 MiB no SSD.']

@@ -1,0 +1,14 @@
+{
+  "platform": "n64",
+  "feature": "codeRerun",
+  "runId": "n64-code-20261216-r1",
+  "singleRun": true,
+  "passed": 43,
+  "total": 43,
+  "fullReceiptSha256": "ad187d6820313e9128ebbf3b2591f6617a8e4d8169422387fd045e39c00c44a9",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Demo Disc de Nintendo 64 com os mesmos comandos. No quadro 90, o resultado em memória é 130 em A e 216 em B. Vídeo sem áudio a 30 fps.",
+  "summaryEn": "Four Nintendo 64 Demo Disc launches with the same inputs. At frame 90, the result in memory is 130 on A and 216 on B. Silent video at 30 fps.",
+  "summaryEs": "Cuatro partidas del Demo Disc de Nintendo 64 con las mismas entradas. En el cuadro 90, el resultado en memoria es 130 en A y 216 en B. Vídeo sin audio a 30 fps.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}
