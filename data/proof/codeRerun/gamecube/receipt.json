@@ -1,0 +1,14 @@
+{
+  "platform": "gamecube",
+  "feature": "codeRerun",
+  "runId": "gc-code-20261216-r1",
+  "singleRun": true,
+  "passed": 43,
+  "total": 43,
+  "fullReceiptSha256": "7f324d9b55d64210955fa06a7658d5bab523227cccf52ea7351d2f56a936c93e",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Demo Disc de GameCube com os mesmos comandos. No quadro 180, o resultado em memória é 190 em A e 316 em B. Vídeo sem áudio a 60 fps.",
+  "summaryEn": "Four GameCube Demo Disc launches with the same inputs. At frame 180, the result in memory is 190 on A and 316 on B. Silent video at 60 fps.",
+  "summaryEs": "Cuatro partidas del Demo Disc de GameCube con las mismas entradas. En el cuadro 180, el resultado en memoria es 190 en A y 316 en B. Vídeo sin audio a 60 fps.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}

@@ -2,7 +2,7 @@
 window.HelworksWikiProfiles = (() => {
   const media = {
     ps1:'PS-X EXE · BIN/CUE', ps2:'Instalação · ISO', ps3:'SELF', psp:'Pasta de jogo', psvita:'Cartão do Vita',
-    n64:'Cartucho Z64', gamecube:'Pasta de instalação', wii:'Pasta de instalação', wiiu:'Pasta de instalação',
+    n64:'Cartucho Z64', gamecube:'Disco GCM', wii:'Pasta de instalação', wiiu:'Pasta de instalação',
     switch:'Homebrew NRO', ds:'Cartucho DS', '3ds':'Homebrew 3DSX', snes:'Cartucho SNES',
     xbox:'Imagem de DVD · XISO', x360:'XEX · XISO', dc:'Dreamcast ELF', android:'APK',
     windows:'Pasta de instalação', 'windows-vulkan':'Pasta de instalação', apple:'Aplicativo nativo',
@@ -80,9 +80,20 @@ window.HelworksWikiProfiles = (() => {
       evidence:'O componente do RPCS3 foi testado por chamada de sistema. A confirmação em sessão e as taxas de leitura no jogo estão pendentes.'
     },
     gamecube: {
-      label:'CPU e memória', cpu:'100–500%',ram:'MEM1 de 24 a 64 MiB',
-      settings:[['CPU','O perfil do Dolphin aceita de 100% a 500%.'],['MEM1','A configuração original tem 24 MiB. O perfil aceita até 64 MiB.']],
-      evidence:'Perfil experimental do Dolphin. A configuração precisa ser confirmada na sessão de teste.'
+      label:'Gekko, Flipper, disco e cartão', read:'Disco e cartão 1–16×', write:'Cartão 1–16×',
+      cpu:'Gekko 100–8000%', gpu:'Flipper 100–8000%', ram:'24 ou 256 MiB', capacity:'GCM até 16 GiB no leitor',
+      settings:[
+        ['Code no Demo Disc','O ganho em C# muda de 3 para 5. Cada versão percorreu o menu duas vezes. A primeira diferença visual apareceu no passo 118. No passo 180, a tela mostrava a atualização 62 com resultados 187 e 311. Na memória, a atualização 63 já tinha produzido 190 e 316.'],
+        ['Iteração local','Em duas séries de 14 edições após a primeira execução, as medianas até o disco foram 0,735 s e 0,742 s. Até a leitura do resultado no passo 126, foram 1,692 s e 1,664 s. A imagem, os 38 registradores e os dados da cena coincidiram com as partidas do zero nos dez discos distintos.'],
+        ['Prévia rápida','Em cada série, 13 edições reutilizaram o estado do passo 116. A mais lenta levou 2,74 s. Dobrar o avanço do contador exigiu abrir um segundo disco em 6,78 s e 9,54 s. Repetir essa edição com o segundo estado pronto levou 1,83 s e 1,71 s.'],
+        ['Gekko e Flipper','Os dois controles independentes ajustam o orçamento da CPU e os créditos de processamento da fila gráfica. A 8000%, os créditos por concessão aumentaram 80 vezes. A espera mínima do processador de pixels permaneceu em 500 ciclos neste teste.'],
+        ['Tracer GX','Até o campo de vídeo 70, o Replay repetiu 51.593 comandos, 4.454 chamadas de desenho e 17.924 vértices. Os 28 testes deram as mesmas imagens nos passos 40, 55 e 70.'],
+        ['Memória','A MEM1 de 24 MiB permanece disponível. No perfil de 256 MiB, uma janela de 16 KiB dá acesso a mais 29 bancos de 8 MiB. Durante a inicialização, a sonda gravou e releu 232 marcadores sem erro. Ainda falta validar os estados salvos com a expansão.'],
+        ['Disco','Com leitura e busca aceleradas juntas, o primeiro desenho GX apareceu no campo 35 a 1×, no 25 a 4× e no 23 a 16×. Duas partidas por perfil confirmaram o resultado.'],
+        ['Capacidade','O leitor pode ampliar o limite do miniDVD em até 16×, respeitando o tamanho real da imagem e o teto de 16 GiB do endereçamento. O empacotador ainda exige que cada arquivo comece abaixo de 4 GiB.'],
+        ['Cartão','Leitura e escrita têm ajustes separados de 1× a 16× para as esperas no Dolphin. Falta medir o efeito no jogo.']
+      ],
+      evidence:'A prova Code usa o Dolphin de referência com o perfil 2D do Demo Disc. Os testes de hardware usam outra compilação experimental do Dolphin. O avanço do primeiro desenho mede a inicialização, sem indicar taxa do SSD ou ganho de FPS.'
     },
     wii: {
       label:'CPU e memória',cpu:'100–500%',ram:'MEM1 até 64 MiB · MEM2 até 128 MiB',

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:29:32.895Z",
+  "updatedAt": "2026-12-16T17:08:06.077Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -2010,11 +2010,18 @@
           }
         },
         "codeRerun": {
-          "status": "unsupported",
-          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
-          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
-          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
-          "scopeEs": "No hay una API para sustituir o recompilar el código del juego y volver a ejecutarlo desde un estado anterior. Reiniciar y repetir el mismo contenido no ofrece esa función."
+          "status": "verified",
+          "scope": "Quatro partidas do Demo Disc de GameCube com os mesmos comandos. No quadro 180, o resultado em memória é 190 em A e 316 em B. Vídeo sem áudio a 60 fps.",
+          "scopeEn": "Four GameCube Demo Disc launches with the same inputs. At frame 180, the result in memory is 190 on A and 316 on B. Silent video at 60 fps.",
+          "source": "data/proof/codeRerun/gamecube/receipt.json",
+          "scopeEs": "Cuatro partidas del Demo Disc de GameCube con las mismas entradas. En el cuadro 180, el resultado en memoria es 190 en A y 316 en B. Vídeo sin audio a 60 fps.",
+          "before": {
+            "status": "unsupported",
+            "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
+            "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
+            "scopeEs": "No hay una API para sustituir o recompilar el código del juego y volver a ejecutarlo desde un estado anterior. Reiniciar y repetir el mismo contenido no ofrece esa función.",
+            "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs"
+          }
         },
         "hotReload": {
           "status": "unsupported",
