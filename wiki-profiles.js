@@ -29,13 +29,14 @@ window.HelworksWikiProfiles = (() => {
         ['CPU','De 100% a 8000% na emissão de instruções do R3000A. As esperas de memória, o GTE e os periféricos mantêm seus tempos.'],
         ['GPU','De 100% a 8000% no processamento dos comandos gráficos. No teste de preenchimento de 64 × 16 pixels, o sinal de GPU livre passou de 160 para 2 ciclos. A contagem de vídeo permaneceu igual em PAL e NTSC.'],
         ['Tracer de GPU','No Demo Disc, o tracer registrou 333.087 palavras da CPU e do DMA e 71.881 despachos de desenho em 1.200 quadros, sem perdas. Duas execuções repetiram os mesmos comandos e despachos até o quadro 900.'],
-        ['Clock após o boot','No tracer, a CPU pode iniciar a 100% e mudar de velocidade em um quadro escolhido. Com 256 MiB e GPU a 8000%, a CPU passou a 8000% no quadro 801. Com a CPU a 8000% desde o início, o último desenho ocorreu no quadro 329.'],
+        ['Clock após o boot','No tracer, a CPU pode iniciar a 100% e mudar de velocidade em um quadro escolhido. Com 256 MiB, GPU a 8000% e CD e cartão a 16×, a cena A chegou a 1.200 quadros ao acelerar a CPU para 8000% no quadro 331. Ativar no quadro 326 interrompeu os desenhos.'],
         ['RAM','2, 8 ou 256 MiB. No perfil de 256 MiB, o jogo pode reservar 240 MiB para streaming pela CPU. O DMA continua usando buffers na memória baixa.'],
+        ['Save com 256 MiB','O Demo Disc recuperou os marcadores dos 127 bancos extras na mesma sessão. A VRAM coincidiu ao restaurar e após repetir 24 quadros, com CPU a 100% e GPU a 8000%.'],
         ...io('CD de dados','Cartão de memória'),
         ['Áudio','Os modos CD-DA e XA mantêm a cadência original. O CD permite somente leitura.'],
         ['Iteração de código','Em um ensaio local do Demo Disc, oito edições levaram uma mediana de 1,945 s do salvamento à entrega da imagem. A primeira compilação ficou fora da medição.']
       ],
-      evidence:'O Demo Disc continuou desenhando com leitura de CD a 4× e busca a 2×. Com leitura a 8× ou 16× e busca normal, o último desenho ocorreu no quadro 80. As taxas efetivas de leitura e de quadros ainda precisam ser medidas.'
+      evidence:'Com prioridade para a pausa do leitor, o tracer chegou ao quadro 900 em todas as velocidades de leitura de 2× a 16×. Com leitura e busca a 16×, o primeiro quadro com pelo menos 90 comandos de desenho passou de 828 para 564. As taxas efetivas de leitura e de quadros ainda precisam ser medidas.'
     },
     xbox: {
       label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'XISO de 2 GiB testada',
