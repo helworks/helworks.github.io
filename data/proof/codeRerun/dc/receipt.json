@@ -1,0 +1,14 @@
+{
+  "platform": "dc",
+  "feature": "codeRerun",
+  "runId": "dc-code-20261216-r2",
+  "singleRun": true,
+  "passed": 43,
+  "total": 43,
+  "fullReceiptSha256": "9b5ebd8594dae3d7ab400ba23925c4c3cc1f4c0a37385cd0637396f715e897c3",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Demo Disc de Dreamcast com os mesmos comandos. No quadro 450, o resultado em memória é 49 em A e 81 em B. Vídeo sem áudio a 60 fps.",
+  "summaryEn": "Four Dreamcast Demo Disc launches with the same inputs. At frame 450, the result in memory is 49 on A and 81 on B. Silent video at 60 fps.",
+  "summaryEs": "Cuatro partidas del Demo Disc de Dreamcast con las mismas entradas. En el cuadro 450, el resultado en memoria es 49 en A y 81 en B. Vídeo sin audio a 60 fps.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}

@@ -14,6 +14,21 @@ window.HelworksWikiProfiles = (() => {
     [card,'Leitura e escrita independentes de 1× a 16×.']
   ];
   const profiles = {
+    dc: {
+      label:'SH-4, PowerVR, GD-ROM e VMU', read:'GD-ROM e VMU 1–16×', write:'VMU 1–16×',
+      cpu:'SH-4 100–8000%', gpu:'PowerVR 100–8000%', ram:'16 ou 256 MiB', capacity:'GDI até 16×',
+      settings:[
+        ['Code no Demo Disc','O multiplicador em C# passa de 3 para 5. Cada versão percorre o menu duas vezes com os mesmos comandos. No quadro 450, a tela mostra a atualização 14 com resultados 43 e 71. A memória já registra a atualização 16 com resultados 49 e 81.'],
+        ['Iteração local','Em 14 edições após aquecer a sessão, a mediana foi de 0,88 s até o ELF e 1,55 s até conferir o quadro 450. A primeira prévia de cada layout precisa iniciar o jogo. Os 12 pedidos que reutilizaram um estado do menu levaram até 2,28 s. Uma mudança incompatível exigiu novo boot de 5,49 s.'],
+        ['SH-4','O interpretador ajusta o custo das instruções de 100% a 8000%. Com SH-4 e PowerVR a 8000% e RAM de 256 MiB, o Replay chegou à interrupção de vídeo 360 com 349 conclusões de renderização. O perfil padrão registrou 75.'],
+        ['PowerVR','O ajuste independente reduz a espera programada pelo fim da renderização de 1.500.000 para 18.750 ciclos a 8000%. Ele não mede quanto tempo o computador leva para desenhar.'],
+        ['Tracer gráfico','No perfil padrão, o tracer registrou 46.530 blocos de 32 bytes enviados ao Tile Accelerator em 360 interrupções de vídeo. Duas partidas repetiram os mesmos blocos. Com os dois ajustes a 8000% e a RAM expandida, foram 218.560 blocos.'],
+        ['RAM','Os 16 MiB nativos continuam acessíveis. No modo de 256 MiB, a CPU acessa mais 15 bancos de 16 MiB. A cena Code escreveu e releu 120 marcadores sem erro. A expansão requer boot novo e bloqueia salvar e carregar o estado do emulador.'],
+        ['GD-ROM','A leitura por DMA aceita fatores de 1× a 16×. A busca depende do modo estrito do Flycast. Nas imagens GDI, a área de alta densidade pode crescer até 16× com dados reais em faixas menores que 2 GiB cada.'],
+        ['VMU','Leitura e escrita em blocos têm ajustes separados de 1× a 16×. O cartão mantém 128 KiB.']
+      ],
+      evidence:'A prova Code usa o Flycast original da harness e quatro boots. Os ajustes de hardware usam um build experimental. CPU, PowerVR e RAM passaram em dez pares de execuções do Demo Disc. Os ajustes de GD-ROM e VMU passaram em testes isolados e ainda precisam de medição no jogo.'
+    },
     n64: {
       label:'CPU, RSP, RDP e cartucho', read:'Cartucho 1–16×', capacity:'64 MiB a 2 GiB',
       cpu:'100–8000%', gpu:'RSP e RDP 100–8000%', ram:'8 ou 256 MiB',
