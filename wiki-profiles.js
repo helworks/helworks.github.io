@@ -34,8 +34,8 @@ window.HelworksWikiProfiles = (() => {
         ['Save com 256 MiB','O Demo Disc recuperou os marcadores dos 127 bancos extras na mesma sessão. A VRAM coincidiu ao restaurar e após repetir 24 quadros, com CPU a 100% e GPU a 8000%.'],
         ...io('CD de dados','Cartão de memória'),
         ['Áudio','Os modos CD-DA e XA mantêm a cadência original. O CD permite somente leitura.'],
-        ['Iteração de código','Em um ensaio local do Demo Disc, oito edições levaram uma mediana de 1,945 s do salvamento à entrega da imagem. A primeira compilação ficou fora da medição.'],
-        ['Code em teste','Em quatro partidas, mudar o ganho de 3 para 5 mudou o resultado de 112 para 186 no quadro 900. Cada versão repetiu o mesmo estado. O ensaio entrou direto na cena e conferiu o texto na memória. A prova pública de Code continua pendente.']
+        ['Iteração local','Em nove edições de C# na cena direta, a mediana do salvamento ao disco pronto caiu de 1,348 s para 0,849 s. Desfazer levou 74 ms. Com o monitor aberto e outra gravação em paralelo, 12 recompilações com pré-carga do CD levaram 3,19 s na mediana até o quadro 900, incluindo uma partida nova.'],
+        ['Code via MCP','O servidor do PS1 volta ao início e reaplica os comandos gravados no menu do Demo Disc. Ao mudar o ganho de 3 para 5, a RAM divergiu no quadro 636, os registradores no 2962 e a imagem no 3230. No quadro 3300, a tela mostrou 130 em A e 196 em B. O texto do HUD em memória estava duas atualizações à frente, com 136 e 206.']
       ],
       evidence:'Com prioridade para a pausa do leitor, o tracer chegou ao quadro 900 em todas as velocidades de leitura de 2× a 16×. Com leitura e busca a 16×, o primeiro quadro com pelo menos 90 comandos de desenho passou de 828 para 564. As taxas efetivas de leitura e de quadros ainda precisam ser medidas.'
     },

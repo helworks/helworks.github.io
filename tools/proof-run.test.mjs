@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { createHash } from 'node:crypto';
 import { projectRunTimeline, validateRunBundle, mediaInfoFromProbe } from './proof-run.mjs';
 import { validate as validateTimeline, validateProofArtifacts } from './make-proof-timelines.mjs';
@@ -10,7 +11,7 @@ const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const clone = x => structuredClone(x);
 const text = { what: 'observação', whatEn: 'observation', whatEs: 'observación' };
 function fixture(t) {
-  const dir = fs.mkdtempSync(path.join(process.platform === 'win32' ? 'C:/temp/' : '/tmp/', 'proof-run-test-'));
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'proof-run-test-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   const write = (name, obj) => {
     const bytes = typeof obj === 'string' ? obj : JSON.stringify(obj);

@@ -24,13 +24,33 @@
  const split=document.createElement('div');split.className='table-split';root.before(split);split.append(root);const panel=document.createElement('aside');panel.className='cell-detail';panel.dataset.noTranslate='';panel.setAttribute('aria-live','polite');split.append(panel);let selected=null;
  function stopProof(){}
  /* Shows a clip's timeline.json (tools/proof-timeline.md): marks on a track, the current event, and a clickable list. */
+ // Display consecutive one-frame steps together. Keep all source events in timeline.json.
+ function displaySteps(events){
+  if(events.length<1000)return events;
+  const rows=[];
+  for(const e of events){
+   const last=rows[rows.length-1];
+   if(e.type==='step'&&e.frames===1&&e.frameAfter===e.frame+1&&Array.isArray(e.buttons)
+      &&Number.isFinite(e.tEnd)&&e.waitedS==null&&e.ok!==false){
+    if(last?.stepCount&&last.frameAfter===e.frame&&last.tEnd===e.t
+       &&last.buttons.length===e.buttons.length&&last.buttons.every((k,i)=>e.buttons[i]===k)){
+     last.stepCount++;
+     last.frameAfter=e.frameAfter;
+     last.tEnd=e.tEnd;
+    }else rows.push({...e,stepCount:1});
+   }else rows.push(e);
+  }
+  return rows;
+ }
  function proofTimeline(box,v,tl){
   const L=(document.documentElement.lang||'pt').slice(0,2),tr=(pt,en,es)=>L==='en'?en:L==='es'?es:pt;
-  const total=()=>v.duration||(tl.video&&tl.video.durationS)||0,ev=tl.events.filter(e=>e&&typeof e.t==='number').sort((a,b)=>a.t-b.t);
+  const total=()=>v.duration||(tl.video&&tl.video.durationS)||0,ev=displaySteps(tl.events.filter(e=>e&&typeof e.t==='number').sort((a,b)=>a.t-b.t));
   const clock=x=>{x=Math.max(0,x||0);return Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0')+'.'+Math.floor(x*10%10)};
   const num=x=>{const s=(+x).toFixed(1);return L==='en'?s:s.replace('.',',')},btn=e=>(e.buttons||[]).join(' + '),own=e=>tr(e.what,e.whatEn||e.what,e.whatEs||e.what)||'';
   const states={running:['Jogo rodando','Game running','Juego en marcha'],frozen:['Jogo congelado','Game frozen','Juego congelado'],loading:['Carregando','Loading','Cargando'],restarting:['Reiniciando','Restarting','Reiniciando']};
-  const label=e=>{const n=e.frames||1;switch(e.type){
+  const label=e=>{const n=e.frames||1;
+   if(e.stepCount>1)return tr(`${e.stepCount} passos de 1 quadro`,`${e.stepCount} single-frame steps`,`${e.stepCount} pasos de 1 cuadro`)+(btn(e)?' · '+btn(e):'');
+   switch(e.type){
    case'state':return states[e.state]?tr(...states[e.state]):String(e.state||'');
    case'pause':return tr('Pausa','Pause','Pausa');
    case'resume':return tr('Retoma','Resume','Reanuda');

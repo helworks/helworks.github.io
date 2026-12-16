@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:38:25.833Z",
+  "updatedAt": "2026-12-16T14:14:42.579Z",
   "notes": [
     "Suportado significa API implementada e anunciada na fonte, condicionada ao build, perfil e status da sessão. Não significa um novo teste executado.",
     "Esta auditoria não confirma instalação atual, hardware físico, determinismo de todos os jogos ou fidelidade visual da Demo Disc."
@@ -693,11 +693,18 @@
           }
         },
         "codeRerun": {
-          "status": "unsupported",
-          "scope": "Não há API para substituir ou recompilar código do jogo e executá-lo novamente a partir de um estado anterior. Reiniciar e repetir o mesmo conteúdo não oferece esse recurso.",
-          "scopeEn": "No API to replace/recompile guest code then rerun from an earlier machine state. Restarting/replaying the same content is not this feature.",
-          "source": "emucap/AGENT_GUIDE.md:151-169; emucap/src/bin/emucap-mcp/args.rs",
-          "scopeEs": "No hay una API para sustituir o recompilar el código del juego y volver a ejecutarlo desde un estado anterior. Reiniciar y repetir el mismo contenido no ofrece esa función."
+          "status": "verified",
+          "scope": "Uma gravação e três reexecuções desde o boot. Com os mesmos comandos no menu, o resultado em RAM chega a 136 em A e 206 em B. A primeira diferença de imagem aparece no quadro 3230. Em F3300 a tela mostra 130 e 196, duas atualizações atrás do texto do HUD em RAM. O vídeo segue os quadros do PS1 a 60 fps, sem áudio.",
+          "scopeEn": "One recording and three cold replays. With the same menu inputs, the result in RAM reaches 136 on A and 206 on B. The first image difference occurs at frame 3230. At F3300 the display shows 130 and 196, two updates behind the HUD text in RAM. The silent video follows PS1 frames at 60 fps.",
+          "source": "data/proof/codeRerun/ps1/receipt.json",
+          "scopeEs": "Una grabación y tres repeticiones desde el arranque. Con las mismas entradas en el menú, el resultado en RAM llega a 136 en A y 206 en B. La primera diferencia de imagen aparece en el cuadro 3230. En F3300 la imagen muestra 130 y 196, dos actualizaciones por detrás del texto del HUD en RAM. El vídeo sigue los cuadros de PS1 a 60 fps, sin audio.",
+          "before": {
+            "status": "experimental",
+            "scope": "O servidor MCP experimental da harness PS1 grava os comandos do controle e os reaplica em outra versão do Demo Disc. Compara registradores, memória e pixels por quadro e pausa no destino. Exige o par de discos validado e o EmuCap com o patch do PS1.",
+            "scopeEn": "The experimental PS1 MCP server records controller inputs and replays them on a second Demo Disc build. It compares registers, memory and pixels per frame and freezes at the target. Requires a reviewed disc pair and the patched EmuCap build.",
+            "scopeEs": "El servidor MCP experimental de PS1 graba los controles y los reproduce en otra versión del Demo Disc. Compara registros, memoria y píxeles por fotograma y pausa en el destino. Requiere el par de discos validado y EmuCap con el parche de PS1.",
+            "source": "helengine-ps1/tools/harness/ps1-code/menu-route/README.md (03e4bf3)"
+          }
         },
         "hotReload": {
           "status": "unsupported",
@@ -707,11 +714,11 @@
           "scopeEs": "Este harness de emulación no expone hot reload público de código o recursos. Las escrituras en memoria no constituyen un contrato de hot reload."
         },
         "gpuTracing": {
-          "status": "unsupported",
-          "scope": "Ainda não implementado em nenhum harness. O alvo é inspecionar a GPU nativa passo a passo, no estilo RenderDoc.",
-          "scopeEn": "Not implemented in any harness yet. The target is step-by-step inspection of the native GPU, RenderDoc-style.",
-          "scopeEs": "Todavía no implementado en ningún harness. El objetivo es inspeccionar la GPU nativa paso a paso, al estilo de RenderDoc.",
-          "source": "Sem implementação a auditar."
+          "status": "experimental",
+          "scope": "O tracer experimental do PS1 registra palavras de comando da CPU e do DMA e os despachos de desenho da GPU. O ensaio de 1.200 quadros terminou sem perdas. A inspeção exige o núcleo modificado.",
+          "scopeEn": "The experimental PS1 tracer records CPU and DMA command words and GPU draw dispatches. The 1,200-frame run completed with no dropped events. Inspection requires the modified core.",
+          "scopeEs": "El trazador experimental de PS1 registra comandos de CPU y DMA y operaciones de dibujo de la GPU. La prueba de 1.200 fotogramas terminó sin pérdidas. Requiere el núcleo modificado.",
+          "source": "helengine-ps1/tools/harness/ps1-gpu-trace/README.md"
         }
       },
       "notes": [

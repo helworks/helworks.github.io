@@ -1,0 +1,14 @@
+{
+  "platform": "ps1",
+  "feature": "codeRerun",
+  "runId": "ps1-code-20261216-r1",
+  "singleRun": true,
+  "passed": 47,
+  "total": 47,
+  "fullReceiptSha256": "9ecf6e07c9b2d838048bb9f27a8f0cfe4a22ac5644015143d18d1f771c21fd63",
+  "date": "2026-12-16",
+  "summary": "Uma gravação e três reexecuções desde o boot. Com os mesmos comandos no menu, o resultado em RAM chega a 136 em A e 206 em B. A primeira diferença de imagem aparece no quadro 3230. Em F3300 a tela mostra 130 e 196, duas atualizações atrás do texto do HUD em RAM. O vídeo segue os quadros do PS1 a 60 fps, sem áudio.",
+  "summaryEn": "One recording and three cold replays. With the same menu inputs, the result in RAM reaches 136 on A and 206 on B. The first image difference occurs at frame 3230. At F3300 the display shows 130 and 196, two updates behind the HUD text in RAM. The silent video follows PS1 frames at 60 fps.",
+  "summaryEs": "Una grabación y tres repeticiones desde el arranque. Con las mismas entradas en el menú, el resultado en RAM llega a 136 en A y 206 en B. La primera diferencia de imagen aparece en el cuadro 3230. En F3300 la imagen muestra 130 y 196, dos actualizaciones por detrás del texto del HUD en RAM. El vídeo sigue los cuadros de PS1 a 60 fps, sin audio.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}
