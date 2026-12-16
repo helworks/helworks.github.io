@@ -1,0 +1,14 @@
+{
+  "platform": "ps2",
+  "feature": "codeRerun",
+  "runId": "ps2-code-20261216-r2",
+  "singleRun": true,
+  "passed": 43,
+  "total": 43,
+  "fullReceiptSha256": "54417df29b816ab44bcf88be12af14fed30408595632864cf3306ae4cf660098",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Demo Disc de PlayStation 2 com os mesmos comandos. No quadro 840, o resultado em memória é 754 em A e 1256 em B. Vídeo sem áudio a 60 fps.",
+  "summaryEn": "Four PlayStation 2 Demo Disc launches with the same inputs. At frame 840, the result in memory is 754 on A and 1256 on B. Silent video at 60 fps.",
+  "summaryEs": "Cuatro partidas del Demo Disc de PlayStation 2 con las mismas entradas. En el cuadro 840, el resultado en memoria es 754 en A y 1256 en B. Vídeo sin audio a 60 fps.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}

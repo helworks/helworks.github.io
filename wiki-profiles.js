@@ -14,6 +14,23 @@ window.HelworksWikiProfiles = (() => {
     [card,'Leitura e escrita independentes de 1× a 16×.']
   ];
   const profiles = {
+    ps2: {
+      label:'Emotion Engine, GS, DVD e cartão', read:'DVD e cartão 1–16×', write:'Cartão 1–16×',
+      cpu:'EE 100–8000%', gpu:'DMA para o GS 100–8000%', ram:'32 ou 256 MiB', capacity:'DVD até 16× com limite de setores',
+      settings:[
+        ['Code no Demo Disc','Quatro partidas com 840 quadros cada. No tick 251, a troca de ganho de 3 para 5 em C# mudou o resultado de 754 para 1256. As repetições de cada versão coincidiram quadro a quadro.'],
+        ['Iteração local','Em 12 edições de ganho e posição, a mediana foi 1,42 s do C# à ISO e 2,71 s até a leitura no jogo. Preparação de 14,15 s e primeiro boot de 9,74 s medidos à parte. Sob carga, as prévias compatíveis chegaram a medianas de 4,61 e 4,73 s em duas séries mistas.'],
+        ['Prévia rápida','Restaura o menu no quadro 773 e confere o resultado no 790. Só reutiliza o estado para edições validadas com layout compatível. Outras alterações reiniciam o jogo. Em 43 observações, as leituras coincidiram com os controles de dez ISOs iniciadas do zero.'],
+        ['Emotion Engine','O perfil experimental usa o intérprete do EE e muda o custo das instruções. O ajuste vai de 100% a 8000%.'],
+        ['Graphics Synthesizer','O perfil acelera as transferências DMA de comandos GIF ao GS, inclusive em MFIFO. A velocidade de rasterização permanece a mesma.'],
+        ['Tracer GIF','Em 14 pares de execuções, o tracer mediu comandos GIF e chamadas de desenho. Até o VSync 340, contou 157 desenhos no perfil padrão, 15.703 com EE a 8000% e 15.925 com EE e DMA GIF a 8000%. São contagens durante o boot, sem equivalência direta em FPS.'],
+        ['Memória','O EE pode acessar 32 ou 256 MiB de dados lineares. A sonda gravou e leu 56 marcadores nas sete faixas extras, sem erro. DMA e IOP preservam o alcance original. A restauração de estados expandidos ainda precisa de validação em jogo.'],
+        ['DVD','Com leitura e busca aceleradas juntas, o primeiro desenho do GS apareceu no campo 156 a 1×, no 55 a 4× e no 31 a 16×. A primeira busca passou de 1.105.920 para 69.120 ciclos do IOP. Duas partidas por perfil repetiram os resultados.'],
+        ['Capacidade','O leitor aceita até 2.298.496 setores vezes o fator escolhido, com teto de 16.580.608 setores. Os fatores de 8× a 16× chegam ao mesmo teto. O formato dos volumes e o tamanho real da ISO continuam valendo.'],
+        ['Cartão','Leitura, escrita e apagamento têm ajustes de 1× a 16× no tempo de DMA11 do SIO2. A capacidade do cartão permanece igual.']
+      ],
+      evidence:'A prova Code usa o PCSX2 de referência. Os ensaios de hardware usam outra compilação experimental. O primeiro desenho pode ocorrer antes do menu. Os testes de cartão e capacidade cobrem o código, sem validação em jogo.'
+    },
     dc: {
       label:'SH-4, PowerVR, GD-ROM e VMU', read:'GD-ROM e VMU 1–16×', write:'VMU 1–16×',
       cpu:'SH-4 100–8000%', gpu:'PowerVR 100–8000%', ram:'16 ou 256 MiB', capacity:'GDI até 16×',
