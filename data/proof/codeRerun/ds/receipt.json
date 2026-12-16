@@ -1,0 +1,14 @@
+{
+  "platform": "ds",
+  "feature": "codeRerun",
+  "runId": "ds-code-20261216-r1",
+  "singleRun": true,
+  "passed": 43,
+  "total": 43,
+  "fullReceiptSha256": "7fdc87ae00df19f81c169d4c5420051dc1cbc126ec110ebc564de841e021dc58",
+  "date": "2026-12-16",
+  "summary": "Quatro partidas do Demo Disc do DS com os mesmos comandos. Cada trecho começa no menu visível, após a inicialização do console e o carregamento inicial. No quadro 259, o resultado em memória é 124 em A e 206 em B. Vídeo sem áudio a 60 fps. A última imagem de cada trecho mostra a atualização 41, com 124 em A e 206 em B. A leitura de memória corresponde à atualização 41.",
+  "summaryEn": "Four DS Demo Disc runs with the same inputs. Each segment starts at the visible menu after console startup and initial loading. At frame 259, the result in memory is 124 on A and 206 on B. Silent video at 60 fps. Each final image shows update 41, with 124 on A and 206 on B. The memory sample corresponds to update 41.",
+  "summaryEs": "Cuatro partidas del Demo Disc de DS con las mismas entradas. Cada segmento empieza en el menú visible, tras el arranque de la consola y la carga inicial. En el cuadro 259, el resultado en memoria es 124 en A y 206 en B. Vídeo sin audio a 60 fps. La última imagen de cada segmento muestra la actualización 41, con 124 en A y 206 en B. La lectura de memoria corresponde a la actualización 41.",
+  "evidencePreservation": "The master, private journals, full timeline and receipt are retained separately."
+}

@@ -25,9 +25,24 @@ window.HelworksWikiProfiles = (() => {
         ['Tracer do GE','Com o GE a 800%, o custo de 23.956 comandos passou de 1.798.408 para 224.801 ciclos. Os 1.600 desenhos e as imagens de controle permaneceram iguais. O ajuste trata o tempo simulado dos comandos.'],
         ['RAM','O núcleo verificou e restaurou uma palavra por página nas quatro vistas da memória, em cinco tamanhos. A ponte expõe uma janela de 24 MiB. O teste não mede a alocação máxima pelo jogo.'],
         ['Memory Stick','A espera inicial de leitura do Demo Disc passou de 100 µs a 1× para 25 µs a 4× e 7 µs a 16×. O ajuste de escrita é independente.'],
-        ['UMD','O leitor permite ajustar a leitura, a busca e o intervalo de endereçamento da ISO. O formato e os arquivos internos mantêm seus limites. A prova roda de EBOOT.PBP e não exercita o UMD.']
+        ['UMD','O leitor permite ajustar a leitura, a busca e o intervalo de endereçamento da ISO. O formato e os arquivos internos mantêm seus limites. Em oito partidas de uma sonda separada, a mediana por bloco de 64 KiB caiu de 661 para 47 µs a 16× na leitura do UMD e na leitura e escrita do cartão. O teste mediu o relógio virtual do PSP.']
       ],
       evidence:'O host experimental repetiu dez perfis em vinte partidas. Os contadores e as imagens nos quadros 31, 61 e 121 coincidiram em cada par. Os tempos de mídia representam esperas programadas.'
+    },
+    ds: {
+      label:'ARM9, ARM7, 2D, geometria e cartucho', read:'ROM e save 1–16×', write:'Save 1–16×',
+      cpu:'ARM9 e ARM7 100–8000%', gpu:'Geometria 100–8000%', ram:'4, 8 ou 16 MiB', capacity:'ROM até 16×, limitada a 2 GiB',
+      settings:[
+        ['Code no Demo Disc','Quatro partidas desde o menu portátil passaram em 43 verificações. No quadro 394, as duas telas e a memória registraram a atualização 41 com resultado 124 em A e 206 em B.'],
+        ['Iteração C#','Em 12 alternâncias após o aquecimento, a mediana foi de 0,77 s até a ROM e 1,16 s até o resultado. O maior tempo foi 1,36 s. A preparação levou 8,98 s e a primeira partida, 3,93 s.'],
+        ['Prévia rápida','O depurador restaura o quadro 230 e confere duas palavras do ARM9. As 21 amostras com seis programas coincidiram com inicializações independentes em registradores, estado da cena e pixels.'],
+        ['CPU','O perfil muda o custo simulado das instruções dos dois processadores. Em 60 quadros o ARM9 passou de 23,91 milhões de passos a 100% para 32,88 milhões a 800%.'],
+        ['Tracer 2D e 3D','Na cena 2D, o tracer registrou 11.520 linhas e 88 escritas em 60 quadros. Na sonda 3D, 16.384 operações de matriz levaram 311.239 ciclos a 100% e 38.894 a 800%. A troca de buffers passou do quadro 9 para o 8.'],
+        ['Memória','O núcleo testou 4, 8 e 16 MiB com escrita e leitura entre ARM9 e ARM7 em cada página. A configuração de 16 MiB inicializa os dois endereços dos parâmetros de boot. O alocador do jogo continua com os limites originais.'],
+        ['Leitura da ROM','A primeira transferência medida passou de 180 ciclos a 1× para 45 a 4× e 12 a 16×. A sonda de capacidade ampliou a área reportada de 1 para 16 MiB, sem mudar o NitroFS.'],
+        ['Save','Uma sonda isolada de EEPROM gravou e releu quatro bytes. A espera do comando passou de 384 ciclos para 144 e 84 nos perfis de 1×, 4× e 16×. O teste usou memória descartável.']
+      ],
+      evidence:'Dezoito partidas repetiram os nove perfis de hardware. Mais quatro mediram o lote sintético de geometria. A medição desse lote não prevê o desempenho de uma cena inteira.'
     },
     ps2: {
       label:'Emotion Engine, GS, DVD e cartão', read:'DVD e cartão 1–16×', write:'Cartão 1–16×',

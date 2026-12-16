@@ -46,7 +46,7 @@
   // Compact index of tracked public receipt.json records for this version of harnesses.json.
   // Each row is [runId, date, passed, total]. The public summary is the catalog scope.
   // A changed catalog revision reads its own receipts instead of reusing stale run IDs.
-  const revision = '2026-12-16T20:03:08.721Z';
+  const revision = '2026-12-16T20:19:31.775Z';
   const receipts = {
     "ps1/pause": ["ps1-pause-20261209-r2","2026-12-09",55,55],
     "ps1/frameStep": ["ps1-frames-v2-full-20261213-r1","2026-12-13",83,83],
@@ -103,6 +103,7 @@
     "ds/saveLoad": ["ds-saveload-full-r1","2026-12-13",60,60],
     "ds/restartReplay": ["ds12-full-r1","2026-12-14",124,124],
     "ds/timelineSeek": ["dst-full-r1","2026-12-14",72,72],
+    "ds/codeRerun": ["ds-code-20261216-r1","2026-12-16",43,43],
     "3ds/pause": [null,"2026-12-07",43,43],
     "3ds/frameStep": [null,"2026-12-07",74,74],
     "3ds/saveLoad": [null,"2026-12-07",29,29],
