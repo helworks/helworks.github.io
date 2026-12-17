@@ -150,7 +150,7 @@ window.HelworksWikiProfiles = (() => {
         ['Busca no HD','A duração de referência pode variar de 0 a 1 segundo. O multiplicador de 1× a 16× divide essa espera.'],
         ['Capacidade','O perfil informa ao jogo o tamanho virtual de cada volume. O espaço livre continua limitado pelo armazenamento disponível no computador.'],
         ['Origem dos dados','O Xenia trata XISO como disco e XEX instalado como HD. Um recurso já carregado em RAM não gera tráfego de leitura.'],
-        ['Pausa e retomada','Na gravação de diagnóstico, a primeira mudança de imagem após retomar levou 158 ms na abertura, 151 ms no menu e 91 ms na cena. A auditoria conferiu 24 amostras de 512 MiB. O maior atraso de captura foi de 5,174 ms.'],
+        ['Pausa e retomada','Na partida aprovada, a primeira mudança de imagem após retomar levou 200 ms na abertura, 146 ms no menu e 92 ms na cena. A auditoria conferiu 24 amostras de 512 MiB. O maior atraso de captura foi de 4,005 ms.'],
         ['Avanço de quadros','No Demo Disc, a RAM e os 56 registradores coincidiram com as referências nos quadros 2, 60 e 600. O diagnóstico conferiu 18 amostras de 512 MiB e imagem estável nas nove paradas.'],
         ['Compilação em C#','Com o menu e a cena Code incluídos, as três edições geraram XEX em 5,28 s, 1,79 s e 1,67 s após 54,57 s de preparação nativa. Mudar o ganho de 3 para 5 alterou duas instruções PowerPC. Voltar a 3 reproduziu o primeiro arquivo inteiro. A medição termina na verificação do executável.'],
         ['Code no Xenia','Três inicializações independentes repetiram a rota pelo menu. No quadro 360, o jogo calculou 394 com ganho 3, 656 com ganho 5 e 394 ao restaurar o código. Os quadros 360 e 361 da última execução repetiram as imagens da primeira.'],

@@ -45,7 +45,7 @@
   // Compact index of tracked public receipt.json records for this version of harnesses.json.
   // Each row is [runId, date, passed, total]. The public summary is the catalog scope.
   // A changed catalog revision reads its own receipts instead of reusing stale run IDs.
-  const revision = '2026-12-17T01:24:41.667Z';
+  const revision = '2026-12-17T03:09:36.329Z';
   const receipts = {
     "ps1/pause": ["ps1-pause-20261209-r2","2026-12-09",55,55],
     "ps1/frameStep": ["ps1-frames-v2-full-20261213-r1","2026-12-13",83,83],
@@ -115,7 +115,7 @@
     "xbox/restartReplay": ["xbox-replay-20261216-r4","2026-12-16",100,100],
     "xbox/timelineSeek": ["xbox-timeline-20261216-r2","2026-12-16",20,20],
     "xbox/codeRerun": ["xbox-code-20261216-r1","2026-12-16",43,43],
-    "x360/pause": [null,"2026-12-07",26,26],
+    "x360/pause": ["launch-01ma0ywkh536pnx4jsdaqh9qxz","2026-12-17",52,52],
     "x360/frameStep": [null,"2026-12-07",28,28],
     "x360/saveLoad": [null,"2026-12-07",17,17],
     "x360/restartReplay": [null,"2026-12-07",9,9],
