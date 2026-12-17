@@ -137,11 +137,12 @@ window.HelworksWikiProfiles = (() => {
         ['Passos e captura','No teste de animação, a cena terminou de carregar no quadro 11. Um avanço de 24 quadros parou no 35. A captura lê o quadro interno do DirectX 11 e grava um BMP.'],
         ['Histórico e ramificações','A harness grava entradas e confere os quadros ao repetir a rota em outro processo. O player original fica pausado até a conferência terminar. Na animação esquelética, nove quadros coincidiram e uma tecla diferente abriu outro ramo.'],
         ['Inspeção de entidades','Com o player pausado, dá para consultar ou editar a posição de uma entidade. A nova posição foi reproduzida em outro processo.'],
+        ['Tracer Direct3D 11','O tracer mede cada etapa do quadro. No desenho do quadro 21, contou 768 vértices de entrada, 256 primitivas e 74.522 execuções do pixel shader. Nos quadros 25 a 28, a animação ficou imóvel e a GPU continuou processando 256 primitivas por quadro. As consultas medem atividade, sem cronometrar a GPU.'],
         ['Comparação de builds','A mesma sequência de teclado e ponteiro pode rodar em outra build da cena. O relatório indica o primeiro quadro diferente e quais campos mudaram.'],
         ['Code pelo menu','Após alinhar a imagem inicial e repetir quatro eventos de teclado, o controle A reproduziu os 61 quadros. A build B mudou a partir do passo 15. Na atualização 45, os textos da cena mostraram 136 em A e 226 em B.'],
         ['Recompilação do jogo','Com o módulo isolado e o núcleo em cache, recompilar e vincular o código nativo levou 7,65 e 7,61 s, contra 27,51 s na unidade única. A conversão de C# levou cerca de 3 s à parte.']
       ],
-      evidence:'Nove testes locais passaram no player atualizado. O histórico reconstrói a sessão pelas entradas. Ainda falta salvar e restaurar toda a memória do processo.'
+      evidence:'Passaram nove testes de controle e dois do tracer no player atualizado. O histórico reconstrói a sessão pelas entradas. Ainda falta salvar e restaurar toda a memória do processo.'
     },
     x360: {
       label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'DVD até 64 GiB e HD até 4 TiB informados',
@@ -149,8 +150,12 @@ window.HelworksWikiProfiles = (() => {
         ['Busca no HD','A duração de referência pode variar de 0 a 1 segundo. O multiplicador de 1× a 16× divide essa espera.'],
         ['Capacidade','O perfil informa ao jogo o tamanho virtual de cada volume. O espaço livre continua limitado pelo armazenamento disponível no computador.'],
         ['Origem dos dados','O Xenia trata XISO como disco e XEX instalado como HD. Um recurso já carregado em RAM não gera tráfego de leitura.'],
+        ['Pausa e retomada','Na gravação de diagnóstico, a primeira mudança de imagem após retomar levou 158 ms na abertura, 151 ms no menu e 91 ms na cena. A auditoria conferiu 24 amostras de 512 MiB. O maior atraso de captura foi de 5,174 ms.'],
         ['Avanço de quadros','No Demo Disc, a RAM e os 56 registradores coincidiram com as referências nos quadros 2, 60 e 600. O diagnóstico conferiu 18 amostras de 512 MiB e imagem estável nas nove paradas.'],
         ['Compilação em C#','Com o menu e a cena Code incluídos, as três edições geraram XEX em 5,28 s, 1,79 s e 1,67 s após 54,57 s de preparação nativa. Mudar o ganho de 3 para 5 alterou duas instruções PowerPC. Voltar a 3 reproduziu o primeiro arquivo inteiro. A medição termina na verificação do executável.'],
+        ['Code no Xenia','Três inicializações independentes repetiram a rota pelo menu. No quadro 360, o jogo calculou 394 com ganho 3, 656 com ganho 5 e 394 ao restaurar o código. Os quadros 360 e 361 da última execução repetiram as imagens da primeira.'],
+        ['Timeline de desenvolvimento','A repetição pelas entradas conferiu a imagem e os registradores em seis paradas. Voltar ao quadro 364 com cima pressionado levou 127,96 s desde a inicialização. Trocar para esquerda por quatro quadros mudou a imagem do 368 e manteve o resultado 418. A busca refaz a rota desde o começo.'],
+        ['Tracer Xenos','Em 361 quadros da build A, o Xenia processou 27.123 pacotes PM4 do tipo 3 e registrou 10.196 desenhos. O menu teve 29 desenhos no quadro 60 e a cena Code teve 10 no 360. As três imagens de controle coincidiram com as da execução sem o tracer.'],
         ['Relógio',host]
       ],
       evidence:'O modelo de mídia passou nos testes de filas, posições e capacidade. Falta medir os cinco controles de I/O no jogo emulado.'
@@ -164,6 +169,7 @@ window.HelworksWikiProfiles = (() => {
         ['Controle digital','O jogo reconheceu os 16 botões e suas liberações. A conferência usou 35 paradas e repetiu a rota até o quadro 278 em outra partida.'],
         ['Repetição no Cube Test','Em quatro partidas, a harness comparou memória, vídeo da máquina virtual e registradores nos quadros 1, 125, 260 e 280. As entradas equivalentes produziram os mesmos valores. Sem Cross, o jogo ficou no menu e as duas últimas amostras mudaram.'],
         ['Comparação em paralelo','Duas instâncias chegaram à cena Code em 27 s com o preparo local. Com as duas builds prontas, alterar o contador, avançar um quadro e conferir os resultados levou 235 ms na mediana de 12 edições.'],
+        ['Parada condicional','O monitor pode parar quando o contador, o resultado ou um registrador da PPU atender a uma condição. No teste, avançou três quadros em 394 ms até encontrar o resultado 313. A leitura ocorre a cada quadro e pode perder mudanças entre duas apresentações.'],
         ['Histórico local','Consultar um quadro registrado levou menos de 1 ms. Reposicionar o jogo exige repetir entradas. Com outras compilações em andamento, voltar do quadro 200 ao 127 levou 119 s.'],
         ['Restauração no servidor','O controlador experimental mantém a partida pausada enquanto outra instância refaz a rota e confere a PPU, a RAM e o vídeo. As quatro restaurações levaram de 8,56 a 29,13 s. O estado também coincidiu após mais dez quadros.'],
         ['Timeline do Cube Test','Oito saltos incluíram a troca entre o cubo e o menu no mesmo quadro 260. O controlador voltou ao ramo original no quadro 280 e avançou ao 281. Os pontos salvos contêm entradas e hashes, sem uma cópia integral da máquina.'],
