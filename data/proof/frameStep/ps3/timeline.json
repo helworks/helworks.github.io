@@ -1,0 +1,241 @@
+{
+  "format": "helworks-proof-timeline/1",
+  "platform": "ps3",
+  "feature": "frameStep",
+  "video": {
+    "file": "clip.mp4",
+    "fallback": "clip-h264.mp4",
+    "durationS": 10.533,
+    "fps": 60
+  },
+  "recordedUtc": "2026-12-17T01:07:19.119987Z",
+  "subject": {
+    "build": "ps3vm-e4f2eb375554@rpcs3-2d103407f871",
+    "captureBackend": "xshm",
+    "configSha256": "0358dd7e7d0f2a20b8d7114c86d231956a236b6bf29b0ceffa22ac9a7619a239",
+    "consoleOffsetS": 0,
+    "contentName": "PS3 Demo Disc",
+    "contentSha256": "7bdb2ae1c6f3fd765a2d413f23a5c4b9eda58e1f2fe5eb58a3f7fb4ce42a1af5",
+    "emulatorSha256": "ffb058f6c5f725f0b7e9a3373904141b64dbdefafe89ab18a4198d3c95ada9b5",
+    "launcherSha256": "a250b3c2ad421676500a398d7e2bc7053ac84d4812e7b87f8784057ccf571888",
+    "renderer": "RPCS3 private game surface 1280x720 RGB",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac"
+  },
+  "start": {
+    "frame": null,
+    "state": null
+  },
+  "completeness": "full",
+  "completenessNote": null,
+  "source": "recording",
+  "events": [
+    {
+      "buttons": [],
+      "frame": 977,
+      "frameAfter": 978,
+      "frames": 1,
+      "t": 0.895868358,
+      "tEnd": 0.971138372,
+      "type": "step"
+    },
+    {
+      "frame": 978,
+      "state": "frozen",
+      "t": 0.971138372,
+      "tEnd": 1.556674208,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 978,
+      "frameAfter": 979,
+      "frames": 1,
+      "t": 1.556674208,
+      "tEnd": 1.643627509,
+      "type": "step"
+    },
+    {
+      "frame": 979,
+      "state": "frozen",
+      "t": 1.643627509,
+      "tEnd": 2.237132341,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 979,
+      "frameAfter": 980,
+      "frames": 1,
+      "t": 2.237132341,
+      "tEnd": 2.320161518,
+      "type": "step"
+    },
+    {
+      "frame": 980,
+      "state": "frozen",
+      "t": 2.320161518,
+      "tEnd": 2.906058821,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 980,
+      "frameAfter": 981,
+      "frames": 1,
+      "t": 2.906058821,
+      "tEnd": 2.972636403,
+      "type": "step"
+    },
+    {
+      "frame": 981,
+      "state": "frozen",
+      "t": 2.972636403,
+      "tEnd": 3.556153405,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 981,
+      "frameAfter": 982,
+      "frames": 1,
+      "t": 3.556153405,
+      "tEnd": 3.632570589,
+      "type": "step"
+    },
+    {
+      "frame": 982,
+      "state": "frozen",
+      "t": 3.632570589,
+      "tEnd": 4.21615063,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 982,
+      "frameAfter": 983,
+      "frames": 1,
+      "t": 4.21615063,
+      "tEnd": 4.298761442,
+      "type": "step"
+    },
+    {
+      "frame": 983,
+      "state": "frozen",
+      "t": 4.298761442,
+      "tEnd": 4.886102601,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 983,
+      "frameAfter": 984,
+      "frames": 1,
+      "t": 4.886102601,
+      "tEnd": 4.972241377,
+      "type": "step"
+    },
+    {
+      "frame": 984,
+      "state": "frozen",
+      "t": 4.972241377,
+      "tEnd": 5.55769593,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 984,
+      "frameAfter": 985,
+      "frames": 1,
+      "t": 5.55769593,
+      "tEnd": 5.637540828,
+      "type": "step"
+    },
+    {
+      "frame": 985,
+      "state": "frozen",
+      "t": 5.637540828,
+      "tEnd": 6.223486122,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 985,
+      "frameAfter": 986,
+      "frames": 1,
+      "t": 6.223486122,
+      "tEnd": 6.299026863,
+      "type": "step"
+    },
+    {
+      "frame": 986,
+      "state": "frozen",
+      "t": 6.299026863,
+      "tEnd": 6.882389326,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 986,
+      "frameAfter": 987,
+      "frames": 1,
+      "t": 6.882389326,
+      "tEnd": 6.963341119,
+      "type": "step"
+    },
+    {
+      "frame": 987,
+      "state": "frozen",
+      "t": 6.963341119,
+      "tEnd": 7.549601813,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 987,
+      "frameAfter": 988,
+      "frames": 1,
+      "t": 7.549601813,
+      "tEnd": 7.625309578,
+      "type": "step"
+    },
+    {
+      "frame": 988,
+      "state": "frozen",
+      "t": 7.625309578,
+      "tEnd": 8.210978663,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 988,
+      "frameAfter": 989,
+      "frames": 1,
+      "t": 8.210978663,
+      "tEnd": 8.292431946,
+      "type": "step"
+    },
+    {
+      "frame": 989,
+      "state": "frozen",
+      "t": 8.292431946,
+      "tEnd": 8.890482949,
+      "type": "state"
+    },
+    {
+      "buttons": [],
+      "frame": 989,
+      "frameAfter": 1019,
+      "frames": 30,
+      "t": 8.890482949,
+      "tEnd": 9.670050126,
+      "type": "step"
+    },
+    {
+      "frame": 1019,
+      "state": "frozen",
+      "t": 9.670050126,
+      "tEnd": 10.533,
+      "type": "state"
+    }
+  ]
+}

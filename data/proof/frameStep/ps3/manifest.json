@@ -1,0 +1,202 @@
+{
+  "platform": "ps3",
+  "feature": "frameStep",
+  "timelineSource": "recording",
+  "video": "clip.mp4",
+  "videoFallback": "clip-h264.mp4",
+  "clips": [
+    {
+      "path": "clip.mp4",
+      "sha256": "809f92a37c533f1c6be031dbda85a2f7622aeb2f2700948df1f9daeb582e0c86",
+      "durationS": 10.532,
+      "fps": 60.007595898214966
+    },
+    {
+      "path": "clip-h264.mp4",
+      "sha256": "ba33a9cdc6d775a5c896afea09e0ec4078aa4ff5fd9a761235bc14fbe244a301",
+      "durationS": 10.532,
+      "fps": 60.007595898214966
+    }
+  ],
+  "recordedUtc": "2026-12-17T01:07:19.119987Z",
+  "subject": {
+    "build": "ps3vm-e4f2eb375554@rpcs3-2d103407f871",
+    "emulatorSha256": "ffb058f6c5f725f0b7e9a3373904141b64dbdefafe89ab18a4198d3c95ada9b5",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac",
+    "launcherSha256": "a250b3c2ad421676500a398d7e2bc7053ac84d4812e7b87f8784057ccf571888",
+    "contentSha256": "7bdb2ae1c6f3fd765a2d413f23a5c4b9eda58e1f2fe5eb58a3f7fb4ce42a1af5",
+    "configSha256": "0358dd7e7d0f2a20b8d7114c86d231956a236b6bf29b0ceffa22ac9a7619a239",
+    "consoleOffsetS": 0,
+    "captureBackend": "xshm",
+    "renderer": "RPCS3 private game surface 1280x720 RGB",
+    "contentName": "PS3 Demo Disc"
+  },
+  "bytes": 147742,
+  "fallbackBytes": 126614,
+  "sha256": "809f92a37c533f1c6be031dbda85a2f7622aeb2f2700948df1f9daeb582e0c86",
+  "fallbackSha256": "ba33a9cdc6d775a5c896afea09e0ec4078aa4ff5fd9a761235bc14fbe244a301",
+  "qualification": {
+    "platform": "ps3",
+    "feature": "frameStep",
+    "runId": "launch-01ma0rn30cac8q8s4qn39jcqya",
+    "singleRun": true,
+    "passed": 40,
+    "total": 40,
+    "fullReceiptSha256": "9e4ef1183c58800b93e2449ae8346022f22d43ddfae9d2c243853589a73d112c",
+    "clipWindow": {
+      "startS": 212.736013,
+      "endS": 223.269013
+    },
+    "policyId": "ps3-rpcs3-frames-v1",
+    "policySha256": "02345eb79f66587b85e3b246dcf6f5e978fcc1e19977ac86c17de1d85aa8beee",
+    "runTimelineSha256": "adea4fcbf70e280488568c6b9744914547bc575dca44625203e65b3a86c7e06e",
+    "masterSha256": "996d22e118b034e9c27548c0f9c5795b515746abae89ad3582e70604c52b8719",
+    "logsSha256": [
+      "6ee500792016e0e6237f73815d013ab0105136d39b201d76b5b47327e5868dfe"
+    ],
+    "preservation": "The full master, transport journal, VM snapshots and hardware observations are retained privately."
+  },
+  "caption": "Doze avanços de um quadro no teste do cubo e um avanço de 30. O jogo fica parado entre os comandos. Quatro partidas compararam dez passos com um bloco de dez na mesma gravação.",
+  "captionEn": "Twelve single frames in the cube test followed by a 30-frame step. The game stays still between commands. Four launches compared ten steps with one block of ten in one recording.",
+  "captionEs": "Doce avances de un cuadro en la prueba del cubo y uno de 30. El juego permanece detenido entre comandos. Cuatro inicios compararon diez pasos con un bloque de diez en la misma grabación.",
+  "steps": [
+    {
+      "t": 0.895868358,
+      "ack": 0.971138372,
+      "frames": 1,
+      "guestFrameBefore": 977,
+      "guestFrameAfter": 978
+    },
+    {
+      "t": 1.556674208,
+      "ack": 1.643627509,
+      "frames": 1,
+      "guestFrameBefore": 978,
+      "guestFrameAfter": 979
+    },
+    {
+      "t": 2.237132341,
+      "ack": 2.320161518,
+      "frames": 1,
+      "guestFrameBefore": 979,
+      "guestFrameAfter": 980
+    },
+    {
+      "t": 2.906058821,
+      "ack": 2.972636403,
+      "frames": 1,
+      "guestFrameBefore": 980,
+      "guestFrameAfter": 981
+    },
+    {
+      "t": 3.556153405,
+      "ack": 3.632570589,
+      "frames": 1,
+      "guestFrameBefore": 981,
+      "guestFrameAfter": 982
+    },
+    {
+      "t": 4.21615063,
+      "ack": 4.298761442,
+      "frames": 1,
+      "guestFrameBefore": 982,
+      "guestFrameAfter": 983
+    },
+    {
+      "t": 4.886102601,
+      "ack": 4.972241377,
+      "frames": 1,
+      "guestFrameBefore": 983,
+      "guestFrameAfter": 984
+    },
+    {
+      "t": 5.55769593,
+      "ack": 5.637540828,
+      "frames": 1,
+      "guestFrameBefore": 984,
+      "guestFrameAfter": 985
+    },
+    {
+      "t": 6.223486122,
+      "ack": 6.299026863,
+      "frames": 1,
+      "guestFrameBefore": 985,
+      "guestFrameAfter": 986
+    },
+    {
+      "t": 6.882389326,
+      "ack": 6.963341119,
+      "frames": 1,
+      "guestFrameBefore": 986,
+      "guestFrameAfter": 987
+    },
+    {
+      "t": 7.549601813,
+      "ack": 7.625309578,
+      "frames": 1,
+      "guestFrameBefore": 987,
+      "guestFrameAfter": 988
+    },
+    {
+      "t": 8.210978663,
+      "ack": 8.292431946,
+      "frames": 1,
+      "guestFrameBefore": 988,
+      "guestFrameAfter": 989
+    },
+    {
+      "t": 8.890482949,
+      "ack": 9.670050126,
+      "frames": 30,
+      "guestFrameBefore": 989,
+      "guestFrameAfter": 1019
+    }
+  ],
+  "videoStepCheck": {
+    "changes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      30
+    ],
+    "identicalBetweenSteps": true
+  },
+  "sourceEvents": [
+    "e000054",
+    "e000055",
+    "e000056",
+    "e000057",
+    "e000058",
+    "e000059",
+    "e000060",
+    "e000061",
+    "e000062",
+    "e000063",
+    "e000064",
+    "e000065",
+    "e000066",
+    "e000067",
+    "e000068",
+    "e000069",
+    "e000070",
+    "e000071",
+    "e000072",
+    "e000073",
+    "e000074",
+    "e000075",
+    "e000076",
+    "e000077",
+    "e000078",
+    "e000079"
+  ],
+  "inWindowChecks": []
+}

@@ -5,94 +5,125 @@
   "video": {
     "file": "clip.mp4",
     "fallback": "clip-h264.mp4",
-    "durationS": 10.067,
+    "durationS": 8.534,
     "fps": 60
   },
-  "recordedUtc": "2026-12-07T17:38:29.700Z",
+  "recordedUtc": "2026-12-17T01:18:17.860858Z",
   "subject": {
-    "adapter": "rpcs3 (emucap host, committed wrapper)",
-    "emulatorSha256": "a1e72562988545ece010f7033d08b76c68740b9389cf87fd46386804981405f0",
-    "discSha256": "7bdb2ae1c6f3fd765a2d413f23a5c4b9eda58e1f2fe5eb58a3f7fb4ce42a1af5",
-    "contentName": "helengine_ps3.self",
-    "scene": "Rendering > Cube Test (rotating cube) reached from the Demo Disc main menu with two Cross presses"
+    "build": "ps3vm-e4f2eb375554@rpcs3-2d103407f871",
+    "configSha256": "0358dd7e7d0f2a20b8d7114c86d231956a236b6bf29b0ceffa22ac9a7619a239",
+    "consoleOffsetS": 0,
+    "contentName": "PS3 Demo Disc",
+    "contentSha256": "7bdb2ae1c6f3fd765a2d413f23a5c4b9eda58e1f2fe5eb58a3f7fb4ce42a1af5",
+    "emulatorSha256": "ffb058f6c5f725f0b7e9a3373904141b64dbdefafe89ab18a4198d3c95ada9b5",
+    "launcherSha256": "a250b3c2ad421676500a398d7e2bc7053ac84d4812e7b87f8784057ccf571888",
+    "renderer": "RPCS3 private game surface 1280x720 RGB",
+    "serverSha256": "71a52083f6186a5a9d7d8b3c48563105e4ddd104e35c6066058762ce30f162ac"
   },
   "start": {
     "frame": null,
-    "state": "running"
+    "state": "frozen"
   },
   "completeness": "full",
-  "completenessNote": "Full-memory checks made outside the recorded window (qualification or post-build check) are not listed. Frame-counter status samples (manifest \"frames\") are not listed: the format has no event type for them.",
-  "source": "manifest.json",
+  "completenessNote": null,
+  "source": "recording",
   "events": [
     {
+      "state": "frozen",
       "t": 0,
-      "tEnd": 3.018,
-      "type": "state",
-      "state": "running"
+      "tEnd": 4.015504489,
+      "type": "state"
     },
     {
-      "t": 2.998,
-      "tEnd": 3.018,
-      "waitedS": 0.02,
-      "frame": null,
-      "frameAfter": 486,
+      "ok": true,
+      "t": 1.27034717,
+      "type": "check",
+      "what": "Cubo · Estado estável nas leituras",
+      "whatEn": "Cube · Stable across reads",
+      "whatEs": "Cubo · Estado estable entre lecturas"
+    },
+    {
+      "t": 1.270495799,
+      "tEnd": 1.272219459,
       "type": "pause"
     },
     {
-      "t": 3.018,
-      "tEnd": 7.065,
-      "type": "state",
-      "state": "frozen"
-    },
-    {
-      "t": 3.018,
-      "tEnd": 7.063,
-      "type": "check",
       "ok": true,
-      "what": "Na gravação, a imagem fica idêntica durante toda a pausa",
-      "whatEn": "In the recording, the picture stays identical for the whole pause",
-      "whatEs": "En la grabación, la imagen queda idéntica durante toda la pausa"
-    },
-    {
-      "t": 3.018,
-      "tEnd": 7.063,
+      "t": 4.015432935,
       "type": "check",
-      "ok": true,
-      "what": "Na gravação, a imagem já está idêntica desde o instante exato da confirmação da pausa (sem margem)",
-      "whatEn": "In the recording, the picture is already identical from the exact instant the pause is confirmed (no margin)",
-      "whatEs": "En la grabación, la imagen ya es idéntica desde el instante exacto de la confirmación de la pausa (sin margen)"
+      "what": "Cubo · Segunda pausa preservou o estado",
+      "whatEn": "Cube · Second pause preserved state",
+      "whatEs": "Cubo · Segunda pausa sin cambios"
     },
     {
-      "t": 3.026,
-      "tEnd": 7.06,
-      "type": "check",
-      "ok": true,
-      "what": "O contador de quadros do jogo é o mesmo no início e no fim da pausa",
-      "whatEn": "The game frame counter is the same at the start and at the end of the pause",
-      "whatEs": "El contador de cuadros del juego es el mismo al inicio y al final de la pausa"
-    },
-    {
-      "t": 3.026,
-      "tEnd": 7.06,
-      "type": "check",
-      "ok": true,
-      "what": "Os registradores da CPU são idênticos no início e no fim da pausa",
-      "whatEn": "The CPU registers are identical at the start and at the end of the pause",
-      "whatEs": "Los registros de la CPU son idénticos al inicio y al final de la pausa",
-      "sha256": "1af6ba51eb053443b4c54bf00b4f0762f86a92f6be1842ad73b5a47bcd5cdccb"
-    },
-    {
-      "t": 7.063,
-      "tEnd": 7.065,
-      "waitedS": 0.002,
-      "frame": 486,
+      "t": 4.015504489,
+      "tEnd": 4.020563581,
       "type": "resume"
     },
     {
-      "t": 7.065,
-      "tEnd": 10.05,
-      "type": "state",
-      "state": "running"
+      "ok": true,
+      "t": 4.015504489,
+      "type": "check",
+      "what": "Cubo · Imagem estável",
+      "whatEn": "Cube · Picture held steady",
+      "whatEs": "Cubo · Imagen estable"
+    },
+    {
+      "frame": 425,
+      "state": "running",
+      "t": 4.020563581,
+      "tEnd": 6.604150817,
+      "type": "state"
+    },
+    {
+      "ok": true,
+      "t": 4.020563581,
+      "type": "check",
+      "what": "Cubo · Retomada confirmada",
+      "whatEn": "Cube · Resume acknowledged",
+      "whatEs": "Cubo · Reanudación confirmada"
+    },
+    {
+      "t": 6.526166265,
+      "tEnd": 6.527618538,
+      "type": "resume"
+    },
+    {
+      "ok": true,
+      "t": 6.526166265,
+      "type": "check",
+      "what": "Cubo · Quadros avançaram",
+      "whatEn": "Cube · Frames advanced",
+      "whatEs": "Cubo · Avanzaron los cuadros"
+    },
+    {
+      "ok": true,
+      "t": 6.526166265,
+      "type": "check",
+      "what": "Cubo · Imagem em movimento",
+      "whatEn": "Cube · Picture moving",
+      "whatEs": "Cubo · Imagen en movimiento"
+    },
+    {
+      "ok": true,
+      "t": 6.527618538,
+      "type": "check",
+      "what": "Cubo · Segunda retomada confirmada",
+      "whatEn": "Cube · Second resume acknowledged",
+      "whatEs": "Cubo · Segunda reanudación confirmada"
+    },
+    {
+      "t": 6.604150817,
+      "tEnd": 6.617044884,
+      "type": "pause"
+    },
+    {
+      "ok": true,
+      "t": 6.604150817,
+      "type": "check",
+      "what": "Cubo · Execução continuou",
+      "whatEn": "Cube · Execution continued",
+      "whatEs": "Cubo · Continuó la ejecución"
     }
   ]
 }

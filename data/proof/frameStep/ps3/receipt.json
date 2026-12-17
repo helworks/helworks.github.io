@@ -1,0 +1,14 @@
+{
+  "platform": "ps3",
+  "feature": "frameStep",
+  "runId": "launch-01ma0rn30cac8q8s4qn39jcqya",
+  "singleRun": true,
+  "passed": 40,
+  "total": 40,
+  "fullReceiptSha256": "9e4ef1183c58800b93e2449ae8346022f22d43ddfae9d2c243853589a73d112c",
+  "date": "2026-12-17",
+  "summary": "Doze avanços de um quadro no teste do cubo e um avanço de 30. O jogo fica parado entre os comandos. Quatro partidas compararam dez passos com um bloco de dez na mesma gravação.",
+  "summaryEn": "Twelve single frames in the cube test followed by a 30-frame step. The game stays still between commands. Four launches compared ten steps with one block of ten in one recording.",
+  "summaryEs": "Doce avances de un cuadro en la prueba del cubo y uno de 30. El juego permanece detenido entre comandos. Cuatro inicios compararon diez pasos con un bloque de diez en la misma grabación.",
+  "evidencePreservation": "The full master, transport journal, VM snapshots and hardware observations are retained privately."
+}

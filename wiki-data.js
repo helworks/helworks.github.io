@@ -35,10 +35,9 @@
   };
   const ranked = new Set(['pause','frameStep','saveLoad','restartReplay','timelineSeek']);
 
-  // Only the three partial estimates published in ranking.js for this catalog revision.
+  // Only the remaining partial estimates published in ranking.js for this catalog revision.
   // Never use a score to infer verification. Unknown progress remains null.
   const estimates = {
-    "ps3/frameStep": ["supported","Presented RSX flips via pause-after-n-flips, not instructions or wall-clock frames. Requires an actual rendering path.",40],
     "ps3/restartReplay": ["experimental","Owned identity-bound restart/replay implementation and source-body regressions exist internally, but public save/load is disabled and no general restart service is admitted. This is not current public support.",10],
     "windows/restartReplay": ["experimental","Fresh launch can play frame-indexed keyboard snapshots; no full-state or I/O replay contract.",10]
   };
@@ -46,7 +45,7 @@
   // Compact index of tracked public receipt.json records for this version of harnesses.json.
   // Each row is [runId, date, passed, total]. The public summary is the catalog scope.
   // A changed catalog revision reads its own receipts instead of reusing stale run IDs.
-  const revision = '2026-12-16T21:22:34.904Z';
+  const revision = '2026-12-17T01:24:41.667Z';
   const receipts = {
     "ps1/pause": ["ps1-pause-20261209-r2","2026-12-09",55,55],
     "ps1/frameStep": ["ps1-frames-v2-full-20261213-r1","2026-12-13",83,83],
@@ -60,7 +59,8 @@
     "ps2/restartReplay": ["ps2-replay-full-20261214-r1","2026-12-14",62,62],
     "ps2/timelineSeek": ["ps2-timeline-full-20261214-r1","2026-12-14",55,55],
     "ps2/codeRerun": ["ps2-code-20261216-r2","2026-12-16",43,43],
-    "ps3/pause": [null,"2026-12-07",28,28],
+    "ps3/pause": ["launch-01ma0s88815n5956tq3excjekh","2026-12-17",48,48],
+    "ps3/frameStep": ["launch-01ma0rn30cac8q8s4qn39jcqya","2026-12-17",40,40],
     "psp/pause": ["psp-pause-full-20261209-r1","2026-12-09",44,44],
     "psp/frameStep": ["psp-frames-full-20261209-r5","2026-12-10",84,84],
     "psp/saveLoad": ["psp-saveload-v2-full-20261213-r1","2026-12-13",87,87],

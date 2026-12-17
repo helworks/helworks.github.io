@@ -129,15 +129,38 @@ window.HelworksWikiProfiles = (() => {
       ],
       evidence:'Os ensaios usam perfis experimentais de xemu, separados do ranking. Os tempos de iteração foram medidos localmente com controle independente por versão.'
     },
+    windows: {
+      label:'Player DirectX 11',
+      settings:[
+        ['Build compatível','O player de Windows precisa ter o protocolo de controle por pipes. Uma build anterior precisa ser recompilada.'],
+        ['Execução isolada','O player começa pausado no quadro 0, sem som. A harness envia as teclas e as coordenadas do ponteiro diretamente à instância de teste.'],
+        ['Passos e captura','No teste de animação, a cena terminou de carregar no quadro 11. Um avanço de 24 quadros parou no 35. A captura lê o quadro interno do DirectX 11 e grava um BMP.']
+      ],
+      evidence:'Quatro testes locais cobriram o controle do player. A prova histórica de pausa usou outro método.'
+    },
     x360: {
-      label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'XISO ou arquivo de dados',
-      settings:[...io('DVD'),['Origem dos dados','O Xenia trata XISO como disco e XEX instalado como HD. Um recurso já carregado em RAM não gera tráfego de leitura.'],['Relógio',host]],
-      evidence:'Os testes do componente de I/O cobriram os quatro controles, as filas e os contadores. Falta medir com o Xenia completo.'
+      label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'DVD até 64 GiB e HD até 4 TiB informados',
+      settings:[...io('DVD'),
+        ['Busca no HD','A duração de referência pode variar de 0 a 1 segundo. O multiplicador de 1× a 16× divide essa espera.'],
+        ['Capacidade','O perfil informa ao jogo o tamanho virtual de cada volume. O espaço livre continua limitado pelo armazenamento disponível no computador.'],
+        ['Origem dos dados','O Xenia trata XISO como disco e XEX instalado como HD. Um recurso já carregado em RAM não gera tráfego de leitura.'],
+        ['Relógio',host]
+      ],
+      evidence:'O modelo de mídia passou nos testes de filas, posições e capacidade. Falta medir os cinco controles de I/O no jogo emulado.'
     },
     ps3: {
-      label:'Blu-ray e HD', read:'Blu-ray e HD 1–16×', write:'HD 1–16×', capacity:'Arquivo de dados',
-      settings:[...io('Blu-ray'),['Instalação','Uma instalação com SELF pode usar um arquivo de streaming separado. O tamanho desse arquivo não altera a capacidade do HD emulado.'],['Relógio',host]],
-      evidence:'O componente do RPCS3 foi testado por chamada de sistema. A confirmação em sessão e as taxas de leitura no jogo estão pendentes.'
+      label:'PPU, RSX, Blu-ray e HD', read:'Blu-ray e HD 1–16×', write:'HD 1–16×',
+      cpu:'40–320 ticks por leitura de tempo', gpu:'Grade de 30–120 Hz', ram:'Redução de até 64 MiB', capacity:'Até 800 GB de conteúdo declarado',
+      settings:[
+        ['Iteração local em C#','Em três edições do Demo Disc, o executável ficou pronto em 1,98 a 2,27 s. Com o interpretador, o ciclo completo levou de 20,49 a 22,13 s. Na atualização 99 o resultado passou de 298 a 496 e voltou a 298.'],
+        ['Relógios virtuais','O perfil ajusta o avanço do relógio por leitura da PPU, o custo de cada palavra de comando RSX e a grade de apresentação. A frequência física do hardware permanece igual.'],
+        ['Tracer RSX','Em três execuções de 260 quadros, cada rodada registrou 493.683 palavras de comando e 2.451 chamadas de desenho.'],
+        ['Memória','A memória de usuário LV2 caiu de 209 para 193 MiB no teste combinado. A redução de memória de vídeo foi validada apenas no teste isolado.'],
+        ...io('Blu-ray'),
+        ['Capacidade','Antes de iniciar, a harness soma os arquivos em setores de 2.048 bytes e testa limites de 1× a 16× sobre 50 GB. Esse teste mede o conteúdo da pasta e não muda o tamanho do HD emulado.'],
+        ['Relógio de I/O',host]
+      ],
+      evidence:'O Demo Disc leu os dados pela pasta do aplicativo. As taxas de Blu-ray e HD ainda exigem uma execução com tráfego nesses canais. A medição de C# é independente da prova de Code.'
     },
     gamecube: {
       label:'Gekko, Flipper, disco e cartão', read:'Disco e cartão 1–16×', write:'Cartão 1–16×',
