@@ -134,9 +134,12 @@ window.HelworksWikiProfiles = (() => {
       settings:[
         ['Build compatível','O player de Windows precisa ter o protocolo de controle por pipes. Uma build anterior precisa ser recompilada.'],
         ['Execução isolada','O player começa pausado no quadro 0, sem som. A harness envia as teclas e as coordenadas do ponteiro diretamente à instância de teste.'],
-        ['Passos e captura','No teste de animação, a cena terminou de carregar no quadro 11. Um avanço de 24 quadros parou no 35. A captura lê o quadro interno do DirectX 11 e grava um BMP.']
+        ['Passos e captura','No teste de animação, a cena terminou de carregar no quadro 11. Um avanço de 24 quadros parou no 35. A captura lê o quadro interno do DirectX 11 e grava um BMP.'],
+        ['Histórico e ramificações','A harness grava entradas e confere os quadros ao repetir a rota em outro processo. O player original fica pausado até a conferência terminar. Na animação esquelética, nove quadros coincidiram e uma tecla diferente abriu outro ramo.'],
+        ['Inspeção de entidades','Com o player pausado, dá para consultar ou editar a posição de uma entidade. A nova posição foi reproduzida em outro processo.'],
+        ['Comparação de builds','A mesma sequência de teclado e ponteiro pode rodar em outra build da cena. O relatório indica o primeiro quadro diferente e quais campos mudaram.']
       ],
-      evidence:'Quatro testes locais cobriram o controle do player. A prova histórica de pausa usou outro método.'
+      evidence:'Nove testes locais passaram no player atualizado. O histórico reconstrói a sessão pelas entradas. Ainda falta salvar e restaurar toda a memória do processo.'
     },
     x360: {
       label:'DVD e HD', read:'DVD e HD 1–16×', write:'HD 1–16×', capacity:'DVD até 64 GiB e HD até 4 TiB informados',
@@ -144,6 +147,8 @@ window.HelworksWikiProfiles = (() => {
         ['Busca no HD','A duração de referência pode variar de 0 a 1 segundo. O multiplicador de 1× a 16× divide essa espera.'],
         ['Capacidade','O perfil informa ao jogo o tamanho virtual de cada volume. O espaço livre continua limitado pelo armazenamento disponível no computador.'],
         ['Origem dos dados','O Xenia trata XISO como disco e XEX instalado como HD. Um recurso já carregado em RAM não gera tráfego de leitura.'],
+        ['Avanço de quadros','No Demo Disc, a RAM e os 56 registradores coincidiram com as referências nos quadros 2, 60 e 600. O diagnóstico conferiu 18 amostras de 512 MiB e imagem estável nas nove paradas.'],
+        ['Compilação em C#','O teste de vínculo com o catálogo Release gerou três XEX em 7,22 s, 3,17 s e 2,97 s. Mudar o ganho de 3 para 5 alterou duas instruções PowerPC. Voltar a 3 reproduziu o primeiro arquivo inteiro. Este teste não executou a cena Code.'],
         ['Relógio',host]
       ],
       evidence:'O modelo de mídia passou nos testes de filas, posições e capacidade. Falta medir os cinco controles de I/O no jogo emulado.'
@@ -153,6 +158,10 @@ window.HelworksWikiProfiles = (() => {
       cpu:'40–320 ticks por leitura de tempo', gpu:'Grade de 30–120 Hz', ram:'Redução de até 64 MiB', capacity:'Até 800 GB de conteúdo declarado',
       settings:[
         ['Iteração local em C#','Em três edições do Demo Disc, o executável ficou pronto em 1,98 a 2,27 s. Com o interpretador, o ciclo completo levou de 20,49 a 22,13 s. Na atualização 99 o resultado passou de 298 a 496 e voltou a 298.'],
+        ['Depuração da cena Code','O monitor lê registradores da PPU, compara quadros e para quando um valor de memória muda. Ao editar o contador para 100 e avançar uma atualização, o jogo mostrou 304 na build A e 506 na B.'],
+        ['Controle digital','O jogo reconheceu os 16 botões e suas liberações. A conferência usou 35 paradas e repetiu a rota até o quadro 278 em outra partida.'],
+        ['Repetição no Cube Test','Em quatro partidas, a harness comparou memória, vídeo da máquina virtual e registradores nos quadros 1, 125, 260 e 280. As entradas equivalentes produziram os mesmos valores. Sem Cross, o jogo ficou no menu e as duas últimas amostras mudaram.'],
+        ['Voltar no tempo','Consultar um quadro já registrado levou menos de 1 ms. Reposicionar o jogo exige repetir as entradas desde o início. Com outras compilações em andamento, voltar do quadro 200 ao 127 levou 119 s.'],
         ['Relógios virtuais','O perfil ajusta o avanço do relógio por leitura da PPU, o custo de cada palavra de comando RSX e a grade de apresentação. A frequência física do hardware permanece igual.'],
         ['Tracer RSX','Em três execuções de 260 quadros, cada rodada registrou 493.683 palavras de comando e 2.451 chamadas de desenho.'],
         ['Memória','A memória de usuário LV2 caiu de 209 para 193 MiB no teste combinado. A redução de memória de vídeo foi validada apenas no teste isolado.'],
