@@ -137,7 +137,9 @@ window.HelworksWikiProfiles = (() => {
         ['Passos e captura','No teste de animação, a cena terminou de carregar no quadro 11. Um avanço de 24 quadros parou no 35. A captura lê o quadro interno do DirectX 11 e grava um BMP.'],
         ['Histórico e ramificações','A harness grava entradas e confere os quadros ao repetir a rota em outro processo. O player original fica pausado até a conferência terminar. Na animação esquelética, nove quadros coincidiram e uma tecla diferente abriu outro ramo.'],
         ['Inspeção de entidades','Com o player pausado, dá para consultar ou editar a posição de uma entidade. A nova posição foi reproduzida em outro processo.'],
-        ['Comparação de builds','A mesma sequência de teclado e ponteiro pode rodar em outra build da cena. O relatório indica o primeiro quadro diferente e quais campos mudaram.']
+        ['Comparação de builds','A mesma sequência de teclado e ponteiro pode rodar em outra build da cena. O relatório indica o primeiro quadro diferente e quais campos mudaram.'],
+        ['Code pelo menu','Após alinhar a imagem inicial e repetir quatro eventos de teclado, o controle A reproduziu os 61 quadros. A build B mudou a partir do passo 15. Na atualização 45, os textos da cena mostraram 136 em A e 226 em B.'],
+        ['Recompilação do jogo','Com o módulo isolado e o núcleo em cache, recompilar e vincular o código nativo levou 7,65 e 7,61 s, contra 27,51 s na unidade única. A conversão de C# levou cerca de 3 s à parte.']
       ],
       evidence:'Nove testes locais passaram no player atualizado. O histórico reconstrói a sessão pelas entradas. Ainda falta salvar e restaurar toda a memória do processo.'
     },
@@ -148,7 +150,7 @@ window.HelworksWikiProfiles = (() => {
         ['Capacidade','O perfil informa ao jogo o tamanho virtual de cada volume. O espaço livre continua limitado pelo armazenamento disponível no computador.'],
         ['Origem dos dados','O Xenia trata XISO como disco e XEX instalado como HD. Um recurso já carregado em RAM não gera tráfego de leitura.'],
         ['Avanço de quadros','No Demo Disc, a RAM e os 56 registradores coincidiram com as referências nos quadros 2, 60 e 600. O diagnóstico conferiu 18 amostras de 512 MiB e imagem estável nas nove paradas.'],
-        ['Compilação em C#','O teste de vínculo com o catálogo Release gerou três XEX em 7,22 s, 3,17 s e 2,97 s. Mudar o ganho de 3 para 5 alterou duas instruções PowerPC. Voltar a 3 reproduziu o primeiro arquivo inteiro. Este teste não executou a cena Code.'],
+        ['Compilação em C#','Com o menu e a cena Code incluídos, as três edições geraram XEX em 5,28 s, 1,79 s e 1,67 s após 54,57 s de preparação nativa. Mudar o ganho de 3 para 5 alterou duas instruções PowerPC. Voltar a 3 reproduziu o primeiro arquivo inteiro. A medição termina na verificação do executável.'],
         ['Relógio',host]
       ],
       evidence:'O modelo de mídia passou nos testes de filas, posições e capacidade. Falta medir os cinco controles de I/O no jogo emulado.'
@@ -161,7 +163,10 @@ window.HelworksWikiProfiles = (() => {
         ['Depuração da cena Code','O monitor lê registradores da PPU, compara quadros e para quando um valor de memória muda. Ao editar o contador para 100 e avançar uma atualização, o jogo mostrou 304 na build A e 506 na B.'],
         ['Controle digital','O jogo reconheceu os 16 botões e suas liberações. A conferência usou 35 paradas e repetiu a rota até o quadro 278 em outra partida.'],
         ['Repetição no Cube Test','Em quatro partidas, a harness comparou memória, vídeo da máquina virtual e registradores nos quadros 1, 125, 260 e 280. As entradas equivalentes produziram os mesmos valores. Sem Cross, o jogo ficou no menu e as duas últimas amostras mudaram.'],
-        ['Voltar no tempo','Consultar um quadro já registrado levou menos de 1 ms. Reposicionar o jogo exige repetir as entradas desde o início. Com outras compilações em andamento, voltar do quadro 200 ao 127 levou 119 s.'],
+        ['Comparação em paralelo','Duas instâncias chegaram à cena Code em 27 s com o preparo local. Com as duas builds prontas, alterar o contador, avançar um quadro e conferir os resultados levou 235 ms na mediana de 12 edições.'],
+        ['Histórico local','Consultar um quadro registrado levou menos de 1 ms. Reposicionar o jogo exige repetir entradas. Com outras compilações em andamento, voltar do quadro 200 ao 127 levou 119 s.'],
+        ['Restauração no servidor','O controlador experimental mantém a partida pausada enquanto outra instância refaz a rota e confere a PPU, a RAM e o vídeo. As quatro restaurações levaram de 8,56 a 29,13 s. O estado também coincidiu após mais dez quadros.'],
+        ['Timeline do Cube Test','Oito saltos incluíram a troca entre o cubo e o menu no mesmo quadro 260. O controlador voltou ao ramo original no quadro 280 e avançou ao 281. Os pontos salvos contêm entradas e hashes, sem uma cópia integral da máquina.'],
         ['Relógios virtuais','O perfil ajusta o avanço do relógio por leitura da PPU, o custo de cada palavra de comando RSX e a grade de apresentação. A frequência física do hardware permanece igual.'],
         ['Tracer RSX','Em três execuções de 260 quadros, cada rodada registrou 493.683 palavras de comando e 2.451 chamadas de desenho.'],
         ['Memória','A memória de usuário LV2 caiu de 209 para 193 MiB no teste combinado. A redução de memória de vídeo foi validada apenas no teste isolado.'],
